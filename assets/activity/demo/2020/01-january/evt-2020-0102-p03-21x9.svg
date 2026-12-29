@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1680 720" width="1680" height="720" role="img" aria-label="Winter Camp">
+<defs>
+<linearGradient id="g18316" x1="0" y1="0" x2="0.4" y2="1">
+<stop offset="0%" stop-color="#3c3b6e"/>
+<stop offset="68%" stop-color="#6b4f8c"/>
+<stop offset="100%" stop-color="#191938"/>
+</linearGradient>
+<linearGradient id="g18316b" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0%" stop-color="rgba(0,0,0,0)"/>
+<stop offset="100%" stop-color="rgba(0,0,0,0.58)"/>
+</linearGradient>
+</defs>
+<rect width="1680" height="720" fill="url(#g18316)"/>
+<circle cx="558.7" cy="193.3" r="3.8" fill="#f8f9fa" opacity="0.38"/><circle cx="1356.6" cy="132.8" r="3.5" fill="#f8f9fa" opacity="0.43"/><circle cx="959.1" cy="120.5" r="3.9" fill="#f8f9fa" opacity="0.87"/><circle cx="888.0" cy="125.0" r="3.7" fill="#f8f9fa" opacity="0.46"/><circle cx="1355.2" cy="129.1" r="3.0" fill="#f8f9fa" opacity="0.86"/><circle cx="899.4" cy="111.7" r="1.9" fill="#f8f9fa" opacity="0.63"/><circle cx="783.5" cy="114.9" r="1.7" fill="#f8f9fa" opacity="0.85"/><circle cx="245.0" cy="97.0" r="3.5" fill="#f8f9fa" opacity="0.60"/><circle cx="898.9" cy="175.4" r="3.9" fill="#f8f9fa" opacity="0.81"/><circle cx="937.1" cy="341.7" r="2.4" fill="#f8f9fa" opacity="0.67"/><circle cx="927.6" cy="114.6" r="1.6" fill="#f8f9fa" opacity="0.51"/><circle cx="503.9" cy="336.8" r="4.1" fill="#f8f9fa" opacity="0.78"/><circle cx="471.1" cy="149.8" r="3.1" fill="#f8f9fa" opacity="0.52"/><circle cx="1036.2" cy="155.0" r="3.2" fill="#f8f9fa" opacity="0.51"/><circle cx="1071.1" cy="202.6" r="50.4" fill="#f8f9fa" opacity="0.9"/><circle cx="1089.1" cy="191.8" r="44.6" fill="#3c3b6e"/><path d="M0 463.1731291651726 Q420 347.9731291651726 924.0000000000001 463.1731291651726 T1680 405.5731291651726 V720 H0 Z" fill="#191938" opacity="0.88"/><ellipse cx="840" cy="338.4" rx="172.79999999999998" ry="172.79999999999998" fill="none" stroke="#f8f9fa" stroke-width="5.76" opacity="0.45"/><ellipse cx="840" cy="338.4" rx="122.4" ry="122.4" fill="#f8f9fa" opacity="0.16"/><polygon points="840,208.8 872.4,338.4 840,468 807.6,338.4" fill="#f8f9fa" opacity="0.9"/><polygon points="840,208.8 872.4,338.4 807.6,338.4" fill="#e63946"/>
+<rect x="0" y="518" width="1680" height="202" fill="url(#g18316b)"/>
+<text x="76" y="51" font-family="system-ui,-apple-system,sans-serif" font-size="18" font-weight="700" letter-spacing="2" fill="#ffffff" opacity="0.62">DEMO ILLUSTRATION</text>
+<text x="76" y="664" font-family="system-ui,-apple-system,sans-serif" font-size="27" font-weight="700" fill="#ffffff">Winter Camp</text>
+<text x="76" y="686" font-family="system-ui,-apple-system,sans-serif" font-size="18" fill="rgba(255,255,255,0.82)">14 January 2020 · National Scout Training Centre, Mouchak (Demo)</text>
+</svg>

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900" role="img" aria-label="Fire Safety Drill">
+<defs>
+<linearGradient id="g4510" x1="0" y1="0" x2="0.4" y2="1">
+<stop offset="0%" stop-color="#f9edc8"/>
+<stop offset="68%" stop-color="#c9973e"/>
+<stop offset="100%" stop-color="#4f3613"/>
+</linearGradient>
+<linearGradient id="g4510b" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0%" stop-color="rgba(0,0,0,0)"/>
+<stop offset="100%" stop-color="rgba(0,0,0,0.58)"/>
+</linearGradient>
+</defs>
+<rect width="1200" height="900" fill="url(#g4510)"/>
+<circle cx="834.4" cy="243.9" r="90.0" fill="#fffbef" opacity="0.65"/><circle cx="834.4" cy="243.9" r="144.0" fill="#fffbef" opacity="0.18"/><rect x="0" y="564.4352621678263" width="1200" height="362.5647378321737" fill="#4f3613" opacity="0.9"/><line x1="474" y1="198" x2="330" y2="645.4352621678263" stroke="#8d6e63" stroke-width="21.6" stroke-linecap="round"/><line x1="474" y1="198" x2="618" y2="645.4352621678263" stroke="#a1887f" stroke-width="21.6" stroke-linecap="round"/><line x1="474" y1="198" x2="483" y2="672.4352621678263" stroke="#6d4c41" stroke-width="19.799999999999997" stroke-linecap="round"/><circle cx="474" cy="216" r="36" fill="none" stroke="#2a9d8f" stroke-width="16.2"/><circle cx="739.5" cy="396" r="72" fill="none" stroke="#fffbef" stroke-width="19.799999999999997"/><circle cx="856.5" cy="396" r="72" fill="none" stroke="#2a9d8f" stroke-width="19.799999999999997"/>
+<rect x="0" y="648" width="1200" height="252" fill="url(#g4510b)"/>
+<text x="54" y="64" font-family="system-ui,-apple-system,sans-serif" font-size="23" font-weight="700" letter-spacing="2" fill="#38260c" opacity="0.62">DEMO ILLUSTRATION</text>
+<text x="54" y="829" font-family="system-ui,-apple-system,sans-serif" font-size="34" font-weight="700" fill="#ffffff">Fire Safety Drill</text>
+<text x="54" y="858" font-family="system-ui,-apple-system,sans-serif" font-size="23" fill="rgba(255,255,255,0.82)">8 December 2026 · DPI Workshop Yard</text>
+</svg>

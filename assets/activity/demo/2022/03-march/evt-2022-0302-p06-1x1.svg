@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1080" width="1080" height="1080" role="img" aria-label="Fire Safety Drill">
+<defs>
+<linearGradient id="g97502" x1="0" y1="0" x2="0.4" y2="1">
+<stop offset="0%" stop-color="#fae1dd"/>
+<stop offset="68%" stop-color="#d06a52"/>
+<stop offset="100%" stop-color="#5c261b"/>
+</linearGradient>
+<linearGradient id="g97502b" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0%" stop-color="rgba(0,0,0,0)"/>
+<stop offset="100%" stop-color="rgba(0,0,0,0.58)"/>
+</linearGradient>
+</defs>
+<rect width="1080" height="1080" fill="url(#g97502)"/>
+<circle cx="504.1" cy="323.7" r="108.0" fill="#fff7f5" opacity="0.65"/><circle cx="504.1" cy="323.7" r="172.8" fill="#fff7f5" opacity="0.18"/><path d="M0 673.5762717135251 Q540 543.9762717135251 1080 673.5762717135251 V1080 H0 Z" fill="#5c261b" opacity="0.9"/><circle cx="226.8" cy="511.57627171352505" r="45.36" fill="#fff7f5" opacity="0.72"/><rect x="174.96" y="560.176271713525" width="103.68" height="118.8" rx="32.4" fill="#d06a52" opacity="0.88"/><circle cx="383.4" cy="511.57627171352505" r="45.36" fill="#fff7f5" opacity="0.72"/><rect x="331.55999999999995" y="560.176271713525" width="103.68" height="118.8" rx="32.4" fill="#d06a52" opacity="0.88"/><circle cx="540" cy="511.57627171352505" r="45.36" fill="#fff7f5" opacity="0.72"/><rect x="488.15999999999997" y="560.176271713525" width="103.68" height="118.8" rx="32.4" fill="#d06a52" opacity="0.88"/><circle cx="696.6" cy="511.57627171352505" r="45.36" fill="#fff7f5" opacity="0.72"/><rect x="644.76" y="560.176271713525" width="103.68" height="118.8" rx="32.4" fill="#d06a52" opacity="0.88"/><circle cx="853.2" cy="511.57627171352505" r="45.36" fill="#fff7f5" opacity="0.72"/><rect x="801.36" y="560.176271713525" width="103.68" height="118.8" rx="32.4" fill="#d06a52" opacity="0.88"/><circle cx="259.2" cy="619.5762717135251" r="47.519999999999996" fill="#fff7f5"/><rect x="205.2" y="671.416271713525" width="108" height="129.6" rx="32.4" fill="#fff7f5" opacity="0.94"/><polygon points="232.2,673.5762717135251 286.2,673.5762717135251 259.2,732.9762717135251" fill="#ffd166"/><circle cx="399.6" cy="619.5762717135251" r="47.519999999999996" fill="#fff7f5"/><rect x="345.6" y="671.416271713525" width="108" height="129.6" rx="32.4" fill="#fff7f5" opacity="0.94"/><polygon points="372.6,673.5762717135251 426.6,673.5762717135251 399.6,732.9762717135251" fill="#ffd166"/><circle cx="540" cy="619.5762717135251" r="47.519999999999996" fill="#fff7f5"/><rect x="486" y="671.416271713525" width="108" height="129.6" rx="32.4" fill="#fff7f5" opacity="0.94"/><polygon points="513,673.5762717135251 567,673.5762717135251 540,732.9762717135251" fill="#ffd166"/><circle cx="680.4" cy="619.5762717135251" r="47.519999999999996" fill="#fff7f5"/><rect x="626.4" y="671.416271713525" width="108" height="129.6" rx="32.4" fill="#fff7f5" opacity="0.94"/><polygon points="653.4,673.5762717135251 707.4,673.5762717135251 680.4,732.9762717135251" fill="#ffd166"/><circle cx="820.8" cy="619.5762717135251" r="47.519999999999996" fill="#fff7f5"/><rect x="766.8" y="671.416271713525" width="108" height="129.6" rx="32.4" fill="#fff7f5" opacity="0.94"/><polygon points="793.8,673.5762717135251 847.8,673.5762717135251 820.8,732.9762717135251" fill="#ffd166"/>
+<rect x="0" y="778" width="1080" height="302" fill="url(#g97502b)"/>
+<text x="49" y="75" font-family="system-ui,-apple-system,sans-serif" font-size="27" font-weight="700" letter-spacing="2" fill="#3d1810" opacity="0.62">DEMO ILLUSTRATION</text>
+<text x="49" y="997" font-family="system-ui,-apple-system,sans-serif" font-size="41" font-weight="700" fill="#ffffff">Fire Safety Drill</text>
+<text x="49" y="1030" font-family="system-ui,-apple-system,sans-serif" font-size="27" fill="rgba(255,255,255,0.82)">11 March 2022 · DPI North Practice Field</text>
+</svg>

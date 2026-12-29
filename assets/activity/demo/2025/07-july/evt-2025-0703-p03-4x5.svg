@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 1200" width="960" height="1200" role="img" aria-label="Group Assembly">
+<defs>
+<linearGradient id="g88884" x1="0" y1="0" x2="0.4" y2="1">
+<stop offset="0%" stop-color="#fde4cf"/>
+<stop offset="68%" stop-color="#f4a261"/>
+<stop offset="100%" stop-color="#6c3b2a"/>
+</linearGradient>
+<linearGradient id="g88884b" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0%" stop-color="rgba(0,0,0,0)"/>
+<stop offset="100%" stop-color="rgba(0,0,0,0.58)"/>
+</linearGradient>
+</defs>
+<rect width="960" height="1200" fill="url(#g88884)"/>
+<circle cx="440.1" cy="288.0" r="96.0" fill="#fff8f0" opacity="0.65"/><circle cx="440.1" cy="288.0" r="153.6" fill="#fff8f0" opacity="0.18"/><rect x="0" y="769.796022208035" width="960" height="468.603977791965" fill="#6c3b2a"/><path d="M172.80000000000004 769.796022208035 V408.00000000000006 H441.6 V769.796022208035" fill="none" stroke="#fff8f0" stroke-width="23.04" opacity="0.85"/><circle cx="307.20000000000005" cy="528" r="91.2" fill="#e63946" opacity="0.85"/><rect x="614.4" y="216" width="15.36" height="553.796022208035" fill="#fff8f0"/><rect x="629.76" y="240" width="240" height="144" rx="7.68" fill="#006a4e"/><circle cx="734.4" cy="312" r="44.16" fill="#f42a41"/><circle cx="206.39999999999998" cy="740.996022208035" r="21.119999999999997" fill="#fff8f0" opacity="0.82"/><rect x="182.39999999999998" y="762.116022208035" width="48" height="86.39999999999999" rx="14.399999999999999" fill="#fff8f0" opacity="0.82"/><circle cx="297.6" cy="740.996022208035" r="21.119999999999997" fill="#fff8f0" opacity="0.82"/><rect x="273.6" y="762.116022208035" width="48" height="86.39999999999999" rx="14.399999999999999" fill="#fff8f0" opacity="0.82"/><circle cx="388.8" cy="740.996022208035" r="21.119999999999997" fill="#fff8f0" opacity="0.82"/><rect x="364.8" y="762.116022208035" width="48" height="86.39999999999999" rx="14.399999999999999" fill="#fff8f0" opacity="0.82"/><circle cx="480" cy="740.996022208035" r="21.119999999999997" fill="#fff8f0" opacity="0.82"/><rect x="456" y="762.116022208035" width="48" height="86.39999999999999" rx="14.399999999999999" fill="#fff8f0" opacity="0.82"/><circle cx="571.2" cy="740.996022208035" r="21.119999999999997" fill="#fff8f0" opacity="0.82"/><rect x="547.2" y="762.116022208035" width="48" height="86.39999999999999" rx="14.399999999999999" fill="#fff8f0" opacity="0.82"/><circle cx="662.4" cy="740.996022208035" r="21.119999999999997" fill="#fff8f0" opacity="0.82"/><rect x="638.4" y="762.116022208035" width="48" height="86.39999999999999" rx="14.399999999999999" fill="#fff8f0" opacity="0.82"/><circle cx="753.6" cy="740.996022208035" r="21.119999999999997" fill="#fff8f0" opacity="0.82"/><rect x="729.6" y="762.116022208035" width="48" height="86.39999999999999" rx="14.399999999999999" fill="#fff8f0" opacity="0.82"/>
+<rect x="0" y="864" width="960" height="336" fill="url(#g88884b)"/>
+<text x="43" y="80" font-family="system-ui,-apple-system,sans-serif" font-size="24" font-weight="700" letter-spacing="2" fill="#3d2118" opacity="0.62">DEMO ILLUSTRATION</text>
+<text x="43" y="1112" font-family="system-ui,-apple-system,sans-serif" font-size="36" font-weight="700" fill="#ffffff">Group Assembly</text>
+<text x="43" y="1142" font-family="system-ui,-apple-system,sans-serif" font-size="24" fill="rgba(255,255,255,0.82)">16 July 2025 · DPI Academic Courtyard</text>
+</svg>

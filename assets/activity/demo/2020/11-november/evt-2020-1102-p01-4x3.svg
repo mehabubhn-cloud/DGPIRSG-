@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900" role="img" aria-label="Night Camp">
+<defs>
+<linearGradient id="g27477" x1="0" y1="0" x2="0.4" y2="1">
+<stop offset="0%" stop-color="#d8f3dc"/>
+<stop offset="68%" stop-color="#52b788"/>
+<stop offset="100%" stop-color="#1b4332"/>
+</linearGradient>
+<linearGradient id="g27477b" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0%" stop-color="rgba(0,0,0,0)"/>
+<stop offset="100%" stop-color="rgba(0,0,0,0.58)"/>
+</linearGradient>
+</defs>
+<rect width="1200" height="900" fill="url(#g27477)"/>
+<circle cx="927.8" cy="286.8" r="90.0" fill="#fefae0" opacity="0.65"/><circle cx="927.8" cy="286.8" r="144.0" fill="#fefae0" opacity="0.18"/><path d="M0 523.1637632679194 Q300 271.1637632679194 624 451.1637632679194 T1200 379.1637632679194 V900 H0 Z" fill="#52b788" opacity="0.55"/><path d="M0 577.1637632679194 Q360 469.1637632679194 780 568.1637632679194 T1200 523.1637632679194 V900 H0 Z" fill="#1b4332"/><polygon points="402,397.1637632679194 249,631.1637632679194 555,631.1637632679194" fill="#f4a261"/><polygon points="402,397.1637632679194 357,631.1637632679194 447,631.1637632679194" fill="#1b4332" opacity="0.82"/><polygon points="825,460.1637632679194 726,622.1637632679194 924,622.1637632679194" fill="#fefae0" opacity="0.85"/><circle cx="636" cy="658.1637632679194" r="90" fill="#ff9f1c" opacity="0.25"/><path d="M636 586.1637632679194 C690 667.1637632679194 672 721.1637632679194 636 721.1637632679194 C600 721.1637632679194 582 667.1637632679194 636 586.1637632679194 Z" fill="#ff7f2a"/><line x1="591" y1="730.1637632679194" x2="681" y2="703.1637632679194" stroke="#5c3a21" stroke-width="13.5" stroke-linecap="round"/><line x1="591" y1="703.1637632679194" x2="681" y2="730.1637632679194" stroke="#3d2616" stroke-width="13.5" stroke-linecap="round"/>
+<rect x="0" y="648" width="1200" height="252" fill="url(#g27477b)"/>
+<text x="54" y="64" font-family="system-ui,-apple-system,sans-serif" font-size="23" font-weight="700" letter-spacing="2" fill="#132a13" opacity="0.62">DEMO ILLUSTRATION</text>
+<text x="54" y="829" font-family="system-ui,-apple-system,sans-serif" font-size="34" font-weight="700" fill="#ffffff">Night Camp</text>
+<text x="54" y="858" font-family="system-ui,-apple-system,sans-serif" font-size="23" fill="rgba(255,255,255,0.82)">11 November 2020 · Mouchak Training Grounds (Demo)</text>
+</svg>

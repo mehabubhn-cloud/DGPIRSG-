@@ -1,0 +1,987 @@
+/* ==========================================================================
+   style/activityPage/activityTheme.css
+   Theme journey for Activity & Gallery / year page. Load AFTER activityFX.css.
+   Delete the link (and the initActivityTheme call) and the page returns to
+   its plain look. Colours come from live variables set by activityTheme.js:
+     --th-h  --th-h2  --th-s   year hue / second hue / saturation
+     --sea-h --sea-a           season tint hue / strength
+     --th-r                    corner-radius scale for the year
+   The variables are registered numbers, so the browser tweens them and the
+   whole page (cards, buttons, scenery, header tint) glides between themes.
+   ========================================================================== */
+
+@property --th-h {
+  syntax: "<number>";
+  inherits: true;
+  initial-value: 150;
+}
+@property --th-h2 {
+  syntax: "<number>";
+  inherits: true;
+  initial-value: 42;
+}
+@property --th-s {
+  syntax: "<number>";
+  inherits: true;
+  initial-value: 58;
+}
+@property --sea-h {
+  syntax: "<number>";
+  inherits: true;
+  initial-value: 150;
+}
+@property --sea-a {
+  syntax: "<number>";
+  inherits: true;
+  initial-value: 0;
+}
+@property --th-r {
+  syntax: "<number>";
+  inherits: true;
+  initial-value: 1;
+}
+
+.th-sync {
+  --th-h: 150;
+  --th-h2: 42;
+  --th-s: 58;
+  --sea-h: 150;
+  --sea-a: 0;
+  --th-r: 1;
+  transition:
+    --th-h 1.6s ease,
+    --th-h2 1.6s ease,
+    --th-s 1.6s ease,
+    --sea-h 1.6s ease,
+    --sea-a 1.6s ease,
+    --th-r 1.2s ease;
+}
+
+/* ---------- 1. palette: re-tints every token the page already uses ---------- */
+.th-on {
+  --th-sat: calc(var(--th-s) * 1%);
+  --accent: hsl(var(--th-h) calc(var(--th-s) * 1.1%) 30%);
+  --accent-strong: hsl(var(--th-h) calc(var(--th-s) * 1.15%) 21%);
+  --accent-soft: hsl(var(--th-h) 55% 36% / 0.14);
+  --gold: hsl(var(--th-h2) 72% 38%);
+  --glow: hsl(var(--th-h) 70% 45% / 0.35);
+  --text: hsl(var(--th-h) 38% 10%);
+  --text-muted: hsl(var(--th-h) 18% 29%);
+  --border: hsl(var(--th-h) 40% 28% / 0.18);
+  --bg-alt: hsl(var(--th-h) 34% 94%);
+  --surface: hsl(var(--th-h) 40% 99% / 0.78);
+  --surface-solid: hsl(var(--th-h) 30% 99.2%);
+  --surface-hover: hsl(var(--th-h) 55% 36% / 0.09);
+  --emerald-400: hsl(var(--th-h) 62% 50%);
+  --emerald-500: hsl(var(--th-h) 60% 33%);
+  --emerald-600: hsl(var(--th-h) 62% 28%);
+  --forest-500: hsl(var(--th-h) 45% 34%);
+  --forest-700: hsl(var(--th-h) 52% 20%);
+  --gold-500: hsl(var(--th-h2) 72% 46%);
+  --gold-700: hsl(var(--th-h2) 62% 30%);
+  --shadow-sm:
+    0 1px 2px hsl(var(--th-h) 50% 12% / 0.06),
+    0 4px 12px hsl(var(--th-h) 50% 12% / 0.07);
+  --shadow-md: 0 8px 30px hsl(var(--th-h) 50% 12% / 0.13);
+  --shadow-lg: 0 18px 50px hsl(var(--th-h) 50% 12% / 0.2);
+  --radius-sm: calc(10px * var(--th-r));
+  --radius-md: calc(14px * var(--th-r));
+  --radius-lg: calc(20px * var(--th-r));
+  color: var(--text);
+}
+html[data-theme="dark"] .th-on {
+  --accent: hsl(var(--th-h) calc(var(--th-s) * 1.1%) 64%);
+  --accent-strong: hsl(var(--th-h) calc(var(--th-s) * 1.2%) 78%);
+  --accent-soft: hsl(var(--th-h) 60% 55% / 0.17);
+  --gold: hsl(var(--th-h2) 78% 64%);
+  --glow: hsl(var(--th-h) 70% 55% / 0.4);
+  --text: hsl(var(--th-h) 30% 93%);
+  --text-muted: hsl(var(--th-h) 16% 71%);
+  --border: hsl(var(--th-h) 50% 75% / 0.17);
+  --bg-alt: hsl(var(--th-h) 34% 8.5%);
+  --surface: hsl(var(--th-h) 32% 11% / 0.72);
+  --surface-solid: hsl(var(--th-h) 32% 11%);
+  --surface-hover: hsl(var(--th-h) 60% 55% / 0.13);
+  --forest-500: hsl(var(--th-h) 40% 40%);
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.4), 0 4px 12px rgba(0, 0, 0, 0.3);
+  --shadow-md: 0 10px 34px rgba(0, 0, 0, 0.5);
+  --shadow-lg: 0 20px 56px rgba(0, 0, 0, 0.6);
+}
+/* let the scenery show through */
+.activity-page.th-on,
+#yearPage.th-on {
+  background: transparent;
+}
+.th-on
+  :is(
+    .calCard,
+    .dayPanel,
+    .heatCard,
+    .filters,
+    .reelInfo,
+    .privacy,
+    .actStats,
+    .actNavIn,
+    .yearSec
+  ) {
+  backdrop-filter: blur(9px) saturate(1.2);
+  -webkit-backdrop-filter: blur(9px) saturate(1.2);
+}
+.th-on .yearSec {
+  background: linear-gradient(
+    160deg,
+    hsl(var(--yh, var(--th-h)) 45% 94% / 0.74),
+    var(--surface)
+  );
+}
+html[data-theme="dark"] .th-on .yearSec {
+  background: linear-gradient(
+    160deg,
+    hsl(var(--yh, var(--th-h)) 30% 14% / 0.78),
+    var(--surface)
+  );
+}
+.th-on .secHead h2,
+.th-on .deckText h2 {
+  text-shadow: 0 1px 14px
+    color-mix(in srgb, var(--surface-solid) 70%, transparent);
+}
+.th-on .filters,
+.th-on .calCard,
+.th-on .dayPanel {
+  border-radius: var(--radius-lg);
+}
+.th-on .btn {
+  border-radius: calc(999px);
+}
+
+/* ---------- 2. stage ---------- */
+.thStage {
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  overflow: hidden;
+  pointer-events: none;
+  --px: 0;
+  --py: 0;
+  --sp: 0;
+  --ssat: calc(var(--th-s) * 0.85%);
+  --sl1: 89%;
+  --sl2: 83%;
+  --sl3: 76%;
+  --sl4: 68%;
+  --sunL: 62%;
+}
+html[data-theme="dark"] .thStage {
+  --sl1: 19%;
+  --sl2: 14.5%;
+  --sl3: 11%;
+  --sl4: 8%;
+  --sunL: 76%;
+}
+.thStage.th-off {
+  display: none;
+}
+.thSky {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    180deg,
+    hsl(var(--th-h) 55% 94%) 0%,
+    hsl(var(--th-h2) 70% 91%) 58%,
+    hsl(var(--th-h) 45% 87%) 100%
+  );
+}
+html[data-theme="dark"] .thSky {
+  background: linear-gradient(
+    180deg,
+    hsl(var(--th-h) 45% 5%) 0%,
+    hsl(var(--th-h2) 36% 11%) 60%,
+    hsl(var(--th-h) 40% 7%) 100%
+  );
+}
+.thScene {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  visibility: hidden;
+  transition:
+    opacity 1.5s ease,
+    visibility 0s linear 1.5s;
+}
+.thScene.is-on {
+  opacity: 1;
+  visibility: visible;
+  transition:
+    opacity 1.5s ease,
+    visibility 0s;
+}
+.thScene svg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+}
+.thScene:not(.is-on) * {
+  animation-play-state: paused !important;
+}
+.thSeasonTint {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    180deg,
+    hsl(var(--sea-h) 75% 68% / calc(var(--sea-a) * 0.9)) 0%,
+    transparent 55%,
+    hsl(var(--sea-h) 65% 58% / calc(var(--sea-a) * 0.55)) 100%
+  );
+}
+html[data-theme="dark"] .thSeasonTint {
+  background: linear-gradient(
+    180deg,
+    hsl(var(--sea-h) 60% 45% / calc(var(--sea-a) * 0.55)) 0%,
+    transparent 55%,
+    hsl(var(--sea-h) 55% 38% / calc(var(--sea-a) * 0.4)) 100%
+  );
+}
+/* soft veil so text over scenery keeps its contrast */
+.thShade {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    90deg,
+    hsl(var(--th-h) 40% 97% / 0.55),
+    transparent 62%
+  );
+}
+html[data-theme="dark"] .thShade {
+  background: linear-gradient(
+    90deg,
+    hsl(var(--th-h) 40% 4% / 0.5),
+    transparent 62%
+  );
+}
+
+/* scene colours (classes used by activityScenes.js) */
+.thScene .f1 {
+  fill: hsl(var(--th-h) var(--ssat) var(--sl1));
+}
+.thScene .f2 {
+  fill: hsl(var(--th-h) var(--ssat) var(--sl2));
+}
+.thScene .f3 {
+  fill: hsl(var(--th-h) var(--ssat) var(--sl3));
+}
+.thScene .f4 {
+  fill: hsl(var(--th-h) var(--ssat) var(--sl4));
+}
+.thScene .fa {
+  fill: hsl(var(--th-h2) 78% 54%);
+}
+.thScene .sunDisc {
+  fill: hsl(var(--th-h2) 88% var(--sunL));
+  opacity: 0.8;
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: sunPulse 7s ease-in-out infinite alternate;
+}
+.thScene .halo {
+  fill: hsl(var(--th-h2) 90% 72% / 0.18);
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: sunPulse 9s ease-in-out -3s infinite alternate;
+}
+.thScene .fw {
+  fill: hsl(var(--th-h) 40% 99% / 0.78);
+}
+html[data-theme="dark"] .thScene .fw {
+  fill: hsl(var(--th-h) 35% 70% / 0.14);
+}
+.thScene .sk {
+  fill: none;
+  stroke: hsl(var(--th-h) 40% 28% / 0.45);
+  stroke-width: 2.2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+html[data-theme="dark"] .thScene .sk {
+  stroke: hsl(var(--th-h) 50% 80% / 0.4);
+}
+.thScene .water {
+  fill: hsl(var(--th-h) 55% 76% / 0.6);
+}
+html[data-theme="dark"] .thScene .water {
+  fill: hsl(var(--th-h) 45% 20% / 0.75);
+}
+.thScene .mist {
+  fill: hsl(var(--th-h) 40% 96% / 0.4);
+  filter: blur(22px);
+  animation: mistSlide 24s ease-in-out infinite alternate;
+}
+html[data-theme="dark"] .thScene .mist {
+  fill: hsl(var(--th-h) 40% 60% / 0.1);
+}
+.thScene .star {
+  fill: #fff;
+  opacity: 0.25;
+  animation: twinkle 3.2s ease-in-out calc(var(--i) * -0.4s) infinite alternate;
+}
+html[data-theme="dark"] .thScene .star {
+  opacity: 0.9;
+}
+.thScene .win {
+  fill: hsl(var(--th-h2) 95% 72%);
+  opacity: 0;
+}
+html[data-theme="dark"] .thScene .win {
+  opacity: 0.85;
+  animation: twinkle 4s ease-in-out calc(var(--i) * -0.5s) infinite alternate;
+}
+.thScene .ff {
+  fill: hsl(var(--th-h2) 100% 75%);
+  filter: drop-shadow(0 0 6px hsl(var(--th-h2) 100% 70%));
+  animation: firefly 7s ease-in-out calc(var(--i) * -0.8s) infinite alternate;
+}
+.thScene .kt {
+  fill: hsl(calc(var(--th-h) + var(--ko, 0)) 72% 56%);
+  stroke: hsl(var(--th-h) 40% 20% / 0.3);
+  stroke-width: 1.5;
+}
+.thScene .aur {
+  fill: none;
+  stroke: hsl(var(--th-h2) 80% 62% / 0.26);
+  stroke-width: 40;
+  stroke-linecap: round;
+  filter: blur(20px);
+  animation: aurora 16s ease-in-out infinite alternate;
+}
+.thScene .aur.a2 {
+  stroke: hsl(var(--th-h) 80% 62% / 0.22);
+  animation-duration: 21s;
+  animation-delay: -6s;
+}
+html[data-theme="dark"] .thScene .aur {
+  stroke: hsl(var(--th-h2) 85% 60% / 0.5);
+}
+html[data-theme="dark"] .thScene .aur.a2 {
+  stroke: hsl(var(--th-h) 85% 60% / 0.42);
+}
+.thScene .beam {
+  fill: hsl(var(--th-h2) 100% 82% / 0.28);
+}
+html[data-theme="dark"] .thScene .beam {
+  fill: hsl(var(--th-h2) 100% 80% / 0.34);
+}
+.thScene .strip {
+  opacity: 0.8;
+}
+
+/* parallax groups */
+.thScene .par {
+  translate: calc(var(--px) * var(--d) * -1.5px)
+    calc(var(--py) * var(--d) * -1px + var(--sp) * var(--d) * -9px);
+  transition: translate 0.7s ease-out;
+}
+
+/* scene motion */
+.thScene .drift {
+  animation: thDrift var(--t, 90s) linear var(--dl, 0s) infinite;
+}
+.thScene .fly {
+  animation: thFly var(--t, 40s) linear var(--dl, 0s) infinite;
+}
+.thScene .flap {
+  transform-box: fill-box;
+  transform-origin: 50% 100%;
+  animation: flap 0.9s ease-in-out infinite alternate;
+}
+.thScene .sway {
+  transform-box: fill-box;
+  transform-origin: 50% 100%;
+  animation: swayK calc(3.2s + var(--i, 0) * 0.45s) ease-in-out infinite
+    alternate;
+}
+.thScene .boatTrack {
+  animation: sail 90s linear infinite;
+}
+.thScene .boatTrack.slow {
+  animation-duration: 140s;
+}
+.thScene .bob {
+  transform-box: fill-box;
+  transform-origin: 50% 100%;
+  animation: bob 4.5s ease-in-out infinite alternate;
+}
+.thScene .glint {
+  fill: hsl(var(--th-h2) 90% 80% / 0.5);
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: glint 3.4s ease-in-out calc(var(--i) * 0.25s) infinite alternate;
+}
+.thScene .rip {
+  animation: ripple 6s ease-in-out calc(var(--i) * -0.8s) infinite alternate;
+}
+.thScene .kite {
+  animation: kiteFly 7s ease-in-out calc(var(--i) * -1.4s) infinite alternate;
+}
+.thScene .wave {
+  animation: waveMove calc(var(--t, 40s) / 6) linear infinite;
+}
+.thScene .beamWrap {
+  animation: beamSwing 9s ease-in-out infinite alternate;
+}
+
+@keyframes sunPulse {
+  to {
+    scale: 1.06;
+  }
+}
+@keyframes thDrift {
+  from {
+    translate: -320px 0;
+  }
+  to {
+    translate: 1950px 0;
+  }
+}
+@keyframes thFly {
+  from {
+    translate: -200px 0;
+  }
+  to {
+    translate: 1900px -90px;
+  }
+}
+@keyframes flap {
+  to {
+    scale: 1 0.55;
+  }
+}
+@keyframes swayK {
+  from {
+    rotate: -2.2deg;
+  }
+  to {
+    rotate: 2.6deg;
+  }
+}
+@keyframes sail {
+  from {
+    translate: -260px 0;
+  }
+  to {
+    translate: 1800px 0;
+  }
+}
+@keyframes bob {
+  from {
+    translate: 0 -5px;
+    rotate: -1.6deg;
+  }
+  to {
+    translate: 0 6px;
+    rotate: 1.8deg;
+  }
+}
+@keyframes glint {
+  from {
+    scale: 0.55 1;
+    opacity: 0.45;
+  }
+  to {
+    scale: 1 1;
+    opacity: 1;
+  }
+}
+@keyframes ripple {
+  from {
+    translate: -26px 0;
+  }
+  to {
+    translate: 26px 0;
+  }
+}
+@keyframes twinkle {
+  from {
+    opacity: 0.12;
+  }
+  to {
+    opacity: 1;
+  }
+}
+@keyframes firefly {
+  0% {
+    translate: 0 0;
+    opacity: 0.2;
+  }
+  50% {
+    opacity: 1;
+  }
+  100% {
+    translate: 46px -34px;
+    opacity: 0.3;
+  }
+}
+@keyframes kiteFly {
+  from {
+    translate: -14px 22px;
+    rotate: -7deg;
+  }
+  to {
+    translate: 18px -26px;
+    rotate: 8deg;
+  }
+}
+@keyframes waveMove {
+  from {
+    translate: 0 0;
+  }
+  to {
+    translate: 400px 0;
+  }
+}
+@keyframes beamSwing {
+  from {
+    rotate: -7deg;
+    opacity: 0.55;
+  }
+  to {
+    rotate: 7deg;
+    opacity: 1;
+  }
+}
+@keyframes aurora {
+  from {
+    translate: -90px 0;
+    opacity: 0.6;
+  }
+  to {
+    translate: 90px 20px;
+    opacity: 1;
+  }
+}
+@keyframes mistSlide {
+  from {
+    translate: -70px 0;
+  }
+  to {
+    translate: 70px 0;
+  }
+}
+
+/* ---------- 3. weather by season ---------- */
+.thAmbient {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+}
+.thAmbient i {
+  position: absolute;
+  left: var(--x);
+  top: -8%;
+  display: none;
+  opacity: 0;
+}
+.thAmbient[data-amb="rain"] i {
+  display: block;
+  width: 2px;
+  height: calc(28px * var(--s));
+  background: linear-gradient(transparent, hsl(var(--th-h) 70% 62% / 0.65));
+  rotate: 10deg;
+  animation: rainFall calc(var(--t) * 0.1) linear var(--d) infinite;
+}
+.thAmbient[data-amb="petal"] i {
+  display: block;
+  width: calc(11px * var(--s));
+  height: calc(7px * var(--s));
+  border-radius: 100% 0;
+  background: hsl(340 80% 84%);
+  box-shadow: 0 0 0 1px hsl(340 60% 70% / 0.4);
+  animation: petalFall calc(var(--t) * 1.2) ease-in-out var(--d) infinite;
+}
+.thAmbient[data-amb="leaf"] i {
+  display: block;
+  width: calc(13px * var(--s));
+  height: calc(9px * var(--s));
+  border-radius: 0 100% 0 100%;
+  background: hsl(calc(18 + var(--s) * 20) 78% 50%);
+  animation: leafFall2 calc(var(--t) * 1.3) ease-in-out var(--d) infinite;
+}
+.thAmbient[data-amb="mist"] i {
+  display: block;
+  top: auto;
+  bottom: calc(var(--s) * 4%);
+  left: calc(var(--x) - 25%);
+  width: 52vw;
+  height: 18vh;
+  border-radius: 50%;
+  background: hsl(var(--th-h) 40% 97% / 0.3);
+  filter: blur(34px);
+  animation: mistDrift calc(var(--t) * 2.4) ease-in-out var(--d) infinite
+    alternate;
+}
+html[data-theme="dark"] .thAmbient[data-amb="mist"] i {
+  background: hsl(var(--th-h) 40% 70% / 0.09);
+}
+.thAmbient[data-amb="mist"] i:nth-child(n + 8) {
+  display: none;
+}
+.thAmbient[data-amb="heat"] i {
+  display: block;
+  top: auto;
+  bottom: -4%;
+  width: calc(5px * var(--s));
+  height: calc(5px * var(--s));
+  border-radius: 50%;
+  background: hsl(40 96% 68% / 0.6);
+  box-shadow: 0 0 14px hsl(40 96% 66% / 0.7);
+  animation: heatRise calc(var(--t) * 1.3) ease-in var(--d) infinite;
+}
+.thAmbient[data-amb="kash"] i {
+  display: block;
+  top: auto;
+  bottom: -6%;
+  width: calc(20px * var(--s));
+  height: calc(20px * var(--s));
+  border-radius: 50%;
+  background: radial-gradient(circle, #fff 0, rgba(255, 255, 255, 0) 70%);
+  box-shadow: 0 0 10px rgba(255, 255, 255, 0.8);
+  animation: kashFloat calc(var(--t) * 2) ease-in-out var(--d) infinite;
+}
+@keyframes rainFall {
+  0% {
+    translate: 0 -8vh;
+    opacity: 0;
+  }
+  10% {
+    opacity: 1;
+  }
+  100% {
+    translate: -50px 112vh;
+    opacity: 0.9;
+  }
+}
+@keyframes petalFall {
+  0% {
+    translate: 0 -8vh;
+    rotate: 0deg;
+    opacity: 0;
+  }
+  10% {
+    opacity: 0.95;
+  }
+  35% {
+    translate: 60px 32vh;
+    rotate: 140deg;
+  }
+  65% {
+    translate: -40px 66vh;
+    rotate: 260deg;
+  }
+  100% {
+    translate: 50px 110vh;
+    rotate: 400deg;
+    opacity: 0.9;
+  }
+}
+@keyframes leafFall2 {
+  0% {
+    translate: 0 -8vh;
+    rotate: 0deg;
+    opacity: 0;
+  }
+  10% {
+    opacity: 1;
+  }
+  30% {
+    translate: -70px 30vh;
+    rotate: -120deg;
+  }
+  60% {
+    translate: 50px 62vh;
+    rotate: 100deg;
+  }
+  100% {
+    translate: -30px 110vh;
+    rotate: -300deg;
+    opacity: 0.95;
+  }
+}
+@keyframes mistDrift {
+  from {
+    translate: -9vw 0;
+    opacity: 0.4;
+  }
+  to {
+    translate: 9vw -3vh;
+    opacity: 1;
+  }
+}
+@keyframes heatRise {
+  0% {
+    translate: 0 0;
+    opacity: 0;
+  }
+  15% {
+    opacity: 1;
+  }
+  100% {
+    translate: 30px -78vh;
+    opacity: 0;
+  }
+}
+@keyframes kashFloat {
+  0% {
+    translate: 0 0;
+    opacity: 0;
+  }
+  20% {
+    opacity: 1;
+  }
+  100% {
+    translate: 22vw -88vh;
+    opacity: 0;
+  }
+}
+
+/* pop-up motifs when the year changes */
+.thPops {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+}
+.thPop {
+  position: absolute;
+  left: var(--x);
+  bottom: -70px;
+  width: var(--s);
+  height: var(--s);
+  fill: none;
+  stroke: hsl(var(--th-h2) 80% 50%);
+  stroke-width: 2.4;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  opacity: 0;
+  animation: popUp 3.2s ease-out var(--dl) both;
+}
+html[data-theme="dark"] .thPop {
+  stroke: hsl(var(--th-h2) 85% 70%);
+}
+@keyframes popUp {
+  0% {
+    translate: 0 0;
+    rotate: var(--rot);
+    opacity: 0;
+  }
+  14% {
+    opacity: 0.9;
+  }
+  100% {
+    translate: 0 -78vh;
+    rotate: calc(var(--rot) + 40deg);
+    opacity: 0;
+  }
+}
+
+/* ---------- 4. HUD + toast ---------- */
+.thHud,
+.thToast {
+  position: fixed;
+  z-index: 95;
+  display: flex;
+  align-items: center;
+  gap: 0.7rem;
+  background: hsl(var(--th-h) 40% 98% / 0.9);
+  color: hsl(var(--th-h) 38% 12%);
+  border: 1px solid hsl(var(--th-h) 40% 30% / 0.2);
+  box-shadow: 0 10px 30px -10px hsl(var(--th-h) 50% 12% / 0.4);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+}
+html[data-theme="dark"] .thHud,
+html[data-theme="dark"] .thToast {
+  background: hsl(var(--th-h) 32% 12% / 0.9);
+  color: hsl(var(--th-h) 30% 94%);
+  border-color: hsl(var(--th-h) 50% 75% / 0.2);
+}
+.thHud svg,
+.thToast svg {
+  flex: none;
+  fill: none;
+  stroke: hsl(var(--th-h2) 70% 38%);
+  stroke-width: 2.4;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+html[data-theme="dark"] .thHud svg,
+html[data-theme="dark"] .thToast svg {
+  stroke: hsl(var(--th-h2) 80% 70%);
+}
+.thHud {
+  left: 14px;
+  bottom: 14px;
+  padding: 0.45rem 1rem 0.45rem 0.6rem;
+  border-radius: 999px;
+  opacity: 0;
+  translate: 0 20px;
+  pointer-events: none;
+  transition:
+    opacity 0.4s,
+    translate 0.5s var(--ease-out, ease);
+}
+.thHud.show {
+  opacity: 1;
+  translate: 0 0;
+}
+.thHud svg {
+  width: 2rem;
+  height: 2rem;
+}
+.thHud span {
+  display: grid;
+  line-height: 1.15;
+}
+.thHud b {
+  font-size: 1.05rem;
+  letter-spacing: -0.01em;
+}
+.thHud small {
+  font-size: 0.7rem;
+  opacity: 0.75;
+}
+.thToast {
+  left: 50%;
+  bottom: 22px;
+  translate: -50% 30px;
+  padding: 0.75rem 1.4rem 0.75rem 0.9rem;
+  border-radius: 22px;
+  opacity: 0;
+  pointer-events: none;
+  transition:
+    opacity 0.5s,
+    translate 0.7s var(--ease-out, ease);
+}
+.thToast.show {
+  opacity: 1;
+  translate: -50% 0;
+}
+.thToast svg {
+  width: 2.6rem;
+  height: 2.6rem;
+}
+.thToast span {
+  display: grid;
+  line-height: 1.2;
+}
+.thToast b {
+  font-size: 1.5rem;
+  letter-spacing: -0.02em;
+}
+.thToast small {
+  font-weight: 700;
+}
+.thToast em {
+  font-style: normal;
+  font-size: 0.78rem;
+  opacity: 0.75;
+}
+
+/* ---------- 5. Theme switch in the sub-nav ---------- */
+.thToggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-left: 0.25rem;
+  padding: 0.4rem 0.8rem 0.4rem 0.5rem;
+  border-radius: 999px;
+  border: 1px solid var(--border);
+  background: transparent;
+  color: var(--text-muted);
+  font: inherit;
+  font-size: 0.82rem;
+  font-weight: 700;
+  cursor: pointer;
+  white-space: nowrap;
+}
+.thToggle:hover {
+  color: var(--text);
+}
+.thTrack {
+  position: relative;
+  width: 2rem;
+  height: 1.1rem;
+  border-radius: 999px;
+  background: var(--border);
+  transition: background 0.3s;
+}
+.thTrack i {
+  position: absolute;
+  left: 2px;
+  top: 2px;
+  width: calc(1.1rem - 4px);
+  height: calc(1.1rem - 4px);
+  border-radius: 50%;
+  background: #fff;
+  transition: translate 0.3s var(--ease-out, ease);
+}
+.thToggle[aria-checked="true"] .thTrack {
+  background: var(--accent);
+}
+.thToggle[aria-checked="true"] .thTrack i {
+  translate: 0.9rem 0;
+}
+.thToggle:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+/* ---------- 6. viewer + misc ---------- */
+.viewer.th-on .vPanel {
+  border-radius: calc(24px * var(--th-r));
+}
+
+/* ---------- 7. responsive / motion ---------- */
+@media (max-width: 760px) {
+  .thHud {
+    left: 10px;
+    bottom: 10px;
+    padding: 0.3rem 0.8rem 0.3rem 0.45rem;
+  }
+  .thHud svg {
+    width: 1.6rem;
+    height: 1.6rem;
+  }
+  .thToast {
+    bottom: 64px;
+  }
+  .thShade {
+    background: linear-gradient(
+      180deg,
+      hsl(var(--th-h) 40% 97% / 0.4),
+      transparent 70%
+    );
+  }
+  .thAmbient i:nth-child(n + 13) {
+    display: none !important;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .th-sync {
+    transition: none;
+  }
+  .thStage *,
+  .thHud,
+  .thToast {
+    animation: none !important;
+    transition: none !important;
+  }
+  .thAmbient {
+    display: none;
+  }
+  .thPops {
+    display: none;
+  }
+  .thScene .par {
+    translate: none;
+  }
+}

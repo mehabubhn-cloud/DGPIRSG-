@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 1200" width="960" height="1200" role="img" aria-label="Day Hike">
+<defs>
+<linearGradient id="g24911" x1="0" y1="0" x2="0.4" y2="1">
+<stop offset="0%" stop-color="#cfe1e5"/>
+<stop offset="68%" stop-color="#5c7d85"/>
+<stop offset="100%" stop-color="#253a40"/>
+</linearGradient>
+<linearGradient id="g24911b" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0%" stop-color="rgba(0,0,0,0)"/>
+<stop offset="100%" stop-color="rgba(0,0,0,0.58)"/>
+</linearGradient>
+</defs>
+<rect width="960" height="1200" fill="url(#g24911)"/>
+<circle cx="746.9" cy="414.4" r="96.0" fill="#eef6f7" opacity="0.65"/><circle cx="746.9" cy="414.4" r="153.6" fill="#eef6f7" opacity="0.18"/><path d="M0 718.0859777390957 L211.2 506.88597773909567 L460.79999999999995 679.6859777390957 L691.1999999999999 468.4859777390957 L960 660.4859777390957 V1200 H0 Z" fill="#5c7d85" opacity="0.65"/><path d="M0 804.4859777390957 Q384 679.6859777390957 960 814.0859777390957 V1200 H0 Z" fill="#253a40"/><path d="M422.4 756.4859777390957 Q595.2 871.6859777390957 345.59999999999997 1006.0859777390957 T537.6 1200" fill="none" stroke="#84d2c5" stroke-width="43.199999999999996" stroke-linecap="round" opacity="0.78"/><circle cx="422.4" cy="698.8859777390958" r="24.959999999999997" fill="#eef6f7"/><rect x="401.28" y="727.6859777390957" width="42.239999999999995" height="81.60000000000001" rx="14.399999999999999" fill="#eef6f7"/><line x1="456" y1="718.0859777390957" x2="475.2" y2="833.2859777390958" stroke="#eef6f7" stroke-width="7.68"/><circle cx="528" cy="698.8859777390958" r="24.959999999999997" fill="#eef6f7"/><rect x="506.88" y="727.6859777390957" width="42.239999999999995" height="81.60000000000001" rx="14.399999999999999" fill="#eef6f7"/><line x1="561.6" y1="718.0859777390957" x2="580.8" y2="833.2859777390958" stroke="#eef6f7" stroke-width="7.68"/>
+<rect x="0" y="864" width="960" height="336" fill="url(#g24911b)"/>
+<text x="43" y="80" font-family="system-ui,-apple-system,sans-serif" font-size="24" font-weight="700" letter-spacing="2" fill="#172529" opacity="0.62">DEMO ILLUSTRATION</text>
+<text x="43" y="1112" font-family="system-ui,-apple-system,sans-serif" font-size="36" font-weight="700" fill="#ffffff">Day Hike</text>
+<text x="43" y="1142" font-family="system-ui,-apple-system,sans-serif" font-size="24" fill="rgba(255,255,255,0.82)">22 February 2025 · Turag Riverbank Trail (Demo)</text>
+</svg>

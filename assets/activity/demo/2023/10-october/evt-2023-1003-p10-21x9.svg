@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1680 720" width="1680" height="720" role="img" aria-label="Training Visit">
+<defs>
+<linearGradient id="g16731" x1="0" y1="0" x2="0.4" y2="1">
+<stop offset="0%" stop-color="#fde4cf"/>
+<stop offset="68%" stop-color="#f4a261"/>
+<stop offset="100%" stop-color="#6c3b2a"/>
+</linearGradient>
+<linearGradient id="g16731b" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0%" stop-color="rgba(0,0,0,0)"/>
+<stop offset="100%" stop-color="rgba(0,0,0,0.58)"/>
+</linearGradient>
+</defs>
+<rect width="1680" height="720" fill="url(#g16731)"/>
+<circle cx="1026.9" cy="243.3" r="72.0" fill="#fff8f0" opacity="0.65"/><circle cx="1026.9" cy="243.3" r="115.2" fill="#fff8f0" opacity="0.18"/><path d="M0 466.04838873893027 Q420 264.44838873893025 873.6 408.44838873893025 T1680 350.8483887389303 V720 H0 Z" fill="#f4a261" opacity="0.55"/><path d="M0 509.24838873893026 Q504 422.8483887389303 1092 502.04838873893027 T1680 466.04838873893027 V720 H0 Z" fill="#6c3b2a"/><polygon points="681.6,365.2483887389303 559.2,552.4483887389302 804,552.4483887389302" fill="#e9c46a"/><polygon points="681.6,365.2483887389303 645.6,552.4483887389302 717.6,552.4483887389302" fill="#6c3b2a" opacity="0.82"/><polygon points="1020,415.6483887389303 940.8,545.2483887389303 1099.2,545.2483887389303" fill="#fff8f0" opacity="0.85"/><circle cx="868.8" cy="574.0483887389303" r="72" fill="#ff9f1c" opacity="0.25"/><path d="M868.8 516.4483887389302 C912 581.2483887389303 897.5999999999999 624.4483887389302 868.8 624.4483887389302 C840 624.4483887389302 825.5999999999999 581.2483887389303 868.8 516.4483887389302 Z" fill="#ff7f2a"/><line x1="832.8" y1="631.6483887389303" x2="904.8" y2="610.0483887389303" stroke="#5c3a21" stroke-width="10.799999999999999" stroke-linecap="round"/><line x1="832.8" y1="610.0483887389303" x2="904.8" y2="631.6483887389303" stroke="#3d2616" stroke-width="10.799999999999999" stroke-linecap="round"/>
+<rect x="0" y="518" width="1680" height="202" fill="url(#g16731b)"/>
+<text x="76" y="51" font-family="system-ui,-apple-system,sans-serif" font-size="18" font-weight="700" letter-spacing="2" fill="#3d2118" opacity="0.62">DEMO ILLUSTRATION</text>
+<text x="76" y="664" font-family="system-ui,-apple-system,sans-serif" font-size="27" font-weight="700" fill="#ffffff">Training Visit</text>
+<text x="76" y="686" font-family="system-ui,-apple-system,sans-serif" font-size="18" fill="rgba(255,255,255,0.82)">23 October 2023 · Mouchak Training Centre (Demo Tour)</text>
+</svg>

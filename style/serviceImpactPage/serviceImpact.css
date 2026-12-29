@@ -1,0 +1,685 @@
+/* Service Impact — layout */
+body[data-page="impact"] {
+  overflow-x: clip;
+}
+.siSection {
+  scroll-margin-top: 60px;
+}
+#impactPage {
+  position: relative;
+  z-index: 1;
+  padding: 0 var(--gutter);
+}
+.siSection {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  justify-items: center;
+  align-content: center;
+  padding: 3.5rem 0;
+  min-height: 80vh;
+}
+.siHero {
+  min-height: calc(100svh - var(--header-h) - 60px);
+  text-align: center;
+  color: var(--text);
+  padding-bottom: 190px;
+}
+.siKicker {
+  margin: 0 0 0.6rem;
+  padding: 0.3rem 0.8rem;
+  border-radius: var(--radius-pill);
+  background: var(--surface-solid);
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+}
+.siHero h1 {
+  margin: 0;
+  font-size: clamp(2.4rem, 8vw, 4.4rem);
+  line-height: 1.05;
+}
+.siLead {
+  margin: 0.6rem 0 1.4rem;
+  font-weight: 500;
+}
+.siTotals {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 0.6rem;
+  width: min(760px, 100%);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.siTotals li {
+  padding: 0.9rem 0.4rem;
+  border-radius: 18px;
+  background: var(--surface-solid);
+  border: 1px solid var(--border);
+  box-shadow: var(--shadow-sm);
+}
+.siTotals b {
+  display: block;
+  font-size: clamp(1.4rem, 3.5vw, 2rem);
+  font-variant-numeric: tabular-nums;
+}
+.siTotals span {
+  font-size: 0.76rem;
+  color: var(--text-muted);
+}
+
+.siDock {
+  position: sticky;
+  top: 8px;
+  z-index: 6;
+  display: flex;
+  align-items: center;
+  gap: 0.3rem;
+  width: fit-content;
+  max-width: 100%;
+  margin: 0 auto;
+  padding: 0.4rem;
+  border-radius: var(--radius-pill);
+  background: var(--surface-solid);
+  border: 1px solid var(--border);
+  box-shadow: 0 8px 22px rgba(8, 25, 35, 0.16);
+}
+.siNav {
+  position: relative;
+  display: flex;
+  gap: 0.3rem;
+  min-width: 0;
+  overflow-x: auto;
+  scrollbar-width: none;
+  border-radius: var(--radius-pill);
+}
+.siNav::-webkit-scrollbar {
+  display: none;
+}
+.siNav a {
+  flex: none;
+  padding: 0.45rem 0.85rem;
+  border-radius: var(--radius-pill);
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--text);
+  text-decoration: none;
+  white-space: nowrap;
+}
+.siNav a:hover {
+  background: var(--accent-soft);
+}
+.siNav a.on {
+  background: #14543a;
+  color: #fff;
+}
+
+.siPanel {
+  width: min(760px, 100%);
+  min-width: 0;
+  border-radius: 26px;
+  background: var(--surface-solid);
+  border: 1px solid var(--border);
+  box-shadow: 0 24px 60px rgba(8, 25, 35, 0.2);
+  color: var(--text);
+  padding: clamp(1.1rem, 3vw, 2rem);
+}
+.siPanel--wide {
+  width: min(980px, 100%);
+}
+.siPanel h2 {
+  margin: 0 0 0.8rem;
+  font-size: clamp(1.4rem, 4vw, 1.9rem);
+  text-align: center;
+  line-height: 1.2;
+}
+.siService .siPanel {
+  padding: 0;
+  overflow: hidden;
+}
+
+.siBanner {
+  --rx: 0deg;
+  --ry: 0deg;
+  position: relative;
+  width: 100%;
+  margin: 0;
+  aspect-ratio: 16 / 7;
+  min-height: 210px;
+  overflow: hidden;
+  background: linear-gradient(
+    150deg,
+    color-mix(in srgb, var(--ac) 30%, #fff),
+    var(--ac)
+  );
+  transform: perspective(900px) rotateX(var(--rx)) rotateY(var(--ry));
+  transition: transform 0.2s ease-out;
+}
+.siPhoto {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.siScene {
+  position: absolute;
+  inset: 0;
+  background: center bottom / cover no-repeat;
+}
+.siBanner .siIcon {
+  position: absolute;
+  right: 7%;
+  top: 14%;
+  width: 74px;
+  height: 74px;
+  filter: drop-shadow(0 6px 8px rgba(0, 0, 0, 0.3));
+}
+.siSoon {
+  position: absolute;
+  left: 10px;
+  top: 10px;
+  padding: 0.15rem 0.6rem;
+  border-radius: var(--radius-pill);
+  background: rgba(0, 0, 0, 0.5);
+  color: #fff;
+  font-size: 0.68rem;
+}
+.siBanner figcaption {
+  position: absolute;
+  inset: auto 0 0;
+  padding: 2.4rem 1.3rem 0.9rem;
+  color: #fff;
+  background: linear-gradient(transparent, rgba(0, 0, 0, 0.72));
+}
+.siBanner h2 {
+  margin: 0;
+  text-align: left;
+  color: #fff;
+}
+.siBanner p {
+  margin: 0.1rem 0 0;
+  font-size: 0.9rem;
+}
+.siBody {
+  padding: 1.2rem clamp(1.1rem, 3vw, 2rem) 1.6rem;
+}
+.siBody p {
+  margin: 0 0 0.8rem;
+  line-height: 1.65;
+}
+.siSummary {
+  font-size: 1.08rem;
+  font-weight: 700;
+}
+.siTasks {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  margin: 0 0 1rem;
+  padding: 0;
+  list-style: none;
+}
+.siTasks li {
+  padding: 0.35rem 0.8rem;
+  border-radius: var(--radius-pill);
+  border: 1.5px solid color-mix(in srgb, var(--ac) 55%, transparent);
+  font-size: 0.82rem;
+  font-weight: 600;
+}
+.siNumbers {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(100px, 1fr));
+  gap: 0.5rem;
+  margin: 0 0 1.1rem;
+}
+.siNumbers div {
+  padding: 0.7rem 0.3rem;
+  border-radius: 16px;
+  text-align: center;
+  background: color-mix(in srgb, var(--ac) 13%, transparent);
+}
+.siNumbers dd {
+  margin: 0;
+  font-size: 1.5rem;
+  font-weight: 800;
+  font-variant-numeric: tabular-nums;
+}
+.siNumbers dt {
+  font-size: 0.74rem;
+  color: var(--text-muted);
+}
+
+.siBtn {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 46px;
+  padding: 0 1.3rem;
+  border-radius: var(--radius-pill);
+  background: var(--ac, #14543a);
+  border: 2px solid var(--ac, #14543a);
+  color: #fff;
+  font-weight: 700;
+  font-size: 0.92rem;
+  text-decoration: none;
+  transition:
+    transform 0.2s,
+    box-shadow 0.2s;
+}
+.siBtn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 20px rgba(8, 25, 35, 0.3);
+  color: #fff;
+}
+.siBtn--ghost {
+  background: transparent;
+  color: var(--text);
+}
+.siBtn--ghost:hover {
+  color: var(--text);
+}
+.siActions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.6rem;
+}
+.siJoin {
+  text-align: center;
+  padding-bottom: 220px;
+}
+#impactPage a:focus-visible,
+#impactPage button:focus-visible,
+#impactPage select:focus-visible {
+  outline: 3px solid var(--gold);
+  outline-offset: 2px;
+}
+
+/* ---------- before and after ---------- */
+.siCompare {
+  position: relative;
+  margin: 0 0 1.1rem;
+}
+.siCompare img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 2;
+  object-fit: cover;
+  border-radius: 16px;
+}
+.siCompare .siBefore {
+  position: absolute;
+  top: 0;
+  left: 0;
+  clip-path: inset(0 calc(100% - var(--cut)) 0 0 round 16px);
+}
+.siCompare i {
+  position: absolute;
+  top: 0;
+  left: var(--cut);
+  width: 3px;
+  margin-left: -1.5px;
+  background: #fff;
+  aspect-ratio: auto;
+  height: calc(100% - 1.9rem);
+  pointer-events: none;
+  box-shadow: 0 0 8px rgba(0, 0, 0, 0.5);
+}
+.siCompare i::after {
+  content: "⇆";
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  translate: -50% -50%;
+  display: grid;
+  place-items: center;
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  background: #fff;
+  color: #222;
+  font-style: normal;
+  font-weight: 800;
+}
+.siCompare input {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: calc(100% - 1.9rem);
+  margin: 0;
+  opacity: 0;
+  cursor: ew-resize;
+  touch-action: pan-y;
+}
+.siCompare:focus-within i::after {
+  outline: 3px solid var(--gold);
+}
+.siTag {
+  position: absolute;
+  top: 8px;
+  left: 8px;
+  padding: 0.15rem 0.6rem;
+  border-radius: var(--radius-pill);
+  background: rgba(0, 0, 0, 0.55);
+  color: #fff;
+  font-size: 0.72rem;
+  font-weight: 700;
+}
+.siTag--after {
+  left: auto;
+  right: 8px;
+}
+.siCompare figcaption {
+  margin-top: 0.4rem;
+  font-size: 0.78rem;
+  line-height: 1.5rem;
+  text-align: center;
+  color: var(--text-muted);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+/* ---------- chart ---------- */
+.siSeg {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 0.35rem;
+  margin-bottom: 1rem;
+}
+.siSeg button {
+  min-height: 38px;
+  padding: 0 1rem;
+  border: 0;
+  border-radius: var(--radius-pill);
+  background: var(--accent-soft);
+  color: var(--text);
+  font: 600 0.82rem var(--font-sans);
+  cursor: pointer;
+}
+.siSeg [aria-pressed="true"] {
+  background: #14543a;
+  color: #fff;
+}
+.siChart {
+  display: flex;
+  align-items: flex-end;
+  gap: clamp(0.4rem, 3vw, 1.4rem);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.siChart li {
+  --h: 0;
+  flex: 1;
+  min-width: 0;
+  display: grid;
+  justify-items: center;
+  gap: 0.3rem;
+}
+.siChart b {
+  font-size: 0.82rem;
+  font-variant-numeric: tabular-nums;
+}
+.siChart em {
+  font-style: normal;
+  font-size: 0.76rem;
+  color: var(--text-muted);
+}
+.siBar {
+  width: 100%;
+  height: calc(var(--h) * 200px + 4px);
+  border-radius: 12px 12px 4px 4px;
+  background: linear-gradient(#35b57e, #14543a);
+  transition: height 0.7s var(--ease-out);
+}
+.siPanel:not(.in) .siBar {
+  height: 4px;
+}
+
+/* ---------- stories ---------- */
+.siFilters {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+}
+.siFilters select {
+  min-height: 42px;
+  max-width: 100%;
+  padding: 0 0.8rem;
+  border-radius: 12px;
+  border: 1.5px solid var(--border);
+  background: var(--surface-solid);
+  color: var(--text);
+  font: inherit;
+  font-size: 1rem;
+}
+.siStories {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(260px, 100%), 1fr));
+  gap: 0.8rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.siStories li {
+  overflow: hidden;
+  border-radius: 18px;
+  border: 1px solid var(--border);
+  transition:
+    transform 0.25s,
+    box-shadow 0.25s;
+}
+.siStories li:hover {
+  transform: translateY(-6px) perspective(600px) rotateX(3deg);
+  box-shadow: 0 16px 30px rgba(8, 25, 35, 0.2);
+}
+.siStories li > div:last-child {
+  padding: 0.7rem 0.9rem 0.9rem;
+  border-top: 4px solid var(--ac);
+}
+.siThumb {
+  position: relative;
+  display: grid;
+  place-items: center;
+  height: 96px;
+  background: linear-gradient(140deg, var(--a), var(--b));
+}
+.siThumb .siIcon {
+  width: 56px;
+  height: 56px;
+}
+.siStories small {
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+}
+.siStories h3 {
+  margin: 0.1rem 0;
+  font-size: 1.05rem;
+}
+.siStories p {
+  margin: 0.3rem 0 0;
+  font-size: 0.86rem;
+  line-height: 1.5;
+}
+.siStories .siWhen {
+  color: var(--text-muted);
+  font-size: 0.76rem;
+}
+#siNone {
+  text-align: center;
+  color: var(--text-muted);
+}
+
+@media (max-width: 640px) {
+  .siTotals {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .siBanner .siIcon {
+    width: 50px;
+    height: 50px;
+  }
+  .siSection {
+    padding: 2.2rem 0;
+  }
+  .siHero {
+    padding-bottom: 150px;
+  }
+  .siJoin {
+    padding-bottom: 190px;
+  }
+  .siChart b {
+    font-size: 0.7rem;
+  }
+}
+
+/* ---------- theme switch in the section menu ---------- */
+.siSwitch {
+  flex: none;
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+  min-height: 34px;
+  padding: 0 0.35rem 0 0.8rem;
+  border: 0;
+  border-left: 1px solid var(--border);
+  background: none;
+  color: var(--text);
+  font: 700 0.8rem var(--font-sans);
+  cursor: pointer;
+}
+.siSwitch i {
+  display: block;
+  position: relative;
+  width: 36px;
+  height: 21px;
+  border-radius: 20px;
+  background: var(--border);
+  transition: background 0.25s;
+}
+.siSwitch i::after {
+  content: "";
+  position: absolute;
+  top: 3px;
+  left: 3px;
+  width: 15px;
+  height: 15px;
+  border-radius: 50%;
+  background: #fff;
+  box-shadow: var(--shadow-sm);
+  transition: transform 0.25s var(--ease-out);
+}
+.siSwitch[aria-checked="true"] i {
+  background: #14543a;
+}
+.siSwitch[aria-checked="true"] i::after {
+  transform: translateX(15px);
+}
+@media (max-width: 640px) {
+  .siSwitch {
+    padding-left: 0.5rem;
+  }
+  .siSwitch span {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+  }
+}
+
+/* ==========================================================================
+   Standard style (theme switched off): plain page, no drawings, no motion
+   ========================================================================== */
+.si-plain .siWorld {
+  display: none;
+}
+.si-plain .siSection {
+  min-height: 0;
+  padding: 1.5rem 0;
+}
+.si-plain .siHero {
+  padding: 2.5rem 0 1.5rem;
+}
+.si-plain .siJoin {
+  padding-bottom: 3rem;
+}
+.si-plain .siPanel {
+  border-radius: 14px;
+  box-shadow: var(--shadow-sm);
+}
+.si-plain .siKicker,
+.si-plain .siTotals li {
+  border: 1px solid var(--border);
+  box-shadow: none;
+  border-radius: 12px;
+}
+.si-plain .siService,
+.si-plain .siStories li {
+  --ac: #14543a !important;
+}
+.si-plain .siBanner {
+  transform: none;
+}
+.si-plain .siBanner:not(:has(.siPhoto)) {
+  aspect-ratio: auto;
+  min-height: 0;
+  background: none;
+  border-bottom: 1px solid var(--border);
+}
+.si-plain .siBanner:not(:has(.siPhoto)) :is(.siScene, .siIcon, .siSoon) {
+  display: none;
+}
+.si-plain .siBanner:not(:has(.siPhoto)) figcaption {
+  position: static;
+  padding: 1.2rem clamp(1.1rem, 3vw, 2rem) 0.9rem;
+  background: none;
+  color: var(--text);
+}
+.si-plain .siBanner:not(:has(.siPhoto)) h2 {
+  color: var(--text);
+}
+.si-plain .siBanner:not(:has(.siPhoto)) p {
+  color: var(--text-muted);
+}
+.si-plain .siTasks li {
+  border: 1px solid var(--border);
+}
+.si-plain .siNumbers div {
+  background: var(--bg-alt);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+}
+.si-plain .siBar {
+  background: #14543a;
+  border-radius: 4px 4px 0 0;
+}
+.si-plain .siThumb {
+  display: none;
+}
+.si-plain .siThumb:has(.siPhoto) {
+  display: grid;
+}
+.si-plain .siStories li {
+  border-radius: 12px;
+  transform: none;
+}
+.si-plain .siBtn:hover {
+  transform: none;
+}
+.si-plain :is(.siReveal, .siHero > *, .siStories li) {
+  opacity: 1 !important;
+  transform: none !important;
+  animation: none !important;
+  transition: none !important;
+}

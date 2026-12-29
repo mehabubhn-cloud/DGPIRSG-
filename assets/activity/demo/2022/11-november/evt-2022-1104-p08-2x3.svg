@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1200" width="800" height="1200" role="img" aria-label="Group Competition">
+<defs>
+<linearGradient id="g46783" x1="0" y1="0" x2="0.4" y2="1">
+<stop offset="0%" stop-color="#3c3b6e"/>
+<stop offset="68%" stop-color="#6b4f8c"/>
+<stop offset="100%" stop-color="#191938"/>
+</linearGradient>
+<linearGradient id="g46783b" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0%" stop-color="rgba(0,0,0,0)"/>
+<stop offset="100%" stop-color="rgba(0,0,0,0.58)"/>
+</linearGradient>
+</defs>
+<rect width="800" height="1200" fill="url(#g46783)"/>
+<circle cx="638.5" cy="210.6" r="3.9" fill="#f8f9fa" opacity="0.89"/><circle cx="80.7" cy="236.1" r="3.3" fill="#f8f9fa" opacity="0.52"/><circle cx="353.2" cy="349.5" r="2.0" fill="#f8f9fa" opacity="0.39"/><circle cx="121.3" cy="251.0" r="3.5" fill="#f8f9fa" opacity="0.65"/><circle cx="54.1" cy="449.3" r="2.8" fill="#f8f9fa" opacity="0.46"/><circle cx="490.1" cy="134.7" r="3.0" fill="#f8f9fa" opacity="0.81"/><circle cx="451.9" cy="157.2" r="2.6" fill="#f8f9fa" opacity="0.50"/><circle cx="742.0" cy="405.0" r="3.8" fill="#f8f9fa" opacity="0.69"/><circle cx="152.8" cy="454.3" r="2.6" fill="#f8f9fa" opacity="0.62"/><circle cx="408.9" cy="295.1" r="2.3" fill="#f8f9fa" opacity="0.78"/><circle cx="444.5" cy="244.9" r="2.2" fill="#f8f9fa" opacity="0.66"/><circle cx="221.9" cy="266.1" r="2.3" fill="#f8f9fa" opacity="0.77"/><circle cx="377.7" cy="282.2" r="4.2" fill="#f8f9fa" opacity="0.56"/><circle cx="481.7" cy="291.9" r="2.1" fill="#f8f9fa" opacity="0.81"/><circle cx="242.8" cy="315.2" r="56.0" fill="#f8f9fa" opacity="0.9"/><circle cx="262.8" cy="303.2" r="49.6" fill="#3c3b6e"/><path d="M0 763.5903460979462 Q200 635.5903460979462 440.00000000000006 763.5903460979462 T800 699.5903460979462 V1200 H0 Z" fill="#191938" opacity="0.88"/><ellipse cx="400" cy="576" rx="192" ry="192" fill="none" stroke="#f8f9fa" stroke-width="6.4" opacity="0.45"/><ellipse cx="400" cy="576" rx="136" ry="136" fill="#f8f9fa" opacity="0.16"/><polygon points="400,432 436,576 400,720 364,576" fill="#f8f9fa" opacity="0.9"/><polygon points="400,432 436,576 364,576" fill="#e63946"/>
+<rect x="0" y="864" width="800" height="336" fill="url(#g46783b)"/>
+<text x="36" y="78" font-family="system-ui,-apple-system,sans-serif" font-size="20" font-weight="700" letter-spacing="2" fill="#ffffff" opacity="0.62">DEMO ILLUSTRATION</text>
+<text x="36" y="1116" font-family="system-ui,-apple-system,sans-serif" font-size="30" font-weight="700" fill="#ffffff">Group Competition</text>
+<text x="36" y="1141" font-family="system-ui,-apple-system,sans-serif" font-size="20" fill="rgba(255,255,255,0.82)">23 November 2022 · City Scout Complex (Demo)</text>
+</svg>

@@ -1,0 +1,761 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <meta
+      name="description"
+      content="DGPIRS Hub - The digital community of Dhaka Polytechnic Institute Rover Scout Group."
+    />
+
+    <title>DGPIRS Hub | Home</title>
+
+    <!-- Component Styles -->
+    <link rel="stylesheet" href="style/CssComponent/header.css" />
+    <link rel="stylesheet" href="style/CssComponent/footer.css" />
+
+    <!-- Global and Page Styles -->
+    <link rel="stylesheet" href="style/main.css" />
+    <link rel="stylesheet" href="style/home.css" />
+    <link rel="stylesheet" href="style/CssComponent/homeMemberCard.css">
+  </head>
+
+  <body data-page="home">
+    <!-- Header -->
+    <header id="mainHeader"></header>
+
+    <!-- Vertical Scroll Progress -->
+    <div class="scroll-progress" aria-hidden="true">
+      <div class="scroll-progress-bar" id="scrollProgressBar"></div>
+    </div>
+
+    <main id="homePage">
+      <!-- Search Results -->
+      <section
+        class="search-results"
+        id="searchResults"
+        aria-label="Search results"
+        hidden
+      >
+        <div class="section-container">
+          <div class="search-results-header">
+            <div>
+              <span class="section-eyebrow">DISCOVER DGPIRS</span>
+              <h2>Search Results</h2>
+              <p id="searchResultMessage">Results for your search</p>
+            </div>
+
+            <button type="button" id="closeSearchResults">Close</button>
+          </div>
+
+          <div class="search-results-content" id="searchResultsContent">
+            <!-- Search results will be rendered here -->
+          </div>
+        </div>
+      </section>
+
+      <!-- Subunit Navigation -->
+      <section class="subunit-navigation" id="subunitNavigation">
+        <div class="subunit-navigation-container">
+          <div class="subunit-navigation-info">
+            <span>EXPLORE OUR COMMUNITY</span>
+            <p>Discover our subunits</p>
+          </div>
+
+          <div class="subunit-buttons" aria-label="Select a subunit">
+            <button
+              class="subunit-btn active"
+              type="button"
+              data-subunit="all"
+              aria-pressed="true"
+            >
+              All
+            </button>
+
+            <button
+              class="subunit-btn"
+              type="button"
+              data-subunit="A"
+              aria-pressed="false"
+            >
+              A
+            </button>
+
+            <button
+              class="subunit-btn"
+              type="button"
+              data-subunit="B"
+              aria-pressed="false"
+            >
+              B
+            </button>
+
+            <button
+              class="subunit-btn"
+              type="button"
+              data-subunit="C"
+              aria-pressed="false"
+            >
+              C
+            </button>
+
+            <button
+              class="subunit-btn"
+              type="button"
+              data-subunit="D"
+              aria-pressed="false"
+            >
+              D
+            </button>
+
+            <button
+              class="subunit-btn"
+              type="button"
+              data-subunit="E"
+              aria-pressed="false"
+            >
+              E
+            </button>
+
+            <button
+              class="subunit-btn"
+              type="button"
+              data-subunit="F"
+              aria-pressed="false"
+            >
+              F
+            </button>
+
+            <!-- 3-line Quick Menu (Appears after F on scroll) -->
+            <div class="subunit-menu-wrapper" id="subunitMenuWrapper">
+              <button
+                class="subunit-hamburger-btn"
+                id="subunitHamburgerBtn"
+                type="button"
+                aria-label="Site menu and controls"
+                aria-expanded="false"
+                title="Quick navigation & controls"
+              >
+                <span class="hamburger-bar"></span>
+                <span class="hamburger-bar"></span>
+                <span class="hamburger-bar"></span>
+              </button>
+
+              <!-- Quick Dropdown Panel -->
+              <div class="subunit-quick-dropdown" id="subunitQuickDropdown" hidden>
+                <!-- Quick Controls Bar: Profile, Search Icon, Theme Toggle -->
+                <div class="quick-controls-bar">
+                  <a href="/pages/profile.html" class="quick-profile-link" aria-label="My profile">
+                    <svg viewBox="0 0 24 24" aria-hidden="true" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2">
+                      <circle cx="12" cy="8" r="4"></circle>
+                      <path d="M4 21c0-4.4 3.6-7 8-7s8 2.6 8 7"></path>
+                    </svg>
+                    <span>Profile</span>
+                  </a>
+
+                  <!-- Search Icon Button -->
+                  <button
+                    class="quick-icon-btn"
+                    id="quickSearchToggle"
+                    type="button"
+                    aria-label="Open search"
+                    title="Search"
+                  >
+                    <svg viewBox="0 0 24 24" aria-hidden="true" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2">
+                      <circle cx="11" cy="11" r="7"></circle>
+                      <path d="m16 16 4 4"></path>
+                    </svg>
+                  </button>
+
+                  <!-- Theme Toggle Button -->
+                  <button
+                    class="quick-icon-btn"
+                    id="quickThemeBtn"
+                    type="button"
+                    aria-label="Toggle theme"
+                    title="Toggle light and dark mode"
+                  >
+                    <svg viewBox="0 0 24 24" aria-hidden="true" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2">
+                      <circle cx="12" cy="12" r="4"></circle>
+                      <path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"></path>
+                    </svg>
+                  </button>
+                </div>
+
+                <!-- Expandable Quick Search Bar -->
+                <form class="quick-search-box" id="quickSearchBox" hidden>
+                  <input
+                    type="search"
+                    id="quickSearchInput"
+                    placeholder="Search members, activities..."
+                    aria-label="Search"
+                  />
+                  <button type="submit" aria-label="Submit search">
+                    <svg viewBox="0 0 24 24" aria-hidden="true" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2">
+                      <circle cx="11" cy="11" r="7"></circle>
+                      <path d="m16 16 4 4"></path>
+                    </svg>
+                  </button>
+                </form>
+
+                <div class="quick-dropdown-divider"></div>
+
+                <!-- Navigation Links -->
+                <nav class="quick-nav-links" aria-label="Quick navigation">
+                  <a href="/" data-page="home">Home</a>
+                  <!-- Points directly to #memberDirectory on the homepage -->
+                  <a href="#memberDirectory" data-page="members">Members</a>
+                  <a href="/pages/activities.html" data-page="activities">Activity</a>
+                  <a href="/pages/subunits.html" data-page="subunits">Subunit</a>
+                  <a href="/pages/notices.html" data-page="notices">Notice</a>
+                  <a href="/pages/about.html" data-page="about">About</a>
+                </nav>
+              </div>
+            </div>
+          </nav>
+         </div>
+        </div>
+      </section>
+
+      <!-- Main Hero: All Subunits -->
+      <section class="main-hero" id="mainHero">
+        <div class="hero-carousel" id="heroCarousel">
+          <div class="hero-slides" id="heroSlides">
+            <!-- Slide 1 -->
+            <article class="hero-slide active">
+              <img
+                src="assets/homepageImage/heroImage/community.jpg"
+                alt="Rover Scouts participating in an outdoor activity"
+              />
+
+              <div class="hero-overlay"></div>
+
+              <div class="hero-content">
+                <span class="hero-eyebrow"> DHAKA POLYTECHNIC INSTITUTE </span>
+
+                <h1>
+                  Together We Serve.
+                  <span>Together We Lead.</span>
+                </h1>
+
+                <p>
+                  A community of dedicated Rover Scouts committed to leadership,
+                  service, adventure and building a better tomorrow.
+                </p>
+
+                <div class="hero-actions">
+                  <a href="#memberDirectory" class="hero-btn primary">
+                    Meet Our Rovers
+                  </a>
+
+                  <a href="#activityGallery" class="hero-btn secondary">
+                    Explore Activities
+                  </a>
+                </div>
+              </div>
+            </article>
+
+            <!-- Slide 2 -->
+            <article class="hero-slide">
+              <img
+                src="assets/homepageImage/heroImage/community-service.jpg"
+                alt="Rover Scouts participating in community service"
+              />
+
+              <div class="hero-overlay"></div>
+
+              <div class="hero-content">
+                <span class="hero-eyebrow">SERVICE ABOVE SELF</span>
+
+                <h2>
+                  Making a Difference
+                  <span>Through Service.</span>
+                </h2>
+
+                <p>
+                  Every small act of service contributes to a stronger and more
+                  compassionate community.
+                </p>
+
+                <div class="hero-actions">
+                  <a href="#activityGallery" class="hero-btn primary">
+                    Our Activities
+                  </a>
+                </div>
+              </div>
+            </article>
+
+            <!-- Slide 3 -->
+            <article class="hero-slide">
+              <img
+                src="assets/homepageImage/heroImage/rover-adventure.jpg"
+                alt="Rovers exploring the outdoors"
+              />
+
+              <div class="hero-overlay"></div>
+
+              <div class="hero-content">
+                <span class="hero-eyebrow">BE PREPARED</span>
+
+                <h2>
+                  Adventure.
+                  <span>Leadership. Growth.</span>
+                </h2>
+
+                <p>
+                  Developing confident individuals through teamwork, exploration
+                  and meaningful experiences.
+                </p>
+
+                <div class="hero-actions">
+                  <a href="#aboutRovers" class="hero-btn primary">
+                    Discover Our Journey
+                  </a>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <!-- Carousel Controls -->
+          <div class="hero-controls">
+            <button
+              type="button"
+              class="hero-arrow"
+              id="heroPrevious"
+              aria-label="Previous slide"
+            >
+              &#8592;
+            </button>
+
+            <div
+              class="hero-indicators"
+              id="heroIndicators"
+              aria-label="Choose hero slide"
+            >
+              <button
+                type="button"
+                class="active"
+                data-slide="0"
+                aria-label="Slide 1"
+              ></button>
+              <button
+                type="button"
+                data-slide="1"
+                aria-label="Slide 2"
+              ></button>
+              <button
+                type="button"
+                data-slide="2"
+                aria-label="Slide 3"
+              ></button>
+            </div>
+
+            <button
+              type="button"
+              class="hero-arrow"
+              id="heroNext"
+              aria-label="Next slide"
+            >
+              &#8594;
+            </button>
+          </div>
+
+          <!-- Group Statistics -->
+          <div class="hero-statistics">
+            <div class="hero-stat">
+              <span class="stat-number" data-stat="members">150+</span>
+              <span class="stat-label">Rover Members</span>
+            </div>
+
+            <div class="hero-stat">
+              <span class="stat-number" data-stat="subunits">06</span>
+              <span class="stat-label">Subunits</span>
+            </div>
+
+            <div class="hero-stat">
+              <span class="stat-number" data-stat="awards">25+</span>
+              <span class="stat-label">Achievements</span>
+            </div>
+
+            <div class="hero-stat">
+              <span class="stat-number" data-stat="activities">80+</span>
+              <span class="stat-label">Activities</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Subunit Hero -->
+      <section class="subunit-hero" id="subunitHero" hidden>
+        <div class="subunit-hero-image">
+          <img
+            id="subunitHeroImage"
+            src="assets/images/subunits/subunit-a.jpg"
+            alt="Selected Rover Scout subunit"
+          />
+        </div>
+
+        <div class="subunit-hero-overlay"></div>
+
+        <div class="subunit-hero-content">
+          <span class="hero-eyebrow" id="subunitHeroEyebrow">
+            OUR ROVER COMMUNITY
+          </span>
+
+          <h1 id="subunitHeroTitle">Subunit A</h1>
+
+          <p id="subunitHeroDescription">
+            Discover the members, achievements and activities of this Rover
+            Scout subunit.
+          </p>
+
+          <div class="subunit-hero-stats">
+            <div>
+              <span id="subunitMemberCount">25</span>
+              <small>Members</small>
+            </div>
+
+            <div>
+              <span id="subunitActivityCount">12</span>
+              <small>Activities</small>
+            </div>
+
+            <div>
+              <span id="subunitAwardCount">08</span>
+              <small>Awards</small>
+            </div>
+          </div>
+
+          <div class="hero-actions">
+            <a
+              href="/pages/subunits.html"
+              class="hero-btn primary"
+              id="subunitExploreLink"
+            >
+              Explore This Subunit
+            </a>
+
+            <a href="#memberDirectory" class="hero-btn secondary">
+              Meet Members
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Rover Scout Introduction -->
+      <section class="about-section" id="aboutRovers">
+        <div class="section-container">
+          <div class="about-content">
+            <div class="about-text">
+              <span class="section-eyebrow"> WHO WE ARE </span>
+
+              <h2>
+                More Than a Group.
+                <span>A Community of Leaders.</span>
+              </h2>
+
+              <p>
+                Dhaka Polytechnic Institute Rover Scout Group is a community
+                where young people develop leadership, discipline, teamwork and
+                a spirit of service.
+              </p>
+
+              <p>
+                Through training, community service, adventures and meaningful
+                activities, our Rovers work together to become responsible
+                citizens.
+              </p>
+
+              <a href="/pages/about.html" class="section-link">
+                Discover Our Story
+              </a>
+            </div>
+
+            <div class="about-image">
+              <img
+                src="assets/homepageImage/otherImage/about-section.jpg"
+                alt="Rover Scouts working together"
+                loading="lazy"
+              />
+            </div>
+          </div>
+
+          <!-- Rover Values -->
+          <div class="rover-values">
+            <article class="value-card">
+              <span class="value-icon">01</span>
+              <h3>Leadership</h3>
+              <p>Building confidence and responsible leaders.</p>
+            </article>
+
+            <article class="value-card">
+              <span class="value-icon">02</span>
+              <h3>Service</h3>
+              <p>Contributing to society through meaningful work.</p>
+            </article>
+
+            <article class="value-card">
+              <span class="value-icon">03</span>
+              <h3>Brotherhood</h3>
+              <p>Growing together through teamwork and friendship.</p>
+            </article>
+
+            <article class="value-card">
+              <span class="value-icon">04</span>
+              <h3>Adventure</h3>
+              <p>Learning through challenges and exploration.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Member Directory -->
+      <section class="member-directory" id="memberDirectory">
+        <div class="section-container">
+          <div class="section-heading">
+            <div>
+              <span class="section-eyebrow"> MEET OUR COMMUNITY </span>
+
+              <h2>Our Rover Members</h2>
+
+              <p>
+                Discover the people behind our community, their roles,
+                achievements and contributions.
+              </p>
+            </div>
+
+           
+          </div>
+
+          <!-- Member Filters -->
+          <div class="member-filters" id="memberFilters">
+            <!-- <div class="filter-search">
+              <input
+                type="search"
+                id="memberSearch"
+                placeholder="Search a rover..."
+                aria-label="Search members"
+              />
+            </div> -->
+
+            <select id="memberRankFilter" aria-label="Filter by rank">
+              <option value="all">All Ranks</option>
+              <option value="srm">SRM</option>
+              <option value="arm">ARM</option>
+              <option value="rm">RM</option>
+              <option value="member">Member</option>
+              <option value="sohochar">Sohochar</option>
+            </select>
+
+            <select id="memberGenderFilter" aria-label="Filter by gender">
+              <option value="all">All Genders</option>
+              <option value="male">Male</option>
+              <option value="female">Female</option>
+            </select>
+
+            <select name="" id="memberSemesterFilter" aria-label="Filter by semester">
+              <option value="all">All Semesters</option>
+              <option value="1">1st Semester</option>
+              <option value="2">2nd Semester</option>
+              <option value="3">3rd Semester</option>
+              <option value="4">4th Semester</option>
+              <option value="5">5th Semester</option>
+              <option value="6">6th Semester</option>
+              <option value="7">7th Semester</option>
+              <option value="8">8th Semester</option>
+            </select>
+
+            <select name="" id="memberShiftFilter" aria-label="FIlter by shift">
+              <option value="all">Both Shift</option>
+              <option value="day">Day</option>
+              <option value="morning">Morning</option>
+            </select>
+
+            <select
+              id="memberDepartmentFilter"
+              aria-label="Filter by department"
+            >
+              <option value="all">All Departments</option>
+              <option value="cst">CST</option>
+              <option value="civil">Civil</option>
+              <option value="electrical">Electrical</option>
+              <option value="electronics">Electronics</option>
+              <option value="power">Power</option>
+              <option value="architecture">Architecture</option>
+              <option value="automobile">Automobile</option>
+              <option value="chemical">Chemical</option>
+              <option value="food">Food</option>
+              <option value="environment">Environment</option>
+              <option value="rac">RAC</option>
+            </select>
+          </div>
+
+          <!-- Member Cards -->
+          <div class="member-grid" id="memberGrid">
+            <!-- Member cards will be rendered using JavaScript -->
+          </div>
+
+          <div class="member-empty-state" id="memberEmptyState" hidden>
+            <h3>No members found</h3>
+            <p>Try changing your search or filter.</p>
+          </div>
+
+          <div class="member-directory-footer">
+            <button class="hero-btn primary" id="loadMoreMember">
+              load More
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- Activities and Gallery -->
+      <section class="activity-gallery" id="activityGallery">
+        <div class="section-container">
+          <div class="section-heading">
+            <div>
+              <span class="section-eyebrow"> LIFE IN ROVER SCOUTING </span>
+
+              <h2>Moments That Matter</h2>
+
+              <p>
+                Explore our activities, adventures, community services and
+                unforgettable memories.
+              </p>
+            </div>
+
+            <a href="/pages/activities.html" class="section-link">
+              View All Activities
+            </a>
+          </div>
+
+          <!-- Featured Activity -->
+          <div class="featured-activity">
+            <div class="featured-activity-image">
+              <img
+                src="assets/homepageImage/otherImage/activity-image.jpg"
+                alt="Featured Rover Scout activity"
+                loading="lazy"
+              />
+            </div>
+
+            <div class="featured-activity-content">
+              <span class="section-eyebrow">FEATURED ACTIVITY</span>
+
+              <h3>Serving Together, Growing Together</h3>
+
+              <p>
+                Discover how our Rovers contribute to the community through
+                teamwork, dedication and service.
+              </p>
+
+              <a href="/pages/activities.html"> Explore Activity </a>
+            </div>
+          </div>
+
+          <!-- Gallery Grid -->
+          <div class="gallery-grid" id="galleryGrid">
+            <article class="gallery-item">
+              <img
+                src="assets/homepageImage/heroImage/community.jpg"
+                alt="Rover Scout event"
+                loading="lazy"
+              />
+              <div class="gallery-caption">
+                <span>Events</span>
+                <h3>Memorable Gatherings</h3>
+              </div>
+            </article>
+
+            <article class="gallery-item">
+              <img
+                src="assets/homepageImage/heroImage/community-service.jpg"
+                alt="Community service"
+                loading="lazy"
+              />
+              <div class="gallery-caption">
+                <span>Community</span>
+                <h3>Making a Difference</h3>
+              </div>
+            </article>
+
+            <article class="gallery-item">
+              <img
+                src="assets/homepageImage/otherImage/about-section.jpg"
+                alt="Rover Scout training"
+                loading="lazy"
+              />
+              <div class="gallery-caption">
+                <span>Training</span>
+                <h3>Learning Together</h3>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Upcoming Events -->
+      <section class="upcoming-events" id="upcomingEvents">
+        <div class="section-container">
+          <div class="section-heading">
+            <div>
+              <span class="section-eyebrow"> WHAT'S HAPPENING </span>
+
+              <h2>Upcoming Events</h2>
+
+              <p>Stay connected with our upcoming Rover Scout programs.</p>
+            </div>
+
+            <a href="/pages/activities.html" class="section-link">
+              Explore Events
+            </a>
+          </div>
+
+          <div class="event-grid" id="eventGrid">
+            <!-- Event cards will be rendered using JavaScript -->
+          </div>
+        </div>
+      </section>
+
+      <!-- Closing Call to Action -->
+      <section class="home-cta" id="homeCallToAction">
+        <div class="section-container">
+          <span class="section-eyebrow"> BE PREPARED. BE THE CHANGE. </span>
+
+          <h2>
+            Every Rover Has a Story.
+            <span>What's Yours?</span>
+          </h2>
+
+          <p>
+            Explore our community, celebrate our achievements and discover the
+            spirit of Rover Scouting.
+          </p>
+
+          <a href="/pages/about.html" class="hero-btn primary">
+            Discover DGPIRS
+          </a>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer id="mainFooter"></footer>
+
+    <!-- Back To Top -->
+    <button
+      class="back-to-top"
+      id="backToTop"
+      type="button"
+      aria-label="Back to top"
+      title="Back to top"
+    >
+      <svg viewBox="0 0 24 24" aria-hidden="true">
+        <path d="m5 12 7-7 7 7M12 5v14"></path>
+      </svg>
+    </button>
+
+    <!-- Application JavaScript -->
+    <script type="module" src="scripts/main.js"></script>
+  </body>
+</html>

@@ -1,0 +1,555 @@
+/* =========================================================
+   SUBUNIT PAGE: BACKDROP SCENES AND LIGHTBOX
+   Each scene gets --sh / --ss (its own hue and saturation) from
+   effect.js, so scenes crossfade without ever recolouring.
+========================================================= */
+
+.suStage {
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.suScene {
+  --l1: 86%;
+  --l2: 78%;
+  --l3: 69%;
+  --sat: calc(var(--ss) * 0.9);
+
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  transition: opacity 1.3s ease;
+}
+.suScene.on {
+  opacity: 1;
+}
+html[data-theme="dark"] .suScene {
+  --l1: 19%;
+  --l2: 13%;
+  --l3: 8.5%;
+}
+
+.suSky {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    180deg,
+    hsl(var(--sh) 60% 94%),
+    hsl(calc(var(--sh) + 24) 62% 89%) 62%,
+    hsl(var(--sh) 50% 84%)
+  );
+}
+html[data-theme="dark"] .suSky {
+  background: linear-gradient(
+    180deg,
+    hsl(var(--sh) 45% 5%),
+    hsl(calc(var(--sh) + 26) 38% 11%) 62%,
+    hsl(var(--sh) 40% 7%)
+  );
+}
+
+/* the night scene is a dusk sky even in light mode; the ember scene a warm dawn */
+.suScene[data-scene="night"] .suSky {
+  background: linear-gradient(
+    180deg,
+    hsl(var(--sh) 42% 26%),
+    hsl(calc(var(--sh) + 20) 46% 48%) 60%,
+    hsl(calc(var(--sh) + 40) 60% 72%)
+  );
+}
+.suScene[data-scene="ember"] .suSky {
+  background: linear-gradient(
+    180deg,
+    hsl(calc(var(--sh) + 330) 60% 82%),
+    hsl(calc(var(--sh) + 20) 80% 80%) 62%,
+    hsl(calc(var(--sh) + 36) 90% 78%)
+  );
+}
+html[data-theme="dark"] .suScene[data-scene="night"] .suSky {
+  background: linear-gradient(
+    180deg,
+    hsl(var(--sh) 50% 4%),
+    hsl(calc(var(--sh) + 20) 44% 12%) 70%,
+    hsl(var(--sh) 40% 8%)
+  );
+}
+html[data-theme="dark"] .suScene[data-scene="ember"] .suSky {
+  background: linear-gradient(
+    180deg,
+    hsl(var(--sh) 40% 5%),
+    hsl(var(--sh) 56% 14%) 66%,
+    hsl(calc(var(--sh) + 20) 70% 20%)
+  );
+}
+
+.suShade {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    180deg,
+    hsl(var(--uh) 40% 98% / 0.38),
+    transparent 46%
+  );
+}
+html[data-theme="dark"] .suShade {
+  background: linear-gradient(
+    180deg,
+    hsl(var(--uh) 40% 4% / 0.4),
+    transparent 46%
+  );
+}
+
+.suScene svg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+
+/* ---------- shapes ---------- */
+.suScene .l1 {
+  fill: hsl(var(--sh) var(--sat) var(--l1));
+}
+.suScene .l2 {
+  fill: hsl(var(--sh) var(--sat) var(--l2));
+}
+.suScene .l3 {
+  fill: hsl(var(--sh) var(--sat) var(--l3));
+}
+.suScene .tree {
+  fill: hsl(var(--sh) calc(var(--sat) + 6%) calc(var(--l3) - 6%));
+}
+.suScene .grass {
+  fill: hsl(calc(var(--sh) + 8) var(--sat) calc(var(--l3) - 4%));
+}
+.suScene .sun {
+  fill: hsl(calc(var(--sh) + 36) 90% 62%);
+}
+.suScene .sun.big {
+  fill: hsl(calc(var(--sh) + 28) 95% 60%);
+}
+.suScene .ray {
+  fill: hsl(calc(var(--sh) + 36) 95% 70% / 0.1);
+}
+.suScene .cloud {
+  fill: hsl(var(--sh) 40% 99% / 0.8);
+}
+html[data-theme="dark"] .suScene .cloud {
+  fill: hsl(var(--sh) 35% 70% / 0.12);
+}
+.suScene .fly {
+  fill: hsl(calc(var(--sh) + 40) 95% 66%);
+  animation: suBlink 2.2s ease-in-out infinite alternate;
+}
+.suScene .star {
+  fill: #fff;
+  opacity: 0.45;
+  animation: suTwinkle 3s ease-in-out calc(var(--i) * -0.37s) infinite alternate;
+}
+html[data-theme="light"] .suScene:not([data-scene="night"]) .star {
+  opacity: 0.2;
+}
+
+.suScene .wave {
+  animation: suWave 16s linear calc(var(--i) * -4s) infinite;
+}
+.suScene .w1 {
+  fill: hsl(var(--sh) var(--sat) var(--l1));
+}
+.suScene .w2 {
+  fill: hsl(var(--sh) var(--sat) var(--l2));
+}
+.suScene .w3 {
+  fill: hsl(var(--sh) var(--sat) var(--l3));
+}
+.suScene .boat {
+  fill: hsl(var(--sh) 45% 22%);
+}
+.suScene .mast {
+  fill: hsl(var(--sh) 30% 30%);
+}
+.suScene .sail {
+  fill: hsl(var(--sh) 40% 98% / 0.92);
+}
+.suScene .sail.s2 {
+  fill: hsl(calc(var(--sh) + 30) 85% 72%);
+}
+.suScene .bird {
+  fill: none;
+  stroke: hsl(var(--sh) 30% 30% / 0.7);
+  stroke-width: 3;
+  stroke-linecap: round;
+}
+html[data-theme="dark"] .suScene .bird {
+  stroke: hsl(var(--sh) 40% 80% / 0.5);
+}
+.suScene .bob {
+  animation: suBob 5s ease-in-out infinite alternate;
+  transform-box: fill-box;
+  transform-origin: center bottom;
+}
+
+.suScene .halo {
+  fill: none;
+  stroke: hsl(calc(var(--sh) + 36) 95% 62% / 0.5);
+  stroke-width: 5;
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: suHalo 5s ease-out infinite;
+}
+.suScene .halo.h2 {
+  animation-delay: -2.5s;
+}
+.suScene .shimmer {
+  fill: none;
+  stroke: hsl(var(--sh) 80% 96% / 0.7);
+  stroke-width: 3;
+  stroke-linecap: round;
+  animation: suShimmer 3.2s ease-in-out calc(var(--i) * -0.5s) infinite
+    alternate;
+}
+.suScene .dust {
+  fill: hsl(var(--sh) 70% 90% / 0.6);
+}
+
+.suScene .aurora {
+  fill: hsl(calc(var(--sh) + 90) 85% 60% / 0.34);
+  filter: blur(22px);
+  animation: suAurora 12s ease-in-out infinite alternate;
+}
+.suScene .aurora.a2 {
+  fill: hsl(calc(var(--sh) - 60) 85% 62% / 0.28);
+  animation-duration: 16s;
+  animation-delay: -5s;
+}
+.suScene .moon {
+  fill: hsl(48 70% 92%);
+  filter: drop-shadow(0 0 30px hsl(48 80% 80% / 0.65));
+}
+.suScene .snow {
+  fill: hsl(var(--sh) 50% 97% / 0.85);
+}
+.suScene .shoot {
+  stroke: #fff;
+  stroke-width: 3;
+  stroke-linecap: round;
+  opacity: 0;
+  animation: suShoot 11s linear infinite;
+}
+
+.suScene .blade {
+  fill: hsl(var(--sh) 25% 96%);
+}
+.suScene .hub {
+  fill: hsl(calc(var(--sh) + 36) 80% 52%);
+}
+.suScene .wing {
+  fill: hsl(calc(var(--sh) + 50) 90% 62%);
+}
+.suScene .flap {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: suFlap 0.32s ease-in-out infinite alternate;
+}
+
+.suScene .ember {
+  fill: hsl(calc(var(--sh) + 36) 98% 62%);
+}
+.suScene .lamp {
+  fill: hsl(calc(var(--sh) + 36) 95% 62% / 0.92);
+  filter: drop-shadow(0 0 14px hsl(calc(var(--sh) + 36) 100% 60%));
+}
+.suScene .lampTop {
+  fill: hsl(var(--sh) 40% 22%);
+}
+
+/* ---------- movers ---------- */
+.suScene .rise,
+.suScene .lantern {
+  transform: translate(var(--x), 980px);
+  animation: suRise var(--d) linear var(--dl) infinite;
+}
+.suScene .lantern {
+  animation-duration: calc(var(--d) * 1.6);
+}
+.suScene .wander {
+  transform: translate(var(--x), calc(520px + var(--x) * 0.2));
+  animation: suWander var(--d) ease-in-out var(--dl) infinite alternate;
+}
+.suScene .blow {
+  transform: translate(-100px, calc(380px + var(--x) * 0.3));
+  animation: suBlow calc(var(--d) * 0.7) linear var(--dl) infinite;
+}
+.suScene .drift {
+  transform: translate(-200px, var(--y));
+  animation: suDrift var(--d) linear var(--dl) infinite;
+}
+.suScene .flutter {
+  transform: translate(-60px, var(--y));
+  animation: suFlutter var(--d) linear var(--dl) infinite;
+}
+.suScene .spin {
+  animation: suSpin 160s linear infinite;
+}
+.suScene .spin.fast {
+  animation-duration: 9s;
+}
+.suScene .sway {
+  transform-box: fill-box;
+  transform-origin: 50% 100%;
+  animation: suSway 4.4s ease-in-out var(--dl, 0s) infinite alternate;
+}
+
+@keyframes suTwinkle {
+  to {
+    opacity: 0.1;
+  }
+}
+@keyframes suBlink {
+  to {
+    opacity: 0.15;
+  }
+}
+@keyframes suRise {
+  from {
+    transform: translate(var(--x), 980px);
+    opacity: 0;
+  }
+  10% {
+    opacity: 1;
+  }
+  to {
+    transform: translate(calc(var(--x) + 70px), -80px);
+    opacity: 0;
+  }
+}
+@keyframes suWander {
+  to {
+    transform: translate(calc(var(--x) + 90px), calc(430px + var(--x) * 0.2));
+  }
+}
+@keyframes suBlow {
+  to {
+    transform: translate(1700px, calc(330px + var(--x) * 0.3));
+  }
+}
+@keyframes suDrift {
+  to {
+    transform: translate(1800px, var(--y));
+  }
+}
+@keyframes suFlutter {
+  50% {
+    transform: translate(800px, calc(var(--y) - 120px));
+  }
+  to {
+    transform: translate(1700px, calc(var(--y) + 40px));
+  }
+}
+@keyframes suSpin {
+  to {
+    rotate: 360deg;
+  }
+}
+@keyframes suSway {
+  from {
+    rotate: -2.5deg;
+  }
+  to {
+    rotate: 2.5deg;
+  }
+}
+@keyframes suWave {
+  to {
+    transform: translateX(-400px);
+  }
+}
+@keyframes suBob {
+  from {
+    rotate: -2deg;
+    translate: 0 -4px;
+  }
+  to {
+    rotate: 2deg;
+    translate: 0 6px;
+  }
+}
+@keyframes suHalo {
+  from {
+    scale: 0.7;
+    opacity: 1;
+  }
+  to {
+    scale: 2.6;
+    opacity: 0;
+  }
+}
+@keyframes suShimmer {
+  from {
+    opacity: 0.1;
+    translate: -12px 0;
+  }
+  to {
+    opacity: 0.8;
+    translate: 12px -4px;
+  }
+}
+@keyframes suAurora {
+  from {
+    transform: translate(-60px, 0) skewX(-4deg);
+  }
+  to {
+    transform: translate(60px, 22px) skewX(5deg);
+  }
+}
+@keyframes suShoot {
+  0% {
+    opacity: 0;
+    transform: translate(1500px, 40px);
+  }
+  3% {
+    opacity: 1;
+  }
+  9% {
+    opacity: 0;
+    transform: translate(900px, 250px);
+  }
+  100% {
+    opacity: 0;
+    transform: translate(900px, 250px);
+  }
+}
+@keyframes suFlap {
+  from {
+    scale: 1 1;
+  }
+  to {
+    scale: 0.25 1;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .suScene * {
+    animation: none !important;
+  }
+  .suScene {
+    transition: none;
+  }
+}
+
+/* theme and effects off: no backdrop, neutral page */
+body.su-fx-off .suStage {
+  display: none;
+}
+body.su-fx-off {
+  background-color: hsl(158 34% 94%);
+}
+html[data-theme="dark"] body.su-fx-off {
+  background-color: hsl(158 30% 8%);
+}
+
+/* ---------- lightbox ---------- */
+.suLightbox {
+  position: fixed;
+  inset: 0;
+  z-index: 300;
+  display: grid;
+  grid-template-columns: 64px minmax(0, 1fr) 64px;
+  align-items: center;
+  padding: 24px 12px;
+  background: rgba(4, 10, 8, 0.9);
+  backdrop-filter: blur(8px);
+  animation: suLb 0.3s ease both;
+}
+.suLightbox[hidden] {
+  display: none;
+}
+.suLightbox figure {
+  display: grid;
+  gap: 14px;
+  min-width: 0;
+  margin: 0;
+  justify-items: center;
+}
+.suLightbox .lb-frame {
+  display: grid;
+  place-items: center;
+  width: 100%;
+  max-height: calc(100dvh - 130px);
+}
+.suLightbox img {
+  display: block;
+  max-width: 100%;
+  max-height: calc(100dvh - 130px);
+  border-radius: 12px;
+  object-fit: contain;
+  box-shadow: 0 30px 80px rgba(0, 0, 0, 0.6);
+}
+.suLightbox .lb-missing {
+  display: none;
+  place-items: center;
+  width: min(560px, 100%);
+  aspect-ratio: 4 / 3;
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.08);
+  color: #cfe0d7;
+}
+.suLightbox figcaption {
+  color: #e8f0ea;
+  font-weight: 650;
+  text-align: center;
+}
+.suLightbox button {
+  display: grid;
+  place-items: center;
+  width: 48px;
+  height: 48px;
+  border: 0;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.12);
+  color: #fff;
+  font-size: 1.8rem;
+  line-height: 1;
+  cursor: pointer;
+  transition:
+    background-color 0.2s ease,
+    scale 0.2s ease;
+}
+.suLightbox button:hover {
+  background: rgba(255, 255, 255, 0.24);
+  scale: 1.08;
+}
+.suLightbox button:focus-visible {
+  outline: 3px solid #e2c077;
+  outline-offset: 2px;
+}
+.suLightbox .lb-close {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+}
+.suLightbox .lb-nav {
+  justify-self: center;
+}
+html.su-lb-open {
+  overflow: hidden;
+}
+@keyframes suLb {
+  from {
+    opacity: 0;
+  }
+}
+
+@media (max-width: 600px) {
+  .suLightbox {
+    grid-template-columns: 44px minmax(0, 1fr) 44px;
+    padding: 16px 4px;
+  }
+  .suLightbox button {
+    width: 40px;
+    height: 40px;
+  }
+}

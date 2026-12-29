@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900" role="img" aria-label="Day Hike">
+<defs>
+<linearGradient id="g41011" x1="0" y1="0" x2="0.4" y2="1">
+<stop offset="0%" stop-color="#d8f3dc"/>
+<stop offset="68%" stop-color="#52b788"/>
+<stop offset="100%" stop-color="#1b4332"/>
+</linearGradient>
+<linearGradient id="g41011b" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0%" stop-color="rgba(0,0,0,0)"/>
+<stop offset="100%" stop-color="rgba(0,0,0,0.58)"/>
+</linearGradient>
+</defs>
+<rect width="1200" height="900" fill="url(#g41011)"/>
+<circle cx="893.0" cy="285.6" r="90.0" fill="#fefae0" opacity="0.65"/><circle cx="893.0" cy="285.6" r="144.0" fill="#fefae0" opacity="0.18"/><path d="M0 605.0313167497516 Q600 497.03131674975157 1200 605.0313167497516 V900 H0 Z" fill="#1b4332" opacity="0.9"/><circle cx="339" cy="470.03131674975157" r="37.800000000000004" fill="#fefae0" opacity="0.72"/><rect x="295.8" y="510.53131674975157" width="86.4" height="99" rx="27" fill="#52b788" opacity="0.88"/><circle cx="469.5" cy="470.03131674975157" r="37.800000000000004" fill="#fefae0" opacity="0.72"/><rect x="426.3" y="510.53131674975157" width="86.4" height="99" rx="27" fill="#52b788" opacity="0.88"/><circle cx="600" cy="470.03131674975157" r="37.800000000000004" fill="#fefae0" opacity="0.72"/><rect x="556.8" y="510.53131674975157" width="86.4" height="99" rx="27" fill="#52b788" opacity="0.88"/><circle cx="730.5" cy="470.03131674975157" r="37.800000000000004" fill="#fefae0" opacity="0.72"/><rect x="687.3" y="510.53131674975157" width="86.4" height="99" rx="27" fill="#52b788" opacity="0.88"/><circle cx="861" cy="470.03131674975157" r="37.800000000000004" fill="#fefae0" opacity="0.72"/><rect x="817.8" y="510.53131674975157" width="86.4" height="99" rx="27" fill="#52b788" opacity="0.88"/><circle cx="366" cy="560.0313167497516" r="39.599999999999994" fill="#fefae0"/><rect x="321" y="603.2313167497516" width="90" height="108" rx="27" fill="#fefae0" opacity="0.94"/><polygon points="343.5,605.0313167497516 388.5,605.0313167497516 366,654.5313167497516" fill="#f4a261"/><circle cx="483" cy="560.0313167497516" r="39.599999999999994" fill="#fefae0"/><rect x="438" y="603.2313167497516" width="90" height="108" rx="27" fill="#fefae0" opacity="0.94"/><polygon points="460.5,605.0313167497516 505.5,605.0313167497516 483,654.5313167497516" fill="#f4a261"/><circle cx="600" cy="560.0313167497516" r="39.599999999999994" fill="#fefae0"/><rect x="555" y="603.2313167497516" width="90" height="108" rx="27" fill="#fefae0" opacity="0.94"/><polygon points="577.5,605.0313167497516 622.5,605.0313167497516 600,654.5313167497516" fill="#f4a261"/><circle cx="717" cy="560.0313167497516" r="39.599999999999994" fill="#fefae0"/><rect x="672" y="603.2313167497516" width="90" height="108" rx="27" fill="#fefae0" opacity="0.94"/><polygon points="694.5,605.0313167497516 739.5,605.0313167497516 717,654.5313167497516" fill="#f4a261"/><circle cx="834" cy="560.0313167497516" r="39.599999999999994" fill="#fefae0"/><rect x="789" y="603.2313167497516" width="90" height="108" rx="27" fill="#fefae0" opacity="0.94"/><polygon points="811.5,605.0313167497516 856.5,605.0313167497516 834,654.5313167497516" fill="#f4a261"/>
+<rect x="0" y="648" width="1200" height="252" fill="url(#g41011b)"/>
+<text x="54" y="64" font-family="system-ui,-apple-system,sans-serif" font-size="23" font-weight="700" letter-spacing="2" fill="#132a13" opacity="0.62">DEMO ILLUSTRATION</text>
+<text x="54" y="829" font-family="system-ui,-apple-system,sans-serif" font-size="34" font-weight="700" fill="#ffffff">Day Hike</text>
+<text x="54" y="858" font-family="system-ui,-apple-system,sans-serif" font-size="23" fill="rgba(255,255,255,0.82)">22 February 2025 · Turag Riverbank Trail (Demo)</text>
+</svg>

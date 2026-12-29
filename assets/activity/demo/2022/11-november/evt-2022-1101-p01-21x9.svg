@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1680 720" width="1680" height="720" role="img" aria-label="Camp Preparation">
+<defs>
+<linearGradient id="g21184" x1="0" y1="0" x2="0.4" y2="1">
+<stop offset="0%" stop-color="#d8f3dc"/>
+<stop offset="68%" stop-color="#52b788"/>
+<stop offset="100%" stop-color="#1b4332"/>
+</linearGradient>
+<linearGradient id="g21184b" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0%" stop-color="rgba(0,0,0,0)"/>
+<stop offset="100%" stop-color="rgba(0,0,0,0.58)"/>
+</linearGradient>
+</defs>
+<rect width="1680" height="720" fill="url(#g21184)"/>
+<circle cx="1333.5" cy="158.9" r="72.0" fill="#fefae0" opacity="0.65"/><circle cx="1333.5" cy="158.9" r="115.2" fill="#fefae0" opacity="0.18"/><path d="M0 448.3599911391735 Q420 246.75999113917345 873.6 390.75999113917345 T1680 333.1599911391735 V720 H0 Z" fill="#52b788" opacity="0.55"/><path d="M0 491.55999113917346 Q504 405.1599911391735 1092 484.3599911391735 T1680 448.3599911391735 V720 H0 Z" fill="#1b4332"/><polygon points="681.6,347.55999113917346 559.2,534.7599911391735 804,534.7599911391735" fill="#f4a261"/><polygon points="681.6,347.55999113917346 645.6,534.7599911391735 717.6,534.7599911391735" fill="#1b4332" opacity="0.82"/><polygon points="1020,397.9599911391735 940.8,527.5599911391735 1099.2,527.5599911391735" fill="#fefae0" opacity="0.85"/><circle cx="868.8" cy="556.3599911391735" r="72" fill="#ff9f1c" opacity="0.25"/><path d="M868.8 498.75999113917356 C912 563.5599911391736 897.5999999999999 606.7599911391735 868.8 606.7599911391735 C840 606.7599911391735 825.5999999999999 563.5599911391736 868.8 498.75999113917356 Z" fill="#ff7f2a"/><line x1="832.8" y1="613.9599911391736" x2="904.8" y2="592.3599911391735" stroke="#5c3a21" stroke-width="10.799999999999999" stroke-linecap="round"/><line x1="832.8" y1="592.3599911391735" x2="904.8" y2="613.9599911391736" stroke="#3d2616" stroke-width="10.799999999999999" stroke-linecap="round"/>
+<rect x="0" y="518" width="1680" height="202" fill="url(#g21184b)"/>
+<text x="76" y="51" font-family="system-ui,-apple-system,sans-serif" font-size="18" font-weight="700" letter-spacing="2" fill="#132a13" opacity="0.62">DEMO ILLUSTRATION</text>
+<text x="76" y="664" font-family="system-ui,-apple-system,sans-serif" font-size="27" font-weight="700" fill="#ffffff">Camp Preparation</text>
+<text x="76" y="686" font-family="system-ui,-apple-system,sans-serif" font-size="18" fill="rgba(255,255,255,0.82)">3 November 2022 · DPI North Practice Field</text>
+</svg>

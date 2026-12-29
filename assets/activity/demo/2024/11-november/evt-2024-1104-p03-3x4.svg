@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1200" width="900" height="1200" role="img" aria-label="Relief &amp; Preparedness">
+<defs>
+<linearGradient id="g26945" x1="0" y1="0" x2="0.4" y2="1">
+<stop offset="0%" stop-color="#fde4cf"/>
+<stop offset="68%" stop-color="#f4a261"/>
+<stop offset="100%" stop-color="#6c3b2a"/>
+</linearGradient>
+<linearGradient id="g26945b" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0%" stop-color="rgba(0,0,0,0)"/>
+<stop offset="100%" stop-color="rgba(0,0,0,0.58)"/>
+</linearGradient>
+</defs>
+<rect width="900" height="1200" fill="url(#g26945)"/>
+<circle cx="267.0" cy="314.5" r="90.0" fill="#fff8f0" opacity="0.65"/><circle cx="267.0" cy="314.5" r="144.0" fill="#fff8f0" opacity="0.18"/><path d="M0 777.8370280042291 Q450 669.8370280042291 900 777.8370280042291 V1200 H0 Z" fill="#6c3b2a" opacity="0.9"/><circle cx="189" cy="642.8370280042291" r="37.800000000000004" fill="#fff8f0" opacity="0.72"/><rect x="145.8" y="683.3370280042291" width="86.4" height="99" rx="27" fill="#f4a261" opacity="0.88"/><circle cx="319.5" cy="642.8370280042291" r="37.800000000000004" fill="#fff8f0" opacity="0.72"/><rect x="276.3" y="683.3370280042291" width="86.4" height="99" rx="27" fill="#f4a261" opacity="0.88"/><circle cx="450" cy="642.8370280042291" r="37.800000000000004" fill="#fff8f0" opacity="0.72"/><rect x="406.8" y="683.3370280042291" width="86.4" height="99" rx="27" fill="#f4a261" opacity="0.88"/><circle cx="580.5" cy="642.8370280042291" r="37.800000000000004" fill="#fff8f0" opacity="0.72"/><rect x="537.3" y="683.3370280042291" width="86.4" height="99" rx="27" fill="#f4a261" opacity="0.88"/><circle cx="711" cy="642.8370280042291" r="37.800000000000004" fill="#fff8f0" opacity="0.72"/><rect x="667.8" y="683.3370280042291" width="86.4" height="99" rx="27" fill="#f4a261" opacity="0.88"/><circle cx="216" cy="732.8370280042291" r="39.599999999999994" fill="#fff8f0"/><rect x="171" y="776.0370280042291" width="90" height="108" rx="27" fill="#fff8f0" opacity="0.94"/><polygon points="193.5,777.8370280042291 238.5,777.8370280042291 216,827.3370280042291" fill="#e9c46a"/><circle cx="333" cy="732.8370280042291" r="39.599999999999994" fill="#fff8f0"/><rect x="288" y="776.0370280042291" width="90" height="108" rx="27" fill="#fff8f0" opacity="0.94"/><polygon points="310.5,777.8370280042291 355.5,777.8370280042291 333,827.3370280042291" fill="#e9c46a"/><circle cx="450" cy="732.8370280042291" r="39.599999999999994" fill="#fff8f0"/><rect x="405" y="776.0370280042291" width="90" height="108" rx="27" fill="#fff8f0" opacity="0.94"/><polygon points="427.5,777.8370280042291 472.5,777.8370280042291 450,827.3370280042291" fill="#e9c46a"/><circle cx="567" cy="732.8370280042291" r="39.599999999999994" fill="#fff8f0"/><rect x="522" y="776.0370280042291" width="90" height="108" rx="27" fill="#fff8f0" opacity="0.94"/><polygon points="544.5,777.8370280042291 589.5,777.8370280042291 567,827.3370280042291" fill="#e9c46a"/><circle cx="684" cy="732.8370280042291" r="39.599999999999994" fill="#fff8f0"/><rect x="639" y="776.0370280042291" width="90" height="108" rx="27" fill="#fff8f0" opacity="0.94"/><polygon points="661.5,777.8370280042291 706.5,777.8370280042291 684,827.3370280042291" fill="#e9c46a"/>
+<rect x="0" y="864" width="900" height="336" fill="url(#g26945b)"/>
+<text x="41" y="80" font-family="system-ui,-apple-system,sans-serif" font-size="23" font-weight="700" letter-spacing="2" fill="#3d2118" opacity="0.62">DEMO ILLUSTRATION</text>
+<text x="41" y="1113" font-family="system-ui,-apple-system,sans-serif" font-size="34" font-weight="700" fill="#ffffff">Relief &amp; Preparedness</text>
+<text x="41" y="1142" font-family="system-ui,-apple-system,sans-serif" font-size="23" fill="rgba(255,255,255,0.82)">24 November 2024 · Tejgaon Community Zone</text>
+</svg>

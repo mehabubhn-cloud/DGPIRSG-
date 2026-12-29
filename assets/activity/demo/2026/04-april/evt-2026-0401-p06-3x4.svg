@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1200" width="900" height="1200" role="img" aria-label="Cultural Program">
+<defs>
+<linearGradient id="g42200" x1="0" y1="0" x2="0.4" y2="1">
+<stop offset="0%" stop-color="#fae1dd"/>
+<stop offset="68%" stop-color="#d06a52"/>
+<stop offset="100%" stop-color="#5c261b"/>
+</linearGradient>
+<linearGradient id="g42200b" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0%" stop-color="rgba(0,0,0,0)"/>
+<stop offset="100%" stop-color="rgba(0,0,0,0.58)"/>
+</linearGradient>
+</defs>
+<rect width="900" height="1200" fill="url(#g42200)"/>
+<circle cx="348.1" cy="310.1" r="90.0" fill="#fff7f5" opacity="0.65"/><circle cx="348.1" cy="310.1" r="144.0" fill="#fff7f5" opacity="0.18"/><rect x="0" y="781.8999885991216" width="900" height="454.10001140087843" fill="#5c261b"/><rect x="197.99999999999997" y="216" width="504.00000000000006" height="306" rx="19.799999999999997" fill="#fff7f5" opacity="0.92"/><rect x="258.47999999999996" y="375.12" width="60.480000000000004" height="97.92" rx="7.2" fill="#d06a52"/><rect x="349.2" y="313.92" width="60.480000000000004" height="159.12" rx="7.2" fill="#ffd166"/><rect x="439.91999999999996" y="344.52" width="60.480000000000004" height="128.51999999999998" rx="7.2" fill="#5c261b" opacity="0.7"/><circle cx="591.12" cy="362.88" r="61.2" fill="none" stroke="#d06a52" stroke-width="19.799999999999997"/><circle cx="180" cy="763.8999885991216" r="27" fill="#fff7f5" opacity="0.75"/><rect x="148.5" y="792.6999885991215" width="63.00000000000001" height="81" rx="22.5" fill="#fff7f5" opacity="0.55"/><circle cx="270" cy="763.8999885991216" r="27" fill="#fff7f5" opacity="0.75"/><rect x="238.5" y="792.6999885991215" width="63.00000000000001" height="81" rx="22.5" fill="#fff7f5" opacity="0.55"/><circle cx="360" cy="763.8999885991216" r="27" fill="#fff7f5" opacity="0.75"/><rect x="328.5" y="792.6999885991215" width="63.00000000000001" height="81" rx="22.5" fill="#fff7f5" opacity="0.55"/><circle cx="450" cy="763.8999885991216" r="27" fill="#fff7f5" opacity="0.75"/><rect x="418.5" y="792.6999885991215" width="63.00000000000001" height="81" rx="22.5" fill="#fff7f5" opacity="0.55"/><circle cx="540" cy="763.8999885991216" r="27" fill="#fff7f5" opacity="0.75"/><rect x="508.5" y="792.6999885991215" width="63.00000000000001" height="81" rx="22.5" fill="#fff7f5" opacity="0.55"/><circle cx="630" cy="763.8999885991216" r="27" fill="#fff7f5" opacity="0.75"/><rect x="598.5" y="792.6999885991215" width="63.00000000000001" height="81" rx="22.5" fill="#fff7f5" opacity="0.55"/><circle cx="720" cy="763.8999885991216" r="27" fill="#fff7f5" opacity="0.75"/><rect x="688.5" y="792.6999885991215" width="63.00000000000001" height="81" rx="22.5" fill="#fff7f5" opacity="0.55"/>
+<rect x="0" y="864" width="900" height="336" fill="url(#g42200b)"/>
+<text x="41" y="80" font-family="system-ui,-apple-system,sans-serif" font-size="23" font-weight="700" letter-spacing="2" fill="#3d1810" opacity="0.62">DEMO ILLUSTRATION</text>
+<text x="41" y="1113" font-family="system-ui,-apple-system,sans-serif" font-size="34" font-weight="700" fill="#ffffff">Cultural Program</text>
+<text x="41" y="1142" font-family="system-ui,-apple-system,sans-serif" font-size="23" fill="rgba(255,255,255,0.82)">8 April 2026 · DPI Central Auditorium</text>
+</svg>

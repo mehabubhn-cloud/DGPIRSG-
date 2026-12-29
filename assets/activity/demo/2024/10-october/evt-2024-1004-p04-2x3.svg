@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1200" width="800" height="1200" role="img" aria-label="Group Competition">
+<defs>
+<linearGradient id="g70717" x1="0" y1="0" x2="0.4" y2="1">
+<stop offset="0%" stop-color="#e9f0e1"/>
+<stop offset="68%" stop-color="#709775"/>
+<stop offset="100%" stop-color="#2b4230"/>
+</linearGradient>
+<linearGradient id="g70717b" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0%" stop-color="rgba(0,0,0,0)"/>
+<stop offset="100%" stop-color="rgba(0,0,0,0.58)"/>
+</linearGradient>
+</defs>
+<rect width="800" height="1200" fill="url(#g70717)"/>
+<circle cx="229.3" cy="415.0" r="80.0" fill="#f8fbf4" opacity="0.65"/><circle cx="229.3" cy="415.0" r="128.0" fill="#f8fbf4" opacity="0.18"/><rect x="0" y="760.0909348726273" width="800" height="463.90906512737274" fill="#2b4230" opacity="0.9"/><line x1="288" y1="264" x2="160" y2="832.0909348726273" stroke="#8d6e63" stroke-width="19.2" stroke-linecap="round"/><line x1="288" y1="264" x2="416" y2="832.0909348726273" stroke="#a1887f" stroke-width="19.2" stroke-linecap="round"/><line x1="288" y1="264" x2="296" y2="856.0909348726273" stroke="#6d4c41" stroke-width="17.599999999999998" stroke-linecap="round"/><circle cx="288" cy="280" r="32" fill="none" stroke="#d4a373" stroke-width="14.399999999999999"/><circle cx="524" cy="528" r="64" fill="none" stroke="#f8fbf4" stroke-width="17.599999999999998"/><circle cx="628" cy="528" r="64" fill="none" stroke="#d4a373" stroke-width="17.599999999999998"/>
+<rect x="0" y="864" width="800" height="336" fill="url(#g70717b)"/>
+<text x="36" y="78" font-family="system-ui,-apple-system,sans-serif" font-size="20" font-weight="700" letter-spacing="2" fill="#1f3023" opacity="0.62">DEMO ILLUSTRATION</text>
+<text x="36" y="1116" font-family="system-ui,-apple-system,sans-serif" font-size="30" font-weight="700" fill="#ffffff">Group Competition</text>
+<text x="36" y="1141" font-family="system-ui,-apple-system,sans-serif" font-size="20" fill="rgba(255,255,255,0.82)">23 October 2024 · City Scout Complex (Demo)</text>
+</svg>

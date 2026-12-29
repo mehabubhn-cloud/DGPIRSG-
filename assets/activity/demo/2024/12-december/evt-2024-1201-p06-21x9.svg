@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1680 720" width="1680" height="720" role="img" aria-label="Inclusion Day">
+<defs>
+<linearGradient id="g38205" x1="0" y1="0" x2="0.4" y2="1">
+<stop offset="0%" stop-color="#fde4cf"/>
+<stop offset="68%" stop-color="#f4a261"/>
+<stop offset="100%" stop-color="#6c3b2a"/>
+</linearGradient>
+<linearGradient id="g38205b" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0%" stop-color="rgba(0,0,0,0)"/>
+<stop offset="100%" stop-color="rgba(0,0,0,0.58)"/>
+</linearGradient>
+</defs>
+<rect width="1680" height="720" fill="url(#g38205)"/>
+<circle cx="350.0" cy="152.3" r="72.0" fill="#fff8f0" opacity="0.65"/><circle cx="350.0" cy="152.3" r="115.2" fill="#fff8f0" opacity="0.18"/><rect x="0" y="455.9639859303832" width="1680" height="292.8360140696168" fill="#6c3b2a"/><path d="M609.5999999999999 455.9639859303832 V244.8 H811.2 V455.9639859303832" fill="none" stroke="#fff8f0" stroke-width="17.28" opacity="0.85"/><circle cx="710.4" cy="316.8" r="68.4" fill="#e63946" opacity="0.85"/><rect x="940.8" y="129.6" width="11.52" height="326.3639859303832" fill="#fff8f0"/><rect x="952.3199999999999" y="144" width="180" height="108" rx="5.76" fill="#006a4e"/><circle cx="1030.8" cy="198" r="33.12" fill="#f42a41"/><circle cx="634.8" cy="434.3639859303832" r="15.84" fill="#fff8f0" opacity="0.82"/><rect x="616.8" y="450.2039859303832" width="36" height="64.8" rx="10.799999999999999" fill="#fff8f0" opacity="0.82"/><circle cx="703.2" cy="434.3639859303832" r="15.84" fill="#fff8f0" opacity="0.82"/><rect x="685.2" y="450.2039859303832" width="36" height="64.8" rx="10.799999999999999" fill="#fff8f0" opacity="0.82"/><circle cx="771.6" cy="434.3639859303832" r="15.84" fill="#fff8f0" opacity="0.82"/><rect x="753.6" y="450.2039859303832" width="36" height="64.8" rx="10.799999999999999" fill="#fff8f0" opacity="0.82"/><circle cx="840" cy="434.3639859303832" r="15.84" fill="#fff8f0" opacity="0.82"/><rect x="822" y="450.2039859303832" width="36" height="64.8" rx="10.799999999999999" fill="#fff8f0" opacity="0.82"/><circle cx="908.4" cy="434.3639859303832" r="15.84" fill="#fff8f0" opacity="0.82"/><rect x="890.4" y="450.2039859303832" width="36" height="64.8" rx="10.799999999999999" fill="#fff8f0" opacity="0.82"/><circle cx="976.8" cy="434.3639859303832" r="15.84" fill="#fff8f0" opacity="0.82"/><rect x="958.8" y="450.2039859303832" width="36" height="64.8" rx="10.799999999999999" fill="#fff8f0" opacity="0.82"/><circle cx="1045.2" cy="434.3639859303832" r="15.84" fill="#fff8f0" opacity="0.82"/><rect x="1027.2" y="450.2039859303832" width="36" height="64.8" rx="10.799999999999999" fill="#fff8f0" opacity="0.82"/>
+<rect x="0" y="518" width="1680" height="202" fill="url(#g38205b)"/>
+<text x="76" y="51" font-family="system-ui,-apple-system,sans-serif" font-size="18" font-weight="700" letter-spacing="2" fill="#3d2118" opacity="0.62">DEMO ILLUSTRATION</text>
+<text x="76" y="664" font-family="system-ui,-apple-system,sans-serif" font-size="27" font-weight="700" fill="#ffffff">Inclusion Day</text>
+<text x="76" y="686" font-family="system-ui,-apple-system,sans-serif" font-size="18" fill="rgba(255,255,255,0.82)">3 December 2024 · DPI Academic Courtyard</text>
+</svg>

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" role="img" aria-label="Blood Donation Drive">
+<defs>
+<linearGradient id="g48324" x1="0" y1="0" x2="0.4" y2="1">
+<stop offset="0%" stop-color="#ffe3e8"/>
+<stop offset="68%" stop-color="#c94c67"/>
+<stop offset="100%" stop-color="#541a2b"/>
+</linearGradient>
+<linearGradient id="g48324b" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0%" stop-color="rgba(0,0,0,0)"/>
+<stop offset="100%" stop-color="rgba(0,0,0,0.58)"/>
+</linearGradient>
+</defs>
+<rect width="1280" height="720" fill="url(#g48324)"/>
+<circle cx="943.7" cy="165.5" r="72.0" fill="#fff5f7" opacity="0.65"/><circle cx="943.7" cy="165.5" r="115.2" fill="#fff5f7" opacity="0.18"/><rect x="0" y="475.69937067031856" width="1280" height="280.30062932968144" fill="#541a2b" opacity="0.88"/><rect x="575.2" y="172.79999999999998" width="129.6" height="43.199999999999996" rx="14.4" fill="none" stroke="#fff5f7" stroke-width="15.84"/><rect x="481.6" y="208.79999999999998" width="316.8" height="244.8" rx="28.8" fill="#fff5f7" opacity="0.95"/><rect x="607.6" y="257.76" width="64.8" height="146.88" rx="8.64" fill="#e63946"/><rect x="566.56" y="298.8" width="146.88" height="64.8" rx="8.64" fill="#e63946"/><path d="M102.4 446.89937067031855 H510.4 L553.6 396.49937067031857 L604 482.89937067031855 L654.4 425.2993706703186 H1177.6000000000001" fill="none" stroke="#ffffff" stroke-width="8.64" opacity="0.75"/>
+<rect x="0" y="518" width="1280" height="202" fill="url(#g48324b)"/>
+<text x="58" y="51" font-family="system-ui,-apple-system,sans-serif" font-size="18" font-weight="700" letter-spacing="2" fill="#401220" opacity="0.62">DEMO ILLUSTRATION</text>
+<text x="58" y="664" font-family="system-ui,-apple-system,sans-serif" font-size="27" font-weight="700" fill="#ffffff">Blood Donation Drive</text>
+<text x="58" y="686" font-family="system-ui,-apple-system,sans-serif" font-size="18" fill="rgba(255,255,255,0.82)">12 October 2026 · DPI Central Plaza</text>
+</svg>

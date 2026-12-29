@@ -1,0 +1,150 @@
+/* Skill Camp — painted scenes and motion. All of it is off with .sk-plain */
+.skWorld { --s: 0; --y: 0px; position: fixed; inset: 0; z-index: 0; overflow: hidden; pointer-events: none; }
+.skWorld i { display: block; position: absolute; font-style: normal; }
+.skWorld svg { display: block; position: absolute; max-width: none; overflow: visible; }
+.scene { position: absolute; inset: 0; opacity: 0; transition: opacity 0.9s ease; background: linear-gradient(var(--a), var(--b)); }
+.scene.on { opacity: 1; }
+.scene:not(.on) * { animation-play-state: paused !important; }
+
+/* light skies, then dark skies */
+.scene.hero { --a: #8fd0f5; --b: #ffe9bb; --far: #93c9a4; --near: #55a35f; --leaf: #2f7248; }
+.scene.signal { --a: #6f9fd6; --b: #cfe3f7; --far: #7d9dc4; --near: #4b6d98; --leaf: #2f4f6e; }
+.scene.tent { --a: #d39a5c; --b: #f1cf9a; --far: #a86f3f; --near: #8b5a30; --leaf: #5c3b1e; }
+.scene.forest { --a: #bfe3b8; --b: #e9f6c9; --far: #7fb572; --near: #3f7f46; --leaf: #2a6337; }
+.scene.yard { --a: #7ec8ee; --b: #dbf4ff; --far: #a9d68a; --near: #6fb356; --leaf: #2f7248; }
+.scene.fire { --a: #8d7bc4; --b: #ffc08a; --far: #7a5d86; --near: #4d3a55; --leaf: #2d2338; }
+.scene.trophy { --a: #2b3470; --b: #8c76b8; --far: #453f78; --near: #272650; --leaf: #15142c; }
+:root[data-theme="dark"] .scene.hero { --a: #0a1030; --b: #2b3563; --far: #1d3550; --near: #10292b; --leaf: #0a1e1f; }
+:root[data-theme="dark"] .scene.signal { --a: #050b1f; --b: #13294a; --far: #122a47; --near: #0a1a30; --leaf: #071222; }
+:root[data-theme="dark"] .scene.tent { --a: #1b0f07; --b: #4a2b14; --far: #33200f; --near: #24160a; --leaf: #180e06; }
+:root[data-theme="dark"] .scene.forest { --a: #04130c; --b: #11301e; --far: #10301d; --near: #081c11; --leaf: #06160d; }
+:root[data-theme="dark"] .scene.yard { --a: #071c33; --b: #1c4a63; --far: #1a4036; --near: #0e2b22; --leaf: #081c16; }
+:root[data-theme="dark"] .scene.fire { --a: #0c0719; --b: #43203a; --far: #241430; --near: #140c1d; --leaf: #0b0711; }
+:root[data-theme="dark"] .scene.trophy { --a: #02030d; --b: #1d1a44; --far: #15143a; --near: #0a0a20; --leaf: #050512; }
+
+.hill { left: -3%; bottom: 0; width: 106%; }
+.hill.far { height: 34%; fill: var(--far); translate: 0 calc(var(--s) * 30px); }
+.hill.near { height: 21%; fill: var(--near); }
+.tree { bottom: 8%; width: 76px; height: 140px; transform-origin: 50% 100%; animation: skSway 6s ease-in-out infinite alternate; }
+.tree .leaf { fill: var(--leaf); } .tree .trunk { fill: #55361f; }
+.tree.t1 { left: 2%; width: 100px; height: 184px; } .tree.t2 { right: 3%; width: 90px; height: 165px; animation-delay: -2s; }
+@keyframes skSway { from { rotate: -1.6deg; } to { rotate: 1.6deg; } }
+.camptent { bottom: 6%; width: 150px; height: 100px; }
+.camptent.a { left: 14%; } .camptent.b { right: 15%; width: 120px; height: 80px; bottom: 9%; }
+.orb { top: 16%; right: 9%; width: 84px; height: 84px; border-radius: 50%; background: #ffd650; box-shadow: 0 0 60px 26px rgba(255, 207, 80, 0.45); translate: 0 calc(var(--s) * 200px); }
+:root[data-theme="dark"] .orb, .orb.moon { background: radial-gradient(circle at 66% 34%, #bfc8e6 0 9px, transparent 10px), #eef2ff; box-shadow: 0 0 40px 14px rgba(190, 205, 255, 0.3); }
+.cloudlet { left: var(--x); top: calc(10% + var(--y)); width: calc(130px * var(--s)); height: calc(34px * var(--s)); border-radius: 40px; background: rgba(255, 255, 255, 0.8); animation: skDrift 26s calc(var(--d) * -4) ease-in-out infinite alternate; }
+.cloudlet::before { content: ""; position: absolute; left: 24%; bottom: 40%; width: 44%; height: 130%; border-radius: 50%; background: inherit; }
+:root[data-theme="dark"] .cloudlet { opacity: 0.08; }
+@keyframes skDrift { to { translate: 90px 0; } }
+.bunting { position: absolute; top: calc(var(--header-h) + 2px); left: 0; right: 0; display: flex; justify-content: space-around; border-top: 2px solid rgba(60, 40, 20, 0.5); }
+.bunting i { position: static; width: 26px; height: 32px; clip-path: polygon(0 0, 100% 0, 50% 100%); background: hsl(calc(var(--i) * 62) 75% 55%); transform-origin: 50% 0; animation: skFlag 2.2s calc(var(--i) * -0.17s) ease-in-out infinite alternate; }
+@keyframes skFlag { from { transform: skewX(-12deg); } to { transform: skewX(12deg); } }
+
+.star { left: var(--x); top: var(--y); width: calc(2px * var(--s)); height: calc(2px * var(--s)); border-radius: 50%; background: #fff; animation: skTwinkle 3s var(--d) ease-in-out infinite; }
+:root:not([data-theme="dark"]) .scene.signal .star, :root:not([data-theme="dark"]) .scene.fire .star { opacity: 0.35; animation: none; }
+@keyframes skTwinkle { 50% { opacity: 0.15; } }
+.mast { left: 4%; bottom: 8%; width: 130px; height: 330px; fill: none; stroke: var(--leaf); stroke-width: 5; stroke-linecap: round; }
+.mast .beacon { fill: #ff4d4d; stroke: none; animation: skTwinkle 1.2s infinite; }
+.mast .wave { opacity: 0; animation: skWave 2.4s calc(var(--i) * 0.4s) ease-out infinite; stroke: #fff; stroke-width: 3; }
+@keyframes skWave { 30% { opacity: 0.9; } 100% { opacity: 0; } }
+.bit { left: var(--x); top: var(--y); width: 8px; height: 8px; border-radius: 2px; background: rgba(255, 255, 255, 0.5); animation: skRise 9s var(--d) linear infinite; }
+@keyframes skRise { from { translate: 0 60px; opacity: 0; } 30% { opacity: 0.8; } to { translate: 0 -180px; opacity: 0; } }
+
+.drape { top: 0; bottom: 0; width: 12%; background: repeating-linear-gradient(90deg, #8e2f22 0 22px, #a93c2b 22px 44px); }
+.drape.left { left: 0; clip-path: polygon(0 0, 100% 0, 18% 58%, 52% 100%, 0 100%); }
+.drape.right { right: 0; clip-path: polygon(0 0, 100% 0, 100% 100%, 48% 100%, 82% 58%); }
+:root[data-theme="dark"] .drape { filter: brightness(0.45); }
+.floor { left: 0; right: 0; bottom: 0; height: 22%; background: repeating-conic-gradient(var(--near) 0 25%, var(--far) 0 50%) 0 0 / 90px 46px; opacity: 0.7; }
+.hang { position: absolute; top: var(--header-h); width: 44px; height: 88px; transform-origin: 50% 0; animation: skSwing 4s ease-in-out infinite alternate; }
+.hang svg { width: 100%; height: 100%; filter: drop-shadow(0 0 16px rgba(255, 200, 90, 0.9)); }
+.hang.h0 { left: 16%; } .hang.h1 { right: 16%; animation-delay: -2s; }
+@keyframes skSwing { from { rotate: -8deg; } to { rotate: 8deg; } }
+.piece { position: absolute; font-size: 64px; color: var(--leaf); opacity: 0.35; animation: skBob 5s ease-in-out infinite alternate; }
+.p0 { left: 3%; top: 30%; } .p1 { left: 8%; top: 55%; animation-delay: -1s; } .p2 { left: 2%; top: 74%; animation-delay: -2s; }
+.p3 { right: 3%; top: 34%; animation-delay: -3s; } .p4 { right: 8%; top: 58%; animation-delay: -4s; } .p5 { right: 2%; top: 76%; }
+@keyframes skBob { to { translate: 0 -22px; rotate: 8deg; } }
+
+.tree.f { bottom: 6%; width: 90px; height: 170px; translate: 0 var(--y); }
+.tree.f0 { left: -1%; width: 140px; height: 290px; } .tree.f1 { left: 7%; } .tree.f2 { left: 13%; width: 62px; height: 112px; bottom: 11%; }
+.tree.f3 { right: -1%; width: 150px; height: 310px; } .tree.f4 { right: 8%; animation-delay: -3s; } .tree.f5 { right: 15%; width: 60px; height: 108px; bottom: 11%; }
+.tree.f6 { left: 30%; width: 46px; height: 80px; bottom: 14%; opacity: 0.6; } .tree.f7 { left: 55%; width: 52px; height: 92px; bottom: 13%; opacity: 0.6; } .tree.f8 { left: 70%; width: 40px; height: 72px; bottom: 15%; opacity: 0.6; }
+.fly { left: var(--x); top: var(--y); width: 6px; height: 6px; border-radius: 50%; background: #fdfa8a; box-shadow: 0 0 10px 4px rgba(250, 240, 110, 0.7); animation: skFly 7s var(--d) ease-in-out infinite alternate; }
+:root:not([data-theme="dark"]) .fly { background: #fff; box-shadow: 0 0 6px 2px rgba(255, 255, 255, 0.7); }
+@keyframes skFly { 33% { translate: 34px -28px; opacity: 0.2; } 66% { translate: -26px -46px; } 100% { translate: 18px 20px; } }
+
+.kite { left: 9%; top: 22%; width: 80px; height: 130px; animation: skKite 6s ease-in-out infinite alternate; }
+.kite .k { fill: #e2492f; }
+@keyframes skKite { from { translate: 0 0; rotate: -9deg; } to { translate: 40px -30px; rotate: 10deg; } }
+
+.bonfire { position: absolute; left: 5%; bottom: 4%; width: 130px; height: 130px; }
+.bonfire svg { inset: 0; width: 100%; height: 100%; }
+.bonfire .flames { transform-origin: 40px 70px; animation: skFlame 0.55s ease-in-out infinite alternate; }
+@keyframes skFlame { to { transform: scale(0.9, 1.14) skewX(3deg); } }
+.bonfire .glow { inset: -120%; border-radius: 50%; background: radial-gradient(closest-side, rgba(255, 160, 60, 0.55), transparent); animation: skTwinkle 2.6s infinite; }
+.spark { left: calc(5% + var(--x) * 0.12); bottom: 10%; width: 4px; height: 4px; border-radius: 50%; background: #ffc45c; animation: skSpark 4s var(--d) ease-out infinite; }
+@keyframes skSpark { from { translate: 0 0; opacity: 1; } to { translate: 70px -55vh; opacity: 0; } }
+.shoot { top: 18%; left: 70%; width: 110px; height: 2px; rotate: -24deg; background: linear-gradient(90deg, #fff, transparent); opacity: 0; animation: skShoot 7s 1s ease-out infinite; }
+.shoot.two { top: 36%; left: 40%; animation-delay: 4.5s; }
+@keyframes skShoot { 0% { translate: 0 0; opacity: 0; } 4% { opacity: 1; } 14%, 100% { translate: -240px 110px; opacity: 0; } }
+
+/* cards in 3D */
+body:not(.sk-plain) .skCard { transform: perspective(700px) rotateX(var(--rx, 0deg)) rotateY(var(--ry, 0deg)); transform-style: preserve-3d; transition: transform 0.15s ease-out, box-shadow 0.25s, opacity 0.6s calc(var(--i) * 60ms), translate 0.7s calc(var(--i) * 60ms) var(--ease-out), scale 0.7s calc(var(--i) * 60ms) var(--ease-out), rotate 0.7s calc(var(--i) * 60ms) var(--ease-out); overflow: visible; }
+body:not(.sk-plain) .skCard::after { content: ""; position: absolute; inset: 0; border-radius: inherit; background: radial-gradient(circle at var(--gx, 50%) var(--gy, 0%), rgba(255, 255, 255, 0.55), transparent 55%); opacity: 0; transition: opacity 0.25s; pointer-events: none; mix-blend-mode: soft-light; }
+body:not(.sk-plain) .skCard:hover::after { opacity: 1; }
+body:not(.sk-plain) .skCard:hover { box-shadow: 0 18px 34px hsl(var(--h) 45% 18% / 0.34); }
+body:not(.sk-plain) .skCard .skToken { transform: translateZ(34px); transition: transform 0.25s; }
+body:not(.sk-plain) .skCard b { transform: translateZ(18px); }
+body:not(.sk-plain) .skRankCard { transform: perspective(900px) rotateX(var(--rx, 0deg)) rotateY(var(--ry, 0deg)); transition: transform 0.15s, opacity 0.6s, translate 0.7s var(--ease-out); }
+
+@media (prefers-reduced-motion: no-preference) {
+  body:not(.sk-plain) .skReveal { opacity: 0; translate: 0 50px; scale: 0.9; }
+  body:not(.sk-plain) .skCard.skReveal { rotate: x 40deg; }
+  body:not(.sk-plain) .skZoneHead { transition: opacity 0.7s, translate 0.8s var(--ease-out), scale 0.8s var(--ease-out); }
+  body:not(.sk-plain) .skReveal.in { opacity: 1; translate: 0 0; scale: 1; rotate: none; }
+  body:not(.sk-plain) .skCard:hover .skToken { animation: skHop 0.7s ease-in-out; }
+  @keyframes skHop { 35% { translate: 0 -12px; rotate: -10deg; } 65% { translate: 0 0; rotate: 8deg; } }
+  body:not(.sk-plain) .skZoneHead .skToken { animation: skBob 3s ease-in-out infinite alternate; }
+  body:not(.sk-plain) .skHero > * { animation: skIn 0.8s var(--ease-out) backwards; }
+  body:not(.sk-plain) .skHero > :nth-child(2) { animation-delay: 0.1s; } body:not(.sk-plain) .skHero > :nth-child(3) { animation-delay: 0.2s; }
+  body:not(.sk-plain) .skHero > :nth-child(4) { animation-delay: 0.3s; } body:not(.sk-plain) .skHero > :nth-child(n + 5) { animation-delay: 0.4s; }
+  @keyframes skIn { from { opacity: 0; translate: 0 30px; } }
+  body:not(.sk-plain) .skHero h1 span { animation: skWobble 3s 1s ease-in-out infinite; }
+  @keyframes skWobble { 0%, 80%, 100% { rotate: 0deg; } 85% { rotate: -3deg; } 90% { rotate: 3deg; } 95% { rotate: -1deg; } }
+  body:not(.sk-plain) .skBadge.got span { animation: skCoin 4s ease-in-out infinite; }
+  @keyframes skCoin { 0%, 80% { transform: rotateY(0); } 100% { transform: rotateY(360deg); } }
+  body:not(.sk-plain) #skPop[open] { animation: skPop 0.45s var(--ease-out); }
+  @keyframes skPop { from { opacity: 0; transform: perspective(900px) translateY(60px) rotateX(-22deg) scale(0.85); } }
+  body:not(.sk-plain) #skPop[open] .skBox { animation: skIn 0.45s 0.1s var(--ease-out) backwards; }
+  .skPopHead .skToken { animation: skHop2 0.6s 0.25s; }
+  @keyframes skHop2 { 40% { translate: 0 -8px; rotate: -12deg; } }
+}
+
+body:not(.sk-plain) .skHero :is(h1, .skLead) { text-shadow: 0 2px 14px var(--bg), 0 0 4px var(--bg); }
+:root[data-theme="dark"] .skHero h1 span { color: #6fe3a8; }
+
+/* theme switched off: a standard page */
+.sk-plain .skWorld { display: none; }
+.sk-plain :is(.skReveal) { opacity: 1; translate: none; scale: none; }
+.sk-plain .skCard:hover { box-shadow: var(--shadow-sm); }
+.sk-plain .skToken { box-shadow: none; }
+.sk-plain .skZone { padding-top: 2.5rem; }
+@media (prefers-reduced-motion: reduce) {
+  .skWorld *, .skConfetti { animation: none !important; }
+  .shoot, .mast .wave, .spark, .bit { display: none !important; }
+  .skCard { transform: none !important; }
+  .skToast, .scene { transition: none; }
+}
+@media (max-width: 760px) {
+  .orb { width: 52px; height: 52px; right: 5%; }
+  .tree.t1 { width: 60px; height: 110px; } .tree.t2 { width: 54px; height: 100px; }
+  .camptent { width: 90px; height: 60px; } .camptent.b { width: 76px; height: 50px; }
+  .mast { width: 70px; height: 180px; left: 1%; }
+  .bunting i { width: 16px; height: 20px; }
+  .bunting i:nth-child(n + 13) { display: none; }
+  .drape { width: 6%; }
+  .piece { font-size: 34px; }
+  .tree.f0, .tree.f3 { width: 70px; height: 140px; } .tree.f1, .tree.f4 { width: 50px; height: 92px; }
+  .kite { width: 46px; height: 76px; left: 3%; }
+  .bonfire { width: 80px; height: 80px; }
+}

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1680 720" width="1680" height="720" role="img" aria-label="Campus Clean-Up">
+<defs>
+<linearGradient id="g65089" x1="0" y1="0" x2="0.4" y2="1">
+<stop offset="0%" stop-color="#cfe1e5"/>
+<stop offset="68%" stop-color="#5c7d85"/>
+<stop offset="100%" stop-color="#253a40"/>
+</linearGradient>
+<linearGradient id="g65089b" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0%" stop-color="rgba(0,0,0,0)"/>
+<stop offset="100%" stop-color="rgba(0,0,0,0.58)"/>
+</linearGradient>
+</defs>
+<rect width="1680" height="720" fill="url(#g65089)"/>
+<circle cx="1010.7" cy="225.9" r="72.0" fill="#eef6f7" opacity="0.65"/><circle cx="1010.7" cy="225.9" r="115.2" fill="#eef6f7" opacity="0.18"/><rect x="0" y="425.05727098435165" width="1680" height="294.94272901564835" fill="#253a40" opacity="0.85"/><rect x="645.6" y="324.25727098435163" width="100.80000000000001" height="158.4" rx="12.959999999999999" fill="#2d6a4f"/><rect x="636.96" y="304.0972709843516" width="118.08" height="23.04" rx="7.2" fill="#eef6f7"/><circle cx="696" cy="403.4572709843516" r="20.16" fill="none" stroke="#eef6f7" stroke-width="7.2" opacity="0.85"/><rect x="789.6" y="324.25727098435163" width="100.80000000000001" height="158.4" rx="12.959999999999999" fill="#f4a261"/><rect x="780.96" y="304.0972709843516" width="118.08" height="23.04" rx="7.2" fill="#eef6f7"/><circle cx="840" cy="403.4572709843516" r="20.16" fill="none" stroke="#eef6f7" stroke-width="7.2" opacity="0.85"/><rect x="933.6" y="324.25727098435163" width="100.80000000000001" height="158.4" rx="12.959999999999999" fill="#0077b6"/><rect x="924.96" y="304.0972709843516" width="118.08" height="23.04" rx="7.2" fill="#eef6f7"/><circle cx="984" cy="403.4572709843516" r="20.16" fill="none" stroke="#eef6f7" stroke-width="7.2" opacity="0.85"/><ellipse cx="652.8" cy="172.79999999999998" rx="27.36" ry="12.959999999999999" transform="rotate(-30 652.8 172.79999999999998)" fill="#84d2c5" opacity="0.85"/><ellipse cx="1012.8" cy="144" rx="27.36" ry="12.959999999999999" transform="rotate(-30 1012.8 144)" fill="#84d2c5" opacity="0.85"/><ellipse cx="883.2" cy="115.2" rx="27.36" ry="12.959999999999999" transform="rotate(-30 883.2 115.2)" fill="#84d2c5" opacity="0.85"/>
+<rect x="0" y="518" width="1680" height="202" fill="url(#g65089b)"/>
+<text x="76" y="51" font-family="system-ui,-apple-system,sans-serif" font-size="18" font-weight="700" letter-spacing="2" fill="#172529" opacity="0.62">DEMO ILLUSTRATION</text>
+<text x="76" y="664" font-family="system-ui,-apple-system,sans-serif" font-size="27" font-weight="700" fill="#ffffff">Campus Clean-Up</text>
+<text x="76" y="686" font-family="system-ui,-apple-system,sans-serif" font-size="18" fill="rgba(255,255,255,0.82)">15 October 2023 · DPI Hostel Lane</text>
+</svg>

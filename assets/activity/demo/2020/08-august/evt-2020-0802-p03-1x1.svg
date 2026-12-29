@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1080" width="1080" height="1080" role="img" aria-label="Awareness Campaign">
+<defs>
+<linearGradient id="g43750" x1="0" y1="0" x2="0.4" y2="1">
+<stop offset="0%" stop-color="#d7e8fb"/>
+<stop offset="68%" stop-color="#4f86c6"/>
+<stop offset="100%" stop-color="#1d3557"/>
+</linearGradient>
+<linearGradient id="g43750b" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0%" stop-color="rgba(0,0,0,0)"/>
+<stop offset="100%" stop-color="rgba(0,0,0,0.58)"/>
+</linearGradient>
+</defs>
+<rect width="1080" height="1080" fill="url(#g43750)"/>
+<circle cx="776.4" cy="288.4" r="108.0" fill="#f4f9ff" opacity="0.65"/><circle cx="776.4" cy="288.4" r="172.8" fill="#f4f9ff" opacity="0.18"/><path d="M0 742.477876804769 Q540 612.877876804769 1080 742.477876804769 V1080 H0 Z" fill="#1d3557" opacity="0.9"/><circle cx="226.8" cy="580.477876804769" r="45.36" fill="#f4f9ff" opacity="0.72"/><rect x="174.96" y="629.077876804769" width="103.68" height="118.8" rx="32.4" fill="#4f86c6" opacity="0.88"/><circle cx="383.4" cy="580.477876804769" r="45.36" fill="#f4f9ff" opacity="0.72"/><rect x="331.55999999999995" y="629.077876804769" width="103.68" height="118.8" rx="32.4" fill="#4f86c6" opacity="0.88"/><circle cx="540" cy="580.477876804769" r="45.36" fill="#f4f9ff" opacity="0.72"/><rect x="488.15999999999997" y="629.077876804769" width="103.68" height="118.8" rx="32.4" fill="#4f86c6" opacity="0.88"/><circle cx="696.6" cy="580.477876804769" r="45.36" fill="#f4f9ff" opacity="0.72"/><rect x="644.76" y="629.077876804769" width="103.68" height="118.8" rx="32.4" fill="#4f86c6" opacity="0.88"/><circle cx="853.2" cy="580.477876804769" r="45.36" fill="#f4f9ff" opacity="0.72"/><rect x="801.36" y="629.077876804769" width="103.68" height="118.8" rx="32.4" fill="#4f86c6" opacity="0.88"/><circle cx="259.2" cy="688.477876804769" r="47.519999999999996" fill="#f4f9ff"/><rect x="205.2" y="740.317876804769" width="108" height="129.6" rx="32.4" fill="#f4f9ff" opacity="0.94"/><polygon points="232.2,742.477876804769 286.2,742.477876804769 259.2,801.877876804769" fill="#f4d35e"/><circle cx="399.6" cy="688.477876804769" r="47.519999999999996" fill="#f4f9ff"/><rect x="345.6" y="740.317876804769" width="108" height="129.6" rx="32.4" fill="#f4f9ff" opacity="0.94"/><polygon points="372.6,742.477876804769 426.6,742.477876804769 399.6,801.877876804769" fill="#f4d35e"/><circle cx="540" cy="688.477876804769" r="47.519999999999996" fill="#f4f9ff"/><rect x="486" y="740.317876804769" width="108" height="129.6" rx="32.4" fill="#f4f9ff" opacity="0.94"/><polygon points="513,742.477876804769 567,742.477876804769 540,801.877876804769" fill="#f4d35e"/><circle cx="680.4" cy="688.477876804769" r="47.519999999999996" fill="#f4f9ff"/><rect x="626.4" y="740.317876804769" width="108" height="129.6" rx="32.4" fill="#f4f9ff" opacity="0.94"/><polygon points="653.4,742.477876804769 707.4,742.477876804769 680.4,801.877876804769" fill="#f4d35e"/><circle cx="820.8" cy="688.477876804769" r="47.519999999999996" fill="#f4f9ff"/><rect x="766.8" y="740.317876804769" width="108" height="129.6" rx="32.4" fill="#f4f9ff" opacity="0.94"/><polygon points="793.8,742.477876804769 847.8,742.477876804769 820.8,801.877876804769" fill="#f4d35e"/>
+<rect x="0" y="778" width="1080" height="302" fill="url(#g43750b)"/>
+<text x="49" y="75" font-family="system-ui,-apple-system,sans-serif" font-size="27" font-weight="700" letter-spacing="2" fill="#102542" opacity="0.62">DEMO ILLUSTRATION</text>
+<text x="49" y="997" font-family="system-ui,-apple-system,sans-serif" font-size="41" font-weight="700" fill="#ffffff">Awareness Campaign</text>
+<text x="49" y="1030" font-family="system-ui,-apple-system,sans-serif" font-size="27" fill="rgba(255,255,255,0.82)">13 August 2020 · DPI Main Gate Plaza</text>
+</svg>

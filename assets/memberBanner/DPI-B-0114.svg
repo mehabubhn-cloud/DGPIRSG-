@@ -1,0 +1,150 @@
+
+    <svg xmlns="http://www.w3.org/2000/svg"
+      width="1200"
+      height="400"
+      viewBox="0 0 1200 400">
+
+      <defs>
+        
+    <linearGradient id="background"
+      gradientTransform="rotate(355 0.5 0.5)">
+      <stop offset="0%" stop-color="#7f1d1d"/>
+      <stop offset="50%" stop-color="#ea580c"/>
+      <stop offset="100%" stop-color="#facc15"/>
+    </linearGradient>
+
+    <radialGradient id="glow">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+  
+      </defs>
+
+      <rect width="1200" height="400"
+        fill="url(#background)"/>
+
+      <circle cx="575"
+        cy="104"
+        r="280"
+        fill="url(#glow)"/>
+
+      
+      <ellipse
+        cx="850"
+        cy="269"
+        rx="216"
+        ry="115"
+        fill="none"
+        stroke="#ffffff"
+        stroke-width="2"
+        opacity="0.18"
+        transform="rotate(-16 850 269)"/>
+    
+      <ellipse
+        cx="850"
+        cy="269"
+        rx="335"
+        ry="48"
+        fill="none"
+        stroke="#ffffff"
+        stroke-width="3"
+        opacity="0.18"
+        transform="rotate(15 850 269)"/>
+    
+      <ellipse
+        cx="850"
+        cy="269"
+        rx="131"
+        ry="92"
+        fill="none"
+        stroke="#ffffff"
+        stroke-width="4"
+        opacity="0.18"
+        transform="rotate(-34 850 269)"/>
+    
+      <ellipse
+        cx="850"
+        cy="269"
+        rx="286"
+        ry="69"
+        fill="none"
+        stroke="#ffffff"
+        stroke-width="5"
+        opacity="0.18"
+        transform="rotate(-14 850 269)"/>
+    
+      <ellipse
+        cx="850"
+        cy="269"
+        rx="322"
+        ry="119"
+        fill="none"
+        stroke="#ffffff"
+        stroke-width="5"
+        opacity="0.18"
+        transform="rotate(6 850 269)"/>
+    
+      <ellipse
+        cx="850"
+        cy="269"
+        rx="350"
+        ry="134"
+        fill="none"
+        stroke="#ffffff"
+        stroke-width="2"
+        opacity="0.18"
+        transform="rotate(-35 850 269)"/>
+    
+      <ellipse
+        cx="850"
+        cy="269"
+        rx="113"
+        ry="112"
+        fill="none"
+        stroke="#ffffff"
+        stroke-width="1"
+        opacity="0.18"
+        transform="rotate(-13 850 269)"/>
+    
+      <circle cx="721" cy="229" r="62"
+        fill="#ffffff" opacity="0.21"/>
+    
+      <circle cx="29" cy="230" r="36"
+        fill="#ffffff" opacity="0.08"/>
+    
+      <circle cx="674" cy="281" r="106"
+        fill="#ffffff" opacity="0.18"/>
+    
+      <circle cx="1062" cy="335" r="92"
+        fill="#ffffff" opacity="0.20"/>
+    
+      <circle cx="795" cy="362" r="57"
+        fill="#ffffff" opacity="0.24"/>
+    
+      <circle cx="1057" cy="88" r="37"
+        fill="#ffffff" opacity="0.08"/>
+    
+      <circle cx="233" cy="385" r="120"
+        fill="#ffffff" opacity="0.07"/>
+    
+      <circle cx="676" cy="194" r="145"
+        fill="#ffffff" opacity="0.12"/>
+    
+      <circle cx="114" cy="277" r="38"
+        fill="#ffffff" opacity="0.06"/>
+    
+      <circle cx="1197" cy="86" r="26"
+        fill="#ffffff" opacity="0.22"/>
+    
+      <circle cx="1098" cy="262" r="71"
+        fill="#ffffff" opacity="0.16"/>
+    
+
+      <rect width="1200" height="400"
+        fill="none"
+        stroke="#ffffff"
+        stroke-opacity="0.08"
+        stroke-width="2"/>
+
+    </svg>
+  

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1200" width="800" height="1200" role="img" aria-label="Pioneering Training">
+<defs>
+<linearGradient id="g18091" x1="0" y1="0" x2="0.4" y2="1">
+<stop offset="0%" stop-color="#fde4cf"/>
+<stop offset="68%" stop-color="#f4a261"/>
+<stop offset="100%" stop-color="#6c3b2a"/>
+</linearGradient>
+<linearGradient id="g18091b" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0%" stop-color="rgba(0,0,0,0)"/>
+<stop offset="100%" stop-color="rgba(0,0,0,0.58)"/>
+</linearGradient>
+</defs>
+<rect width="800" height="1200" fill="url(#g18091)"/>
+<circle cx="471.8" cy="230.7" r="80.0" fill="#fff8f0" opacity="0.65"/><circle cx="471.8" cy="230.7" r="128.0" fill="#fff8f0" opacity="0.18"/><path d="M0 822.4681341946125 Q400 726.4681341946125 800 822.4681341946125 V1200 H0 Z" fill="#6c3b2a" opacity="0.9"/><circle cx="168.00000000000003" cy="702.4681341946125" r="33.6" fill="#fff8f0" opacity="0.72"/><rect x="129.60000000000002" y="738.4681341946125" width="76.8" height="88" rx="24" fill="#f4a261" opacity="0.88"/><circle cx="284" cy="702.4681341946125" r="33.6" fill="#fff8f0" opacity="0.72"/><rect x="245.6" y="738.4681341946125" width="76.8" height="88" rx="24" fill="#f4a261" opacity="0.88"/><circle cx="400" cy="702.4681341946125" r="33.6" fill="#fff8f0" opacity="0.72"/><rect x="361.6" y="738.4681341946125" width="76.8" height="88" rx="24" fill="#f4a261" opacity="0.88"/><circle cx="516" cy="702.4681341946125" r="33.6" fill="#fff8f0" opacity="0.72"/><rect x="477.6" y="738.4681341946125" width="76.8" height="88" rx="24" fill="#f4a261" opacity="0.88"/><circle cx="632" cy="702.4681341946125" r="33.6" fill="#fff8f0" opacity="0.72"/><rect x="593.6" y="738.4681341946125" width="76.8" height="88" rx="24" fill="#f4a261" opacity="0.88"/><circle cx="192" cy="782.4681341946125" r="35.199999999999996" fill="#fff8f0"/><rect x="152" y="820.8681341946125" width="80" height="96" rx="24" fill="#fff8f0" opacity="0.94"/><polygon points="172,822.4681341946125 212,822.4681341946125 192,866.4681341946125" fill="#e9c46a"/><circle cx="296" cy="782.4681341946125" r="35.199999999999996" fill="#fff8f0"/><rect x="256" y="820.8681341946125" width="80" height="96" rx="24" fill="#fff8f0" opacity="0.94"/><polygon points="276,822.4681341946125 316,822.4681341946125 296,866.4681341946125" fill="#e9c46a"/><circle cx="400" cy="782.4681341946125" r="35.199999999999996" fill="#fff8f0"/><rect x="360" y="820.8681341946125" width="80" height="96" rx="24" fill="#fff8f0" opacity="0.94"/><polygon points="380,822.4681341946125 420,822.4681341946125 400,866.4681341946125" fill="#e9c46a"/><circle cx="504" cy="782.4681341946125" r="35.199999999999996" fill="#fff8f0"/><rect x="464" y="820.8681341946125" width="80" height="96" rx="24" fill="#fff8f0" opacity="0.94"/><polygon points="484,822.4681341946125 524,822.4681341946125 504,866.4681341946125" fill="#e9c46a"/><circle cx="608" cy="782.4681341946125" r="35.199999999999996" fill="#fff8f0"/><rect x="568" y="820.8681341946125" width="80" height="96" rx="24" fill="#fff8f0" opacity="0.94"/><polygon points="588,822.4681341946125 628,822.4681341946125 608,866.4681341946125" fill="#e9c46a"/>
+<rect x="0" y="864" width="800" height="336" fill="url(#g18091b)"/>
+<text x="36" y="78" font-family="system-ui,-apple-system,sans-serif" font-size="20" font-weight="700" letter-spacing="2" fill="#3d2118" opacity="0.62">DEMO ILLUSTRATION</text>
+<text x="36" y="1116" font-family="system-ui,-apple-system,sans-serif" font-size="30" font-weight="700" fill="#ffffff">Pioneering Training</text>
+<text x="36" y="1141" font-family="system-ui,-apple-system,sans-serif" font-size="20" fill="rgba(255,255,255,0.82)">14 August 2023 · DPI Central Field</text>
+</svg>

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" role="img" aria-label="Day Hike">
+<defs>
+<linearGradient id="g46377" x1="0" y1="0" x2="0.4" y2="1">
+<stop offset="0%" stop-color="#d7e8fb"/>
+<stop offset="68%" stop-color="#4f86c6"/>
+<stop offset="100%" stop-color="#1d3557"/>
+</linearGradient>
+<linearGradient id="g46377b" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0%" stop-color="rgba(0,0,0,0)"/>
+<stop offset="100%" stop-color="rgba(0,0,0,0.58)"/>
+</linearGradient>
+</defs>
+<rect width="1280" height="720" fill="url(#g46377)"/>
+<circle cx="419.9" cy="159.9" r="72.0" fill="#f4f9ff" opacity="0.65"/><circle cx="419.9" cy="159.9" r="115.2" fill="#f4f9ff" opacity="0.18"/><path d="M0 422.4374548181891 L281.6 264.0374548181891 L614.4 393.6374548181891 L921.5999999999999 235.23745481818912 L1280 379.2374548181891 V720 H0 Z" fill="#4f86c6" opacity="0.65"/><path d="M0 487.2374548181891 Q512 393.6374548181891 1280 494.4374548181891 V720 H0 Z" fill="#1d3557"/><path d="M563.2 451.2374548181891 Q793.6 537.6374548181891 460.79999999999995 638.4374548181892 T716.8000000000001 720" fill="none" stroke="#f4d35e" stroke-width="32.4" stroke-linecap="round" opacity="0.78"/><circle cx="596.8" cy="408.0374548181891" r="18.72" fill="#f4f9ff"/><rect x="580.9599999999999" y="429.6374548181891" width="31.68" height="61.2" rx="10.799999999999999" fill="#f4f9ff"/><line x1="622" y1="422.4374548181891" x2="636.4" y2="508.8374548181891" stroke="#f4f9ff" stroke-width="5.76"/><circle cx="676" cy="408.0374548181891" r="18.72" fill="#f4f9ff"/><rect x="660.16" y="429.6374548181891" width="31.68" height="61.2" rx="10.799999999999999" fill="#f4f9ff"/><line x1="701.2" y1="422.4374548181891" x2="715.6" y2="508.8374548181891" stroke="#f4f9ff" stroke-width="5.76"/>
+<rect x="0" y="518" width="1280" height="202" fill="url(#g46377b)"/>
+<text x="58" y="51" font-family="system-ui,-apple-system,sans-serif" font-size="18" font-weight="700" letter-spacing="2" fill="#102542" opacity="0.62">DEMO ILLUSTRATION</text>
+<text x="58" y="664" font-family="system-ui,-apple-system,sans-serif" font-size="27" font-weight="700" fill="#ffffff">Day Hike</text>
+<text x="58" y="686" font-family="system-ui,-apple-system,sans-serif" font-size="18" fill="rgba(255,255,255,0.82)">19 February 2026 · Savar Heritage Trail (Demo)</text>
+</svg>

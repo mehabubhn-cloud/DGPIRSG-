@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1680 720" width="1680" height="720" role="img" aria-label="Group Competition">
+<defs>
+<linearGradient id="g83341" x1="0" y1="0" x2="0.4" y2="1">
+<stop offset="0%" stop-color="#cfe1e5"/>
+<stop offset="68%" stop-color="#5c7d85"/>
+<stop offset="100%" stop-color="#253a40"/>
+</linearGradient>
+<linearGradient id="g83341b" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0%" stop-color="rgba(0,0,0,0)"/>
+<stop offset="100%" stop-color="rgba(0,0,0,0.58)"/>
+</linearGradient>
+</defs>
+<rect width="1680" height="720" fill="url(#g83341)"/>
+<circle cx="507.3" cy="258.1" r="72.0" fill="#eef6f7" opacity="0.65"/><circle cx="507.3" cy="258.1" r="115.2" fill="#eef6f7" opacity="0.18"/><path d="M0 438.3031367093324 Q420 323.10313670933243 924.0000000000001 438.3031367093324 T1680 380.7031367093324 V720 H0 Z" fill="#253a40" opacity="0.88"/><ellipse cx="840" cy="338.4" rx="172.79999999999998" ry="172.79999999999998" fill="none" stroke="#eef6f7" stroke-width="5.76" opacity="0.45"/><ellipse cx="840" cy="338.4" rx="122.4" ry="122.4" fill="#eef6f7" opacity="0.16"/><polygon points="840,208.8 872.4,338.4 840,468 807.6,338.4" fill="#eef6f7" opacity="0.9"/><polygon points="840,208.8 872.4,338.4 807.6,338.4" fill="#e63946"/>
+<rect x="0" y="518" width="1680" height="202" fill="url(#g83341b)"/>
+<text x="76" y="51" font-family="system-ui,-apple-system,sans-serif" font-size="18" font-weight="700" letter-spacing="2" fill="#172529" opacity="0.62">DEMO ILLUSTRATION</text>
+<text x="76" y="664" font-family="system-ui,-apple-system,sans-serif" font-size="27" font-weight="700" fill="#ffffff">Group Competition</text>
+<text x="76" y="686" font-family="system-ui,-apple-system,sans-serif" font-size="18" fill="rgba(255,255,255,0.82)">19 October 2026 · City Scout Complex (Demo)</text>
+</svg>

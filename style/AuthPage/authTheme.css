@@ -1,0 +1,1758 @@
+/* Log in / Sign up — the four scenes */
+.auWorld {
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  overflow: hidden;
+  pointer-events: none;
+  --far: #7fb3b8;
+  --near: #4f9a6e;
+  --ground: #2f7b4d;
+  --leaf: #1f5f40;
+  --water: #5fb4cc;
+  --cloud: rgba(255, 255, 255, 0.88);
+}
+.auWorld i,
+.auWorld b {
+  display: block;
+  font-style: normal;
+}
+.auWorld svg {
+  display: block;
+  position: absolute;
+  overflow: visible;
+  max-width: none;
+}
+.auWorld.is-reg {
+  --far: #8aa6cf;
+  --near: #5d93a0;
+  --ground: #3c7a55;
+  --leaf: #255c46;
+}
+:root[data-theme="dark"] .auWorld {
+  --far: #1d3157;
+  --near: #14283f;
+  --ground: #0c1f22;
+  --leaf: #08171a;
+  --water: #142b52;
+  --cloud: rgba(120, 145, 200, 0.14);
+}
+:root[data-theme="dark"] .auWorld.is-reg {
+  --far: #2b2956;
+  --near: #1b2040;
+  --ground: #0e1a2a;
+  --leaf: #08121d;
+}
+
+#mainHeader {
+  position: relative;
+  z-index: 50;
+}
+#mainHeader .site-header {
+  position: relative;
+}
+#footer {
+  position: relative;
+  z-index: 1;
+}
+
+/* ---------- skies: four, cross-faded ---------- */
+.sky {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  transition: opacity 1.2s;
+}
+.sky.ld {
+  background: linear-gradient(
+    #6f6fb8,
+    #d9819b 28%,
+    #ff9d6c 52%,
+    #ffc46b 70%,
+    #ffe9a8
+  );
+}
+.sky.ln {
+  background: linear-gradient(#01030f, #071033 45%, #102457 72%, #2a4a78);
+}
+.sky.rd {
+  background: linear-gradient(#0a62c9, #1f97e0 35%, #5fd0e6 62%, #c6f5e4 85%);
+}
+.sky.rn {
+  background: linear-gradient(
+    #12042b,
+    #3a1262 32%,
+    #4a2a72 50%,
+    #12606a 76%,
+    #2f9a7c
+  );
+}
+.auWorld:not(.is-reg) .ld,
+.auWorld.is-reg .rd {
+  opacity: 1;
+}
+:root[data-theme="dark"] .auWorld .ld,
+:root[data-theme="dark"] .auWorld .rd {
+  opacity: 0;
+}
+:root[data-theme="dark"] .auWorld:not(.is-reg) .ln,
+:root[data-theme="dark"] .auWorld.is-reg .rn {
+  opacity: 1;
+}
+
+/* ---------- sun sets, moon rises ---------- */
+.sun,
+.moon {
+  position: absolute;
+  width: 110px;
+  height: 110px;
+  top: 13%;
+  left: 7%;
+  transition:
+    transform 1.4s cubic-bezier(0.6, 0, 0.2, 1),
+    opacity 1s,
+    left 1.1s,
+    top 1.1s;
+}
+.is-reg .sun,
+.is-reg .moon {
+  top: 16%;
+  left: 10%;
+}
+.sun b {
+  position: absolute;
+  inset: 18px;
+  border-radius: 50%;
+  background: radial-gradient(circle at 38% 36%, #fff9d8, #ffd75a 55%, #ffab2e);
+  box-shadow: 0 0 40px 12px rgba(255, 200, 70, 0.55);
+}
+.rays {
+  position: absolute;
+  inset: -85px;
+  border-radius: 50%;
+  animation: auSpin 60s linear infinite;
+  background: repeating-conic-gradient(
+    rgba(255, 238, 160, 0.55) 0 7deg,
+    transparent 7deg 22.5deg
+  );
+  -webkit-mask: radial-gradient(
+    circle,
+    transparent 26%,
+    #000 30%,
+    transparent 70%
+  );
+  mask: radial-gradient(circle, transparent 26%, #000 30%, transparent 70%);
+}
+.moon {
+  transform: translateY(115vh);
+  opacity: 0;
+}
+.moon b {
+  position: absolute;
+  inset: 20px;
+  border-radius: 50%;
+  background:
+    radial-gradient(
+      circle at 68% 34%,
+      rgba(150, 165, 205, 0.55) 0 7px,
+      transparent 8px
+    ),
+    radial-gradient(
+      circle at 38% 66%,
+      rgba(150, 165, 205, 0.45) 0 10px,
+      transparent 11px
+    ),
+    radial-gradient(
+      circle at 34% 28%,
+      rgba(150, 165, 205, 0.4) 0 4px,
+      transparent 5px
+    ),
+    #eef2ff;
+  box-shadow:
+    0 0 30px 10px rgba(200, 215, 255, 0.45),
+    0 0 110px 50px rgba(130, 160, 255, 0.22);
+  animation: auGlow 5s ease-in-out infinite;
+}
+:root[data-theme="dark"] .sun {
+  transform: translateY(115vh);
+  opacity: 0;
+}
+:root[data-theme="dark"] .moon {
+  transform: none;
+  opacity: 1;
+}
+@keyframes auSpin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+@keyframes auGlow {
+  50% {
+    box-shadow:
+      0 0 44px 16px rgba(200, 215, 255, 0.55),
+      0 0 140px 70px rgba(130, 160, 255, 0.26);
+  }
+}
+
+/* ---------- night sky ---------- */
+.stars,
+.aurora,
+.shoot,
+.flies {
+  opacity: 0;
+  transition: opacity 1s;
+}
+:root[data-theme="dark"] .stars,
+:root[data-theme="dark"] .flies {
+  opacity: 1;
+}
+.stars {
+  position: absolute;
+  inset: 0;
+}
+.stars i {
+  position: absolute;
+  left: var(--x);
+  top: var(--y);
+  width: var(--s);
+  height: var(--s);
+  border-radius: 50%;
+  background: #fff;
+  animation: auTwinkle 3.4s var(--d) ease-in-out infinite;
+}
+@keyframes auTwinkle {
+  50% {
+    opacity: 0.2;
+    transform: scale(0.6);
+  }
+}
+.aurora {
+  position: absolute;
+  left: -10%;
+  right: -10%;
+  top: -5%;
+  height: 60%;
+  filter: blur(26px);
+}
+:root[data-theme="dark"] .is-reg .aurora {
+  opacity: 0.75;
+}
+.aurora i {
+  position: absolute;
+  left: calc(var(--i) * 22%);
+  width: 56%;
+  height: 100%;
+  border-radius: 50%;
+  background: repeating-linear-gradient(
+    90deg,
+    transparent 0 14px,
+    rgba(90, 255, 190, 0.5) 26px,
+    rgba(120, 140, 255, 0.25) 46px,
+    transparent 62px
+  );
+  -webkit-mask: linear-gradient(transparent, #000 35%, transparent 85%);
+  mask: linear-gradient(transparent, #000 35%, transparent 85%);
+  animation: auWave 9s calc(var(--i) * -3s) ease-in-out infinite alternate;
+}
+@keyframes auWave {
+  from {
+    transform: translateX(-6%) skewX(-14deg) scaleY(0.85);
+  }
+  to {
+    transform: translateX(8%) skewX(10deg) scaleY(1.1);
+  }
+}
+.shoot {
+  position: absolute;
+  top: 12%;
+  left: 70%;
+  width: 130px;
+  height: 2px;
+  border-radius: 2px;
+  background: linear-gradient(90deg, #fff, transparent);
+  transform: rotate(-28deg);
+}
+.shoot i {
+  display: none;
+}
+:root[data-theme="dark"] .shoot {
+  animation: auShoot 7s 2s linear infinite;
+}
+.shoot.s2 {
+  top: 22%;
+  left: 34%;
+}
+:root[data-theme="dark"] .shoot.s2 {
+  animation-duration: 11s;
+  animation-delay: 6s;
+}
+@keyframes auShoot {
+  0% {
+    opacity: 0;
+    translate: 0 0;
+  }
+  2% {
+    opacity: 1;
+  }
+  12% {
+    opacity: 0;
+    translate: -340px 180px;
+  }
+  100% {
+    opacity: 0;
+    translate: -340px 180px;
+  }
+}
+
+/* ---------- clouds and birds ---------- */
+.cloud {
+  position: absolute;
+  top: var(--y);
+  left: 0;
+  width: 160px;
+  height: 60px;
+  scale: var(--s);
+  animation: auDrift var(--d) var(--w) linear infinite;
+}
+.cloud svg {
+  width: 100%;
+  height: 100%;
+  fill: var(--cloud);
+}
+@keyframes auDrift {
+  from {
+    transform: translateX(-220px);
+  }
+  to {
+    transform: translateX(110vw);
+  }
+}
+.birds {
+  position: absolute;
+  top: 20%;
+  left: 0;
+  animation: auDrift 26s linear infinite;
+}
+.birds i {
+  position: absolute;
+  left: calc(var(--i) * -30px);
+  top: calc(var(--i) * var(--i) * 5px - var(--i) * 14px);
+}
+.birds svg {
+  width: 26px;
+  height: 11px;
+  fill: none;
+  stroke: #234a5c;
+  stroke-width: 2.4;
+  stroke-linecap: round;
+  animation: auFlap 0.9s calc(var(--i) * -0.17s) ease-in-out infinite;
+}
+@keyframes auFlap {
+  50% {
+    transform: scaleY(-0.5);
+  }
+}
+:root[data-theme="dark"] .birds {
+  display: none;
+}
+
+/* ---------- the two places, side by side ---------- */
+.pan {
+  position: absolute;
+  inset: 0 auto 0 0;
+  width: 200%;
+  display: flex;
+  transition: transform 1.2s cubic-bezier(0.7, 0, 0.2, 1);
+}
+.is-reg .pan {
+  transform: translateX(-50%);
+}
+.place {
+  position: relative;
+  overflow: hidden;
+  width: 50%;
+  height: 100%;
+  transform-origin: 14% 90%;
+  transition: transform 2.6s cubic-bezier(0.5, 0, 0.2, 1);
+}
+.is-in .place.camp {
+  transform: scale(1.22);
+}
+.ridge {
+  left: -2%;
+  width: 104%;
+  bottom: 0;
+}
+.ridge path {
+  transition: fill 1s;
+}
+.ridge.far {
+  height: 46%;
+  fill: var(--far);
+  translate: calc(var(--px, 0) * -7px) calc(var(--py, 0) * -4px);
+}
+.ridge.near {
+  height: 33%;
+  fill: var(--near);
+  translate: calc(var(--px, 0) * -14px) calc(var(--py, 0) * -6px);
+}
+.trail .ridge.far {
+  height: 66%;
+}
+.trail .ridge.near {
+  height: 44%;
+}
+.ridge .snow {
+  fill: #f4f9ff;
+  opacity: 0.92;
+}
+:root[data-theme="dark"] .ridge .snow {
+  opacity: 0.35;
+}
+
+.river {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 19%;
+  background: linear-gradient(
+    var(--water),
+    color-mix(in srgb, var(--water) 60%, #06202c)
+  );
+}
+.glint {
+  position: absolute;
+  left: var(--x);
+  top: var(--y);
+  width: 34px;
+  height: 2px;
+  border-radius: 2px;
+  background: #fff;
+  opacity: 0.2;
+  animation: auGlint 3s var(--d) ease-in-out infinite;
+}
+@keyframes auGlint {
+  50% {
+    opacity: 0.75;
+    transform: translateX(16px) scaleX(1.5);
+  }
+}
+.reflect {
+  position: absolute;
+  top: 0;
+  left: 8%;
+  width: 60px;
+  height: 100%;
+  opacity: 0.5;
+  filter: blur(3px);
+  background: repeating-linear-gradient(
+    rgba(255, 233, 150, 0.9) 0 3px,
+    transparent 3px 11px
+  );
+  animation: auShimmer 2.4s ease-in-out infinite alternate;
+}
+:root[data-theme="dark"] .reflect {
+  background: repeating-linear-gradient(
+    rgba(225, 235, 255, 0.85) 0 3px,
+    transparent 3px 11px
+  );
+}
+@keyframes auShimmer {
+  to {
+    transform: translateX(8px) scaleX(0.7);
+  }
+}
+.boat {
+  position: absolute;
+  bottom: 9%;
+  left: 0;
+  width: 120px;
+  height: 60px;
+  animation: auSail 46s linear infinite;
+}
+.boat svg {
+  width: 100%;
+  height: 100%;
+  animation: auBob 2.6s ease-in-out infinite;
+}
+.boat .hull {
+  fill: #7a4a28;
+}
+.boat .head {
+  fill: #c98e62;
+}
+.boat .body {
+  fill: #c4473a;
+}
+.boat .oar {
+  stroke: #5b371d;
+  stroke-width: 4;
+  stroke-linecap: round;
+}
+@keyframes auSail {
+  from {
+    transform: translateX(-140px);
+  }
+  to {
+    transform: translateX(105vw);
+  }
+}
+@keyframes auBob {
+  50% {
+    transform: translateY(4px) rotate(1.6deg);
+  }
+}
+.bank {
+  left: 0;
+  width: 100%;
+  bottom: 0;
+  height: 10%;
+  fill: var(--ground);
+}
+
+.pine {
+  width: 70px;
+  height: 128px;
+  bottom: 6%;
+  transform-origin: 50% 100%;
+  animation: auSway 6s ease-in-out infinite alternate;
+}
+.pine .leaf {
+  fill: var(--leaf);
+  transition: fill 1s;
+}
+.pine .trunk {
+  fill: #5a3b26;
+}
+@keyframes auSway {
+  from {
+    transform: rotate(-1.4deg);
+  }
+  to {
+    transform: rotate(1.4deg);
+  }
+}
+.camp .p1 {
+  left: -8px;
+  width: 104px;
+  height: 190px;
+  bottom: 7%;
+}
+.camp .p2 {
+  left: 68px;
+  animation-delay: -2s;
+  bottom: 9%;
+}
+.camp .p3 {
+  right: -10px;
+  width: 112px;
+  height: 206px;
+  bottom: 5%;
+  animation-delay: -1s;
+}
+.camp .p4 {
+  right: 80px;
+  bottom: 9%;
+  animation-delay: -3s;
+}
+.camp .p5 {
+  right: 17%;
+  width: 46px;
+  height: 84px;
+  bottom: 13%;
+}
+.trail .p1 {
+  left: -10px;
+  width: 100px;
+  height: 184px;
+  bottom: 0;
+}
+.trail .p2 {
+  left: 15%;
+  width: 54px;
+  height: 99px;
+  bottom: 9%;
+  animation-delay: -2s;
+}
+.trail .p3 {
+  right: -14px;
+  width: 92px;
+  height: 170px;
+  bottom: -1%;
+  animation-delay: -1s;
+}
+.trail .p4 {
+  left: 80%;
+  width: 46px;
+  height: 84px;
+  bottom: 12%;
+  animation-delay: -4s;
+}
+
+/* ---------- tents, fire, flag ---------- */
+.tent {
+  position: absolute;
+  width: 230px;
+  height: 146px;
+  bottom: 6%;
+  left: 5%;
+}
+.tent.t2 {
+  left: auto;
+  right: 6%;
+  width: 180px;
+  height: 115px;
+  bottom: 9%;
+}
+.tent svg {
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+.tent .cloth {
+  fill: #e8703c;
+}
+.tent .side {
+  fill: #c4552a;
+}
+.tent.t2 .cloth {
+  fill: #2f8f9d;
+}
+.tent.t2 .side {
+  fill: #22707c;
+}
+.tent .door {
+  fill: #3b2318;
+  transition: fill 0.8s;
+}
+.tent .flap {
+  fill: #f08b56;
+  transition: transform 1.2s;
+  transform-origin: 50% 33%;
+}
+.tent.t2 .flap {
+  fill: #45a7b5;
+}
+.tent .rope {
+  stroke: rgba(40, 30, 20, 0.55);
+  stroke-width: 2;
+  fill: none;
+}
+.is-in .tent .flap.left {
+  transform: rotate(9deg);
+}
+.is-in .tent .flap.right {
+  transform: rotate(-9deg);
+}
+.halo {
+  position: absolute;
+  border-radius: 50%;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.5s;
+  background: radial-gradient(
+    closest-side,
+    rgba(255, 196, 90, 0.85),
+    rgba(255, 150, 60, 0.3) 55%,
+    transparent
+  );
+}
+.tent .halo {
+  inset: -30% -25% -35%;
+  opacity: calc(var(--warm, 0) * 0.5);
+}
+:root[data-theme="dark"] .tent .halo {
+  opacity: calc(0.45 + var(--warm, 0) * 0.55);
+}
+:root[data-theme="dark"] .tent .door {
+  fill: #ffcf6e;
+}
+.is-in .tent .door {
+  fill: #ffdf8e;
+}
+
+.fire {
+  position: absolute;
+  width: 74px;
+  height: 74px;
+  bottom: 5%;
+  left: calc(5% + 250px);
+}
+.fire svg {
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+.fire .f1 {
+  fill: #ff8a2a;
+}
+.fire .f2 {
+  fill: #ffd95c;
+}
+.fire .log {
+  stroke: #6b4127;
+  stroke-width: 8;
+  stroke-linecap: round;
+}
+.fire .flames {
+  transform-origin: 40px 68px;
+  animation: auFlicker 0.7s ease-in-out infinite alternate;
+}
+.fire .halo {
+  inset: -90%;
+}
+:root[data-theme="dark"] .fire .halo {
+  opacity: 0.8;
+  animation: auPulseSoft 1.4s ease-in-out infinite alternate;
+}
+.spark {
+  position: absolute;
+  left: calc(18px + var(--i) * 7px);
+  bottom: 40px;
+  width: 3px;
+  height: 3px;
+  border-radius: 50%;
+  background: #ffc14d;
+  animation: auRise 2.2s calc(var(--i) * -0.37s) ease-out infinite;
+}
+@keyframes auFlicker {
+  to {
+    transform: scale(0.9, 1.12) skewX(3deg);
+  }
+}
+@keyframes auPulseSoft {
+  to {
+    opacity: 0.55;
+    transform: scale(0.94);
+  }
+}
+@keyframes auRise {
+  from {
+    opacity: 1;
+  }
+  to {
+    opacity: 0;
+    transform: translate(10px, -74px);
+  }
+}
+
+.flag {
+  position: absolute;
+  width: 72px;
+  height: 120px;
+}
+.flag svg {
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+.flag .pole {
+  stroke: #e9ddc6;
+  stroke-width: 5;
+  stroke-linecap: round;
+}
+.flag .cloth {
+  fill: #1d7a4f;
+  transform-origin: 10px 30px;
+  animation: auWaveFlag 1.8s ease-in-out infinite alternate;
+}
+.flag .mark {
+  fill: #f5cd62;
+}
+@keyframes auWaveFlag {
+  to {
+    transform: skewY(5deg) scaleX(0.9);
+  }
+}
+.campFlag {
+  right: 2.5%;
+  bottom: 8%;
+}
+
+/* ---------- mountain trail ---------- */
+.path {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 66%;
+}
+.way {
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  fill: none;
+}
+.way path {
+  stroke-linecap: round;
+  vector-effect: non-scaling-stroke;
+}
+.way .dirt {
+  stroke: rgba(255, 244, 214, 0.75);
+  stroke-width: 7px;
+  stroke-dasharray: 2 14;
+}
+.way .done {
+  stroke: #ffc53d;
+  stroke-width: 7px;
+  stroke-dasharray: 100;
+  stroke-dashoffset: 100;
+  vector-effect: none;
+  stroke-linecap: butt;
+}
+.lamp {
+  position: absolute;
+  width: 4px;
+  height: 34px;
+  margin: -34px 0 0 14px;
+  background: #4b3726;
+  border-radius: 2px;
+}
+.lamp b {
+  position: absolute;
+  top: -10px;
+  left: -6px;
+  width: 16px;
+  height: 18px;
+  border-radius: 6px;
+  background: #8d8a80;
+  border: 2px solid #4b3726;
+  transition:
+    background 0.4s,
+    box-shadow 0.4s;
+}
+.lamp.lit b {
+  background: #ffd66b;
+  box-shadow: 0 0 18px 7px rgba(255, 196, 80, 0.7);
+}
+.walker {
+  position: absolute;
+  width: 46px;
+  height: 64px;
+  margin: -60px 0 0 -23px;
+  z-index: 2;
+}
+.walker svg {
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+.walker.back svg {
+  transform: scaleX(-1);
+}
+.walker .skin {
+  fill: #c98e62;
+}
+.walker .hat {
+  fill: #6d4b26;
+}
+.walker .pack {
+  fill: #b4532f;
+}
+.walker .shirt {
+  fill: #3f6e3a;
+}
+.walker .scarf {
+  fill: #e8483b;
+}
+.walker .leg {
+  stroke: #2b3a4a;
+  stroke-width: 5;
+  stroke-linecap: round;
+  transform-origin: 22px 37px;
+}
+.walker .stick {
+  stroke: #7a5330;
+  stroke-width: 2.5;
+  stroke-linecap: round;
+}
+.walker.moving .leg {
+  animation: auStep 0.36s ease-in-out infinite alternate;
+}
+.walker.moving .leg.r {
+  animation-direction: alternate-reverse;
+}
+@keyframes auStep {
+  from {
+    transform: rotate(-16deg);
+  }
+  to {
+    transform: rotate(16deg);
+  }
+}
+.summit .cloth {
+  transform: scaleX(0.12);
+  transition: transform 0.9s var(--ease-out);
+  animation: none;
+}
+.at-top .summit .cloth {
+  transform: none;
+  animation: auWaveFlag 1.6s 0.9s ease-in-out infinite alternate;
+}
+
+.balloon {
+  position: absolute;
+  width: 64px;
+  height: 96px;
+  top: 22%;
+  right: 6%;
+  animation: auFloat 8s ease-in-out infinite alternate;
+}
+.balloon.b2 {
+  top: 34%;
+  right: auto;
+  left: 3%;
+  scale: 0.6;
+  animation-delay: -4s;
+}
+.balloon svg {
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+.balloon .env {
+  fill: #e8593f;
+}
+.balloon.b2 .env {
+  fill: #7d5bd0;
+}
+.balloon .stripe {
+  fill: #ffd25a;
+}
+.balloon .rope {
+  stroke: #4a3524;
+  stroke-width: 1.5;
+}
+.balloon .basket {
+  fill: #8a5a37;
+}
+@keyframes auFloat {
+  to {
+    transform: translate(-24px, -34px);
+  }
+}
+.kite {
+  position: absolute;
+  top: 17%;
+  left: 19%;
+  width: 46px;
+  height: 100px;
+  animation: auKite 4.5s ease-in-out infinite alternate;
+}
+.kite svg {
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+.kite .k1 {
+  fill: #ff7a6b;
+}
+.kite .k2,
+.kite .tail {
+  fill: none;
+  stroke: #fff;
+  stroke-width: 2;
+}
+.kite .tail {
+  stroke: #2c5d86;
+}
+@keyframes auKite {
+  from {
+    transform: rotate(-12deg) translate(-8px, 6px);
+  }
+  to {
+    transform: rotate(10deg) translate(16px, -14px);
+  }
+}
+:root[data-theme="dark"] .balloon,
+:root[data-theme="dark"] .kite {
+  display: none;
+}
+
+/* ---------- fireflies and confetti ---------- */
+.flies {
+  position: absolute;
+  inset: 0;
+}
+.flies i {
+  position: absolute;
+  left: var(--x);
+  top: var(--y);
+  width: 4px;
+  height: 4px;
+  border-radius: 50%;
+  background: #e8ff8a;
+  box-shadow: 0 0 10px 3px rgba(220, 255, 120, 0.7);
+  animation: auFly var(--t) var(--d) ease-in-out infinite alternate;
+}
+@keyframes auFly {
+  0% {
+    opacity: 0.1;
+  }
+  40% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 0.3;
+    transform: translate(40px, -50px);
+  }
+}
+.confetti {
+  position: absolute;
+  inset: 0;
+  z-index: 3;
+}
+.confetti i {
+  position: absolute;
+  top: -20px;
+  left: var(--x);
+  width: 8px;
+  height: 13px;
+  border-radius: 2px;
+  animation: auFall var(--t) var(--d) ease-in both;
+}
+@keyframes auFall {
+  to {
+    transform: translate(30px, 108vh) rotate(var(--r));
+  }
+}
+
+/* ---------- theme switch ---------- */
+.auSwitch {
+  position: absolute;
+  top: 14px;
+  right: var(--gutter);
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+  min-height: 38px;
+  padding: 0 0.5rem 0 0.9rem;
+  border-radius: var(--radius-pill);
+  cursor: pointer;
+  border: 1px solid var(--border);
+  background: var(--surface-solid);
+  color: var(--text);
+  font: 700 0.8rem var(--font-sans);
+  box-shadow: var(--shadow-sm);
+}
+.auSwitch i {
+  display: block;
+  width: 38px;
+  height: 22px;
+  border-radius: 20px;
+  background: var(--border);
+  position: relative;
+  transition: background 0.25s;
+}
+.auSwitch i::after {
+  content: "";
+  position: absolute;
+  top: 3px;
+  left: 3px;
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  background: #fff;
+  box-shadow: var(--shadow-sm);
+  transition: transform 0.25s var(--ease-out);
+}
+.auSwitch[aria-checked="true"] i {
+  background: var(--au-a, var(--accent));
+}
+.auSwitch[aria-checked="true"] i::after {
+  transform: translateX(16px);
+}
+.auSwitch:focus-visible {
+  outline: 3px solid var(--gold);
+  outline-offset: 2px;
+}
+
+/* ---------- narrower screens ---------- */
+@media (max-width: 860px) {
+  .sun,
+  .moon,
+  .is-reg .sun,
+  .is-reg .moon {
+    width: 84px;
+    height: 84px;
+    top: calc(var(--header-h) + 2px);
+    left: 4%;
+  }
+  .sun b,
+  .moon b {
+    inset: 14px;
+  }
+  .rays {
+    inset: -60px;
+  }
+  .tent {
+    width: 150px;
+    height: 96px;
+    left: 3%;
+  }
+  .tent.t2 {
+    width: 104px;
+    height: 66px;
+    right: 3%;
+  }
+  .fire {
+    width: 50px;
+    height: 50px;
+    left: calc(3% + 156px);
+  }
+  .campFlag {
+    width: 40px;
+    height: 66px;
+    right: 1%;
+  }
+  .camp .p1,
+  .trail .p1 {
+    width: 60px;
+    height: 110px;
+  }
+  .camp .p3,
+  .trail .p3 {
+    width: 64px;
+    height: 118px;
+  }
+  .camp .p2,
+  .camp .p4,
+  .camp .p5,
+  .trail .p2,
+  .trail .p4 {
+    display: none;
+  }
+  .path {
+    height: 52%;
+  }
+  .balloon {
+    scale: 0.7;
+    top: 12%;
+    right: 38%;
+  }
+  .balloon.b2,
+  .kite {
+    display: none;
+  }
+}
+
+/* ---------- theme switched off: a still camp ---------- */
+.au-still .auWorld .x {
+  display: none;
+}
+.au-still .auWorld *,
+.au-still .auWorld *::before,
+.au-still .auWorld *::after {
+  animation: none !important;
+  transition: none !important;
+}
+.au-still .is-in .place.camp {
+  transform: none;
+}
+.au-still .rays {
+  opacity: 0.6;
+}
+.au-still .cloud {
+  left: var(--x);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .auWorld .x {
+    display: none;
+  }
+  .auWorld *,
+  .auWorld *::before,
+  .auWorld *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+  .is-in .place.camp {
+    transform: none;
+  }
+  .cloud {
+    left: var(--x);
+  }
+}
+
+/* ==========================================================================
+   Scenery details
+   ========================================================================== */
+/* sunrise sun sits low and warm on the log in side */
+.auWorld:not(.is-reg) .sun {
+  top: 36%;
+}
+.auWorld:not(.is-reg) .sun b {
+  background: radial-gradient(circle at 40% 38%, #fff3cf, #ffb13b 55%, #f2671f);
+  box-shadow: 0 0 60px 24px rgba(255, 140, 60, 0.55);
+}
+.auWorld:not(.is-reg) {
+  --far: #9b6f8e;
+  --near: #6d7d5a;
+  --ground: #3f7a45;
+  --water: #e59a7a;
+  --cloud: rgba(255, 226, 214, 0.9);
+}
+:root[data-theme="dark"] .auWorld:not(.is-reg) {
+  --far: #1d3157;
+  --near: #14283f;
+  --ground: #0c1f22;
+  --water: #142b52;
+  --cloud: rgba(120, 145, 200, 0.14);
+}
+
+.milky {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  transition: opacity 1s;
+}
+:root[data-theme="dark"] .auWorld:not(.is-reg) .milky {
+  opacity: 1;
+}
+.milky::before {
+  content: "";
+  position: absolute;
+  left: -20%;
+  top: 14%;
+  width: 140%;
+  height: 26%;
+  transform: rotate(24deg);
+  background: radial-gradient(
+    closest-side,
+    rgba(170, 185, 255, 0.28),
+    transparent
+  );
+}
+.milky i {
+  position: absolute;
+  left: var(--x);
+  top: var(--y);
+  width: 1.5px;
+  height: 1.5px;
+  border-radius: 50%;
+  background: #dfe6ff;
+}
+:root[data-theme="dark"] .auWorld.is-reg .aurora {
+  opacity: 1;
+}
+
+.ridge.distant {
+  height: 58%;
+  fill: color-mix(in srgb, var(--far) 45%, transparent);
+  translate: calc(var(--px, 0) * -3px) calc(var(--py, 0) * -2px);
+}
+.trail .ridge.distant {
+  height: 76%;
+}
+.forest {
+  left: 0;
+  width: 100%;
+  height: 9%;
+  bottom: 17%;
+  fill: color-mix(in srgb, var(--leaf) 75%, var(--far));
+}
+.forest.mid {
+  bottom: 24%;
+  height: 12%;
+}
+
+.ground {
+  position: absolute;
+  inset: 0;
+}
+.tuft {
+  width: 24px;
+  height: 14px;
+  fill: var(--leaf);
+}
+.bloom {
+  width: 12px;
+  height: 18px;
+}
+.bloom .stem {
+  stroke: var(--leaf);
+  stroke-width: 2;
+}
+.bloom .petals {
+  fill: #ff7d8d;
+}
+.bloom.c1 .petals {
+  fill: #fff2a8;
+}
+.bloom.c2 .petals {
+  fill: #c9a5ff;
+}
+.bloom .eye {
+  fill: #f5a623;
+}
+:root[data-theme="dark"] .bloom {
+  filter: brightness(0.45);
+}
+.rock {
+  width: 60px;
+  height: 34px;
+  transform-origin: 50% 100%;
+}
+.rock .r1 {
+  fill: #7d8890;
+}
+.rock .r2 {
+  fill: #a3aeb4;
+}
+.bush {
+  width: 80px;
+  height: 44px;
+  fill: var(--leaf);
+  transform-origin: 50% 100%;
+}
+.bush .berry {
+  fill: #e8483b;
+}
+:root[data-theme="dark"] .rock {
+  filter: brightness(0.4);
+}
+
+.tower {
+  right: 1%;
+  bottom: 25%;
+  width: 108px;
+  height: 198px;
+}
+.tower .pole,
+.tower .ladder {
+  fill: none;
+  stroke: #8a6436;
+  stroke-width: 4;
+  stroke-linecap: round;
+}
+.tower .ladder {
+  stroke-width: 2.5;
+}
+.tower .deck {
+  fill: #a97b45;
+}
+.tower .roof {
+  fill: #b4532f;
+}
+.tower .skin {
+  fill: #c98e62;
+}
+.tower .shirt {
+  fill: #3f6e3a;
+}
+.jetty {
+  left: 62%;
+  bottom: 9%;
+  width: 160px;
+  height: 40px;
+}
+.jetty .post {
+  stroke: #5b3d26;
+  stroke-width: 6;
+}
+.jetty .plank {
+  fill: #a2744a;
+}
+.jetty .gap {
+  stroke: #6e4a2c;
+  stroke-width: 2;
+}
+.ducks {
+  left: 40%;
+  bottom: 11%;
+  width: 130px;
+  height: 30px;
+  animation: auBob 3s ease-in-out infinite;
+}
+.ducks .duck {
+  fill: #fdf6e3;
+}
+.ducks .bill {
+  fill: #f28a2a;
+}
+:root[data-theme="dark"] .ducks {
+  display: none;
+}
+.reeds {
+  width: 50px;
+  height: 58px;
+  bottom: 8%;
+}
+.reeds .blade {
+  fill: none;
+  stroke: var(--leaf);
+  stroke-width: 3;
+  stroke-linecap: round;
+}
+.reeds .head {
+  stroke: #7a4a28;
+  stroke-width: 6;
+  stroke-linecap: round;
+}
+.reeds.e1 {
+  left: 33%;
+}
+.reeds.e2 {
+  left: 78%;
+}
+.reeds.e3 {
+  left: 52%;
+  scale: 0.7;
+}
+.seat {
+  width: 76px;
+  height: 26px;
+  bottom: 2.5%;
+}
+.seat .wood {
+  fill: #7a5030;
+}
+.seat .end {
+  fill: #c99a66;
+}
+.seat .ring {
+  fill: none;
+  stroke: #8a6038;
+  stroke-width: 1.5;
+}
+.seat .bark {
+  stroke: #5a3820;
+  stroke-width: 2;
+  fill: none;
+}
+.seat.s1 {
+  left: calc(5% + 214px);
+  bottom: 1.5%;
+}
+.seat.s2 {
+  left: calc(5% + 320px);
+  bottom: 2.5%;
+}
+.bag {
+  left: 2.4%;
+  bottom: 4%;
+  width: 36px;
+  height: 44px;
+}
+.bag .sack {
+  fill: #b4532f;
+}
+.bag .roll {
+  fill: #3f6e3a;
+}
+.bag .pocket {
+  fill: #9b4224;
+}
+.bag .strap {
+  stroke: #3c2416;
+  stroke-width: 3;
+}
+.cook {
+  position: absolute;
+  width: 90px;
+  height: 96px;
+  left: calc(5% + 242px);
+  bottom: 5.4%;
+}
+.cook svg {
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+.cook .tripod {
+  fill: none;
+  stroke: #6b4a2c;
+  stroke-width: 4;
+  stroke-linecap: round;
+}
+.cook .pot {
+  fill: #2e3438;
+}
+.cook .lid {
+  fill: #4a5258;
+}
+.owl {
+  left: 27px;
+  bottom: calc(7% + 128px);
+  width: 24px;
+  height: 29px;
+  opacity: 0;
+  transition: opacity 0.8s;
+}
+.owl .body {
+  fill: #8a6a4a;
+}
+.owl .eye {
+  fill: #ffe27a;
+}
+.owl .pupil {
+  fill: #1b120c;
+}
+.owl .beak {
+  fill: #f0a030;
+}
+:root[data-theme="dark"] .owl {
+  opacity: 1;
+}
+
+/* no fire in daylight: only the cold logs stay */
+.fire .flames,
+.fire .halo,
+.fire .spark {
+  display: none;
+}
+:root[data-theme="dark"] .fire .flames,
+:root[data-theme="dark"] .fire .halo {
+  display: block;
+}
+:root[data-theme="dark"] .fire .spark {
+  display: block;
+}
+.au-still .fire .spark {
+  display: none;
+}
+
+/* ---------- road signs ---------- */
+.sign {
+  position: absolute;
+  display: grid;
+  justify-items: center;
+  filter: drop-shadow(0 6px 6px rgba(0, 0, 0, 0.3));
+  z-index: 1;
+}
+.sign .board {
+  position: relative;
+  display: grid;
+  gap: 1px;
+  padding: 0.55rem 0.8rem;
+  text-align: center;
+  white-space: nowrap;
+  border-radius: 8px;
+  background: linear-gradient(#b27c48, #8d5c31);
+  border: 3px solid #5f3b1e;
+  color: #fff6dc;
+}
+.sign b {
+  font: 800 0.78rem/1.3 var(--font-sans);
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+.sign .post {
+  width: 11px;
+  background: linear-gradient(90deg, #6d4524, #4d2f17);
+}
+.sign.name {
+  left: 1.2%;
+  bottom: 14%;
+}
+.sign.name .post {
+  height: 62px;
+}
+.sign.way-to {
+  left: 21%;
+  bottom: 3.5%;
+}
+.sign.way-to .post {
+  height: 30px;
+}
+.sign .arrow {
+  padding-right: 1.3rem;
+  background: linear-gradient(#e9c25a, #c99a2e);
+  border: 0;
+  color: #35240c;
+  border-radius: 6px 0 0 6px;
+  clip-path: polygon(
+    0 0,
+    calc(100% - 16px) 0,
+    100% 50%,
+    calc(100% - 16px) 100%,
+    0 100%
+  );
+}
+:root[data-theme="dark"] .sign {
+  filter: brightness(0.82) drop-shadow(0 0 10px rgba(255, 205, 110, 0.45));
+}
+
+/* ---------- camp gate at the end of the trail ---------- */
+.gate {
+  position: absolute;
+  left: 91.5%;
+  top: 26%;
+  width: 208px;
+  height: 177px;
+  margin: -150px 0 0 -112px;
+}
+.gate > svg {
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+.gate .bamboo {
+  fill: none;
+  stroke: #c99a52;
+  stroke-width: 7;
+  stroke-linecap: round;
+}
+.gate .bamboo.thin {
+  stroke-width: 4;
+}
+.gate .lash {
+  stroke: #6a4420;
+  stroke-width: 3;
+  stroke-linecap: round;
+}
+.gate .banner {
+  fill: #1d7a4f;
+}
+.gate text {
+  fill: #ffe28a;
+  font: 800 13px var(--font-sans);
+  letter-spacing: 0.12em;
+  text-anchor: middle;
+}
+.gate .tentBack {
+  fill: #d8603a;
+}
+.gate .hang path {
+  stroke: #4b3726;
+  stroke-width: 2;
+}
+.gate .hang rect {
+  fill: #8d8a80;
+  stroke: #4b3726;
+  stroke-width: 2;
+  transition: fill 0.4s;
+}
+:root[data-theme="dark"] .gate .hang rect,
+.at-top .gate .hang rect {
+  fill: #ffd66b;
+}
+.gate .halo {
+  inset: -35%;
+}
+:root[data-theme="dark"] .gate .halo {
+  opacity: 0.45;
+}
+.at-top .gate .halo {
+  opacity: 0.9;
+}
+.gate .summit {
+  left: 86px;
+  bottom: 134px;
+  width: 44px;
+  height: 74px;
+}
+.friends {
+  position: absolute;
+  left: 59px;
+  bottom: 0;
+  width: 90px;
+  height: 50px;
+  opacity: 0;
+  translate: 0 14px;
+  transition:
+    opacity 0.6s 0.7s,
+    translate 0.6s 0.7s;
+}
+.friends svg {
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+.friends .a {
+  fill: #b4532f;
+}
+.friends .b {
+  fill: #2f6f9d;
+}
+.friends .arm {
+  stroke: #c98e62;
+  stroke-width: 4;
+  stroke-linecap: round;
+  transform-box: fill-box;
+  transform-origin: 0 100%;
+  animation: auWaveArm 0.5s ease-in-out infinite alternate;
+}
+.at-top .friends {
+  opacity: 1;
+  translate: none;
+}
+@keyframes auWaveArm {
+  to {
+    transform: rotate(14deg);
+  }
+}
+
+@media (max-width: 860px) {
+  .auWorld:not(.is-reg) .sun {
+    top: calc(var(--header-h) + 2px);
+  }
+  .tower,
+  .bag,
+  .reeds.e3,
+  .seat.s2 {
+    display: none;
+  }
+  .cook {
+    scale: 0.62;
+    transform-origin: 50% 100%;
+    left: calc(3% + 138px);
+  }
+  .seat {
+    width: 48px;
+    height: 18px;
+  }
+  .seat.s1 {
+    left: calc(3% + 130px);
+  }
+  .owl {
+    left: 14px;
+    bottom: calc(6% + 78px);
+  }
+  .jetty {
+    width: 100px;
+    left: 58%;
+  }
+  .sign b {
+    font-size: 0.6rem;
+  }
+  .sign .board {
+    padding: 0.4rem 0.5rem;
+  }
+  .sign.name {
+    bottom: 11%;
+    left: 2%;
+  }
+  .sign.name .post {
+    height: 40px;
+  }
+  .sign.way-to {
+    left: 47%;
+  }
+  .gate {
+    left: 80%;
+    scale: 0.68;
+    transform-origin: 55% 85%;
+  }
+}
+
+/* save the phone's battery: rest whatever is off screen or invisible */
+.auWorld:not(.is-reg) .place.trail *,
+.auWorld.is-reg .place.camp * {
+  animation-play-state: paused !important;
+}
+:root:not([data-theme="dark"]) .aurora,
+:root:not([data-theme="dark"]) .flies,
+:root:not([data-theme="dark"]) .shoot,
+:root:not([data-theme="dark"]) .stars,
+.auWorld:not(.is-reg) .aurora {
+  display: none;
+}
+
+/* a narrow screen needs fewer plants along the trail */
+@media (max-width: 860px) {
+  .place .ground > :nth-child(2n) {
+    display: none;
+  }
+}

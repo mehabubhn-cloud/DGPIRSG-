@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900" role="img" aria-label="Winter Camp">
+<defs>
+<linearGradient id="g91783" x1="0" y1="0" x2="0.4" y2="1">
+<stop offset="0%" stop-color="#fde4cf"/>
+<stop offset="68%" stop-color="#f4a261"/>
+<stop offset="100%" stop-color="#6c3b2a"/>
+</linearGradient>
+<linearGradient id="g91783b" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0%" stop-color="rgba(0,0,0,0)"/>
+<stop offset="100%" stop-color="rgba(0,0,0,0.58)"/>
+</linearGradient>
+</defs>
+<rect width="1200" height="900" fill="url(#g91783)"/>
+<circle cx="601.3" cy="186.9" r="90.0" fill="#fff8f0" opacity="0.65"/><circle cx="601.3" cy="186.9" r="144.0" fill="#fff8f0" opacity="0.18"/><path d="M0 488.61297315359116 L264 290.61297315359116 L576 452.61297315359116 L864 254.61297315359116 L1200 434.61297315359116 V900 H0 Z" fill="#f4a261" opacity="0.65"/><path d="M0 569.6129731535912 Q480 452.61297315359116 1200 578.6129731535912 V900 H0 Z" fill="#6c3b2a"/><path d="M528 524.6129731535912 Q744 632.6129731535912 432 758.6129731535912 T672.0000000000001 900" fill="none" stroke="#e9c46a" stroke-width="40.5" stroke-linecap="round" opacity="0.78"/><circle cx="546" cy="470.61297315359116" r="23.4" fill="#fff8f0"/><rect x="526.2" y="497.61297315359116" width="39.599999999999994" height="76.5" rx="13.5" fill="#fff8f0"/><line x1="577.5" y1="488.61297315359116" x2="595.5" y2="596.6129731535912" stroke="#fff8f0" stroke-width="7.2"/><circle cx="645" cy="470.61297315359116" r="23.4" fill="#fff8f0"/><rect x="625.2" y="497.61297315359116" width="39.599999999999994" height="76.5" rx="13.5" fill="#fff8f0"/><line x1="676.5" y1="488.61297315359116" x2="694.5" y2="596.6129731535912" stroke="#fff8f0" stroke-width="7.2"/>
+<rect x="0" y="648" width="1200" height="252" fill="url(#g91783b)"/>
+<text x="54" y="64" font-family="system-ui,-apple-system,sans-serif" font-size="23" font-weight="700" letter-spacing="2" fill="#3d2118" opacity="0.62">DEMO ILLUSTRATION</text>
+<text x="54" y="829" font-family="system-ui,-apple-system,sans-serif" font-size="34" font-weight="700" fill="#ffffff">Winter Camp</text>
+<text x="54" y="858" font-family="system-ui,-apple-system,sans-serif" font-size="23" fill="rgba(255,255,255,0.82)">12 January 2024 · Bhawal Forest Camp Site (Demo)</text>
+</svg>

@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Leaderboard | DGPIRS Rover Hub</title>
+    <link rel="stylesheet" href="../../style/main.css" />
+    <link rel="stylesheet" href="../../style/CssComponent/header.css" />
+    <link rel="stylesheet" href="../../style/CssComponent/footer.css" />
+    <link rel="stylesheet" href="../../style/leaderboardPage/leaderboard.css" />
+    <link
+      rel="stylesheet"
+      href="../../style/leaderboardPage/leaderboardTheme.css"
+    />
+  </head>
+  <body data-page="leaderboard">
+    <header id="mainHeader"></header>
+
+    <main id="leaderboardPage">
+      <section class="lbHero">
+        <p class="lbKicker">Demo data · random numbers</p>
+        <h1>Leaderboard</h1>
+        <p class="lbLead">
+          Who is highest on the climb? The summit is at the top, base camp at
+          the bottom.
+        </p>
+        <ul class="lbStats" id="lbStats"></ul>
+      </section>
+
+      <section class="lbBoard" aria-labelledby="lbHeading">
+        <div class="lbTools">
+          <div
+            class="lbTabs"
+            id="lbTabs"
+            role="group"
+            aria-label="Rank members by"
+          ></div>
+          <div class="lbFilters">
+            <input
+              type="search"
+              id="lbSearch"
+              placeholder="Search a name"
+              aria-label="Search a name"
+            />
+            <select id="lbUnit" aria-label="Subunit">
+              <option value="">All subunits</option>
+            </select>
+            <button type="button" id="lbFind" hidden>Find me</button>
+          </div>
+        </div>
+
+        <h2 id="lbHeading">Ranked by points</h2>
+        <p class="lbNote" id="lbNote"></p>
+        <p class="lbSr" id="lbLive" role="status"></p>
+        <ol class="lbList" id="lbList"></ol>
+        <p class="lbEmpty" id="lbEmpty" hidden>
+          No member matches that. Try another name or subunit.
+        </p>
+        <p class="lbHow">
+          On the finished site, points come from events, crew meetings, badges,
+          certificates and awards, and are added after an admin approves them.
+        </p>
+      </section>
+    </main>
+
+    <footer id="footer"></footer>
+    <script
+      type="module"
+      src="../../scripts/leaderboardPage/leaderboard.js"
+    ></script>
+    <script
+      type="module"
+      src="../../scripts/leaderboardPage/leaderboardTheme.js"
+    ></script>
+  </body>
+</html>

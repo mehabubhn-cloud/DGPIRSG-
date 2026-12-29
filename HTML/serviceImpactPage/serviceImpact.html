@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Service Impact | DGPIRS Rover Hub</title>
+    <link rel="stylesheet" href="../../style/main.css" />
+    <link rel="stylesheet" href="../../style/CssComponent/header.css" />
+    <link rel="stylesheet" href="../../style/CssComponent/footer.css" />
+    <link
+      rel="stylesheet"
+      href="../../style/serviceImpactPage/serviceImpact.css"
+    />
+    <link
+      rel="stylesheet"
+      href="../../style/serviceImpactPage/servideImpactTheme.css"
+    />
+  </head>
+  <body data-page="impact">
+    <header id="mainHeader"></header>
+
+    <main id="impactPage">
+      <section class="siSection siHero" data-theme-id="hero">
+        <p class="siKicker">Demo data · made-up numbers and stories</p>
+        <h1>Service Impact</h1>
+        <p class="siLead">
+          What our rovers have done for the people around us.
+        </p>
+        <ul class="siTotals" id="siTotals"></ul>
+      </section>
+
+      <div class="siDock">
+        <nav class="siNav" id="siNav" aria-label="Areas of service"></nav>
+        <button
+          type="button"
+          class="siSwitch"
+          id="siSwitch"
+          role="switch"
+          aria-checked="true"
+        >
+          <span>Theme</span><i></i>
+        </button>
+      </div>
+
+      <div id="siServices"></div>
+
+      <section class="siSection" data-theme-id="hero" id="years">
+        <div class="siPanel siReveal">
+          <h2>Year by year</h2>
+          <div class="siSeg" id="siMetric" role="group" aria-label="Show">
+            <button type="button" data-metric="hours" aria-pressed="true">
+              Hours
+            </button>
+            <button type="button" data-metric="events" aria-pressed="false">
+              Events
+            </button>
+            <button type="button" data-metric="people" aria-pressed="false">
+              People helped
+            </button>
+          </div>
+          <ol class="siChart" id="siChart"></ol>
+        </div>
+      </section>
+
+      <section class="siSection" data-theme-id="hero" id="stories">
+        <div class="siPanel siPanel--wide siReveal">
+          <h2>Project stories</h2>
+          <div class="siFilters">
+            <select id="siArea" aria-label="Area of service">
+              <option value="">All areas</option>
+            </select>
+            <select id="siYear" aria-label="Year">
+              <option value="">All years</option>
+            </select>
+          </div>
+          <ul class="siStories" id="siStories"></ul>
+          <p id="siNone" hidden>No story for that area and year yet.</p>
+        </div>
+      </section>
+
+      <section class="siSection siJoin" data-theme-id="join">
+        <div class="siPanel siReveal">
+          <h2>Be part of the next one</h2>
+          <p>Pick an upcoming event and apply, or join the group first.</p>
+          <div class="siActions">
+            <a class="siBtn" id="siApply">See upcoming events</a>
+            <a
+              class="siBtn siBtn--ghost"
+              href="../../HTML/authPage/auth.html#register"
+              >Join the group</a
+            >
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer id="footer"></footer>
+    <script
+      type="module"
+      src="../../scripts/serviceImpactPage/serviceImpact.js"
+    ></script>
+    <script
+      type="module"
+      src="../../scripts/serviceImpactPage/serviceImpactTheme.js"
+    ></script>
+  </body>
+</html>

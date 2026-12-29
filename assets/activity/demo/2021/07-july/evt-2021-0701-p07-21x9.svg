@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1680 720" width="1680" height="720" role="img" aria-label="Tree Plantation">
+<defs>
+<linearGradient id="g18931" x1="0" y1="0" x2="0.4" y2="1">
+<stop offset="0%" stop-color="#d8f3dc"/>
+<stop offset="68%" stop-color="#52b788"/>
+<stop offset="100%" stop-color="#1b4332"/>
+</linearGradient>
+<linearGradient id="g18931b" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0%" stop-color="rgba(0,0,0,0)"/>
+<stop offset="100%" stop-color="rgba(0,0,0,0.58)"/>
+</linearGradient>
+</defs>
+<rect width="1680" height="720" fill="url(#g18931)"/>
+<circle cx="1265.2" cy="226.9" r="72.0" fill="#fefae0" opacity="0.65"/><circle cx="1265.2" cy="226.9" r="115.2" fill="#fefae0" opacity="0.18"/><path d="M0 480.6577678889036 Q588 408.6577678889036 1142.4 480.6577678889036 T1680 430.2577678889036 V720 H0 Z" fill="#1b4332"/><ellipse cx="660" cy="487.8577678889036" rx="48.96" ry="15.299999999999999" fill="#f4a261" opacity="0.45"/><rect x="652.656" y="358.25776788890363" width="14.688" height="128.51999999999998" rx="5.76" fill="#6c4a32"/><circle cx="660" cy="339.8977678889036" r="58.14" fill="#52b788"/><circle cx="632.46" cy="370.4977678889036" r="39.78" fill="#52b788" opacity="0.9"/><circle cx="689.376" cy="364.3777678889036" r="36.72" fill="#fefae0" opacity="0.3"/><ellipse cx="840" cy="487.8577678889036" rx="66.24" ry="20.7" fill="#f4a261" opacity="0.45"/><rect x="830.064" y="315.05776788890364" width="19.872" height="173.87999999999997" rx="5.76" fill="#6c4a32"/><circle cx="840" cy="290.2177678889036" r="78.66" fill="#52b788"/><circle cx="802.74" cy="331.6177678889036" r="53.82" fill="#52b788" opacity="0.9"/><circle cx="879.744" cy="323.3377678889036" r="49.67999999999999" fill="#fefae0" opacity="0.3"/><ellipse cx="1027.2" cy="487.8577678889036" rx="51.84" ry="16.2" fill="#f4a261" opacity="0.45"/><rect x="1019.4240000000001" y="351.05776788890364" width="15.552000000000001" height="136.07999999999998" rx="5.76" fill="#6c4a32"/><circle cx="1027.2" cy="331.6177678889036" r="61.56000000000001" fill="#52b788"/><circle cx="998.0400000000001" cy="364.0177678889036" r="42.120000000000005" fill="#52b788" opacity="0.9"/><circle cx="1058.304" cy="357.5377678889036" r="38.879999999999995" fill="#fefae0" opacity="0.3"/>
+<rect x="0" y="518" width="1680" height="202" fill="url(#g18931b)"/>
+<text x="76" y="51" font-family="system-ui,-apple-system,sans-serif" font-size="18" font-weight="700" letter-spacing="2" fill="#132a13" opacity="0.62">DEMO ILLUSTRATION</text>
+<text x="76" y="664" font-family="system-ui,-apple-system,sans-serif" font-size="27" font-weight="700" fill="#ffffff">Tree Plantation</text>
+<text x="76" y="686" font-family="system-ui,-apple-system,sans-serif" font-size="18" fill="rgba(255,255,255,0.82)">3 July 2021 · Tejgaon Green Belt (Demo)</text>
+</svg>

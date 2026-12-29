@@ -1,0 +1,323 @@
+/* ==========================================================================
+   DGPIRS Hub — theme engine styles (shared by every page)
+   Covers everything the engine itself creates: the on/off switch, colour
+   tokens, background patterns, texture, mouse + ambient layers, intro.
+   Page specific styling lives in each page's own look stylesheet.
+   ========================================================================== */
+
+/* ---- Switch ---------------------------------------------------------------- */
+.look-controls {
+  position: sticky;
+  right: 0;
+  z-index: 3;
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  flex: none;
+  margin-left: auto;
+  padding: 0 0.15rem 0 0.75rem;
+  border-left: 1px solid var(--border);
+  background: color-mix(in srgb, var(--surface-solid, #fff) 92%, transparent);
+}
+
+.look-switch {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.25rem 0.7rem 0.25rem 0.3rem;
+  font: inherit;
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: var(--text-muted);
+  background: transparent;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-pill);
+  cursor: pointer;
+  transition: color 0.2s, border-color 0.2s, background-color 0.2s;
+}
+
+.look-switch:hover {
+  color: var(--text);
+  border-color: var(--accent);
+}
+
+.look-switch:focus-visible,
+.look-shuffle:focus-visible {
+  outline: 2px solid var(--gold);
+  outline-offset: 2px;
+}
+
+.look-track {
+  position: relative;
+  width: 2.1rem;
+  height: 1.2rem;
+  border-radius: 1rem;
+  background: var(--border);
+  transition: background-color 0.25s;
+}
+
+.look-track::after {
+  content: "";
+  position: absolute;
+  top: 2px;
+  left: 2px;
+  width: calc(1.2rem - 4px);
+  height: calc(1.2rem - 4px);
+  border-radius: 50%;
+  background: #fff;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.3);
+  transition: transform 0.3s var(--ease-out, ease);
+}
+
+.look-controls.is-on .look-track {
+  background: var(--accent);
+}
+
+.look-controls.is-on .look-track::after {
+  transform: translateX(0.9rem);
+}
+
+.look-controls.is-on .look-switch {
+  color: var(--accent-strong);
+  border-color: var(--accent);
+}
+
+.look-shuffle {
+  display: inline-grid;
+  place-items: center;
+  width: 2rem;
+  height: 2rem;
+  padding: 0;
+  cursor: pointer;
+  color: var(--text-muted);
+  background: transparent;
+  border: 1px solid var(--border);
+  border-radius: 50%;
+  transition: transform 0.45s var(--ease-out, ease), color 0.2s, border-color 0.2s;
+}
+
+.look-shuffle[hidden] {
+  display: none;
+}
+
+.look-shuffle:hover {
+  color: var(--accent-strong);
+  border-color: var(--accent);
+  transform: rotate(180deg);
+}
+
+.look-shuffle svg {
+  width: 1rem;
+  height: 1rem;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+@media (max-width: 768px) {
+  .look-label {
+    display: none;
+  }
+
+  .look-switch {
+    padding-right: 0.3rem;
+  }
+
+  .look-controls {
+    padding-left: 0.5rem;
+  }
+}
+
+/* ---- Colour tokens (generic names from main.css) ------------------------------ */
+.look-on,
+.look-scope {
+  --lk-btn: var(--lk-btn-l);
+  --lk-btn-t: var(--lk-btn-tl);
+  --lk-hi-t: var(--lk-hi-tl);
+  --accent: hsl(var(--lk-h) var(--lk-s) 30%);
+  --accent-strong: hsl(var(--lk-h) var(--lk-s) 22%);
+  --accent-soft: hsl(var(--lk-h) var(--lk-s) 40% / 0.14);
+  --surface-hover: hsl(var(--lk-h) var(--lk-s) 40% / 0.09);
+  --border: hsl(var(--lk-h) 35% 30% / 0.17);
+  --bg-alt: hsl(var(--lk-h) 32% 94%);
+  --surface-solid: hsl(var(--lk-h) 30% 99.2%);
+  --gold: var(--lk-hi-l);
+  --glow: hsl(var(--lk-h) 70% 45% / 0.35);
+  --lk-line: hsl(var(--lk-h) var(--lk-s) 40% / 0.2);
+  --lk-deep-1: hsl(var(--lk-h) var(--lk-s) 9%);
+  --lk-deep-2: hsl(var(--lk-h2) var(--lk-s) 17%);
+  --lk-deep-3: hsl(var(--lk-h) var(--lk-s) 25%);
+  --radius-sm: var(--lk-rsm);
+  --radius-md: var(--lk-rmd);
+  --radius-lg: var(--lk-rlg);
+}
+
+html[data-theme="dark"] .look-on,
+html[data-theme="dark"] .look-scope {
+  --lk-btn: var(--lk-btn-d);
+  --lk-btn-t: var(--lk-btn-td);
+  --lk-hi-t: var(--lk-hi-td);
+  --accent: hsl(var(--lk-h) var(--lk-s) 67%);
+  --accent-strong: hsl(var(--lk-h) var(--lk-s) 80%);
+  --accent-soft: hsl(var(--lk-h) var(--lk-s) 55% / 0.17);
+  --surface-hover: hsl(var(--lk-h) var(--lk-s) 55% / 0.13);
+  --border: hsl(var(--lk-h) 40% 70% / 0.17);
+  --bg-alt: hsl(var(--lk-h) 30% 9%);
+  --surface-solid: hsl(var(--lk-h) 28% 11%);
+  --surface: hsl(var(--lk-h) 28% 12% / 0.68);
+  --gold: var(--lk-hi-d);
+  --glow: hsl(var(--lk-h) 70% 55% / 0.4);
+  --lk-line: hsl(var(--lk-h) var(--lk-s) 65% / 0.17);
+}
+
+html.lk-active {
+  scrollbar-color: var(--lk-scroll-l) transparent;
+}
+
+html.lk-active[data-theme="dark"] {
+  scrollbar-color: var(--lk-scroll-d) transparent;
+}
+
+/* reveal styles may park unrevealed blocks off to the side: never let that widen the page */
+html.lk-active body {
+  overflow-x: clip;
+}
+
+html.lk-active body {
+  background: linear-gradient(180deg, hsl(var(--lk-h) 45% 97%), hsl(var(--lk-h2) 38% 94%)) fixed;
+}
+
+html.lk-active[data-theme="dark"] body {
+  background: linear-gradient(180deg, hsl(var(--lk-h) 35% 6%), hsl(var(--lk-h2) 30% 8%)) fixed;
+}
+
+.look-on ::selection {
+  background: var(--accent);
+  color: var(--lk-btn-t);
+}
+
+/* ---- Background layer (patterns + moving colour blobs) ----------------------- */
+.look-bg {
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  overflow: hidden;
+  pointer-events: none;
+  opacity: 0.9;
+}
+
+.look-blob {
+  position: absolute;
+  left: var(--bx);
+  top: var(--by);
+  width: var(--bs);
+  height: var(--bs);
+  border-radius: 50%;
+  background: radial-gradient(circle, hsl(var(--lk-h) 75% 55% / 0.2), transparent 68%);
+  filter: blur(8px);
+  translate: calc(var(--lk-vx, 0) * var(--bd) * -40px) calc(var(--lk-vy, 0) * var(--bd) * -30px);
+  transition: translate 0.6s ease-out;
+  animation: lkBlob2 16s ease-in-out infinite alternate;
+}
+
+.look-blob:nth-child(2) {
+  background: radial-gradient(circle, hsl(var(--lk-h2) 75% 55% / 0.18), transparent 68%);
+  animation-duration: 21s;
+}
+
+.look-blob:nth-child(3) {
+  background: radial-gradient(circle, color-mix(in srgb, var(--gold) 24%, transparent), transparent 68%);
+  animation-duration: 26s;
+}
+
+@keyframes lkBlob2 {
+  to {
+    scale: 1.25;
+    rotate: 40deg;
+  }
+}
+
+[data-lk-bg="dots"] .look-bg { background-image: radial-gradient(var(--lk-line) 1.5px, transparent 1.8px); background-size: 26px 26px; }
+[data-lk-bg="grid"] .look-bg { background-image: linear-gradient(var(--lk-line) 1px, transparent 1px), linear-gradient(90deg, var(--lk-line) 1px, transparent 1px); background-size: 44px 44px; }
+[data-lk-bg="contour"] .look-bg { background-image: repeating-radial-gradient(circle at 15% 12%, transparent 0 26px, var(--lk-line) 26px 27px), repeating-radial-gradient(circle at 88% 78%, transparent 0 34px, var(--lk-line) 34px 35px); }
+[data-lk-bg="stripes"] .look-bg { background-image: repeating-linear-gradient(-45deg, transparent 0 18px, var(--lk-line) 18px 19px); }
+[data-lk-bg="stars"] .look-bg { background-image: radial-gradient(var(--gold) 1px, transparent 1.6px), radial-gradient(var(--lk-line) 1.4px, transparent 2px), radial-gradient(var(--gold) 0.8px, transparent 1.4px); background-size: 170px 170px, 110px 110px, 90px 90px; background-position: 0 0, 40px 60px, 70px 20px; animation: lkTwinkle 6s ease-in-out infinite; }
+@keyframes lkTwinkle { 50% { opacity: 0.35; } }
+[data-lk-bg="aurora"] .look-bg { background: radial-gradient(ellipse 55% 38% at 18% 18%, hsl(var(--lk-h) 70% 55% / 0.2), transparent 70%), radial-gradient(ellipse 50% 36% at 82% 28%, hsl(var(--lk-h2) 70% 55% / 0.17), transparent 70%), radial-gradient(ellipse 60% 40% at 50% 92%, color-mix(in srgb, var(--gold) 16%, transparent), transparent 70%); background-size: 140% 140%; animation: lkDrift 22s ease-in-out infinite alternate; }
+@keyframes lkDrift { to { background-position: 40% 30%; } }
+[data-lk-bg="mesh"] .look-bg { background: conic-gradient(from 0deg at 30% 30%, hsl(var(--lk-h) 70% 55% / 0.16), hsl(var(--lk-h2) 70% 55% / 0.14), color-mix(in srgb, var(--gold) 14%, transparent), hsl(var(--lk-h) 70% 55% / 0.16)); filter: blur(60px); animation: lkSpinBg 50s linear infinite; scale: 1.4; }
+@keyframes lkSpinBg { to { rotate: 360deg; } }
+[data-lk-bg="rings"] .look-bg { background-image: repeating-radial-gradient(circle at 50% 120%, transparent 0 40px, var(--lk-line) 40px 41px), repeating-radial-gradient(circle at 50% -20%, transparent 0 60px, var(--lk-line) 60px 61px); }
+[data-lk-bg="bokeh"] .look-bg { background-image: radial-gradient(circle at 12% 20%, hsl(var(--lk-h) 70% 55% / 0.16) 0 60px, transparent 62px), radial-gradient(circle at 80% 14%, hsl(var(--lk-h2) 70% 55% / 0.14) 0 90px, transparent 92px), radial-gradient(circle at 66% 76%, color-mix(in srgb, var(--gold) 16%, transparent) 0 70px, transparent 72px), radial-gradient(circle at 24% 84%, hsl(var(--lk-h) 70% 55% / 0.12) 0 110px, transparent 112px); }
+[data-lk-bg="waves"] .look-bg, [data-lk-bg="crosses"] .look-bg, [data-lk-bg="diamonds"] .look-bg, [data-lk-bg="hex"] .look-bg { background: hsl(var(--lk-h) var(--lk-s) 42% / 0.3); -webkit-mask-repeat: repeat; mask-repeat: repeat; }
+html[data-theme="dark"] [data-lk-bg="waves"] .look-bg, html[data-theme="dark"] [data-lk-bg="crosses"] .look-bg, html[data-theme="dark"] [data-lk-bg="diamonds"] .look-bg, html[data-theme="dark"] [data-lk-bg="hex"] .look-bg { background: hsl(var(--lk-h) var(--lk-s) 65% / 0.22); }
+[data-lk-bg="waves"] .look-bg { -webkit-mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='22'%3E%3Cpath d='M0 11Q20 1 40 11T80 11' fill='none' stroke='black' stroke-width='1.2'/%3E%3C/svg%3E"); mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='22'%3E%3Cpath d='M0 11Q20 1 40 11T80 11' fill='none' stroke='black' stroke-width='1.2'/%3E%3C/svg%3E"); animation: lkSlide 30s linear infinite; }
+[data-lk-bg="crosses"] .look-bg { -webkit-mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='38' height='38'%3E%3Cpath d='M19 14v10M14 19h10' stroke='black' stroke-width='1.4' stroke-linecap='round'/%3E%3C/svg%3E"); mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='38' height='38'%3E%3Cpath d='M19 14v10M14 19h10' stroke='black' stroke-width='1.4' stroke-linecap='round'/%3E%3C/svg%3E"); }
+[data-lk-bg="diamonds"] .look-bg { -webkit-mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='34' height='34'%3E%3Cpath d='M17 3 31 17 17 31 3 17Z' fill='none' stroke='black' stroke-width='1.1'/%3E%3C/svg%3E"); mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='34' height='34'%3E%3Cpath d='M17 3 31 17 17 31 3 17Z' fill='none' stroke='black' stroke-width='1.1'/%3E%3C/svg%3E"); }
+[data-lk-bg="hex"] .look-bg { -webkit-mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='56' height='97'%3E%3Cpath d='M28 2 54 17v30L28 62 2 47V17ZM28 62v35M2 47 0 49M54 47l2 2' fill='none' stroke='black' stroke-width='1.1'/%3E%3C/svg%3E"); mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='56' height='97'%3E%3Cpath d='M28 2 54 17v30L28 62 2 47V17ZM28 62v35M2 47 0 49M54 47l2 2' fill='none' stroke='black' stroke-width='1.1'/%3E%3C/svg%3E"); }
+@keyframes lkSlide { to { -webkit-mask-position: 80px 0; mask-position: 80px 0; } }
+
+/* ---- Texture laid over everything (very faint) --------------------------------- */
+.look-tex {
+  position: fixed;
+  inset: 0;
+  z-index: 80;
+  pointer-events: none;
+  mix-blend-mode: multiply;
+  opacity: 0.09;
+}
+
+html[data-theme="dark"] .look-tex {
+  mix-blend-mode: screen;
+  opacity: 0.06;
+}
+
+.look-tex[data-kind="grain"] { background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 .9 0'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)'/%3E%3C/svg%3E"); }
+.look-tex[data-kind="paper"] { background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='200'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.04 .5' numOctaves='3'/%3E%3CfeColorMatrix values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 .8 0'/%3E%3C/filter%3E%3Crect width='200' height='200' filter='url(%23n)'/%3E%3C/svg%3E"); }
+.look-tex[data-kind="scanlines"] { background-image: repeating-linear-gradient(0deg, #000 0 1px, transparent 1px 3px); opacity: 0.07; }
+.look-tex[data-kind="halftone"] { background-image: radial-gradient(#000 0.8px, transparent 1.2px); background-size: 6px 6px; opacity: 0.07; }
+.look-tex[data-kind="linen"] { background-image: repeating-linear-gradient(0deg, #000 0 1px, transparent 1px 4px), repeating-linear-gradient(90deg, #000 0 1px, transparent 1px 4px); opacity: 0.05; }
+
+/* ---- Mouse + ambient layers ------------------------------------------------------ */
+.look-canvas { position: fixed; inset: 0; width: 100vw; height: 100vh; z-index: 90; pointer-events: none; }
+.look-canvas.look-ambient { z-index: 1; opacity: 0.85; }
+.look-ring { position: fixed; z-index: 90; pointer-events: none; border: 2px solid var(--gold); border-radius: 50%; }
+.look-ripple { width: 12px; height: 12px; margin: -6px 0 0 -6px; animation: lkRipple 0.8s ease-out forwards; }
+@keyframes lkRipple { to { transform: scale(9); opacity: 0; } }
+.look-cursor { left: 0; top: 0; width: 28px; height: 28px; transition: width 0.25s var(--ease-out, ease), height 0.25s var(--ease-out, ease), background-color 0.25s; }
+.look-cursor.big { width: 54px; height: 54px; background: color-mix(in srgb, var(--gold) 20%, transparent); }
+.look-lantern { position: fixed; inset: 0; z-index: 89; pointer-events: none; opacity: 0; transition: opacity 0.4s; background: radial-gradient(circle 260px at var(--lx, 50%) var(--ly, 50%), transparent 0, rgba(3, 14, 9, 0.12) 55%, rgba(3, 14, 9, 0.5) 100%); }
+.look-lantern.on { opacity: 1; }
+
+/* ---- Opening animation -------------------------------------------------------------- */
+.look-intro { position: fixed; inset: 0; z-index: 500; pointer-events: none; overflow: hidden; }
+.li-a, .li-b { position: absolute; background: linear-gradient(var(--lk-ang, 135deg), var(--lk-deep-1, #08150f), var(--lk-deep-2, #0f2a1d)); transition: transform 0.85s cubic-bezier(0.77, 0, 0.18, 1), clip-path 0.9s cubic-bezier(0.77, 0, 0.18, 1), opacity 0.7s ease; }
+.li-b { display: none; }
+.look-intro[data-kind="curtain"] .li-a { inset: 0 50% 0 0; }
+.look-intro[data-kind="curtain"] .li-b { display: block; inset: 0 0 0 50%; }
+.look-intro[data-kind="curtain"].go .li-a { transform: translateX(-101%); }
+.look-intro[data-kind="curtain"].go .li-b { transform: translateX(101%); }
+.look-intro[data-kind="split"] .li-a { inset: 0 0 50% 0; }
+.look-intro[data-kind="split"] .li-b { display: block; inset: 50% 0 0 0; }
+.look-intro[data-kind="split"].go .li-a { transform: translateY(-101%); }
+.look-intro[data-kind="split"].go .li-b { transform: translateY(101%); }
+.look-intro[data-kind="iris"] .li-a { inset: 0; clip-path: circle(150% at var(--ix) var(--iy)); }
+.look-intro[data-kind="iris"].go .li-a { clip-path: circle(0 at var(--ix) var(--iy)); }
+.look-intro[data-kind="rise"] .li-a { inset: 0; }
+.look-intro[data-kind="rise"].go .li-a { transform: translateY(-101%); }
+.look-intro[data-kind="fade"] .li-a { inset: 0; }
+.look-intro[data-kind="fade"].go .li-a { opacity: 0; }
+.li-mark { position: absolute; inset: 0; display: grid; place-content: center; justify-items: center; gap: 0.5rem; color: #fff; text-align: center; animation: lkMark 0.7s var(--ease-out, ease) both; transition: opacity 0.4s ease, scale 0.6s ease; }
+.go .li-mark { opacity: 0; scale: 1.15; }
+.li-mark svg { width: 56px; height: 56px; fill: var(--lk-hi-d, #e0bd6c); filter: drop-shadow(0 0 18px var(--lk-hi-d, #e0bd6c)); animation: lkSpinIn 0.9s var(--ease-out, ease) both; }
+.li-mark b { font-size: clamp(1.2rem, 4vw, 2rem); letter-spacing: -0.02em; }
+.li-mark em { color: var(--lk-hi-d, #e0bd6c); font-style: normal; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; font-size: 0.8rem; }
+@keyframes lkMark { from { opacity: 0; translate: 0 14px; } }
+@keyframes lkSpinIn { from { rotate: -90deg; scale: 0.4; } }
+
+@media (prefers-reduced-motion: reduce) {
+  .look-intro, .look-canvas.look-ambient, .look-blob { display: none; }
+  [data-lk-bg] .look-bg { animation: none !important; }
+}

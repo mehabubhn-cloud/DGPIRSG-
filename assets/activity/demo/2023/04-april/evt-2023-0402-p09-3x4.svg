@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1200" width="900" height="1200" role="img" aria-label="Blood Donation Drive">
+<defs>
+<linearGradient id="g99084" x1="0" y1="0" x2="0.4" y2="1">
+<stop offset="0%" stop-color="#d8f3dc"/>
+<stop offset="68%" stop-color="#52b788"/>
+<stop offset="100%" stop-color="#1b4332"/>
+</linearGradient>
+<linearGradient id="g99084b" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0%" stop-color="rgba(0,0,0,0)"/>
+<stop offset="100%" stop-color="rgba(0,0,0,0.58)"/>
+</linearGradient>
+</defs>
+<rect width="900" height="1200" fill="url(#g99084)"/>
+<circle cx="662.6" cy="291.5" r="90.0" fill="#fefae0" opacity="0.65"/><circle cx="662.6" cy="291.5" r="144.0" fill="#fefae0" opacity="0.18"/><path d="M0 813.2782941162586 Q450 705.2782941162586 900 813.2782941162586 V1200 H0 Z" fill="#1b4332" opacity="0.9"/><circle cx="189" cy="678.2782941162586" r="37.800000000000004" fill="#fefae0" opacity="0.72"/><rect x="145.8" y="718.7782941162586" width="86.4" height="99" rx="27" fill="#52b788" opacity="0.88"/><circle cx="319.5" cy="678.2782941162586" r="37.800000000000004" fill="#fefae0" opacity="0.72"/><rect x="276.3" y="718.7782941162586" width="86.4" height="99" rx="27" fill="#52b788" opacity="0.88"/><circle cx="450" cy="678.2782941162586" r="37.800000000000004" fill="#fefae0" opacity="0.72"/><rect x="406.8" y="718.7782941162586" width="86.4" height="99" rx="27" fill="#52b788" opacity="0.88"/><circle cx="580.5" cy="678.2782941162586" r="37.800000000000004" fill="#fefae0" opacity="0.72"/><rect x="537.3" y="718.7782941162586" width="86.4" height="99" rx="27" fill="#52b788" opacity="0.88"/><circle cx="711" cy="678.2782941162586" r="37.800000000000004" fill="#fefae0" opacity="0.72"/><rect x="667.8" y="718.7782941162586" width="86.4" height="99" rx="27" fill="#52b788" opacity="0.88"/><circle cx="216" cy="768.2782941162586" r="39.599999999999994" fill="#fefae0"/><rect x="171" y="811.4782941162587" width="90" height="108" rx="27" fill="#fefae0" opacity="0.94"/><polygon points="193.5,813.2782941162586 238.5,813.2782941162586 216,862.7782941162586" fill="#f4a261"/><circle cx="333" cy="768.2782941162586" r="39.599999999999994" fill="#fefae0"/><rect x="288" y="811.4782941162587" width="90" height="108" rx="27" fill="#fefae0" opacity="0.94"/><polygon points="310.5,813.2782941162586 355.5,813.2782941162586 333,862.7782941162586" fill="#f4a261"/><circle cx="450" cy="768.2782941162586" r="39.599999999999994" fill="#fefae0"/><rect x="405" y="811.4782941162587" width="90" height="108" rx="27" fill="#fefae0" opacity="0.94"/><polygon points="427.5,813.2782941162586 472.5,813.2782941162586 450,862.7782941162586" fill="#f4a261"/><circle cx="567" cy="768.2782941162586" r="39.599999999999994" fill="#fefae0"/><rect x="522" y="811.4782941162587" width="90" height="108" rx="27" fill="#fefae0" opacity="0.94"/><polygon points="544.5,813.2782941162586 589.5,813.2782941162586 567,862.7782941162586" fill="#f4a261"/><circle cx="684" cy="768.2782941162586" r="39.599999999999994" fill="#fefae0"/><rect x="639" y="811.4782941162587" width="90" height="108" rx="27" fill="#fefae0" opacity="0.94"/><polygon points="661.5,813.2782941162586 706.5,813.2782941162586 684,862.7782941162586" fill="#f4a261"/>
+<rect x="0" y="864" width="900" height="336" fill="url(#g99084b)"/>
+<text x="41" y="80" font-family="system-ui,-apple-system,sans-serif" font-size="23" font-weight="700" letter-spacing="2" fill="#132a13" opacity="0.62">DEMO ILLUSTRATION</text>
+<text x="41" y="1113" font-family="system-ui,-apple-system,sans-serif" font-size="34" font-weight="700" fill="#ffffff">Blood Donation Drive</text>
+<text x="41" y="1142" font-family="system-ui,-apple-system,sans-serif" font-size="23" fill="rgba(255,255,255,0.82)">14 April 2023 · DPI Student Common Area</text>
+</svg>

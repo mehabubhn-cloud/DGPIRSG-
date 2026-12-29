@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1200" width="900" height="1200" role="img" aria-label="Regional Forum">
+<defs>
+<linearGradient id="g74626" x1="0" y1="0" x2="0.4" y2="1">
+<stop offset="0%" stop-color="#d7e8fb"/>
+<stop offset="68%" stop-color="#4f86c6"/>
+<stop offset="100%" stop-color="#1d3557"/>
+</linearGradient>
+<linearGradient id="g74626b" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0%" stop-color="rgba(0,0,0,0)"/>
+<stop offset="100%" stop-color="rgba(0,0,0,0.58)"/>
+</linearGradient>
+</defs>
+<rect width="900" height="1200" fill="url(#g74626)"/>
+<circle cx="364.6" cy="224.9" r="90.0" fill="#f4f9ff" opacity="0.65"/><circle cx="364.6" cy="224.9" r="144.0" fill="#f4f9ff" opacity="0.18"/><path d="M0 759.8864365965128 Q450 651.8864365965128 900 759.8864365965128 V1200 H0 Z" fill="#1d3557" opacity="0.9"/><circle cx="189" cy="624.8864365965128" r="37.800000000000004" fill="#f4f9ff" opacity="0.72"/><rect x="145.8" y="665.3864365965128" width="86.4" height="99" rx="27" fill="#4f86c6" opacity="0.88"/><circle cx="319.5" cy="624.8864365965128" r="37.800000000000004" fill="#f4f9ff" opacity="0.72"/><rect x="276.3" y="665.3864365965128" width="86.4" height="99" rx="27" fill="#4f86c6" opacity="0.88"/><circle cx="450" cy="624.8864365965128" r="37.800000000000004" fill="#f4f9ff" opacity="0.72"/><rect x="406.8" y="665.3864365965128" width="86.4" height="99" rx="27" fill="#4f86c6" opacity="0.88"/><circle cx="580.5" cy="624.8864365965128" r="37.800000000000004" fill="#f4f9ff" opacity="0.72"/><rect x="537.3" y="665.3864365965128" width="86.4" height="99" rx="27" fill="#4f86c6" opacity="0.88"/><circle cx="711" cy="624.8864365965128" r="37.800000000000004" fill="#f4f9ff" opacity="0.72"/><rect x="667.8" y="665.3864365965128" width="86.4" height="99" rx="27" fill="#4f86c6" opacity="0.88"/><circle cx="216" cy="714.8864365965128" r="39.599999999999994" fill="#f4f9ff"/><rect x="171" y="758.0864365965128" width="90" height="108" rx="27" fill="#f4f9ff" opacity="0.94"/><polygon points="193.5,759.8864365965128 238.5,759.8864365965128 216,809.3864365965128" fill="#f4d35e"/><circle cx="333" cy="714.8864365965128" r="39.599999999999994" fill="#f4f9ff"/><rect x="288" y="758.0864365965128" width="90" height="108" rx="27" fill="#f4f9ff" opacity="0.94"/><polygon points="310.5,759.8864365965128 355.5,759.8864365965128 333,809.3864365965128" fill="#f4d35e"/><circle cx="450" cy="714.8864365965128" r="39.599999999999994" fill="#f4f9ff"/><rect x="405" y="758.0864365965128" width="90" height="108" rx="27" fill="#f4f9ff" opacity="0.94"/><polygon points="427.5,759.8864365965128 472.5,759.8864365965128 450,809.3864365965128" fill="#f4d35e"/><circle cx="567" cy="714.8864365965128" r="39.599999999999994" fill="#f4f9ff"/><rect x="522" y="758.0864365965128" width="90" height="108" rx="27" fill="#f4f9ff" opacity="0.94"/><polygon points="544.5,759.8864365965128 589.5,759.8864365965128 567,809.3864365965128" fill="#f4d35e"/><circle cx="684" cy="714.8864365965128" r="39.599999999999994" fill="#f4f9ff"/><rect x="639" y="758.0864365965128" width="90" height="108" rx="27" fill="#f4f9ff" opacity="0.94"/><polygon points="661.5,759.8864365965128 706.5,759.8864365965128 684,809.3864365965128" fill="#f4d35e"/>
+<rect x="0" y="864" width="900" height="336" fill="url(#g74626b)"/>
+<text x="41" y="80" font-family="system-ui,-apple-system,sans-serif" font-size="23" font-weight="700" letter-spacing="2" fill="#102542" opacity="0.62">DEMO ILLUSTRATION</text>
+<text x="41" y="1113" font-family="system-ui,-apple-system,sans-serif" font-size="34" font-weight="700" fill="#ffffff">Regional Forum</text>
+<text x="41" y="1142" font-family="system-ui,-apple-system,sans-serif" font-size="23" fill="rgba(255,255,255,0.82)">22 August 2025 · Regional Training Hall (Demo)</text>
+</svg>

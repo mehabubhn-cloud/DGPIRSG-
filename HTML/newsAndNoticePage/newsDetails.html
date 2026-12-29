@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>DGPIRS | News</title>
+    <link rel="stylesheet" href="../../style/CssComponent/header.css" />
+    <link rel="stylesheet" href="../../style/CssComponent/footer.css" />
+    <link rel="stylesheet" href="../../style/main.css" />
+    <link rel="stylesheet" href="../../style/newsAndNortics/pageFX.css" />
+    <link rel="stylesheet" href="../../style/newsAndNortics/moodStage.css" />
+    <link
+      rel="stylesheet"
+      href="../../style/newsAndNortics/newsDetails/newsDetails.css"
+    />
+  </head>
+  <body data-page="notices">
+    <header id="mainHeader"></header>
+
+    <main class="news-page" id="newsPage" data-mood-page>
+      <!-- not found -->
+      <section class="ns-notfound" id="newsNotFound" hidden>
+        <div class="ns-nf-icon" aria-hidden="true">?</div>
+        <h1>Story not found</h1>
+        <p id="newsNotFoundMessage">
+          This story could not be found or may have been removed.
+        </p>
+        <a href="notice.html" class="ns-btn ns-btn-solid"
+          >&larr; Back to Notice &amp; News</a
+        >
+      </section>
+
+      <div class="ns-shell" id="newsContent">
+        <nav class="ns-topbar" aria-label="Story navigation">
+          <a href="notice.html" class="ns-back" id="nsBack"
+            >&larr; Notice &amp; News</a
+          >
+          <div class="ns-topbar-actions">
+            <button type="button" class="ns-chip-btn" id="nsCopy">
+              Copy link
+            </button>
+            <button type="button" class="ns-chip-btn" id="nsPrint">
+              Print
+            </button>
+          </div>
+        </nav>
+
+        <!-- HERO -->
+        <header class="ns-hero" id="nsHero" data-hero>
+          <img class="ns-hero-img" id="nsHeroImg" alt="" />
+          <div class="ns-hero-shade"></div>
+          <div class="ns-hero-body">
+            <div class="ns-hero-tags" id="nsTags"></div>
+            <h1 id="nsTitle">Loading story...</h1>
+            <p class="ns-hero-lead" id="nsLead"></p>
+            <div class="ns-hero-meta" id="nsMeta"></div>
+          </div>
+        </header>
+
+        <!-- facts strip -->
+        <ul class="ns-facts" id="nsFacts" hidden></ul>
+
+        <div class="ns-layout">
+          <article class="ns-article" id="nsArticle">
+            <div class="ns-body" id="nsBody"></div>
+
+            <blockquote class="ns-quote" id="nsQuote" hidden>
+              <svg viewBox="0 0 48 48" aria-hidden="true">
+                <path
+                  d="M8 28c0-9 5-16 14-18v6c-4 1-7 4-7 8h7v14H8zm20 0c0-9 5-16 14-18v6c-4 1-7 4-7 8h7v14H28z"
+                />
+              </svg>
+              <p id="nsQuoteText"></p>
+              <cite id="nsQuoteBy"></cite>
+            </blockquote>
+
+            <section class="ns-gallery-sec" id="nsGallerySec" hidden>
+              <div class="ns-sec-head">
+                <span class="ns-eyebrow">Photos</span>
+                <h2>From the day</h2>
+              </div>
+              <div class="ns-gallery" id="nsGallery"></div>
+            </section>
+
+            <div class="ns-tagrow" id="nsTagRow" hidden>
+              <span>Tags</span>
+              <div id="nsTagList"></div>
+            </div>
+          </article>
+
+          <aside class="ns-side" aria-label="Story details">
+            <section class="ns-panel" id="nsFactPanel" data-reveal>
+              <div class="ns-sec-head">
+                <span class="ns-eyebrow">The story</span>
+                <h2>At a glance</h2>
+              </div>
+              <dl class="ns-dl" id="nsDl"></dl>
+            </section>
+
+            <section
+              class="ns-panel ns-related-notice"
+              id="nsRelNotice"
+              hidden
+              data-reveal
+            >
+              <div class="ns-sec-head">
+                <span class="ns-eyebrow">Related notice</span>
+                <h2>Official notice</h2>
+              </div>
+              <a class="ns-rn-card" id="nsRelNoticeLink" href="#">
+                <span class="ns-rn-pill" id="nsRnPill"></span>
+                <strong id="nsRnTitle"></strong>
+                <small id="nsRnMeta"></small>
+                <em>Open notice →</em>
+              </a>
+            </section>
+
+            <section class="ns-panel" id="nsMoreSide" data-reveal>
+              <div class="ns-sec-head">
+                <span class="ns-eyebrow">Keep reading</span>
+                <h2>More stories</h2>
+              </div>
+              <div class="ns-more-list" id="nsMoreList"></div>
+            </section>
+          </aside>
+        </div>
+
+        <nav
+          class="ns-pager"
+          id="nsPager"
+          aria-label="Previous and next story"
+          hidden
+        >
+          <a id="nsPrev" href="#" class="ns-pg prev"
+            ><small>← Older story</small><strong></strong
+          ></a>
+          <a id="nsNext" href="#" class="ns-pg next"
+            ><small>Newer story →</small><strong></strong
+          ></a>
+        </nav>
+      </div>
+    </main>
+
+    <!-- lightbox -->
+    <div
+      class="ns-lightbox"
+      id="nsLightbox"
+      hidden
+      role="dialog"
+      aria-modal="true"
+      aria-label="Photo viewer"
+    >
+      <button type="button" class="ns-lb-close" id="lbClose" aria-label="Close">
+        &times;
+      </button>
+      <button
+        type="button"
+        class="ns-lb-nav prev"
+        id="lbPrev"
+        aria-label="Previous photo"
+      >
+        ‹
+      </button>
+      <figure>
+        <img id="lbImg" alt="" />
+        <figcaption id="lbCap"></figcaption>
+      </figure>
+      <button
+        type="button"
+        class="ns-lb-nav next"
+        id="lbNext"
+        aria-label="Next photo"
+      >
+        ›
+      </button>
+    </div>
+
+    <footer id="mainFooter"></footer>
+    <script
+      type="module"
+      src="../../scripts/newsAndNotice/newsDetailsPage/newsDetailsPage.js"
+    ></script>
+  </body>
+</html>

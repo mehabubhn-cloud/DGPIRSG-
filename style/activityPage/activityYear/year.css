@@ -1,0 +1,187 @@
+/* yearPage.css - extras for year.html (loads after activityFX.css) */
+.yrHero .yrNum {
+  font-variant-numeric: tabular-nums;
+  background: linear-gradient(
+    120deg,
+    var(--accent-strong),
+    var(--accent) 50%,
+    var(--gold)
+  );
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+.yrHop {
+  display: flex;
+  gap: 0.6rem;
+  margin-top: 1.1rem;
+}
+.yrHop a {
+  padding: 0.35rem 0.9rem;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  color: var(--text-muted);
+  font-weight: 700;
+  font-size: 0.9rem;
+  text-decoration: none;
+  background: var(--surface);
+  transition:
+    color 0.2s,
+    transform 0.2s;
+}
+.yrHop a:hover {
+  color: var(--accent);
+  transform: translateY(-2px);
+}
+
+/* month ribbon */
+.monRibbon {
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  gap: 0.5rem;
+  align-items: end;
+  padding: 1.2rem 1rem 0.9rem;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg, 20px);
+  background: var(--surface);
+  box-shadow: var(--shadow-sm);
+}
+.monBtn {
+  display: grid;
+  justify-items: center;
+  gap: 0.2rem;
+  padding: 0.2rem 0 0.4rem;
+  border-radius: 12px;
+  color: var(--text);
+  cursor: pointer;
+  background: transparent;
+  border: 0;
+  font: inherit;
+  transition:
+    background 0.2s,
+    transform 0.25s;
+}
+.monBtn:hover:not(:disabled) {
+  background: var(--accent-soft);
+  transform: translateY(-3px);
+}
+.monBtn:disabled {
+  opacity: 0.45;
+  cursor: default;
+}
+.monBar {
+  display: flex;
+  align-items: flex-end;
+  width: 70%;
+  max-width: 44px;
+  height: 120px;
+}
+.monBar i {
+  display: block;
+  width: 100%;
+  height: var(--bh);
+  border-radius: 10px 10px 4px 4px;
+  background: linear-gradient(
+    180deg,
+    hsl(var(--sh) 70% 58%),
+    hsl(var(--sh) 60% 38%)
+  );
+  transform-origin: bottom;
+  animation: monGrow 0.9s var(--ease-out, ease) both;
+}
+.monBtn:nth-child(n) .monBar i {
+  animation-delay: calc(var(--n, 0) * 40ms);
+}
+@keyframes monGrow {
+  from {
+    transform: scaleY(0);
+  }
+}
+.monBtn b {
+  font-size: 0.82rem;
+}
+.monBtn small {
+  font-size: 0.72rem;
+  color: var(--text-muted);
+}
+.activity-page .seasonStrip {
+  margin-top: 1rem;
+}
+
+/* events grouped by month */
+.monGroup {
+  margin-bottom: 2.4rem;
+}
+.monHead {
+  display: flex;
+  align-items: baseline;
+  gap: 0.8rem;
+  margin: 0 0 2rem;
+  padding-left: 0.9rem;
+  border-left: 4px solid hsl(var(--sh) 65% 50%);
+  font-size: 1.5rem;
+  letter-spacing: -0.01em;
+  cursor: pointer;
+}
+.monHead small {
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: var(--text-muted);
+}
+.monHead:hover span {
+  color: var(--accent);
+}
+.yrEmpty {
+  color: var(--text-muted);
+}
+
+/* year picker */
+.yrPicker {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(190px, 1fr));
+  gap: 0.8rem;
+}
+.yrChip {
+  display: grid;
+  gap: 0.15rem;
+  padding: 1rem 1.1rem;
+  border: 1px solid var(--border);
+  border-left: 5px solid hsl(var(--yh, 150) 60% 48%);
+  border-radius: var(--radius-md, 14px);
+  background: var(--surface);
+  color: var(--text);
+  text-decoration: none;
+  box-shadow: var(--shadow-sm);
+  transition:
+    transform 0.3s var(--ease-out, ease),
+    box-shadow 0.3s;
+}
+.yrChip:hover {
+  transform: translateY(-4px) rotate(-0.6deg);
+  box-shadow: var(--shadow-md);
+}
+.yrChip b {
+  font-size: 1.6rem;
+  letter-spacing: -0.02em;
+}
+.yrChip small {
+  color: var(--text-muted);
+}
+.yrChip.on {
+  background: var(--accent-soft);
+  outline: 2px solid var(--accent);
+}
+
+@media (max-width: 760px) {
+  .monRibbon {
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+    row-gap: 1rem;
+  }
+  .monBar {
+    height: 80px;
+  }
+}
+
+.monGroup .evGrid {
+  padding-top: 0.6rem;
+}

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1200" width="900" height="1200" role="img" aria-label="Blood Donor Drive">
+<defs>
+<linearGradient id="g70941" x1="0" y1="0" x2="0.4" y2="1">
+<stop offset="0%" stop-color="#ffe3e8"/>
+<stop offset="68%" stop-color="#c94c67"/>
+<stop offset="100%" stop-color="#541a2b"/>
+</linearGradient>
+<linearGradient id="g70941b" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0%" stop-color="rgba(0,0,0,0)"/>
+<stop offset="100%" stop-color="rgba(0,0,0,0.58)"/>
+</linearGradient>
+</defs>
+<rect width="900" height="1200" fill="url(#g70941)"/>
+<circle cx="216.5" cy="285.2" r="90.0" fill="#fff5f7" opacity="0.65"/><circle cx="216.5" cy="285.2" r="144.0" fill="#fff5f7" opacity="0.18"/><rect x="0" y="803.0173743590714" width="900" height="432.98262564092863" fill="#541a2b" opacity="0.88"/><path d="M450 330 C630 564 621 726 450 726 C279 726 270 564 450 330 Z" fill="#e63946"/><path d="M400.5 591 Q387 654 441 663" fill="none" stroke="#ffffff" stroke-width="16.2" stroke-linecap="round" opacity="0.7"/><rect x="197.99999999999997" y="749.0173743590714" width="504.00000000000006" height="54" rx="9" fill="#fff5f7" opacity="0.9"/>
+<rect x="0" y="864" width="900" height="336" fill="url(#g70941b)"/>
+<text x="41" y="80" font-family="system-ui,-apple-system,sans-serif" font-size="23" font-weight="700" letter-spacing="2" fill="#401220" opacity="0.62">DEMO ILLUSTRATION</text>
+<text x="41" y="1113" font-family="system-ui,-apple-system,sans-serif" font-size="34" font-weight="700" fill="#ffffff">Blood Donor Drive</text>
+<text x="41" y="1142" font-family="system-ui,-apple-system,sans-serif" font-size="23" fill="rgba(255,255,255,0.82)">7 December 2026 · DPI Student Common Area</text>
+</svg>

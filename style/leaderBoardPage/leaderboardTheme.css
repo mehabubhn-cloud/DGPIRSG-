@@ -1,0 +1,719 @@
+/* Leaderboard — the mountain, crowns and motion */
+#mainHeader {
+  position: relative;
+  z-index: 50;
+}
+#mainHeader .site-header {
+  position: relative;
+}
+#footer {
+  position: relative;
+  z-index: 1;
+}
+
+.lbWorld {
+  --s: 0;
+  --rock: #7f93b8;
+  --rock2: #5a6d92;
+  --wood: #3d7a5c;
+  --wood2: #24573f;
+  --ground: #3f8a4f;
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  overflow: hidden;
+  pointer-events: none;
+}
+:root[data-theme="dark"] .lbWorld {
+  --rock: #2a3260;
+  --rock2: #1b2144;
+  --wood: #12323a;
+  --wood2: #0a1f25;
+  --ground: #0e2a20;
+}
+.lbWorld i {
+  display: block;
+  font-style: normal;
+}
+.lbWorld svg {
+  display: block;
+  position: absolute;
+  max-width: none;
+  overflow: visible;
+}
+
+/* four skies, one per height */
+.lbWorld .sky {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  transition: opacity 1s;
+}
+.s0 {
+  background: linear-gradient(#5a8fd8, #a9c8f0 40%, #ffd9a0 75%, #ffc27a);
+}
+.s1 {
+  background: linear-gradient(#2f7fcf, #7fc0ee 45%, #e6f5ff);
+}
+.s2 {
+  background: linear-gradient(#5fb8c4, #bfe8d8 50%, #eef7cf);
+}
+.s3 {
+  background: linear-gradient(#5b4b94, #c9698a 40%, #ff9d66 72%, #ffd08a);
+}
+:root[data-theme="dark"] .s0 {
+  background: linear-gradient(#060922, #1a1f55 50%, #4a3a78);
+}
+:root[data-theme="dark"] .s1 {
+  background: linear-gradient(#040d26, #0f2a55 55%, #27507a);
+}
+:root[data-theme="dark"] .s2 {
+  background: linear-gradient(#04151c, #0b3038 55%, #1c5850);
+}
+:root[data-theme="dark"] .s3 {
+  background: linear-gradient(#09061c, #2a1646 50%, #5a2c50);
+}
+.lbWorld[data-zone="0"] .s0,
+.lbWorld[data-zone="1"] .s1,
+.lbWorld[data-zone="2"] .s2,
+.lbWorld[data-zone="3"] .s3 {
+  opacity: 1;
+}
+
+.stars {
+  position: absolute;
+  inset: 0;
+  display: none;
+}
+:root[data-theme="dark"] .stars {
+  display: block;
+}
+.stars i {
+  position: absolute;
+  left: var(--x);
+  top: var(--y);
+  width: 2px;
+  height: 2px;
+  border-radius: 50%;
+  background: #fff;
+  animation: lbTwinkle 3s var(--d) ease-in-out infinite;
+}
+@keyframes lbTwinkle {
+  50% {
+    opacity: 0.2;
+  }
+}
+
+.orb {
+  position: absolute;
+  top: 14%;
+  left: 9%;
+  width: 84px;
+  height: 84px;
+  border-radius: 50%;
+  translate: 0 calc(var(--s) * 34vh);
+  background: radial-gradient(circle at 38% 36%, #fff6d0, #ffc445 60%, #ff9a2e);
+  box-shadow: 0 0 60px 26px rgba(255, 190, 70, 0.45);
+}
+:root[data-theme="dark"] .orb {
+  background:
+    radial-gradient(circle at 66% 34%, #b9c3e0 0 9px, transparent 10px),
+    radial-gradient(circle at 36% 66%, #c6cfe8 0 12px, transparent 13px),
+    #eef2ff;
+  box-shadow: 0 0 40px 14px rgba(190, 205, 255, 0.4);
+}
+
+/* the mountain sinks behind the forest as you go down */
+.peaks {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 68%;
+  translate: 0 calc(var(--s) * 34%);
+}
+.peaks .back,
+.peaks .front {
+  left: 0;
+  bottom: 0;
+  width: 100%;
+  height: 100%;
+}
+.peaks .front {
+  height: 76%;
+}
+.back .rock {
+  fill: var(--rock);
+}
+.front .rock {
+  fill: var(--rock2);
+}
+.peaks .snow {
+  fill: #f4f8ff;
+}
+:root[data-theme="dark"] .peaks .snow {
+  fill: #8f9cc8;
+}
+/* the flag stands on the front summit: x 410 of 1000, y 170 of 500 */
+.summitFlag {
+  position: absolute;
+  left: 41%;
+  bottom: 50.2%;
+  width: 46px;
+  height: 70px;
+  margin-left: -5px;
+}
+.summitFlag svg {
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+.summitFlag .pole {
+  stroke: #5b4326;
+  stroke-width: 5;
+  stroke-linecap: round;
+}
+.summitFlag .cloth {
+  fill: #e8483b;
+  transform-origin: 8px 20px;
+  animation: lbWave 1.6s ease-in-out infinite alternate;
+}
+@keyframes lbWave {
+  to {
+    transform: skewY(7deg) scaleX(0.86);
+  }
+}
+
+.clouds {
+  position: absolute;
+  inset: 0;
+}
+.clouds i {
+  position: absolute;
+  left: var(--x);
+  top: var(--y);
+  width: var(--w);
+  height: calc(var(--w) * 0.26);
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.75);
+  filter: blur(5px);
+  translate: 0 calc(var(--s) * var(--depth) * -90vh);
+  animation: lbDrift var(--d) ease-in-out infinite alternate;
+}
+.clouds i::before {
+  content: "";
+  position: absolute;
+  left: 20%;
+  bottom: 40%;
+  width: 46%;
+  height: 130%;
+  border-radius: 50%;
+  background: inherit;
+}
+:root[data-theme="dark"] .clouds i {
+  background: rgba(130, 150, 215, 0.14);
+}
+@keyframes lbDrift {
+  to {
+    transform: translateX(90px);
+  }
+}
+
+.birds {
+  position: absolute;
+  top: 24%;
+  left: 0;
+  animation: lbFly 24s linear infinite;
+}
+.birds i {
+  position: absolute;
+  left: calc(var(--i) * -34px);
+  top: calc(var(--i) * var(--i) * 6px - var(--i) * 12px);
+}
+.birds svg {
+  width: 26px;
+  height: 11px;
+  fill: none;
+  stroke: #2b4663;
+  stroke-width: 2.4;
+  stroke-linecap: round;
+  animation: lbFlap 0.8s calc(var(--i) * -0.15s) ease-in-out infinite;
+}
+:root[data-theme="dark"] .birds {
+  display: none;
+}
+@keyframes lbFly {
+  from {
+    transform: translateX(-60px);
+  }
+  to {
+    transform: translateX(110vw);
+  }
+}
+@keyframes lbFlap {
+  50% {
+    transform: scaleY(-0.5);
+  }
+}
+
+/* forest rises in the middle of the climb down */
+.woods {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 42%;
+  translate: 0 calc(clamp(0, (0.65 - var(--s)) * 1.6, 1) * 100%);
+}
+.woods svg {
+  left: 0;
+  bottom: 0;
+  width: 100%;
+  height: 100%;
+}
+.woods .far {
+  fill: var(--wood);
+}
+.woods .near {
+  fill: var(--wood2);
+}
+
+/* base camp at the very bottom */
+.camp {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 180px;
+  translate: 0 calc(clamp(0, (0.86 - var(--s)) * 4, 1) * 115%);
+}
+.camp .ground {
+  left: 0;
+  bottom: 0;
+  width: 100%;
+  height: 70px;
+  fill: var(--ground);
+}
+.camp .tent {
+  bottom: 34px;
+  width: 170px;
+  height: 106px;
+}
+.tent.t1 {
+  left: 4%;
+}
+.tent.t2 {
+  right: 5%;
+  width: 130px;
+  height: 82px;
+}
+.tent .cloth {
+  fill: #e8703c;
+}
+.tent .side {
+  fill: #c4552a;
+}
+.t2 .cloth {
+  fill: #2f8f9d;
+}
+.t2 .side {
+  fill: #22707c;
+}
+.tent .door {
+  fill: #3b2318;
+}
+:root[data-theme="dark"] .tent .door {
+  fill: #ffcf6e;
+}
+.fire {
+  position: absolute;
+  left: calc(4% + 184px);
+  bottom: 26px;
+  width: 58px;
+  height: 58px;
+}
+.fire svg {
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+.fire .log {
+  stroke: #6b4127;
+  stroke-width: 8;
+  stroke-linecap: round;
+}
+.fire .f1 {
+  fill: #ff8a2a;
+}
+.fire .f2 {
+  fill: #ffd95c;
+}
+.fire .flames {
+  transform-origin: 40px 68px;
+  animation: lbFlicker 0.6s ease-in-out infinite alternate;
+}
+.fire i {
+  position: absolute;
+  inset: -80%;
+  border-radius: 50%;
+  background: radial-gradient(
+    closest-side,
+    rgba(255, 180, 80, 0.7),
+    transparent
+  );
+}
+@keyframes lbFlicker {
+  to {
+    transform: scale(0.9, 1.12) skewX(3deg);
+  }
+}
+/* campfire burns at night only */
+:root:not([data-theme="dark"]) .fire .flames,
+:root:not([data-theme="dark"]) .fire i {
+  display: none;
+}
+
+.flies {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  transition: opacity 0.8s;
+}
+:root[data-theme="dark"] .lbWorld[data-zone="2"] .flies,
+:root[data-theme="dark"] .lbWorld[data-zone="3"] .flies {
+  opacity: 1;
+}
+.flies i {
+  position: absolute;
+  left: var(--x);
+  top: var(--y);
+  width: 4px;
+  height: 4px;
+  border-radius: 50%;
+  background: #e8ff8a;
+  box-shadow: 0 0 10px 3px rgba(220, 255, 120, 0.7);
+  animation: lbFirefly 6s var(--d) ease-in-out infinite alternate;
+}
+@keyframes lbFirefly {
+  0% {
+    opacity: 0.1;
+  }
+  50% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 0.2;
+    transform: translate(36px, -44px);
+  }
+}
+
+.confetti {
+  position: absolute;
+  inset: 0;
+}
+.confetti i {
+  position: absolute;
+  top: -20px;
+  left: var(--x);
+  width: 8px;
+  height: 13px;
+  border-radius: 2px;
+  animation: lbFall var(--t) var(--d) ease-in both;
+}
+@keyframes lbFall {
+  to {
+    transform: translate(30px, 108vh) rotate(var(--r));
+  }
+}
+
+/* ---------- top three ---------- */
+.lbCrown {
+  width: 36px;
+  height: 27px;
+  overflow: visible;
+  filter: drop-shadow(0 2px 3px rgba(0, 0, 0, 0.3));
+  animation: lbHover 2.4s ease-in-out infinite;
+}
+.lbCrown.gold {
+  fill: #ffc62e;
+}
+.lbCrown.silver {
+  fill: #b9c4d2;
+}
+.lbCrown.bronze {
+  fill: #cd8146;
+}
+.lbCrown .band {
+  opacity: 0.8;
+}
+.lbCrown .gem {
+  fill: #e8483b;
+}
+.lbCrown.silver .gem {
+  fill: #3f7fe0;
+}
+.lbCrown.bronze .gem {
+  fill: #2e9d6a;
+}
+.lbCrown .shine {
+  stroke: #fff;
+  stroke-width: 3;
+  stroke-linecap: round;
+  fill: none;
+  animation: lbShine 2.4s ease-in-out infinite;
+}
+@keyframes lbHover {
+  50% {
+    transform: translateY(-3px) rotate(-5deg);
+  }
+}
+@keyframes lbShine {
+  0%,
+  40% {
+    opacity: 0;
+    transform: translateX(0);
+  }
+  55% {
+    opacity: 1;
+  }
+  75%,
+  100% {
+    opacity: 0;
+    transform: translateX(20px);
+  }
+}
+
+.top1 .lbCard {
+  --metal: #ffc62e;
+}
+.top2 .lbCard {
+  --metal: #aebbcc;
+}
+.top3 .lbCard {
+  --metal: #cd8146;
+}
+.top1 .lbCard,
+.top2 .lbCard,
+.top3 .lbCard {
+  border-color: var(--metal);
+  border-width: 2px;
+  background: linear-gradient(
+    100deg,
+    color-mix(in srgb, var(--metal) 34%, var(--surface-solid)),
+    var(--surface-solid) 70%
+  );
+}
+.top1 .lbMain {
+  padding-block: 1rem;
+}
+.top1 .lbFace {
+  width: 62px;
+  height: 62px;
+}
+.top1 .lbFace,
+.top2 .lbFace,
+.top3 .lbFace {
+  box-shadow:
+    0 0 0 3px var(--surface-solid),
+    0 0 0 6px currentColor;
+}
+.top1 .lbFace {
+  color: #fff;
+  box-shadow:
+    0 0 0 3px #ffc62e,
+    0 0 18px 6px rgba(255, 198, 46, 0.55);
+}
+.top2 .lbFace {
+  box-shadow: 0 0 0 3px #aebbcc;
+}
+.top3 .lbFace {
+  box-shadow: 0 0 0 3px #cd8146;
+}
+.top1 .lbCard::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: -40%;
+  width: 30%;
+  transform: skewX(-20deg);
+  pointer-events: none;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(255, 255, 255, 0.45),
+    transparent
+  );
+  animation: lbSweep 4s ease-in-out infinite;
+}
+:root[data-theme="dark"] .top1 .lbCard::after {
+  opacity: 0.35;
+}
+@keyframes lbSweep {
+  0%,
+  55% {
+    left: -40%;
+  }
+  100% {
+    left: 130%;
+  }
+}
+
+.lbRow.is-me .lbCard {
+  border-color: var(--accent);
+  border-style: dashed;
+  border-width: 2px;
+}
+.lbRow.ping .lbCard {
+  animation: lbPing 1s ease-out 2;
+}
+@keyframes lbPing {
+  0% {
+    box-shadow: 0 0 0 0 rgba(201, 162, 75, 0.9);
+  }
+  100% {
+    box-shadow: 0 0 0 16px rgba(201, 162, 75, 0);
+  }
+}
+
+/* light that follows the mouse */
+.lbCard::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 0.3s;
+  background: radial-gradient(
+    240px circle at var(--mx, 50%) 30px,
+    rgba(255, 255, 255, 0.28),
+    transparent 70%
+  );
+}
+.lbCard:hover::before {
+  opacity: 1;
+}
+:root[data-theme="dark"] .lbCard::before {
+  background: radial-gradient(
+    240px circle at var(--mx, 50%) 30px,
+    rgba(120, 220, 180, 0.14),
+    transparent 70%
+  );
+}
+
+/* rows rise in 3D the first time they are seen */
+@media (prefers-reduced-motion: no-preference) {
+  .lbRow {
+    opacity: 0;
+    transform: translateY(34px) rotateX(-28deg);
+    transition:
+      opacity 0.5s var(--wait, 0ms),
+      transform 0.65s var(--wait, 0ms) var(--ease-out);
+  }
+  .lbRow.in {
+    opacity: 1;
+    transform: none;
+  }
+  .lbHero > * {
+    animation: lbRise 0.8s var(--ease-out) both;
+  }
+  .lbHero > :nth-child(2) {
+    animation-delay: 0.08s;
+  }
+  .lbHero > :nth-child(3) {
+    animation-delay: 0.16s;
+  }
+  .lbHero > :nth-child(4) {
+    animation-delay: 0.24s;
+  }
+}
+@keyframes lbRise {
+  from {
+    opacity: 0;
+    transform: translateY(24px);
+  }
+}
+
+.lbTop {
+  position: fixed;
+  right: 16px;
+  bottom: 16px;
+  z-index: 6;
+  display: grid;
+  place-items: center;
+  width: 46px;
+  height: 46px;
+  border-radius: 50%;
+  border: 1px solid var(--border);
+  background: var(--surface-solid);
+  color: var(--text);
+  box-shadow: var(--shadow-sm);
+  cursor: pointer;
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(12px);
+  transition: 0.3s;
+}
+.lbTop.show {
+  opacity: 1;
+  visibility: visible;
+  transform: none;
+}
+.lbTop svg {
+  width: 22px;
+  height: 22px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2.4;
+  stroke-linecap: round;
+}
+
+@media (max-width: 760px) {
+  .orb {
+    width: 54px;
+    height: 54px;
+    left: 5%;
+    top: calc(var(--header-h) + 10px);
+  }
+  .camp .tent {
+    width: 110px;
+    height: 70px;
+  }
+  .tent.t2 {
+    width: 90px;
+    height: 58px;
+  }
+  .fire {
+    left: calc(4% + 116px);
+    width: 44px;
+    height: 44px;
+  }
+  .lbCrown {
+    width: 28px;
+    height: 21px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .lbWorld *,
+  .lbWorld *::before,
+  .lbCrown,
+  .lbCrown *,
+  .lbCard,
+  .lbCard::after {
+    animation: none !important;
+    transition: none !important;
+  }
+  .birds,
+  .flies,
+  .confetti,
+  .top1 .lbCard::after {
+    display: none !important;
+  }
+  .woods {
+    height: 26%;
+    translate: none;
+  }
+  .camp {
+    translate: none;
+  }
+}

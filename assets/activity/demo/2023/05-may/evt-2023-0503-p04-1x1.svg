@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1080" width="1080" height="1080" role="img" aria-label="Awareness Campaign">
+<defs>
+<linearGradient id="g4326" x1="0" y1="0" x2="0.4" y2="1">
+<stop offset="0%" stop-color="#ffe3e8"/>
+<stop offset="68%" stop-color="#c94c67"/>
+<stop offset="100%" stop-color="#541a2b"/>
+</linearGradient>
+<linearGradient id="g4326b" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0%" stop-color="rgba(0,0,0,0)"/>
+<stop offset="100%" stop-color="rgba(0,0,0,0.58)"/>
+</linearGradient>
+</defs>
+<rect width="1080" height="1080" fill="url(#g4326)"/>
+<circle cx="439.3" cy="287.9" r="108.0" fill="#fff5f7" opacity="0.65"/><circle cx="439.3" cy="287.9" r="172.8" fill="#fff5f7" opacity="0.18"/><rect x="0" y="747.0264306083322" width="1080" height="376.1735693916678" fill="#541a2b" opacity="0.88"/><path d="M540 216 C756 496.8 745.2 691.2 540 691.2 C334.8 691.2 324 496.8 540 216 Z" fill="#e63946"/><path d="M480.6 529.2 Q464.4 604.8 529.2 615.6" fill="none" stroke="#ffffff" stroke-width="19.439999999999998" stroke-linecap="round" opacity="0.7"/><rect x="237.59999999999997" y="682.2264306083322" width="604.8000000000001" height="64.8" rx="10.8" fill="#fff5f7" opacity="0.9"/>
+<rect x="0" y="778" width="1080" height="302" fill="url(#g4326b)"/>
+<text x="49" y="75" font-family="system-ui,-apple-system,sans-serif" font-size="27" font-weight="700" letter-spacing="2" fill="#401220" opacity="0.62">DEMO ILLUSTRATION</text>
+<text x="49" y="997" font-family="system-ui,-apple-system,sans-serif" font-size="41" font-weight="700" fill="#ffffff">Awareness Campaign</text>
+<text x="49" y="1030" font-family="system-ui,-apple-system,sans-serif" font-size="27" fill="rgba(255,255,255,0.82)">23 May 2023 · DPI Main Gate Plaza</text>
+</svg>

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1200" width="800" height="1200" role="img" aria-label="Orienteering">
+<defs>
+<linearGradient id="g38640" x1="0" y1="0" x2="0.4" y2="1">
+<stop offset="0%" stop-color="#d7e8fb"/>
+<stop offset="68%" stop-color="#4f86c6"/>
+<stop offset="100%" stop-color="#1d3557"/>
+</linearGradient>
+<linearGradient id="g38640b" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0%" stop-color="rgba(0,0,0,0)"/>
+<stop offset="100%" stop-color="rgba(0,0,0,0.58)"/>
+</linearGradient>
+</defs>
+<rect width="800" height="1200" fill="url(#g38640)"/>
+<circle cx="193.1" cy="287.4" r="80.0" fill="#f4f9ff" opacity="0.65"/><circle cx="193.1" cy="287.4" r="128.0" fill="#f4f9ff" opacity="0.18"/><path d="M0 682.4991053193808 L176 506.49910531938076 L384 650.4991053193808 L576 474.49910531938076 L800 634.4991053193808 V1200 H0 Z" fill="#4f86c6" opacity="0.65"/><path d="M0 754.4991053193808 Q320 650.4991053193808 800 762.4991053193808 V1200 H0 Z" fill="#1d3557"/><path d="M352 714.4991053193808 Q496 810.4991053193808 288 922.4991053193808 T448.00000000000006 1200" fill="none" stroke="#f4d35e" stroke-width="36" stroke-linecap="round" opacity="0.78"/><circle cx="352" cy="666.4991053193808" r="20.8" fill="#f4f9ff"/><rect x="334.4" y="690.4991053193808" width="35.199999999999996" height="68" rx="12" fill="#f4f9ff"/><line x1="380" y1="682.4991053193808" x2="396" y2="778.4991053193808" stroke="#f4f9ff" stroke-width="6.4"/><circle cx="440" cy="666.4991053193808" r="20.8" fill="#f4f9ff"/><rect x="422.4" y="690.4991053193808" width="35.199999999999996" height="68" rx="12" fill="#f4f9ff"/><line x1="468" y1="682.4991053193808" x2="484" y2="778.4991053193808" stroke="#f4f9ff" stroke-width="6.4"/>
+<rect x="0" y="864" width="800" height="336" fill="url(#g38640b)"/>
+<text x="36" y="78" font-family="system-ui,-apple-system,sans-serif" font-size="20" font-weight="700" letter-spacing="2" fill="#102542" opacity="0.62">DEMO ILLUSTRATION</text>
+<text x="36" y="1116" font-family="system-ui,-apple-system,sans-serif" font-size="30" font-weight="700" fill="#ffffff">Orienteering</text>
+<text x="36" y="1141" font-family="system-ui,-apple-system,sans-serif" font-size="20" fill="rgba(255,255,255,0.82)">14 September 2024 · Jahangirnagar Green Belt (Demo)</text>
+</svg>

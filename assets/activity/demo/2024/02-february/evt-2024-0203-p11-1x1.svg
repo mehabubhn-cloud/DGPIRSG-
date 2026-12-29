@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1080" width="1080" height="1080" role="img" aria-label="Day Hike">
+<defs>
+<linearGradient id="g47298" x1="0" y1="0" x2="0.4" y2="1">
+<stop offset="0%" stop-color="#d8f3dc"/>
+<stop offset="68%" stop-color="#52b788"/>
+<stop offset="100%" stop-color="#1b4332"/>
+</linearGradient>
+<linearGradient id="g47298b" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0%" stop-color="rgba(0,0,0,0)"/>
+<stop offset="100%" stop-color="rgba(0,0,0,0.58)"/>
+</linearGradient>
+</defs>
+<rect width="1080" height="1080" fill="url(#g47298)"/>
+<circle cx="435.5" cy="201.4" r="108.0" fill="#fefae0" opacity="0.65"/><circle cx="435.5" cy="201.4" r="172.8" fill="#fefae0" opacity="0.18"/><path d="M0 669.3136622652412 Q270 496.5136622652412 594 669.3136622652412 T1080 582.9136622652412 V1080 H0 Z" fill="#1b4332" opacity="0.88"/><ellipse cx="540" cy="507.6" rx="259.2" ry="259.2" fill="none" stroke="#fefae0" stroke-width="8.64" opacity="0.45"/><ellipse cx="540" cy="507.6" rx="183.60000000000002" ry="183.60000000000002" fill="#fefae0" opacity="0.16"/><polygon points="540,313.20000000000005 588.6,507.6 540,702 491.4,507.6" fill="#fefae0" opacity="0.9"/><polygon points="540,313.20000000000005 588.6,507.6 491.4,507.6" fill="#e63946"/>
+<rect x="0" y="778" width="1080" height="302" fill="url(#g47298b)"/>
+<text x="49" y="75" font-family="system-ui,-apple-system,sans-serif" font-size="27" font-weight="700" letter-spacing="2" fill="#132a13" opacity="0.62">DEMO ILLUSTRATION</text>
+<text x="49" y="997" font-family="system-ui,-apple-system,sans-serif" font-size="41" font-weight="700" fill="#ffffff">Day Hike</text>
+<text x="49" y="1030" font-family="system-ui,-apple-system,sans-serif" font-size="27" fill="rgba(255,255,255,0.82)">23 February 2024 · Savar Heritage Trail (Demo)</text>
+</svg>

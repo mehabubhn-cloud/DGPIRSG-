@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1200" width="900" height="1200" role="img" aria-label="Pioneering Training">
+<defs>
+<linearGradient id="g2472" x1="0" y1="0" x2="0.4" y2="1">
+<stop offset="0%" stop-color="#d7e8fb"/>
+<stop offset="68%" stop-color="#4f86c6"/>
+<stop offset="100%" stop-color="#1d3557"/>
+</linearGradient>
+<linearGradient id="g2472b" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0%" stop-color="rgba(0,0,0,0)"/>
+<stop offset="100%" stop-color="rgba(0,0,0,0.58)"/>
+</linearGradient>
+</defs>
+<rect width="900" height="1200" fill="url(#g2472)"/>
+<circle cx="433.5" cy="351.0" r="90.0" fill="#f4f9ff" opacity="0.65"/><circle cx="433.5" cy="351.0" r="144.0" fill="#f4f9ff" opacity="0.18"/><rect x="0" y="726.542447425425" width="900" height="500.45755257457495" fill="#1d3557" opacity="0.9"/><line x1="324" y1="264" x2="180" y2="807.542447425425" stroke="#8d6e63" stroke-width="21.6" stroke-linecap="round"/><line x1="324" y1="264" x2="468" y2="807.542447425425" stroke="#a1887f" stroke-width="21.6" stroke-linecap="round"/><line x1="324" y1="264" x2="333" y2="834.542447425425" stroke="#6d4c41" stroke-width="19.799999999999997" stroke-linecap="round"/><circle cx="324" cy="282" r="36" fill="none" stroke="#f4d35e" stroke-width="16.2"/><circle cx="589.5" cy="528" r="72" fill="none" stroke="#f4f9ff" stroke-width="19.799999999999997"/><circle cx="706.5" cy="528" r="72" fill="none" stroke="#f4d35e" stroke-width="19.799999999999997"/>
+<rect x="0" y="864" width="900" height="336" fill="url(#g2472b)"/>
+<text x="41" y="80" font-family="system-ui,-apple-system,sans-serif" font-size="23" font-weight="700" letter-spacing="2" fill="#102542" opacity="0.62">DEMO ILLUSTRATION</text>
+<text x="41" y="1113" font-family="system-ui,-apple-system,sans-serif" font-size="34" font-weight="700" fill="#ffffff">Pioneering Training</text>
+<text x="41" y="1142" font-family="system-ui,-apple-system,sans-serif" font-size="23" fill="rgba(255,255,255,0.82)">12 March 2025 · DPI Central Field</text>
+</svg>

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1200" width="800" height="1200" role="img" aria-label="Leadership Seminar">
+<defs>
+<linearGradient id="g16821" x1="0" y1="0" x2="0.4" y2="1">
+<stop offset="0%" stop-color="#fae1dd"/>
+<stop offset="68%" stop-color="#d06a52"/>
+<stop offset="100%" stop-color="#5c261b"/>
+</linearGradient>
+<linearGradient id="g16821b" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0%" stop-color="rgba(0,0,0,0)"/>
+<stop offset="100%" stop-color="rgba(0,0,0,0.58)"/>
+</linearGradient>
+</defs>
+<rect width="800" height="1200" fill="url(#g16821)"/>
+<circle cx="628.7" cy="397.3" r="80.0" fill="#fff7f5" opacity="0.65"/><circle cx="628.7" cy="397.3" r="128.0" fill="#fff7f5" opacity="0.18"/><path d="M0 765.0424961447716 Q400 669.0424961447716 800 765.0424961447716 V1200 H0 Z" fill="#5c261b" opacity="0.9"/><circle cx="168.00000000000003" cy="645.0424961447716" r="33.6" fill="#fff7f5" opacity="0.72"/><rect x="129.60000000000002" y="681.0424961447716" width="76.8" height="88" rx="24" fill="#d06a52" opacity="0.88"/><circle cx="284" cy="645.0424961447716" r="33.6" fill="#fff7f5" opacity="0.72"/><rect x="245.6" y="681.0424961447716" width="76.8" height="88" rx="24" fill="#d06a52" opacity="0.88"/><circle cx="400" cy="645.0424961447716" r="33.6" fill="#fff7f5" opacity="0.72"/><rect x="361.6" y="681.0424961447716" width="76.8" height="88" rx="24" fill="#d06a52" opacity="0.88"/><circle cx="516" cy="645.0424961447716" r="33.6" fill="#fff7f5" opacity="0.72"/><rect x="477.6" y="681.0424961447716" width="76.8" height="88" rx="24" fill="#d06a52" opacity="0.88"/><circle cx="632" cy="645.0424961447716" r="33.6" fill="#fff7f5" opacity="0.72"/><rect x="593.6" y="681.0424961447716" width="76.8" height="88" rx="24" fill="#d06a52" opacity="0.88"/><circle cx="192" cy="725.0424961447716" r="35.199999999999996" fill="#fff7f5"/><rect x="152" y="763.4424961447716" width="80" height="96" rx="24" fill="#fff7f5" opacity="0.94"/><polygon points="172,765.0424961447716 212,765.0424961447716 192,809.0424961447716" fill="#ffd166"/><circle cx="296" cy="725.0424961447716" r="35.199999999999996" fill="#fff7f5"/><rect x="256" y="763.4424961447716" width="80" height="96" rx="24" fill="#fff7f5" opacity="0.94"/><polygon points="276,765.0424961447716 316,765.0424961447716 296,809.0424961447716" fill="#ffd166"/><circle cx="400" cy="725.0424961447716" r="35.199999999999996" fill="#fff7f5"/><rect x="360" y="763.4424961447716" width="80" height="96" rx="24" fill="#fff7f5" opacity="0.94"/><polygon points="380,765.0424961447716 420,765.0424961447716 400,809.0424961447716" fill="#ffd166"/><circle cx="504" cy="725.0424961447716" r="35.199999999999996" fill="#fff7f5"/><rect x="464" y="763.4424961447716" width="80" height="96" rx="24" fill="#fff7f5" opacity="0.94"/><polygon points="484,765.0424961447716 524,765.0424961447716 504,809.0424961447716" fill="#ffd166"/><circle cx="608" cy="725.0424961447716" r="35.199999999999996" fill="#fff7f5"/><rect x="568" y="763.4424961447716" width="80" height="96" rx="24" fill="#fff7f5" opacity="0.94"/><polygon points="588,765.0424961447716 628,765.0424961447716 608,809.0424961447716" fill="#ffd166"/>
+<rect x="0" y="864" width="800" height="336" fill="url(#g16821b)"/>
+<text x="36" y="78" font-family="system-ui,-apple-system,sans-serif" font-size="20" font-weight="700" letter-spacing="2" fill="#3d1810" opacity="0.62">DEMO ILLUSTRATION</text>
+<text x="36" y="1116" font-family="system-ui,-apple-system,sans-serif" font-size="30" font-weight="700" fill="#ffffff">Leadership Seminar</text>
+<text x="36" y="1141" font-family="system-ui,-apple-system,sans-serif" font-size="20" fill="rgba(255,255,255,0.82)">13 May 2022 · DPI Conference Hall</text>
+</svg>

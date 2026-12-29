@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1200" width="900" height="1200" role="img" aria-label="Pioneering Training">
+<defs>
+<linearGradient id="g42599" x1="0" y1="0" x2="0.4" y2="1">
+<stop offset="0%" stop-color="#caf0f8"/>
+<stop offset="68%" stop-color="#0096c7"/>
+<stop offset="100%" stop-color="#023e8a"/>
+</linearGradient>
+<linearGradient id="g42599b" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0%" stop-color="rgba(0,0,0,0)"/>
+<stop offset="100%" stop-color="rgba(0,0,0,0.58)"/>
+</linearGradient>
+</defs>
+<rect width="900" height="1200" fill="url(#g42599)"/>
+<circle cx="694.1" cy="220.6" r="90.0" fill="#f0fbff" opacity="0.65"/><circle cx="694.1" cy="220.6" r="144.0" fill="#f0fbff" opacity="0.18"/><path d="M0 788.0736800953746 Q225 644.0736800953746 495.00000000000006 788.0736800953746 T900 716.0736800953746 V1200 H0 Z" fill="#023e8a" opacity="0.88"/><ellipse cx="450" cy="573" rx="216" ry="216" fill="none" stroke="#f0fbff" stroke-width="7.2" opacity="0.45"/><ellipse cx="450" cy="573" rx="153" ry="153" fill="#f0fbff" opacity="0.16"/><polygon points="450,411 490.5,573 450,735 409.5,573" fill="#f0fbff" opacity="0.9"/><polygon points="450,411 490.5,573 409.5,573" fill="#e63946"/>
+<rect x="0" y="864" width="900" height="336" fill="url(#g42599b)"/>
+<text x="41" y="80" font-family="system-ui,-apple-system,sans-serif" font-size="23" font-weight="700" letter-spacing="2" fill="#072a40" opacity="0.62">DEMO ILLUSTRATION</text>
+<text x="41" y="1113" font-family="system-ui,-apple-system,sans-serif" font-size="34" font-weight="700" fill="#ffffff">Pioneering Training</text>
+<text x="41" y="1142" font-family="system-ui,-apple-system,sans-serif" font-size="23" fill="rgba(255,255,255,0.82)">12 March 2021 · DPI Central Field</text>
+</svg>

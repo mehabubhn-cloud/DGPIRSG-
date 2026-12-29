@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1080" width="1080" height="1080" role="img" aria-label="Regional Forum">
+<defs>
+<linearGradient id="g48719" x1="0" y1="0" x2="0.4" y2="1">
+<stop offset="0%" stop-color="#cfe1e5"/>
+<stop offset="68%" stop-color="#5c7d85"/>
+<stop offset="100%" stop-color="#253a40"/>
+</linearGradient>
+<linearGradient id="g48719b" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0%" stop-color="rgba(0,0,0,0)"/>
+<stop offset="100%" stop-color="rgba(0,0,0,0.58)"/>
+</linearGradient>
+</defs>
+<rect width="1080" height="1080" fill="url(#g48719)"/>
+<circle cx="542.6" cy="367.7" r="108.0" fill="#eef6f7" opacity="0.65"/><circle cx="542.6" cy="367.7" r="172.8" fill="#eef6f7" opacity="0.18"/><rect x="0" y="696.4352006122471" width="1080" height="426.764799387753" fill="#253a40"/><rect x="237.59999999999997" y="194.4" width="604.8000000000001" height="367.20000000000005" rx="23.759999999999998" fill="#eef6f7" opacity="0.92"/><rect x="310.176" y="385.34400000000005" width="72.57600000000001" height="117.50400000000002" rx="8.64" fill="#5c7d85"/><rect x="419.03999999999996" y="311.904" width="72.57600000000001" height="190.94400000000002" rx="8.64" fill="#84d2c5"/><rect x="527.904" y="348.624" width="72.57600000000001" height="154.22400000000002" rx="8.64" fill="#253a40" opacity="0.7"/><circle cx="709.344" cy="370.65600000000006" r="73.44000000000001" fill="none" stroke="#5c7d85" stroke-width="23.759999999999998"/><circle cx="216" cy="674.835200612247" r="32.4" fill="#eef6f7" opacity="0.75"/><rect x="178.2" y="709.395200612247" width="75.60000000000001" height="97.2" rx="27" fill="#eef6f7" opacity="0.55"/><circle cx="324" cy="674.835200612247" r="32.4" fill="#eef6f7" opacity="0.75"/><rect x="286.2" y="709.395200612247" width="75.60000000000001" height="97.2" rx="27" fill="#eef6f7" opacity="0.55"/><circle cx="432" cy="674.835200612247" r="32.4" fill="#eef6f7" opacity="0.75"/><rect x="394.2" y="709.395200612247" width="75.60000000000001" height="97.2" rx="27" fill="#eef6f7" opacity="0.55"/><circle cx="540" cy="674.835200612247" r="32.4" fill="#eef6f7" opacity="0.75"/><rect x="502.2" y="709.395200612247" width="75.60000000000001" height="97.2" rx="27" fill="#eef6f7" opacity="0.55"/><circle cx="648" cy="674.835200612247" r="32.4" fill="#eef6f7" opacity="0.75"/><rect x="610.2" y="709.395200612247" width="75.60000000000001" height="97.2" rx="27" fill="#eef6f7" opacity="0.55"/><circle cx="756" cy="674.835200612247" r="32.4" fill="#eef6f7" opacity="0.75"/><rect x="718.2" y="709.395200612247" width="75.60000000000001" height="97.2" rx="27" fill="#eef6f7" opacity="0.55"/><circle cx="864" cy="674.835200612247" r="32.4" fill="#eef6f7" opacity="0.75"/><rect x="826.2" y="709.395200612247" width="75.60000000000001" height="97.2" rx="27" fill="#eef6f7" opacity="0.55"/>
+<rect x="0" y="778" width="1080" height="302" fill="url(#g48719b)"/>
+<text x="49" y="75" font-family="system-ui,-apple-system,sans-serif" font-size="27" font-weight="700" letter-spacing="2" fill="#172529" opacity="0.62">DEMO ILLUSTRATION</text>
+<text x="49" y="997" font-family="system-ui,-apple-system,sans-serif" font-size="41" font-weight="700" fill="#ffffff">Regional Forum</text>
+<text x="49" y="1030" font-family="system-ui,-apple-system,sans-serif" font-size="27" fill="rgba(255,255,255,0.82)">24 August 2023 · Regional Training Hall (Demo)</text>
+</svg>

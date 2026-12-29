@@ -1,0 +1,746 @@
+/* ==========================================================================
+   Questions & Answers theme: six scenes that cross-fade, a wooden signpost,
+   3D cards and reveals. The switch in the dock turns all of it off.
+   ========================================================================== */
+.qaWorld {
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  overflow: hidden;
+  pointer-events: none;
+  --y: 0;
+}
+.qaScene {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  visibility: hidden;
+  transition:
+    opacity 0.9s,
+    visibility 0.9s;
+  --q-sky1: #8fd0f2;
+  --q-sky2: #fbe8bd;
+  --q-hill: #93c9a2;
+  --q-ground: #57a35f;
+  --q-tree: #2f7048;
+  background: linear-gradient(var(--q-sky1), var(--q-sky2));
+}
+.qaScene.on {
+  opacity: 1;
+  visibility: visible;
+}
+.qaScene:not(.on) * {
+  animation-play-state: paused !important;
+}
+.qs-scouting {
+  --q-sky1: #9cc7f5;
+  --q-sky2: #e8f3ff;
+  --q-hill: #9fcbb6;
+  --q-ground: #5f9e72;
+}
+.qs-rover {
+  --q-sky1: #bfe3b4;
+  --q-sky2: #eaf6c6;
+  --q-hill: #6fa56a;
+  --q-ground: #3f7d45;
+  --q-tree: #27613a;
+}
+.qs-join {
+  --q-sky1: #f7b98b;
+  --q-sky2: #fdeac4;
+  --q-hill: #c9a877;
+  --q-ground: #7f9e55;
+}
+.qs-site {
+  --q-sky1: #e9e2fb;
+  --q-sky2: #f6f1e2;
+}
+.qs-fix {
+  --q-sky1: #a9b9c9;
+  --q-sky2: #e3ecf0;
+  --q-hill: #8fb3a0;
+  --q-ground: #5b8f68;
+}
+.qs-ask {
+  --q-sky1: #7b79c4;
+  --q-sky2: #f2c4b0;
+  --q-hill: #6b6295;
+  --q-ground: #46426b;
+  --q-tree: #2f2c4f;
+}
+
+html[data-theme="dark"] .qaScene {
+  --q-sky1: #08131f;
+  --q-sky2: #183247;
+  --q-hill: #173a32;
+  --q-ground: #0f271f;
+  --q-tree: #07170f;
+}
+html[data-theme="dark"] .qs-rover {
+  --q-sky1: #06120c;
+  --q-sky2: #14301f;
+}
+html[data-theme="dark"] .qs-join {
+  --q-sky1: #1d1330;
+  --q-sky2: #5a2f33;
+  --q-hill: #35242f;
+  --q-ground: #1e1a20;
+}
+html[data-theme="dark"] .qs-site {
+  --q-sky1: #15122b;
+  --q-sky2: #1d1b30;
+}
+html[data-theme="dark"] .qs-fix {
+  --q-sky1: #10161d;
+  --q-sky2: #27343f;
+}
+html[data-theme="dark"] .qs-ask {
+  --q-sky1: #070718;
+  --q-sky2: #2a1f44;
+  --q-hill: #1d1a36;
+  --q-ground: #111024;
+  --q-tree: #07060f;
+}
+
+.qsHills {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  max-width: none;
+  height: 32vh;
+}
+.qsSun,
+.qsMoon {
+  position: absolute;
+  top: 14%;
+  right: 9%;
+  width: 76px;
+  height: 76px;
+  border-radius: 50%;
+  translate: 0 calc(var(--y) * 0.03px);
+}
+.qsSun {
+  background: #ffd54a;
+  box-shadow: 0 0 46px 16px rgba(255, 213, 74, 0.45);
+}
+.qsSun.low {
+  top: auto;
+  bottom: 30vh;
+  right: 24%;
+  background: #ff9a3c;
+}
+.qsMoon,
+html[data-theme="dark"] .qsSun {
+  background: #eef2ff;
+  box-shadow: 0 0 34px 8px rgba(214, 226, 255, 0.3);
+}
+.qsStar {
+  position: absolute;
+  width: 3px;
+  height: 3px;
+  border-radius: 50%;
+  background: #fff;
+  opacity: 0;
+  animation: qsTwinkle 3s var(--delay) infinite alternate;
+}
+html[data-theme="dark"] .qsStar,
+.qs-ask .qsStar {
+  opacity: 0.9;
+}
+@keyframes qsTwinkle {
+  from {
+    scale: 0.4;
+  }
+  to {
+    scale: 1.3;
+  }
+}
+.qsCloud {
+  position: absolute;
+  left: 0;
+  width: 130px;
+  height: 36px;
+  border-radius: 40px;
+  background: rgba(255, 255, 255, 0.85);
+  scale: var(--s);
+  animation: qsDrift var(--d) var(--delay) linear infinite;
+}
+.qsCloud::after {
+  content: "";
+  position: absolute;
+  left: 28px;
+  bottom: 12px;
+  width: 62px;
+  height: 52px;
+  border-radius: 50%;
+  background: inherit;
+}
+html[data-theme="dark"] .qsCloud {
+  background: rgba(150, 170, 200, 0.14);
+}
+@keyframes qsDrift {
+  from {
+    translate: -200px 0;
+  }
+  to {
+    translate: 100vw 0;
+  }
+}
+.qsTree {
+  position: absolute;
+  width: 74px;
+  height: 120px;
+  scale: var(--s);
+  transform-origin: 50% 100%;
+}
+.qsTree::before {
+  content: "";
+  position: absolute;
+  inset: 0 0 18px;
+  background: var(--q-tree);
+  clip-path: polygon(
+    50% 0,
+    78% 34%,
+    66% 34%,
+    90% 66%,
+    76% 66%,
+    100% 100%,
+    0 100%,
+    24% 66%,
+    10% 66%,
+    34% 34%,
+    22% 34%
+  );
+}
+.qsTree::after {
+  content: "";
+  position: absolute;
+  left: 32px;
+  bottom: 0;
+  width: 10px;
+  height: 20px;
+  background: #5a3a22;
+}
+.qsTent {
+  position: absolute;
+  width: 110px;
+  height: 74px;
+  scale: var(--s);
+  transform-origin: 50% 100%;
+  background: var(--c);
+  clip-path: polygon(50% 0, 100% 100%, 0 100%);
+}
+.qsTent::after {
+  content: "";
+  position: absolute;
+  inset: 40% 34% 0;
+  background: rgba(0, 0, 0, 0.35);
+  clip-path: polygon(50% 0, 100% 100%, 0 100%);
+}
+.qsFlag {
+  position: absolute;
+  left: 9%;
+  bottom: 8vh;
+  width: 6px;
+  height: 32vh;
+  border-radius: 4px;
+  background: #8a5a32;
+}
+.qsFlag i {
+  position: absolute;
+  top: 4px;
+  left: 6px;
+  width: 74px;
+  height: 46px;
+  background: linear-gradient(120deg, #14684a, #2aa567);
+  transform-origin: 0 50%;
+  animation: qsWave 2.4s ease-in-out infinite alternate;
+}
+@keyframes qsWave {
+  from {
+    transform: skewY(-6deg) scaleX(1);
+  }
+  to {
+    transform: skewY(7deg) scaleX(0.9);
+  }
+}
+.qsFly {
+  position: absolute;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: #fff3a0;
+  box-shadow: 0 0 10px 3px rgba(255, 236, 120, 0.6);
+  animation: qsFloat 6s var(--delay) ease-in-out infinite alternate;
+}
+@keyframes qsFloat {
+  from {
+    translate: 0 0;
+    opacity: 0.2;
+  }
+  to {
+    translate: 30px -40px;
+    opacity: 1;
+  }
+}
+.qsRiver {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 13vh;
+  background:
+    repeating-linear-gradient(
+      100deg,
+      rgba(255, 255, 255, 0) 0 40px,
+      rgba(255, 255, 255, 0.22) 40px 52px
+    ),
+    linear-gradient(#6fb6d6, #3d85ab);
+  animation: qsFlow 9s linear infinite;
+}
+html[data-theme="dark"] .qsRiver {
+  filter: brightness(0.4);
+}
+@keyframes qsFlow {
+  to {
+    background-position:
+      240px 0,
+      0 0;
+  }
+}
+.qsBoat {
+  position: absolute;
+  left: 0;
+  bottom: 8vh;
+  font-size: 2.4rem;
+  animation: qsDrift 46s linear infinite;
+}
+.qsGrid {
+  position: absolute;
+  inset: 0;
+  background-image:
+    linear-gradient(rgba(90, 80, 150, 0.14) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(90, 80, 150, 0.14) 1px, transparent 1px);
+  background-size: 46px 46px;
+  background-position: 0 calc(var(--y) * -0.08px);
+}
+.qsContour {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  max-width: none;
+  height: 100%;
+  fill: none;
+  stroke: rgba(150, 110, 60, 0.34);
+  stroke-width: 1.2;
+}
+.qsCompass {
+  position: absolute;
+  right: 6%;
+  bottom: 10%;
+  font-size: clamp(3rem, 12vw, 8rem);
+  opacity: 0.55;
+  rotate: calc(var(--y) * 0.09deg);
+}
+.qsRainbow {
+  position: absolute;
+  left: 50%;
+  bottom: -30vh;
+  width: 120vw;
+  aspect-ratio: 1;
+  translate: -50% 35%;
+  border-radius: 50%;
+  opacity: 0.35;
+  background: radial-gradient(
+    circle,
+    transparent 55%,
+    #8b5cf6 56% 58%,
+    #3b82f6 58% 60%,
+    #22c55e 60% 62%,
+    #facc15 62% 64%,
+    #f97316 64% 66%,
+    #ef4444 66% 68%,
+    transparent 69%
+  );
+}
+.qsRain {
+  position: absolute;
+  top: -20px;
+  width: 2px;
+  height: 16px;
+  border-radius: 2px;
+  background: rgba(70, 110, 150, 0.45);
+  animation: qsFall var(--d) var(--delay) linear infinite;
+}
+@keyframes qsFall {
+  to {
+    translate: -40px 105vh;
+  }
+}
+.qsLantern {
+  position: absolute;
+  bottom: 14vh;
+  width: 22px;
+  height: 30px;
+  border-radius: 8px;
+  background: #ffd873;
+  border: 3px solid #5a3a22;
+  box-shadow: 0 0 30px 12px rgba(255, 200, 90, 0.45);
+  animation: qsBob 3s var(--delay) ease-in-out infinite alternate;
+}
+@keyframes qsBob {
+  from {
+    translate: 0 -8px;
+    rotate: -5deg;
+  }
+  to {
+    translate: 0 8px;
+    rotate: 5deg;
+  }
+}
+
+/* ---------- the signpost ---------- */
+.qaPost {
+  position: relative;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.6rem;
+  max-width: 420px;
+  margin-inline: auto;
+  padding: 1.4rem 0 2rem;
+  perspective: 800px;
+}
+.qaPole {
+  display: block;
+  position: absolute;
+  left: 50%;
+  top: 0;
+  bottom: 0;
+  width: 16px;
+  translate: -50% 0;
+  border-radius: 8px;
+  background: linear-gradient(90deg, #5c3a1e, #9a6b3f 45%, #5c3a1e);
+}
+.qaPole::before {
+  content: "";
+  position: absolute;
+  left: -5px;
+  top: -10px;
+  width: 26px;
+  height: 16px;
+  border-radius: 50% 50% 4px 4px;
+  background: #7a4f2b;
+}
+.qaPost a {
+  position: relative;
+  width: 66%;
+  padding: 0.7rem 1.2rem;
+  border: 0;
+  border-radius: 4px;
+  background:
+    repeating-linear-gradient(
+      0deg,
+      transparent 0 9px,
+      rgba(70, 40, 15, 0.14) 9px 11px
+    ),
+    linear-gradient(#c8925a, #a06c3c);
+  color: #2b1707;
+  text-shadow: 0 1px 0 rgba(255, 255, 255, 0.35);
+  filter: drop-shadow(0 6px 5px rgba(0, 0, 0, 0.25));
+  transition: transform 0.25s var(--ease-out);
+  animation: qaSwing 0.8s calc(var(--i) * 90ms) backwards var(--ease-out);
+}
+.qaPost a.right {
+  align-self: flex-end;
+  margin-right: 6%;
+  clip-path: polygon(0 0, 90% 0, 100% 50%, 90% 100%, 0 100%);
+  transform: rotate(1.6deg);
+}
+.qaPost a.left {
+  align-self: flex-start;
+  margin-left: 6%;
+  clip-path: polygon(10% 0, 100% 0, 100% 100%, 10% 100%, 0 50%);
+  transform: rotate(-1.6deg);
+}
+.qaPost a:hover {
+  transform: rotate(0) scale(1.07) translateZ(20px);
+}
+#faqPage .qaPost a:focus-visible {
+  outline-offset: -6px;
+}
+@keyframes qaSwing {
+  from {
+    opacity: 0;
+    transform: rotateY(90deg);
+  }
+}
+
+/* ---------- reveals and 3D ---------- */
+body.qa-ready .qaReveal {
+  opacity: 0;
+  translate: 0 26px;
+  transition:
+    opacity 0.55s,
+    translate 0.55s var(--ease-out),
+    transform 0.18s,
+    box-shadow 0.2s,
+    border-color 0.2s;
+  transition-delay:
+    calc(var(--i, 0) * 55ms), calc(var(--i, 0) * 55ms), 0s, 0s, 0s;
+}
+body.qa-ready .qaReveal.seen {
+  opacity: 1;
+  translate: 0 0;
+}
+.qaTilt {
+  transform: perspective(700px) rotateX(var(--rx, 0deg))
+    rotateY(var(--ry, 0deg));
+}
+.qaStep:hover,
+.qaGain:hover,
+.qaTile:hover,
+.qaFix:hover {
+  border-color: hsl(var(--h) 65% 50%);
+  box-shadow: 0 16px 30px rgba(0, 0, 0, 0.18);
+}
+.qaBig,
+.qaTile span,
+.qaFix span {
+  transition:
+    scale 0.25s,
+    rotate 0.25s;
+}
+.qaStep:hover .qaBig,
+.qaGain:hover .qaBig,
+.qaTile:hover span,
+.qaFix:hover span {
+  scale: 1.18;
+  rotate: -6deg;
+}
+.qaStone:hover {
+  transform: translateY(-6px) rotate(-3deg);
+  border-color: var(--gold);
+}
+.qaStep,
+.qaGain,
+.qaTile,
+.qaFix,
+.qaPath li {
+  border-bottom: 4px solid hsl(var(--h) 62% 48%);
+}
+
+.qaBoard {
+  position: relative;
+  border-color: hsl(var(--h) 55% 48%);
+  box-shadow:
+    0 8px 0 hsl(var(--h) 45% 32% / 0.6),
+    var(--shadow-sm);
+}
+.qaBoard::before,
+.qaBoard::after {
+  content: "";
+  position: absolute;
+  top: 12px;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: #8a6a45;
+  box-shadow: inset 0 2px 2px rgba(255, 255, 255, 0.5);
+}
+.qaBoard::before {
+  left: 12px;
+}
+.qaBoard::after {
+  right: 12px;
+}
+.qaBoardIcon {
+  animation: qsBob 3.5s ease-in-out infinite alternate;
+}
+
+/* the trail up the climb fills as you read */
+.qaClimb {
+  --p: 0;
+}
+.qaClimb::before,
+.qaClimb::after {
+  content: "";
+  position: absolute;
+  left: 18px;
+  top: 24px;
+  width: 6px;
+  border-radius: 6px;
+  height: calc(100% - 70px);
+  background: var(--border);
+}
+.qaClimb::after {
+  background: linear-gradient(#2aa567, var(--gold));
+  transform-origin: top;
+  scale: 1 var(--p);
+}
+
+.qaItem {
+  transition:
+    border-color 0.2s,
+    box-shadow 0.2s;
+}
+.qaItem:hover {
+  box-shadow: var(--shadow-sm);
+  border-color: hsl(var(--h) 55% 55%);
+}
+.qaItem[open] .qaAnswer {
+  animation: qaUnfold 0.35s var(--ease-out);
+}
+@keyframes qaUnfold {
+  from {
+    opacity: 0;
+    transform: translateY(-8px);
+  }
+}
+.qaItem.found {
+  animation: qaFound 1.6s;
+}
+@keyframes qaFound {
+  0%,
+  45% {
+    box-shadow: 0 0 0 5px var(--gold);
+  }
+}
+
+#qaPop[open] {
+  animation: qaPopIn 0.3s var(--ease-out);
+}
+@keyframes qaPopIn {
+  from {
+    opacity: 0;
+    transform: perspective(900px) rotateX(-14deg) translateY(24px) scale(0.95);
+  }
+}
+.qaPopBody {
+  animation: qaUnfold 0.3s;
+}
+.qaDone span {
+  animation: qaJump 0.6s var(--ease-out);
+}
+@keyframes qaJump {
+  from {
+    scale: 0.2;
+    rotate: -30deg;
+  }
+  60% {
+    scale: 1.25;
+  }
+}
+.qaPlane {
+  position: absolute;
+  right: 30%;
+  bottom: 40%;
+  font-size: 2rem;
+  pointer-events: none;
+  animation: qaFly 1.4s ease-in forwards;
+}
+@keyframes qaFly {
+  to {
+    translate: 120px -260px;
+    rotate: -20deg;
+    opacity: 0;
+  }
+}
+
+/* ---------- plain look ---------- */
+.qa-plain .qaWorld {
+  display: none;
+}
+.qa-plain .qaPost {
+  flex-direction: row;
+  max-width: 640px;
+  padding-block: 0;
+}
+.qa-plain .qaPole,
+.qa-plain .qaBoard::before,
+.qa-plain .qaBoard::after {
+  display: none;
+}
+.qa-plain .qaPost a,
+.qa-plain .qaPost a.left,
+.qa-plain .qaPost a.right {
+  align-self: auto;
+  width: auto;
+  margin: 0;
+  clip-path: none;
+  transform: none;
+  filter: none;
+  text-shadow: none;
+  background: var(--surface-solid);
+  border: 2px solid var(--border);
+  border-radius: 12px;
+  color: var(--text);
+  animation: none;
+}
+.qa-plain .qaTilt {
+  transform: none;
+}
+.qa-plain .qaStep,
+.qa-plain .qaGain,
+.qa-plain .qaTile,
+.qa-plain .qaFix,
+.qa-plain .qaPath li {
+  border-bottom-width: 1px;
+  border-bottom-color: var(--border);
+  box-shadow: none;
+}
+.qa-plain .qaBoard {
+  border-color: var(--border);
+  box-shadow: none;
+}
+.qa-plain .qaStone {
+  border-radius: 16px;
+  transform: none;
+  box-shadow: none;
+}
+.qa-plain .qaBoardIcon,
+.qa-plain .qaPopBody,
+.qa-plain #qaPop,
+.qa-plain .qaDone span,
+.qa-plain .qaItem[open] .qaAnswer {
+  animation: none;
+}
+body.qa-ready.qa-plain .qaReveal {
+  opacity: 1;
+  translate: 0 0;
+  transition: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .qaWorld *,
+  .qaPost a,
+  .qaBoardIcon,
+  .qaPopBody,
+  #qaPop,
+  .qaDone span,
+  .qaItem .qaAnswer,
+  .qaItem.found {
+    animation: none !important;
+  }
+  .qaScene,
+  .qaReveal,
+  .qaBig,
+  .qaStone,
+  .qaPost a,
+  .qaItem summary i {
+    transition: none !important;
+  }
+  body.qa-ready .qaReveal {
+    opacity: 1;
+    translate: 0 0;
+  }
+  .qsRain,
+  .qsCloud,
+  .qsBoat,
+  .qsFly {
+    display: none;
+  }
+  .qaItem.found {
+    box-shadow: 0 0 0 4px var(--gold);
+  }
+}

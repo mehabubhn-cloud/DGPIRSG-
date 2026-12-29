@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Privacy &amp; Rules | DGPIRS Rover Hub</title>
+    <link rel="stylesheet" href="../../style/main.css" />
+    <link rel="stylesheet" href="../../style/CssComponent/header.css" />
+    <link rel="stylesheet" href="../../style/CssComponent/footer.css" />
+    <link rel="stylesheet" href="../../style/privacyPage/privacy.css" />
+  </head>
+  <body data-page="privacy">
+    <header id="mainHeader"></header>
+
+    <main id="privacyPage">
+      <div class="pvSky" aria-hidden="true">
+        <span class="pvLamp"></span>
+        <svg viewBox="0 0 1200 220" preserveAspectRatio="none">
+          <path
+            class="back"
+            d="M0 130C190 60 390 60 580 120S960 180 1200 70V220H0Z"
+          />
+          <path
+            class="front"
+            d="M0 175C240 120 430 150 660 182S1010 130 1200 165V220H0Z"
+          />
+        </svg>
+      </div>
+
+      <section class="pvHero">
+        <p class="pvKicker">Privacy &amp; Rules</p>
+        <h1>Your details, <span>handled with care</span></h1>
+        <p class="pvLead">
+          What this website keeps, who can see it, and how we treat each other
+          here.
+        </p>
+        <p class="pvSmall" id="pvUpdated"></p>
+      </section>
+
+      <div class="pvDock">
+        <nav id="pvNav" aria-label="Sections">
+          <a href="#s-now"><span aria-hidden="true">📌</span> Today</a>
+          <a href="#s-browser"
+            ><span aria-hidden="true">🧺</span> This browser</a
+          >
+          <a href="#s-later"
+            ><span aria-hidden="true">🔐</span> Who sees what</a
+          >
+          <a href="#s-rules"><span aria-hidden="true">📜</span> Rules</a>
+          <a href="#s-rights"
+            ><span aria-hidden="true">🙋</span> Your choices</a
+          >
+        </nav>
+        <button
+          type="button"
+          class="pvSwitch"
+          id="pvSwitch"
+          role="switch"
+          aria-checked="true"
+          aria-label="Theme"
+        >
+          <i></i>
+        </button>
+      </div>
+
+      <section class="pvSection" id="s-now">
+        <header class="pvHead pvReveal">
+          <h2>The short version</h2>
+          <p>This is a preview of the website.</p>
+        </header>
+        <div class="pvCards" id="pvNow"></div>
+      </section>
+
+      <section class="pvSection" id="s-browser">
+        <header class="pvHead pvReveal">
+          <h2>What this browser is holding</h2>
+          <p>This list is real. It reads your own browser, right now.</p>
+        </header>
+        <ul class="pvStore" id="pvStore"></ul>
+        <div class="pvCentre">
+          <button type="button" class="pvBtn warn" id="pvWipe">
+            Delete everything
+          </button>
+        </div>
+      </section>
+
+      <section class="pvSection" id="s-later">
+        <header class="pvHead pvReveal">
+          <h2>Who will see what</h2>
+          <p>
+            The plan for when the website goes fully live. Tap a line to open
+            it.
+          </p>
+        </header>
+        <div class="pvList" id="pvCollect"></div>
+      </section>
+
+      <section class="pvSection" id="s-rules">
+        <header class="pvHead pvReveal">
+          <h2>Rules of the website</h2>
+          <p>Eight short rules for everyone who uses it.</p>
+        </header>
+        <p class="pvDraft" id="pvDraft">
+          📝 Draft: the group's leaders have not approved these rules yet.
+        </p>
+        <ol class="pvRules" id="pvRules"></ol>
+      </section>
+
+      <section class="pvSection" id="s-rights">
+        <header class="pvHead pvReveal">
+          <h2>Your choices</h2>
+          <p>Your details belong to you.</p>
+        </header>
+        <div class="pvCards" id="pvRights"></div>
+        <p class="pvNote">
+          If you are under 18, talk to a parent or guardian before you share
+          your details.
+        </p>
+        <div class="pvCentre">
+          <a class="pvBtn" href="../../HTML/contactPage/contact.html"
+            >Contact the group</a
+          >
+          <a class="pvBtn ghost" href="../../HTML/settingsPage/settings.html"
+            >Open Settings</a
+          >
+        </div>
+      </section>
+
+      <dialog id="pvPop" tabindex="-1" aria-labelledby="pvPopTitle">
+        <div class="pvPopHead">
+          <h2 id="pvPopTitle"></h2>
+          <button type="button" id="pvClose" aria-label="Close">✕</button>
+        </div>
+        <div class="pvPopBody" id="pvPopBody"></div>
+      </dialog>
+    </main>
+
+    <footer id="footer"></footer>
+    <script type="module" src="../../scripts/privacyPage/privacy.js"></script>
+  </body>
+</html>

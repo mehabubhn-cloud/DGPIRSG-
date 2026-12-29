@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1680 720" width="1680" height="720" role="img" aria-label="Day Hike">
+<defs>
+<linearGradient id="g47566" x1="0" y1="0" x2="0.4" y2="1">
+<stop offset="0%" stop-color="#fde4cf"/>
+<stop offset="68%" stop-color="#f4a261"/>
+<stop offset="100%" stop-color="#6c3b2a"/>
+</linearGradient>
+<linearGradient id="g47566b" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0%" stop-color="rgba(0,0,0,0)"/>
+<stop offset="100%" stop-color="rgba(0,0,0,0.58)"/>
+</linearGradient>
+</defs>
+<rect width="1680" height="720" fill="url(#g47566)"/>
+<circle cx="485.3" cy="142.9" r="72.0" fill="#fff8f0" opacity="0.65"/><circle cx="485.3" cy="142.9" r="115.2" fill="#fff8f0" opacity="0.18"/><path d="M0 458.6608658105135 Q420 343.4608658105135 924.0000000000001 458.6608658105135 T1680 401.06086581051346 V720 H0 Z" fill="#6c3b2a" opacity="0.88"/><ellipse cx="840" cy="338.4" rx="172.79999999999998" ry="172.79999999999998" fill="none" stroke="#fff8f0" stroke-width="5.76" opacity="0.45"/><ellipse cx="840" cy="338.4" rx="122.4" ry="122.4" fill="#fff8f0" opacity="0.16"/><polygon points="840,208.8 872.4,338.4 840,468 807.6,338.4" fill="#fff8f0" opacity="0.9"/><polygon points="840,208.8 872.4,338.4 807.6,338.4" fill="#e63946"/>
+<rect x="0" y="518" width="1680" height="202" fill="url(#g47566b)"/>
+<text x="76" y="51" font-family="system-ui,-apple-system,sans-serif" font-size="18" font-weight="700" letter-spacing="2" fill="#3d2118" opacity="0.62">DEMO ILLUSTRATION</text>
+<text x="76" y="664" font-family="system-ui,-apple-system,sans-serif" font-size="27" font-weight="700" fill="#ffffff">Day Hike</text>
+<text x="76" y="686" font-family="system-ui,-apple-system,sans-serif" font-size="18" fill="rgba(255,255,255,0.82)">22 February 2023 · Purbachal Green Trail (Demo)</text>
+</svg>

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1200" width="800" height="1200" role="img" aria-label="Camp Preparation">
+<defs>
+<linearGradient id="g92715" x1="0" y1="0" x2="0.4" y2="1">
+<stop offset="0%" stop-color="#233245"/>
+<stop offset="68%" stop-color="#483d63"/>
+<stop offset="100%" stop-color="#111824"/>
+</linearGradient>
+<linearGradient id="g92715b" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0%" stop-color="rgba(0,0,0,0)"/>
+<stop offset="100%" stop-color="rgba(0,0,0,0.58)"/>
+</linearGradient>
+</defs>
+<rect width="800" height="1200" fill="url(#g92715)"/>
+<circle cx="393.8" cy="528.5" r="3.3" fill="#ffe8cc" opacity="0.46"/><circle cx="500.1" cy="442.9" r="2.2" fill="#ffe8cc" opacity="0.89"/><circle cx="191.9" cy="543.6" r="2.0" fill="#ffe8cc" opacity="0.82"/><circle cx="582.6" cy="134.4" r="2.8" fill="#ffe8cc" opacity="0.75"/><circle cx="280.4" cy="101.9" r="2.0" fill="#ffe8cc" opacity="0.39"/><circle cx="299.2" cy="383.8" r="1.8" fill="#ffe8cc" opacity="0.36"/><circle cx="747.8" cy="183.6" r="2.2" fill="#ffe8cc" opacity="0.59"/><circle cx="208.0" cy="373.1" r="3.9" fill="#ffe8cc" opacity="0.42"/><circle cx="634.5" cy="89.3" r="2.0" fill="#ffe8cc" opacity="0.54"/><circle cx="607.6" cy="197.5" r="1.8" fill="#ffe8cc" opacity="0.82"/><circle cx="319.6" cy="78.8" r="3.3" fill="#ffe8cc" opacity="0.49"/><circle cx="310.8" cy="275.3" r="3.0" fill="#ffe8cc" opacity="0.36"/><circle cx="370.4" cy="258.2" r="3.6" fill="#ffe8cc" opacity="0.76"/><circle cx="561.4" cy="443.9" r="1.9" fill="#ffe8cc" opacity="0.65"/><circle cx="570.6" cy="260.8" r="56.0" fill="#ffe8cc" opacity="0.9"/><circle cx="590.6" cy="248.8" r="49.6" fill="#233245"/><path d="M0 696.1638763770461 Q200 472.1638763770461 416 632.1638763770461 T800 568.1638763770461 V1200 H0 Z" fill="#483d63" opacity="0.55"/><path d="M0 744.1638763770461 Q240 648.1638763770461 520 736.1638763770461 T800 696.1638763770461 V1200 H0 Z" fill="#111824"/><polygon points="224,584.1638763770461 88,792.1638763770461 360,792.1638763770461" fill="#ff7f2a"/><polygon points="224,584.1638763770461 184,792.1638763770461 264,792.1638763770461" fill="#111824" opacity="0.82"/><polygon points="600,640.1638763770461 512,784.1638763770461 688,784.1638763770461" fill="#ffe8cc" opacity="0.85"/><circle cx="432" cy="816.1638763770461" r="80" fill="#ff9f1c" opacity="0.25"/><path d="M432 752.1638763770461 C480 824.1638763770461 464 872.1638763770461 432 872.1638763770461 C400 872.1638763770461 384 824.1638763770461 432 752.1638763770461 Z" fill="#ff7f2a"/><line x1="392" y1="880.1638763770461" x2="472" y2="856.1638763770461" stroke="#5c3a21" stroke-width="12" stroke-linecap="round"/><line x1="392" y1="856.1638763770461" x2="472" y2="880.1638763770461" stroke="#3d2616" stroke-width="12" stroke-linecap="round"/>
+<rect x="0" y="864" width="800" height="336" fill="url(#g92715b)"/>
+<text x="36" y="78" font-family="system-ui,-apple-system,sans-serif" font-size="20" font-weight="700" letter-spacing="2" fill="#ffffff" opacity="0.62">DEMO ILLUSTRATION</text>
+<text x="36" y="1116" font-family="system-ui,-apple-system,sans-serif" font-size="30" font-weight="700" fill="#ffffff">Camp Preparation</text>
+<text x="36" y="1141" font-family="system-ui,-apple-system,sans-serif" font-size="20" fill="rgba(255,255,255,0.82)">3 November 2021 · DPI North Practice Field</text>
+</svg>

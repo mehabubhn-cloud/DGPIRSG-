@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1080" width="1080" height="1080" role="img" aria-label="Tree Plantation">
+<defs>
+<linearGradient id="g8060" x1="0" y1="0" x2="0.4" y2="1">
+<stop offset="0%" stop-color="#fde4cf"/>
+<stop offset="68%" stop-color="#f4a261"/>
+<stop offset="100%" stop-color="#6c3b2a"/>
+</linearGradient>
+<linearGradient id="g8060b" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0%" stop-color="rgba(0,0,0,0)"/>
+<stop offset="100%" stop-color="rgba(0,0,0,0.58)"/>
+</linearGradient>
+</defs>
+<rect width="1080" height="1080" fill="url(#g8060)"/>
+<circle cx="837.4" cy="210.0" r="108.0" fill="#fff8f0" opacity="0.65"/><circle cx="837.4" cy="210.0" r="172.8" fill="#fff8f0" opacity="0.18"/><path d="M0 670.3301453053951 Q378 562.3301453053951 734.4000000000001 670.3301453053951 T1080 594.7301453053951 V1080 H0 Z" fill="#6c3b2a"/><ellipse cx="270" cy="681.1301453053951" rx="73.44" ry="22.95" fill="#e9c46a" opacity="0.45"/><rect x="258.984" y="486.7301453053951" width="22.032" height="192.77999999999997" rx="8.64" fill="#6c4a32"/><circle cx="270" cy="459.19014530539516" r="87.21" fill="#f4a261"/><circle cx="228.69" cy="505.09014530539514" r="59.67" fill="#52b788" opacity="0.9"/><circle cx="314.064" cy="495.9101453053952" r="55.08" fill="#fff8f0" opacity="0.3"/><ellipse cx="540" cy="681.1301453053951" rx="99.36" ry="31.049999999999997" fill="#e9c46a" opacity="0.45"/><rect x="525.096" y="421.9301453053952" width="29.808" height="260.81999999999994" rx="8.64" fill="#6c4a32"/><circle cx="540" cy="384.6701453053952" r="117.98999999999998" fill="#f4a261"/><circle cx="484.11" cy="446.77014530539515" r="80.73" fill="#52b788" opacity="0.9"/><circle cx="599.616" cy="434.3501453053952" r="74.52" fill="#fff8f0" opacity="0.3"/><ellipse cx="820.8" cy="681.1301453053951" rx="77.76" ry="24.3" fill="#e9c46a" opacity="0.45"/><rect x="809.136" y="475.9301453053952" width="23.328000000000003" height="204.11999999999998" rx="8.64" fill="#6c4a32"/><circle cx="820.8" cy="446.77014530539515" r="92.34" fill="#f4a261"/><circle cx="777.06" cy="495.3701453053951" r="63.18000000000001" fill="#52b788" opacity="0.9"/><circle cx="867.4559999999999" cy="485.65014530539514" r="58.32" fill="#fff8f0" opacity="0.3"/>
+<rect x="0" y="778" width="1080" height="302" fill="url(#g8060b)"/>
+<text x="49" y="75" font-family="system-ui,-apple-system,sans-serif" font-size="27" font-weight="700" letter-spacing="2" fill="#3d2118" opacity="0.62">DEMO ILLUSTRATION</text>
+<text x="49" y="997" font-family="system-ui,-apple-system,sans-serif" font-size="41" font-weight="700" fill="#ffffff">Tree Plantation</text>
+<text x="49" y="1030" font-family="system-ui,-apple-system,sans-serif" font-size="27" fill="rgba(255,255,255,0.82)">5 June 2023 · DPI Botanical &amp; South Lawn</text>
+</svg>

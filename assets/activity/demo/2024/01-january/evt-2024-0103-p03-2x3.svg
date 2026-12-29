@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1200" width="800" height="1200" role="img" aria-label="Clothing Drive">
+<defs>
+<linearGradient id="g97810" x1="0" y1="0" x2="0.4" y2="1">
+<stop offset="0%" stop-color="#ffe5e5"/>
+<stop offset="68%" stop-color="#2d6a4f"/>
+<stop offset="100%" stop-color="#081c15"/>
+</linearGradient>
+<linearGradient id="g97810b" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0%" stop-color="rgba(0,0,0,0)"/>
+<stop offset="100%" stop-color="rgba(0,0,0,0.58)"/>
+</linearGradient>
+</defs>
+<rect width="800" height="1200" fill="url(#g97810)"/>
+<circle cx="447.7" cy="337.5" r="80.0" fill="#fff5f5" opacity="0.65"/><circle cx="447.7" cy="337.5" r="128.0" fill="#fff5f5" opacity="0.18"/><rect x="0" y="811.5903630033135" width="800" height="420.40963699668646" fill="#081c15"/><path d="M144 811.5903630033135 V408.00000000000006 H368 V811.5903630033135" fill="none" stroke="#fff5f5" stroke-width="19.2" opacity="0.85"/><circle cx="256" cy="528" r="76" fill="#e63946" opacity="0.85"/><rect x="512" y="216" width="12.8" height="595.5903630033135" fill="#fff5f5"/><rect x="524.8" y="240" width="200" height="120" rx="6.4" fill="#006a4e"/><circle cx="612" cy="300" r="36.8" fill="#f42a41"/><circle cx="172" cy="787.5903630033135" r="17.599999999999998" fill="#fff5f5" opacity="0.82"/><rect x="152" y="805.1903630033136" width="40" height="72" rx="12" fill="#fff5f5" opacity="0.82"/><circle cx="248" cy="787.5903630033135" r="17.599999999999998" fill="#fff5f5" opacity="0.82"/><rect x="228" y="805.1903630033136" width="40" height="72" rx="12" fill="#fff5f5" opacity="0.82"/><circle cx="324" cy="787.5903630033135" r="17.599999999999998" fill="#fff5f5" opacity="0.82"/><rect x="304" y="805.1903630033136" width="40" height="72" rx="12" fill="#fff5f5" opacity="0.82"/><circle cx="400" cy="787.5903630033135" r="17.599999999999998" fill="#fff5f5" opacity="0.82"/><rect x="380" y="805.1903630033136" width="40" height="72" rx="12" fill="#fff5f5" opacity="0.82"/><circle cx="476" cy="787.5903630033135" r="17.599999999999998" fill="#fff5f5" opacity="0.82"/><rect x="456" y="805.1903630033136" width="40" height="72" rx="12" fill="#fff5f5" opacity="0.82"/><circle cx="552" cy="787.5903630033135" r="17.599999999999998" fill="#fff5f5" opacity="0.82"/><rect x="532" y="805.1903630033136" width="40" height="72" rx="12" fill="#fff5f5" opacity="0.82"/><circle cx="628" cy="787.5903630033135" r="17.599999999999998" fill="#fff5f5" opacity="0.82"/><rect x="608" y="805.1903630033136" width="40" height="72" rx="12" fill="#fff5f5" opacity="0.82"/>
+<rect x="0" y="864" width="800" height="336" fill="url(#g97810b)"/>
+<text x="36" y="78" font-family="system-ui,-apple-system,sans-serif" font-size="20" font-weight="700" letter-spacing="2" fill="#0b241a" opacity="0.62">DEMO ILLUSTRATION</text>
+<text x="36" y="1116" font-family="system-ui,-apple-system,sans-serif" font-size="30" font-weight="700" fill="#ffffff">Clothing Drive</text>
+<text x="36" y="1141" font-family="system-ui,-apple-system,sans-serif" font-size="20" fill="rgba(255,255,255,0.82)">22 January 2024 · Tejgaon Railway Adjacent Area (Demo)</text>
+</svg>

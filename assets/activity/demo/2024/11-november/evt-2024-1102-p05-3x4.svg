@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1200" width="900" height="1200" role="img" aria-label="Night Camp">
+<defs>
+<linearGradient id="g45068" x1="0" y1="0" x2="0.4" y2="1">
+<stop offset="0%" stop-color="#fde4cf"/>
+<stop offset="68%" stop-color="#f4a261"/>
+<stop offset="100%" stop-color="#6c3b2a"/>
+</linearGradient>
+<linearGradient id="g45068b" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0%" stop-color="rgba(0,0,0,0)"/>
+<stop offset="100%" stop-color="rgba(0,0,0,0.58)"/>
+</linearGradient>
+</defs>
+<rect width="900" height="1200" fill="url(#g45068)"/>
+<circle cx="229.3" cy="250.7" r="90.0" fill="#fff8f0" opacity="0.65"/><circle cx="229.3" cy="250.7" r="144.0" fill="#fff8f0" opacity="0.18"/><path d="M0 717.1664400324225 Q225 465.16644003242254 468 645.1664400324225 T900 573.1664400324225 V1200 H0 Z" fill="#f4a261" opacity="0.55"/><path d="M0 771.1664400324225 Q270 663.1664400324225 585 762.1664400324225 T900 717.1664400324225 V1200 H0 Z" fill="#6c3b2a"/><polygon points="252,591.1664400324225 99,825.1664400324225 405,825.1664400324225" fill="#e9c46a"/><polygon points="252,591.1664400324225 207,825.1664400324225 297,825.1664400324225" fill="#6c3b2a" opacity="0.82"/><polygon points="675,654.1664400324225 576,816.1664400324225 774,816.1664400324225" fill="#fff8f0" opacity="0.85"/><circle cx="486" cy="852.1664400324225" r="90" fill="#ff9f1c" opacity="0.25"/><path d="M486 780.1664400324225 C540 861.1664400324225 522 915.1664400324225 486 915.1664400324225 C450 915.1664400324225 432 861.1664400324225 486 780.1664400324225 Z" fill="#ff7f2a"/><line x1="441" y1="924.1664400324225" x2="531" y2="897.1664400324225" stroke="#5c3a21" stroke-width="13.5" stroke-linecap="round"/><line x1="441" y1="897.1664400324225" x2="531" y2="924.1664400324225" stroke="#3d2616" stroke-width="13.5" stroke-linecap="round"/>
+<rect x="0" y="864" width="900" height="336" fill="url(#g45068b)"/>
+<text x="41" y="80" font-family="system-ui,-apple-system,sans-serif" font-size="23" font-weight="700" letter-spacing="2" fill="#3d2118" opacity="0.62">DEMO ILLUSTRATION</text>
+<text x="41" y="1113" font-family="system-ui,-apple-system,sans-serif" font-size="34" font-weight="700" fill="#ffffff">Night Camp</text>
+<text x="41" y="1142" font-family="system-ui,-apple-system,sans-serif" font-size="23" fill="rgba(255,255,255,0.82)">8 November 2024 · Gazipur Pine Grove (Demo)</text>
+</svg>

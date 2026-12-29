@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1680 720" width="1680" height="720" role="img" aria-label="Training Visit">
+<defs>
+<linearGradient id="g47923" x1="0" y1="0" x2="0.4" y2="1">
+<stop offset="0%" stop-color="#233245"/>
+<stop offset="68%" stop-color="#483d63"/>
+<stop offset="100%" stop-color="#111824"/>
+</linearGradient>
+<linearGradient id="g47923b" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0%" stop-color="rgba(0,0,0,0)"/>
+<stop offset="100%" stop-color="rgba(0,0,0,0.58)"/>
+</linearGradient>
+</defs>
+<rect width="1680" height="720" fill="url(#g47923)"/>
+<circle cx="258.8" cy="345.5" r="4.0" fill="#ffe8cc" opacity="0.40"/><circle cx="1033.6" cy="210.7" r="2.8" fill="#ffe8cc" opacity="0.38"/><circle cx="830.3" cy="192.4" r="2.4" fill="#ffe8cc" opacity="0.38"/><circle cx="1125.6" cy="86.8" r="3.1" fill="#ffe8cc" opacity="0.59"/><circle cx="288.4" cy="274.9" r="1.7" fill="#ffe8cc" opacity="0.70"/><circle cx="499.4" cy="119.5" r="2.8" fill="#ffe8cc" opacity="0.58"/><circle cx="947.4" cy="236.4" r="3.7" fill="#ffe8cc" opacity="0.44"/><circle cx="888.1" cy="168.6" r="3.0" fill="#ffe8cc" opacity="0.79"/><circle cx="100.9" cy="276.2" r="3.1" fill="#ffe8cc" opacity="0.64"/><circle cx="310.9" cy="168.6" r="2.8" fill="#ffe8cc" opacity="0.44"/><circle cx="802.7" cy="163.4" r="2.8" fill="#ffe8cc" opacity="0.73"/><circle cx="1015.9" cy="137.4" r="3.1" fill="#ffe8cc" opacity="0.55"/><circle cx="1007.0" cy="221.8" r="2.0" fill="#ffe8cc" opacity="0.87"/><circle cx="570.3" cy="111.8" r="3.3" fill="#ffe8cc" opacity="0.40"/><circle cx="965.7" cy="153.5" r="50.4" fill="#ffe8cc" opacity="0.9"/><circle cx="983.7" cy="142.7" r="44.6" fill="#233245"/><path d="M0 431.58255148977037 Q420 229.98255148977034 873.6 373.98255148977034 T1680 316.3825514897704 V720 H0 Z" fill="#483d63" opacity="0.55"/><path d="M0 474.78255148977036 Q504 388.3825514897704 1092 467.58255148977037 T1680 431.58255148977037 V720 H0 Z" fill="#111824"/><polygon points="681.6,330.7825514897704 559.2,517.9825514897703 804,517.9825514897703" fill="#ff7f2a"/><polygon points="681.6,330.7825514897704 645.6,517.9825514897703 717.6,517.9825514897703" fill="#111824" opacity="0.82"/><polygon points="1020,381.1825514897704 940.8,510.7825514897704 1099.2,510.7825514897704" fill="#ffe8cc" opacity="0.85"/><circle cx="868.8" cy="539.5825514897704" r="72" fill="#ff9f1c" opacity="0.25"/><path d="M868.8 481.9825514897704 C912 546.7825514897704 897.5999999999999 589.9825514897703 868.8 589.9825514897703 C840 589.9825514897703 825.5999999999999 546.7825514897704 868.8 481.9825514897704 Z" fill="#ff7f2a"/><line x1="832.8" y1="597.1825514897704" x2="904.8" y2="575.5825514897704" stroke="#5c3a21" stroke-width="10.799999999999999" stroke-linecap="round"/><line x1="832.8" y1="575.5825514897704" x2="904.8" y2="597.1825514897704" stroke="#3d2616" stroke-width="10.799999999999999" stroke-linecap="round"/>
+<rect x="0" y="518" width="1680" height="202" fill="url(#g47923b)"/>
+<text x="76" y="51" font-family="system-ui,-apple-system,sans-serif" font-size="18" font-weight="700" letter-spacing="2" fill="#ffffff" opacity="0.62">DEMO ILLUSTRATION</text>
+<text x="76" y="664" font-family="system-ui,-apple-system,sans-serif" font-size="27" font-weight="700" fill="#ffffff">Training Visit</text>
+<text x="76" y="686" font-family="system-ui,-apple-system,sans-serif" font-size="18" fill="rgba(255,255,255,0.82)">24 July 2022 · Mouchak Training Centre (Demo Tour)</text>
+</svg>

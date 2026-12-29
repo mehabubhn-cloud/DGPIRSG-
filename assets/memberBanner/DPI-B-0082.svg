@@ -1,0 +1,97 @@
+
+    <svg xmlns="http://www.w3.org/2000/svg"
+      width="1200"
+      height="400"
+      viewBox="0 0 1200 400">
+
+      <defs>
+        
+    <linearGradient id="background"
+      gradientTransform="rotate(300 0.5 0.5)">
+      <stop offset="0%" stop-color="#7f1d1d"/>
+      <stop offset="50%" stop-color="#ea580c"/>
+      <stop offset="100%" stop-color="#facc15"/>
+    </linearGradient>
+
+    <radialGradient id="glow">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+  
+      </defs>
+
+      <rect width="1200" height="400"
+        fill="url(#background)"/>
+
+      <circle cx="1072"
+        cy="336"
+        r="295"
+        fill="url(#glow)"/>
+
+      
+      <circle cx="480" cy="291" r="30"
+        fill="#ffffff" opacity="0.18"/>
+    
+      <circle cx="1068" cy="175" r="107"
+        fill="#ffffff" opacity="0.09"/>
+    
+      <circle cx="1120" cy="346" r="58"
+        fill="#ffffff" opacity="0.09"/>
+    
+      <circle cx="301" cy="318" r="89"
+        fill="#ffffff" opacity="0.13"/>
+    
+      <circle cx="194" cy="7" r="69"
+        fill="#ffffff" opacity="0.11"/>
+    
+      <circle cx="734" cy="327" r="106"
+        fill="#ffffff" opacity="0.08"/>
+    
+      <circle cx="544" cy="301" r="100"
+        fill="#ffffff" opacity="0.22"/>
+    
+      <circle cx="419" cy="384" r="87"
+        fill="#ffffff" opacity="0.21"/>
+    
+      <circle cx="607" cy="331" r="97"
+        fill="#ffffff" opacity="0.21"/>
+    
+      <circle cx="471" cy="384" r="55"
+        fill="#ffffff" opacity="0.20"/>
+    
+      <circle cx="1200" cy="133" r="96"
+        fill="#ffffff" opacity="0.23"/>
+    
+      <circle cx="224" cy="39" r="122"
+        fill="#ffffff" opacity="0.07"/>
+    
+      <circle cx="253" cy="37" r="90"
+        fill="#ffffff" opacity="0.23"/>
+    
+      <circle cx="627" cy="273" r="69"
+        fill="#ffffff" opacity="0.16"/>
+    
+      <circle cx="690" cy="324" r="25"
+        fill="#ffffff" opacity="0.22"/>
+    
+      <circle cx="600" cy="312" r="87"
+        fill="#ffffff" opacity="0.14"/>
+    
+      <circle cx="1050" cy="52" r="100"
+        fill="#ffffff" opacity="0.14"/>
+    
+      <circle cx="1162" cy="69" r="108"
+        fill="#ffffff" opacity="0.10"/>
+    
+      <circle cx="862" cy="10" r="92"
+        fill="#ffffff" opacity="0.11"/>
+    
+
+      <rect width="1200" height="400"
+        fill="none"
+        stroke="#ffffff"
+        stroke-opacity="0.08"
+        stroke-width="2"/>
+
+    </svg>
+  

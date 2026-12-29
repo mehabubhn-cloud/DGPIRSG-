@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" role="img" aria-label="Winter Camp">
+<defs>
+<linearGradient id="g53968" x1="0" y1="0" x2="0.4" y2="1">
+<stop offset="0%" stop-color="#caf0f8"/>
+<stop offset="68%" stop-color="#0096c7"/>
+<stop offset="100%" stop-color="#023e8a"/>
+</linearGradient>
+<linearGradient id="g53968b" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0%" stop-color="rgba(0,0,0,0)"/>
+<stop offset="100%" stop-color="rgba(0,0,0,0.58)"/>
+</linearGradient>
+</defs>
+<rect width="1280" height="720" fill="url(#g53968)"/>
+<circle cx="1019.7" cy="193.1" r="72.0" fill="#f0fbff" opacity="0.65"/><circle cx="1019.7" cy="193.1" r="115.2" fill="#f0fbff" opacity="0.18"/><path d="M0 464.3250115647912 Q320 349.12501156479124 704 464.3250115647912 T1280 406.7250115647912 V720 H0 Z" fill="#023e8a" opacity="0.88"/><ellipse cx="640" cy="338.4" rx="172.79999999999998" ry="172.79999999999998" fill="none" stroke="#f0fbff" stroke-width="5.76" opacity="0.45"/><ellipse cx="640" cy="338.4" rx="122.4" ry="122.4" fill="#f0fbff" opacity="0.16"/><polygon points="640,208.8 672.4,338.4 640,468 607.6,338.4" fill="#f0fbff" opacity="0.9"/><polygon points="640,208.8 672.4,338.4 607.6,338.4" fill="#e63946"/><circle cx="640" cy="345.6" r="68.4" fill="rgba(0,0,0,0.45)" stroke="#fff" stroke-width="5.76"/><polygon points="622,315.36 622,375.84 673.12,345.6" fill="#fff"/><rect x="1121.6" y="36" width="122.4" height="54" rx="26.639999999999997" fill="rgba(0,0,0,0.62)"/><text x="1182.8" y="70.56" font-family="system-ui,sans-serif" font-size="27" font-weight="700" fill="#fff" text-anchor="middle">2:25</text>
+<rect x="0" y="518" width="1280" height="202" fill="url(#g53968b)"/>
+<text x="58" y="51" font-family="system-ui,-apple-system,sans-serif" font-size="18" font-weight="700" letter-spacing="2" fill="#072a40" opacity="0.62">DEMO VIDEO</text>
+<text x="58" y="664" font-family="system-ui,-apple-system,sans-serif" font-size="27" font-weight="700" fill="#ffffff">Winter Camp</text>
+<text x="58" y="686" font-family="system-ui,-apple-system,sans-serif" font-size="18" fill="rgba(255,255,255,0.82)">14 January 2022 · Bhawal Forest Camp Site (Demo)</text>
+</svg>

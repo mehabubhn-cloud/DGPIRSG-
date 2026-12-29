@@ -1,0 +1,1140 @@
+/* ==========================================================================
+   Contact page: layout and the plain standard look.
+   Scenery and 3D effects are in contactTheme.css.
+   ========================================================================== */
+#mainHeader {
+  position: relative;
+  z-index: 50;
+}
+#mainHeader .site-header {
+  position: relative;
+}
+#footer {
+  position: relative;
+  z-index: 1;
+}
+body.ct-locked {
+  overflow: hidden;
+}
+
+#contactPage {
+  position: relative;
+  z-index: 1;
+  padding: 0 var(--gutter) 3rem;
+  text-align: center;
+  color: var(--text);
+}
+#contactPage h1,
+#contactPage h2,
+#contactPage h3 {
+  text-wrap: balance;
+}
+#contactPage :focus-visible {
+  outline: 3px solid var(--gold);
+  outline-offset: 3px;
+}
+#contactPage a {
+  color: inherit;
+}
+#contactPage svg {
+  max-width: none;
+}
+
+#contactPage input,
+#contactPage textarea {
+  display: block;
+  width: 100%;
+  min-width: 0;
+  margin-top: 0.25rem;
+  padding: 0.7rem 0.8rem;
+  border-radius: 14px;
+  border: 2px solid var(--border);
+  background: var(--bg);
+  color: var(--text);
+  font: 500 1rem var(--font-sans);
+}
+#contactPage textarea {
+  resize: vertical;
+}
+
+/* ---------- buttons ---------- */
+#contactPage .ctBtn {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  gap: 0.35rem;
+  min-height: 46px;
+  padding: 0 1.2rem;
+  border: 2px solid transparent;
+  border-radius: var(--radius-pill);
+  background: var(--ct-main, #0f6b5c);
+  color: #fff;
+  font: 800 0.9rem var(--font-sans);
+  text-decoration: none;
+  cursor: pointer;
+  transition: translate 0.15s;
+}
+#contactPage .ctBtn:hover {
+  translate: 0 -2px;
+}
+#contactPage .ctBtn:active {
+  translate: 0 1px;
+}
+#contactPage .ctBtn.ghost {
+  background: var(--surface-solid);
+  border-color: var(--border);
+  color: var(--text);
+}
+#contactPage .ctBtn.wa {
+  background: #17703f;
+}
+#contactPage .ctBtn.small {
+  min-height: 38px;
+  padding: 0 0.9rem;
+  font-size: 0.78rem;
+}
+.ctRow {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem;
+  margin-top: 0.8rem;
+}
+.ctCentre {
+  justify-content: center;
+}
+.ctSmall {
+  margin: 0.6rem 0 0;
+  font-size: 0.8rem;
+  line-height: 1.6;
+  color: var(--text-muted);
+}
+
+/* ---------- top ---------- */
+.ctHero {
+  max-width: 760px;
+  margin: 0 auto;
+  padding: clamp(2rem, 6vw, 4rem) 0 2rem;
+}
+.ctKicker {
+  display: inline-block;
+  margin: 0 0 0.8rem;
+  padding: 0.4rem 1rem;
+  border-radius: var(--radius-pill);
+  background: var(--surface-solid);
+  border: 1px solid var(--border);
+  font-size: 0.72rem;
+  font-weight: 800;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+.ctHero h1 {
+  margin: 0;
+  font-size: clamp(2.2rem, 8vw, 4.2rem);
+  line-height: 1.1;
+}
+.ctHero h1 span {
+  color: var(--ct-main, #0f6b5c);
+}
+html[data-theme="dark"] .ctHero h1 span {
+  color: #6fdcc4;
+}
+.ctLead {
+  max-width: 30rem;
+  margin: 0.9rem auto 1.2rem;
+  line-height: 1.7;
+}
+.ctNow {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.9rem;
+  max-width: 100%;
+  padding: 0.8rem 1.2rem;
+  border-radius: 22px;
+  background: var(--surface-solid);
+  border: 1px solid var(--border);
+  box-shadow: var(--shadow-sm);
+  text-align: left;
+}
+.ctClock {
+  flex: none;
+  width: 58px;
+  height: 58px;
+}
+.ctClock .face {
+  fill: var(--bg);
+  stroke: var(--ct-main, #0f6b5c);
+  stroke-width: 5;
+}
+.ctClock .ticks {
+  stroke: var(--text-muted);
+  stroke-width: 3;
+}
+.ctClock line {
+  stroke: var(--text);
+  stroke-linecap: round;
+  transform-origin: 50px 50px;
+}
+.ctClock .h {
+  stroke-width: 6;
+}
+.ctClock .m {
+  stroke-width: 4;
+}
+.ctClock .pin {
+  fill: #c42638;
+}
+.ctTime {
+  margin: 0;
+  font-size: 0.9rem;
+  font-weight: 800;
+  line-height: 1.5;
+}
+.ctOpen {
+  margin: 0.15rem 0 0;
+  font-size: 0.8rem;
+  line-height: 1.5;
+}
+.ctOpen::before {
+  content: "";
+  display: inline-block;
+  width: 9px;
+  height: 9px;
+  margin-right: 0.4rem;
+  border-radius: 50%;
+  background: #d38a1b;
+}
+.ctOpen.yes::before {
+  background: #1f9d5f;
+}
+
+/* signpost */
+.ctPost {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.6rem;
+  margin-top: 1.8rem;
+}
+#contactPage .ctPost a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  width: min(100%, 290px);
+  min-height: 52px;
+  padding: 0 1.6rem;
+  border-radius: 14px;
+  background: var(--surface-solid);
+  border: 2px solid var(--border);
+  font-weight: 800;
+  text-decoration: none;
+}
+
+/* ---------- section buttons ---------- */
+.ctDock {
+  position: sticky;
+  top: 8px;
+  z-index: 30;
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  width: fit-content;
+  max-width: 100%;
+  margin: 0 auto;
+  padding: 0.35rem 0.6rem 0.35rem 0.35rem;
+  border-radius: var(--radius-pill);
+  background: var(--surface-solid);
+  border: 1px solid var(--border);
+  box-shadow: 0 10px 28px rgba(0, 0, 0, 0.16);
+}
+#ctNav {
+  display: flex;
+  gap: 0.2rem;
+  min-width: 0;
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+#ctNav::-webkit-scrollbar {
+  display: none;
+}
+#contactPage #ctNav a {
+  flex: none;
+  padding: 0.55rem 0.85rem;
+  border-radius: var(--radius-pill);
+  color: var(--text);
+  font-size: 0.82rem;
+  font-weight: 800;
+  text-decoration: none;
+  white-space: nowrap;
+}
+#ctNav a:hover {
+  background: var(--surface-hover);
+}
+#contactPage #ctNav a.on {
+  background: var(--ct-main, #0f6b5c);
+  color: #fff;
+}
+#contactPage #ctNav a:focus-visible {
+  outline-offset: -3px;
+}
+.ctSwitch {
+  flex: none;
+  position: relative;
+  width: 44px;
+  height: 26px;
+  border: 0;
+  border-radius: 26px;
+  background: var(--border);
+  cursor: pointer;
+}
+.ctSwitch i {
+  position: absolute;
+  top: 3px;
+  left: 3px;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background: #fff;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.4);
+  transition: translate 0.2s;
+}
+.ctSwitch[aria-checked="true"] {
+  background: var(--ct-main, #0f6b5c);
+}
+.ctSwitch[aria-checked="true"] i {
+  translate: 18px 0;
+}
+
+/* ---------- sections ---------- */
+.ctSection {
+  max-width: 1040px;
+  margin: 0 auto;
+  padding: 3.5rem 0 1rem;
+  scroll-margin-top: 70px;
+}
+.ctHead {
+  max-width: 560px;
+  margin: 0 auto 1.6rem;
+  padding: 1.2rem;
+  border-radius: 22px;
+  background: var(--surface-solid);
+  border: 1px solid var(--border);
+}
+.ctHead p {
+  margin: 0;
+  font-size: 0.7rem;
+  font-weight: 800;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+}
+.ctHead h2 {
+  margin: 0.2rem 0 0.4rem;
+  font-size: clamp(1.6rem, 5vw, 2.4rem);
+  line-height: 1.2;
+}
+.ctHead span {
+  display: block;
+  font-size: 0.92rem;
+  line-height: 1.6;
+  color: var(--text-muted);
+}
+.ctSub {
+  display: table;
+  margin: 2.2rem auto 1rem;
+  padding: 0.45rem 1.2rem;
+  border-radius: var(--radius-pill);
+  background: var(--surface-solid);
+  border: 1px solid var(--border);
+  font-size: 1.05rem;
+}
+.ctPanel {
+  min-width: 0;
+  padding: 1.3rem;
+  border-radius: 22px;
+  background: var(--surface-solid);
+  border: 1px solid var(--border);
+  box-shadow: var(--shadow-sm);
+  text-align: left;
+}
+
+/* contact cards */
+.ctCards {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1rem;
+}
+.ctContact {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  flex: 1 1 260px;
+  max-width: 330px;
+  min-width: 0;
+  padding: 1.4rem 1rem 1.2rem;
+  border-radius: 24px;
+  background: var(--surface-solid);
+  border: 1px solid var(--border);
+  box-shadow: var(--shadow-sm);
+}
+.ctContact.best {
+  border: 2px solid var(--ct-main, #0f6b5c);
+}
+.ctIcon {
+  display: grid;
+  place-items: center;
+  width: 62px;
+  height: 62px;
+  border-radius: 20px;
+  background: var(--bg);
+  border: 1px solid var(--border);
+  font-size: 1.8rem;
+}
+.ctContact h3 {
+  margin: 0.7rem 0 0.2rem;
+  font-size: 1.05rem;
+}
+.ctValue {
+  margin: 0 0 0.6rem;
+  max-width: 100%;
+  font-size: 0.9rem;
+  font-weight: 700;
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+}
+.ctBadge {
+  margin-top: auto;
+  padding: 0.25rem 0.8rem;
+  border-radius: var(--radius-pill);
+  border: 1px dashed var(--border);
+  background: none;
+  color: var(--text-muted);
+  font: 800 0.72rem var(--font-sans);
+  cursor: pointer;
+}
+.ctBadge:hover {
+  color: var(--text);
+  border-color: currentColor;
+}
+
+/* postcard */
+.ctWrite {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: start;
+  gap: 1.2rem;
+}
+.ctPanel label {
+  display: block;
+  min-width: 0;
+  margin-bottom: 0.7rem;
+  font-size: 0.78rem;
+  font-weight: 800;
+}
+.ctLabel {
+  margin: 0 0 0.5rem;
+  font-size: 0.78rem;
+  font-weight: 800;
+}
+.ctTopics {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+}
+.ctTopics button {
+  min-height: 40px;
+  padding: 0 0.85rem;
+  border-radius: var(--radius-pill);
+  border: 2px solid var(--border);
+  background: var(--bg);
+  color: var(--text);
+  font: 800 0.8rem var(--font-sans);
+  cursor: pointer;
+}
+.ctTopics [aria-pressed="true"] {
+  background: var(--ct-main, #0f6b5c);
+  border-color: var(--ct-main, #0f6b5c);
+  color: #fff;
+}
+.ctHint {
+  margin: 0.6rem 0 0.8rem;
+  font-size: 0.82rem;
+  line-height: 1.6;
+  color: var(--text-muted);
+}
+.ctHint a {
+  font-weight: 800;
+}
+.ctLeft {
+  margin: -0.4rem 0 0;
+  text-align: right;
+  font-size: 0.74rem;
+  color: var(--text-muted);
+}
+.ctErr {
+  min-height: 1.2em;
+  margin: 0.3rem 0 0;
+  font-size: 0.84rem;
+  font-weight: 700;
+  color: #b81f31;
+}
+html[data-theme="dark"] .ctErr {
+  color: #ff8b96;
+}
+.ctSide {
+  position: relative;
+  min-width: 0;
+}
+.ctCardWrap {
+  min-width: 0;
+}
+.ctPostcard {
+  display: grid;
+  text-align: left;
+}
+.ctBack,
+.ctFront {
+  grid-area: 1 / 1;
+  min-width: 0;
+  border-radius: 16px;
+  background: #fffaf0;
+  color: #2f2418;
+  box-shadow: 0 16px 34px rgba(30, 30, 20, 0.2);
+}
+.ctBack {
+  display: grid;
+  grid-template-columns: 1.45fr 1fr;
+  min-height: 300px;
+  border: 10px solid #fffaf0;
+  outline: 1px solid #e4d8c0;
+  outline-offset: -5px;
+}
+.ctText {
+  min-width: 0;
+  padding: 0.7rem 0.8rem 0.7rem 0.4rem;
+  border-right: 2px solid #d9cbae;
+}
+.ctText p {
+  margin: 0;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  font: 600 0.86rem/1.7 var(--font-sans);
+}
+.ctAddr {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 0.6rem;
+  min-width: 0;
+  padding: 0.5rem 0.2rem 0.6rem 0.8rem;
+}
+.ctAddr p {
+  align-self: stretch;
+  margin: 0;
+  font-size: 0.76rem;
+  line-height: 1.9;
+  overflow-wrap: anywhere;
+}
+.ctStamp {
+  display: grid;
+  place-items: center;
+  align-content: center;
+  width: 58px;
+  height: 68px;
+  background: #2f7d6c;
+  border: 3px dashed #fffaf0;
+  outline: 3px solid #2f7d6c;
+  color: #fff;
+  font-size: 0.6rem;
+  font-weight: 900;
+  letter-spacing: 0.1em;
+}
+.ctStamp b {
+  font-size: 1.6rem;
+}
+.ctMark {
+  display: grid;
+  place-items: center;
+  width: 84px;
+  height: 84px;
+  border-radius: 50%;
+  border: 2px solid #8a3b32;
+  color: #8a3b32;
+  font-size: 0.58rem;
+  font-weight: 900;
+  line-height: 1.6;
+  text-align: center;
+  rotate: -14deg;
+  opacity: 0.8;
+}
+.ctFront {
+  display: none;
+  position: relative;
+  overflow: hidden;
+  background: #bfe3f2;
+}
+.ctFront svg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+.ctFront p {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0.7rem;
+  margin: 0 auto;
+  width: max-content;
+  max-width: 92%;
+  padding: 0.35rem 1rem;
+  border-radius: 30px;
+  background: #fffaf0;
+  font-weight: 900;
+  font-size: 0.95rem;
+}
+.turned .ctBack {
+  visibility: hidden;
+}
+.turned .ctFront {
+  display: block;
+}
+.ctPlane {
+  position: absolute;
+  left: 0;
+  top: 40%;
+  font-size: 2.6rem;
+  color: var(--ct-main, #0f6b5c);
+  opacity: 0;
+  pointer-events: none;
+}
+
+/* compass map */
+.ctFind {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: start;
+  gap: 1.2rem;
+}
+.ctRadar {
+  min-width: 0;
+  padding: 0.8rem;
+  border-radius: 26px;
+  background: var(--surface-solid);
+  border: 1px solid var(--border);
+}
+.ctRadar svg {
+  display: block;
+  width: 100%;
+  max-width: 420px !important;
+  height: auto;
+  margin: 0 auto;
+}
+.ctRadar .ring {
+  fill: none;
+  stroke: var(--border);
+  stroke-width: 1.5;
+  stroke-dasharray: 4 5;
+}
+.ctRadar .cross {
+  fill: none;
+  stroke: var(--border);
+  stroke-width: 1;
+}
+.ctRadar text {
+  text-anchor: middle;
+  font-family: var(--font-sans);
+}
+.ctRadar .card {
+  fill: var(--text);
+  font-size: 15px;
+  font-weight: 900;
+}
+.ctRadar .scale {
+  fill: var(--text-muted);
+  font-size: 9px;
+  font-weight: 700;
+  text-anchor: start;
+}
+.ctRadar .sweep {
+  display: none;
+}
+.ctRadar .needle {
+  transform-origin: 180px 180px;
+  transition: rotate 0.7s cubic-bezier(0.3, 1.5, 0.5, 1);
+  opacity: 0.55;
+}
+.ctRadar .needle .n {
+  fill: #c42638;
+}
+.ctRadar .needle .s {
+  fill: #8b97a3;
+}
+.ctRadar .home circle {
+  fill: var(--ct-main, #0f6b5c);
+  stroke: var(--gold);
+  stroke-width: 3;
+}
+.ctRadar .home text,
+.ctRadar .place text {
+  font-size: 15px;
+}
+.ctRadar .place {
+  cursor: pointer;
+}
+.ctRadar .place circle {
+  fill: var(--bg);
+  stroke: var(--border);
+  stroke-width: 2;
+}
+.ctRadar .place:hover circle,
+.ctRadar .place.on circle {
+  stroke: var(--gold);
+  stroke-width: 4;
+}
+address {
+  font-style: normal;
+  font-size: 1rem;
+  line-height: 1.8;
+}
+.ctNear {
+  list-style: none;
+  margin: 1rem 0 0;
+  padding: 0;
+}
+.ctNear button {
+  display: flex;
+  align-items: center;
+  gap: 0.7rem;
+  width: 100%;
+  margin-bottom: 0.4rem;
+  padding: 0.6rem 0.8rem;
+  border-radius: 14px;
+  border: 2px solid var(--border);
+  background: var(--bg);
+  color: var(--text);
+  font: 500 0.85rem/1.4 var(--font-sans);
+  text-align: left;
+  cursor: pointer;
+}
+.ctNear button b {
+  flex: 1;
+  min-width: 0;
+}
+.ctNear button small {
+  flex: none;
+  color: var(--text-muted);
+  font-weight: 700;
+}
+.ctNear [aria-pressed="true"] {
+  border-color: var(--ct-main, #0f6b5c);
+}
+.ctSay {
+  margin: 0.4rem 0 0;
+  font-weight: 800;
+  font-size: 0.86rem;
+  line-height: 1.6;
+}
+.ctSay:empty {
+  display: none;
+}
+.ctLive {
+  margin-top: 1.2rem;
+}
+.ctLive > .ctSmall {
+  display: table;
+  margin: 0.6rem auto 0;
+  padding: 0.2rem 0.8rem;
+  border-radius: 12px;
+  background: var(--surface-solid);
+}
+.ctLive iframe {
+  display: block;
+  width: 100%;
+  height: 360px;
+  border: 1px solid var(--border);
+  border-radius: 22px;
+  background: var(--surface-solid);
+}
+
+/* scout family */
+.ctRope {
+  position: relative;
+  max-width: 640px;
+  margin: 0 auto;
+}
+.ctKnot {
+  position: relative;
+  margin-bottom: 1.2rem;
+  border-radius: 22px;
+  background: var(--surface-solid);
+  border: 2px solid var(--border);
+  text-align: left;
+}
+.ctKnot:not(:last-child)::after {
+  content: "";
+  position: absolute;
+  left: 41px;
+  top: 100%;
+  width: 8px;
+  height: 1.2rem;
+  background: repeating-linear-gradient(45deg, #b98a4e 0 4px, #8d6432 4px 8px);
+}
+.ctKnot summary {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 1rem;
+  cursor: pointer;
+  list-style: none;
+}
+.ctKnot summary::-webkit-details-marker {
+  display: none;
+}
+.ctKnot summary::after {
+  content: "▾";
+  margin-left: auto;
+  transition: rotate 0.25s;
+}
+.ctKnot[open] summary::after {
+  rotate: 180deg;
+}
+.ctKnot summary > span:nth-child(2) {
+  min-width: 0;
+}
+.ctKnot summary b {
+  display: block;
+  font-size: 1rem;
+}
+.ctKnot summary small {
+  display: block;
+  font-size: 0.78rem;
+  line-height: 1.5;
+  color: var(--text-muted);
+}
+.ctKnotIcon {
+  flex: none;
+  display: grid;
+  place-items: center;
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  border: 4px solid #b98a4e;
+  background: var(--bg);
+  font-size: 1.5rem;
+}
+.ctKnotBody {
+  padding: 0 1.2rem 1.2rem;
+  font-size: 0.9rem;
+  line-height: 1.7;
+}
+.ctKnotBody p {
+  margin: 0;
+}
+.ctKnotBody .ctSmall {
+  margin-top: 0.6rem;
+}
+.ctKnotBody .ctBtn {
+  overflow-wrap: anywhere;
+}
+.ctUrgent {
+  max-width: 34rem;
+  margin: 0.4rem auto 0;
+  padding: 0.7rem 1rem;
+  border-radius: 16px;
+  background: var(--surface-solid);
+  border: 2px dashed #c42638;
+  font-size: 0.86rem;
+  line-height: 1.6;
+}
+
+/* who you are writing to */
+.ctStats {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 0.8rem;
+}
+.ctStat {
+  min-width: 0;
+  padding: 1.2rem 0.6rem;
+  border-radius: 22px;
+  background: var(--surface-solid);
+  border: 1px solid var(--border);
+}
+.ctStat b {
+  display: block;
+  font-size: clamp(1.8rem, 5vw, 2.6rem);
+  line-height: 1.1;
+  color: var(--ct-main, #0f6b5c);
+  font-variant-numeric: tabular-nums;
+}
+html[data-theme="dark"] .ctStat b {
+  color: #6fdcc4;
+}
+.ctStat span {
+  display: block;
+  margin-top: 0.3rem;
+  font-size: 0.78rem;
+  line-height: 1.5;
+  color: var(--text-muted);
+}
+.ctTrail {
+  list-style: none;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+  margin: 1.2rem 0 0;
+  padding: 0;
+  text-align: left;
+}
+.ctTrail li {
+  min-width: 0;
+  padding: 1.2rem;
+  border-radius: 22px;
+  background: var(--surface-solid);
+  border: 1px solid var(--border);
+  font-size: 0.9rem;
+  line-height: 1.6;
+}
+.ctTrail h3 {
+  margin: 0.2rem 0;
+  font-size: 1.05rem;
+}
+.ctTrail p {
+  margin: 0 0 0.6rem;
+}
+.ctDate {
+  font-size: 0.72rem;
+  font-weight: 900;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+}
+.ctChips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+}
+.ctChips span {
+  padding: 0.2rem 0.7rem;
+  border-radius: var(--radius-pill);
+  background: var(--bg);
+  border: 1px solid var(--border);
+  font-size: 0.76rem;
+  font-weight: 800;
+}
+#contactPage .ctTrail a {
+  font-weight: 800;
+  font-size: 0.82rem;
+}
+.ctAsk {
+  max-width: 640px;
+  margin: 0 auto;
+}
+.ctQ,
+.ctSources {
+  margin-bottom: 0.6rem;
+  border-radius: 16px;
+  background: var(--surface-solid);
+  border: 1px solid var(--border);
+  text-align: left;
+}
+.ctQ summary,
+.ctSources summary {
+  padding: 0.9rem 1rem;
+  font-weight: 800;
+  cursor: pointer;
+}
+.ctQ p {
+  margin: 0;
+  padding: 0 1rem 1rem;
+  font-size: 0.9rem;
+  line-height: 1.7;
+}
+.ctMore {
+  display: table;
+  margin: 0.8rem auto 0;
+  padding: 0.3rem 0.9rem;
+  border-radius: 12px;
+  background: var(--surface-solid);
+  font-weight: 800;
+  font-size: 0.86rem;
+}
+.ctSources {
+  max-width: 640px;
+  margin: 1.6rem auto 0;
+}
+.ctSources ul {
+  margin: 0;
+  padding: 0 1rem 0 2rem;
+  font-size: 0.84rem;
+  line-height: 2;
+  overflow-wrap: anywhere;
+}
+.ctSources .ctSmall {
+  padding: 0 1rem 1rem;
+}
+
+/* ---------- pop-up ---------- */
+#ctPop {
+  width: min(440px, calc(100vw - 24px));
+  max-height: min(86vh, 680px);
+  padding: 0;
+  border: 2px solid var(--ct-main, #0f6b5c);
+  border-radius: 26px;
+  background: var(--bg);
+  color: var(--text);
+  overflow: auto;
+  text-align: center;
+}
+#ctPop:focus {
+  outline: none;
+}
+#ctPop::backdrop {
+  background: rgba(6, 18, 16, 0.64);
+  -webkit-backdrop-filter: blur(4px);
+  backdrop-filter: blur(4px);
+}
+.ctPopHead {
+  position: sticky;
+  top: 0;
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+  padding: 0.9rem 1.1rem;
+  background: var(--surface-solid);
+  border-bottom: 1px solid var(--border);
+}
+#ctPopIcon {
+  font-size: 1.6rem;
+}
+.ctPopHead h2 {
+  flex: 1;
+  margin: 0;
+  font-size: 1.1rem;
+  text-align: left;
+}
+#ctClose {
+  flex: none;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  border: 1px solid var(--border);
+  background: var(--bg);
+  color: var(--text);
+  font-weight: 900;
+  cursor: pointer;
+}
+.ctPopBody {
+  padding: 1.2rem;
+  line-height: 1.7;
+}
+.ctPopBody p {
+  margin: 0 0 0.6rem;
+}
+.ctBig {
+  font-size: 1.25rem;
+  font-weight: 900;
+  overflow-wrap: anywhere;
+}
+.ctLinks {
+  list-style: none;
+  margin: 0.4rem 0 0;
+  padding: 0;
+  font-size: 0.86rem;
+}
+.ctDriver {
+  font-size: 1.55rem;
+  font-weight: 800;
+  line-height: 1.7;
+}
+.ctDriverEn {
+  font-size: 0.86rem;
+  color: var(--text-muted);
+}
+
+.ctToast {
+  position: fixed;
+  left: 50%;
+  bottom: 20px;
+  z-index: 80;
+  width: max-content;
+  max-width: calc(100vw - 32px);
+  margin: 0;
+  padding: 0.7rem 1.1rem;
+  border-radius: 16px;
+  background: #0d2b25;
+  border: 2px solid var(--gold);
+  color: #fff;
+  font-size: 0.86rem;
+  font-weight: 700;
+  translate: -50% 200%;
+  opacity: 0;
+  visibility: hidden;
+  transition:
+    translate 0.3s,
+    opacity 0.3s,
+    visibility 0.3s;
+}
+.ctToast.show {
+  translate: -50% 0;
+  opacity: 1;
+  visibility: visible;
+}
+
+@media (max-width: 800px) {
+  .ctWrite,
+  .ctFind,
+  .ctTrail {
+    grid-template-columns: 1fr;
+  }
+  .ctStats {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+@media (max-width: 520px) {
+  .ctContact {
+    max-width: none;
+    flex-basis: 100%;
+  }
+  .ctBack {
+    grid-template-columns: 1fr;
+  }
+  .ctText {
+    padding: 0.4rem 0.2rem 0.8rem;
+    border-right: 0;
+    border-bottom: 2px solid #d9cbae;
+  }
+  .ctAddr {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    align-items: center;
+    padding: 0.7rem 0.2rem 0.2rem;
+  }
+  .ctAddr p {
+    grid-column: 1;
+    grid-row: 1 / 3;
+  }
+  .ctStamp {
+    grid-column: 2;
+    grid-row: 1;
+    justify-self: center;
+  }
+  .ctMark {
+    grid-column: 2;
+    grid-row: 2;
+    width: 72px;
+    height: 72px;
+  }
+  .ctNear button {
+    flex-wrap: wrap;
+  }
+  .ctNear button small {
+    flex-basis: 100%;
+    padding-left: 1.9rem;
+  }
+}

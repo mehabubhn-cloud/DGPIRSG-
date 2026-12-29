@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900" role="img" aria-label="Ekushey February">
+<defs>
+<linearGradient id="g19634" x1="0" y1="0" x2="0.4" y2="1">
+<stop offset="0%" stop-color="#fde4cf"/>
+<stop offset="68%" stop-color="#f4a261"/>
+<stop offset="100%" stop-color="#6c3b2a"/>
+</linearGradient>
+<linearGradient id="g19634b" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0%" stop-color="rgba(0,0,0,0)"/>
+<stop offset="100%" stop-color="rgba(0,0,0,0.58)"/>
+</linearGradient>
+</defs>
+<rect width="1200" height="900" fill="url(#g19634)"/>
+<circle cx="892.5" cy="203.7" r="90.0" fill="#fff8f0" opacity="0.65"/><circle cx="892.5" cy="203.7" r="144.0" fill="#fff8f0" opacity="0.18"/><path d="M0 565.782192165032 Q600 457.78219216503203 1200 565.782192165032 V900 H0 Z" fill="#6c3b2a" opacity="0.9"/><circle cx="339" cy="430.78219216503203" r="37.800000000000004" fill="#fff8f0" opacity="0.72"/><rect x="295.8" y="471.28219216503203" width="86.4" height="99" rx="27" fill="#f4a261" opacity="0.88"/><circle cx="469.5" cy="430.78219216503203" r="37.800000000000004" fill="#fff8f0" opacity="0.72"/><rect x="426.3" y="471.28219216503203" width="86.4" height="99" rx="27" fill="#f4a261" opacity="0.88"/><circle cx="600" cy="430.78219216503203" r="37.800000000000004" fill="#fff8f0" opacity="0.72"/><rect x="556.8" y="471.28219216503203" width="86.4" height="99" rx="27" fill="#f4a261" opacity="0.88"/><circle cx="730.5" cy="430.78219216503203" r="37.800000000000004" fill="#fff8f0" opacity="0.72"/><rect x="687.3" y="471.28219216503203" width="86.4" height="99" rx="27" fill="#f4a261" opacity="0.88"/><circle cx="861" cy="430.78219216503203" r="37.800000000000004" fill="#fff8f0" opacity="0.72"/><rect x="817.8" y="471.28219216503203" width="86.4" height="99" rx="27" fill="#f4a261" opacity="0.88"/><circle cx="366" cy="520.782192165032" r="39.599999999999994" fill="#fff8f0"/><rect x="321" y="563.9821921650321" width="90" height="108" rx="27" fill="#fff8f0" opacity="0.94"/><polygon points="343.5,565.782192165032 388.5,565.782192165032 366,615.282192165032" fill="#e9c46a"/><circle cx="483" cy="520.782192165032" r="39.599999999999994" fill="#fff8f0"/><rect x="438" y="563.9821921650321" width="90" height="108" rx="27" fill="#fff8f0" opacity="0.94"/><polygon points="460.5,565.782192165032 505.5,565.782192165032 483,615.282192165032" fill="#e9c46a"/><circle cx="600" cy="520.782192165032" r="39.599999999999994" fill="#fff8f0"/><rect x="555" y="563.9821921650321" width="90" height="108" rx="27" fill="#fff8f0" opacity="0.94"/><polygon points="577.5,565.782192165032 622.5,565.782192165032 600,615.282192165032" fill="#e9c46a"/><circle cx="717" cy="520.782192165032" r="39.599999999999994" fill="#fff8f0"/><rect x="672" y="563.9821921650321" width="90" height="108" rx="27" fill="#fff8f0" opacity="0.94"/><polygon points="694.5,565.782192165032 739.5,565.782192165032 717,615.282192165032" fill="#e9c46a"/><circle cx="834" cy="520.782192165032" r="39.599999999999994" fill="#fff8f0"/><rect x="789" y="563.9821921650321" width="90" height="108" rx="27" fill="#fff8f0" opacity="0.94"/><polygon points="811.5,565.782192165032 856.5,565.782192165032 834,615.282192165032" fill="#e9c46a"/>
+<rect x="0" y="648" width="1200" height="252" fill="url(#g19634b)"/>
+<text x="54" y="64" font-family="system-ui,-apple-system,sans-serif" font-size="23" font-weight="700" letter-spacing="2" fill="#3d2118" opacity="0.62">DEMO ILLUSTRATION</text>
+<text x="54" y="829" font-family="system-ui,-apple-system,sans-serif" font-size="34" font-weight="700" fill="#ffffff">Ekushey February</text>
+<text x="54" y="858" font-family="system-ui,-apple-system,sans-serif" font-size="23" fill="rgba(255,255,255,0.82)">21 February 2020 · DPI Shahid Minar</text>
+</svg>

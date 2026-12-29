@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" role="img" aria-label="Winter Camp">
+<defs>
+<linearGradient id="g59875" x1="0" y1="0" x2="0.4" y2="1">
+<stop offset="0%" stop-color="#d8f3dc"/>
+<stop offset="68%" stop-color="#52b788"/>
+<stop offset="100%" stop-color="#1b4332"/>
+</linearGradient>
+<linearGradient id="g59875b" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0%" stop-color="rgba(0,0,0,0)"/>
+<stop offset="100%" stop-color="rgba(0,0,0,0.58)"/>
+</linearGradient>
+</defs>
+<rect width="1280" height="720" fill="url(#g59875)"/>
+<circle cx="982.5" cy="140.1" r="72.0" fill="#fefae0" opacity="0.65"/><circle cx="982.5" cy="140.1" r="115.2" fill="#fefae0" opacity="0.18"/><path d="M0 459.16624752581123 Q320 257.5662475258112 665.6 401.5662475258112 T1280 343.96624752581124 V720 H0 Z" fill="#52b788" opacity="0.55"/><path d="M0 502.3662475258112 Q384 415.96624752581124 832 495.16624752581123 T1280 459.16624752581123 V720 H0 Z" fill="#1b4332"/><polygon points="481.6,358.3662475258112 359.20000000000005,545.5662475258111 604,545.5662475258111" fill="#f4a261"/><polygon points="481.6,358.3662475258112 445.6,545.5662475258111 517.6,545.5662475258111" fill="#1b4332" opacity="0.82"/><polygon points="820,408.7662475258112 740.8,538.3662475258112 899.2,538.3662475258112" fill="#fefae0" opacity="0.85"/><circle cx="668.8" cy="567.1662475258112" r="72" fill="#ff9f1c" opacity="0.25"/><path d="M668.8 509.5662475258112 C712 574.3662475258112 697.5999999999999 617.5662475258111 668.8 617.5662475258111 C640 617.5662475258111 625.5999999999999 574.3662475258112 668.8 509.5662475258112 Z" fill="#ff7f2a"/><line x1="632.8" y1="624.7662475258112" x2="704.8" y2="603.1662475258112" stroke="#5c3a21" stroke-width="10.799999999999999" stroke-linecap="round"/><line x1="632.8" y1="603.1662475258112" x2="704.8" y2="624.7662475258112" stroke="#3d2616" stroke-width="10.799999999999999" stroke-linecap="round"/><circle cx="640" cy="345.6" r="68.4" fill="rgba(0,0,0,0.45)" stroke="#fff" stroke-width="5.76"/><polygon points="622,315.36 622,375.84 673.12,345.6" fill="#fff"/><rect x="1121.6" y="36" width="122.4" height="54" rx="26.639999999999997" fill="rgba(0,0,0,0.62)"/><text x="1182.8" y="70.56" font-family="system-ui,sans-serif" font-size="27" font-weight="700" fill="#fff" text-anchor="middle">2:14</text>
+<rect x="0" y="518" width="1280" height="202" fill="url(#g59875b)"/>
+<text x="58" y="51" font-family="system-ui,-apple-system,sans-serif" font-size="18" font-weight="700" letter-spacing="2" fill="#132a13" opacity="0.62">DEMO VIDEO</text>
+<text x="58" y="664" font-family="system-ui,-apple-system,sans-serif" font-size="27" font-weight="700" fill="#ffffff">Winter Camp</text>
+<text x="58" y="686" font-family="system-ui,-apple-system,sans-serif" font-size="18" fill="rgba(255,255,255,0.82)">17 December 2025 · Bhawal Forest Camp Site (Demo)</text>
+</svg>

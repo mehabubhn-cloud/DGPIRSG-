@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1680 720" width="1680" height="720" role="img" aria-label="Camp Preparation">
+<defs>
+<linearGradient id="g68375" x1="0" y1="0" x2="0.4" y2="1">
+<stop offset="0%" stop-color="#fae1dd"/>
+<stop offset="68%" stop-color="#d06a52"/>
+<stop offset="100%" stop-color="#5c261b"/>
+</linearGradient>
+<linearGradient id="g68375b" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0%" stop-color="rgba(0,0,0,0)"/>
+<stop offset="100%" stop-color="rgba(0,0,0,0.58)"/>
+</linearGradient>
+</defs>
+<rect width="1680" height="720" fill="url(#g68375)"/>
+<circle cx="1331.5" cy="160.5" r="72.0" fill="#fff7f5" opacity="0.65"/><circle cx="1331.5" cy="160.5" r="115.2" fill="#fff7f5" opacity="0.18"/><rect x="0" y="494.76193620711564" width="1680" height="246.83806379288438" fill="#5c261b" opacity="0.9"/><line x1="739.2" y1="158.4" x2="624" y2="559.5619362071157" stroke="#8d6e63" stroke-width="17.28" stroke-linecap="round"/><line x1="739.2" y1="158.4" x2="854.4000000000001" y2="559.5619362071157" stroke="#a1887f" stroke-width="17.28" stroke-linecap="round"/><line x1="739.2" y1="158.4" x2="746.4000000000001" y2="581.1619362071156" stroke="#6d4c41" stroke-width="15.84" stroke-linecap="round"/><circle cx="739.2" cy="172.8" r="28.8" fill="none" stroke="#ffd166" stroke-width="12.959999999999999"/><circle cx="951.6" cy="316.8" r="57.6" fill="none" stroke="#fff7f5" stroke-width="15.84"/><circle cx="1045.2" cy="316.8" r="57.6" fill="none" stroke="#ffd166" stroke-width="15.84"/>
+<rect x="0" y="518" width="1680" height="202" fill="url(#g68375b)"/>
+<text x="76" y="51" font-family="system-ui,-apple-system,sans-serif" font-size="18" font-weight="700" letter-spacing="2" fill="#3d1810" opacity="0.62">DEMO ILLUSTRATION</text>
+<text x="76" y="664" font-family="system-ui,-apple-system,sans-serif" font-size="27" font-weight="700" fill="#ffffff">Camp Preparation</text>
+<text x="76" y="686" font-family="system-ui,-apple-system,sans-serif" font-size="18" fill="rgba(255,255,255,0.82)">12 February 2023 · DPI Rover Den</text>
+</svg>

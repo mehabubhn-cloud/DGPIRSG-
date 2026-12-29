@@ -1,0 +1,420 @@
+/* ==========================================================================
+   DGPIRS Hub — footer.css
+   Four-column premium footer with blurred decor and glow interactions.
+   ========================================================================== */
+
+.site-footer {
+  position: relative;
+  margin-top: clamp(2.5rem, 6vw, 4.5rem);
+  color: var(--footer-text);
+  background: linear-gradient(
+    160deg,
+    var(--footer-bg-from),
+    var(--footer-bg-to)
+  );
+  border-top: 1px solid var(--footer-border);
+  overflow: hidden;
+  isolation: isolate;
+  transition:
+    background-color var(--dur-med) ease,
+    color var(--dur-med) ease;
+}
+
+/* Soft blurred decorative orbs */
+.site-footer::before,
+.site-footer::after {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  border-radius: 50%;
+  filter: blur(70px);
+  pointer-events: none;
+}
+
+.site-footer::before {
+  top: -120px;
+  left: -80px;
+  width: clamp(220px, 30vw, 420px);
+  aspect-ratio: 1;
+  background: var(--footer-orb-1);
+}
+
+.site-footer::after {
+  right: -100px;
+  bottom: -140px;
+  width: clamp(200px, 26vw, 380px);
+  aspect-ratio: 1;
+  background: var(--footer-orb-2);
+}
+
+/* Gold accent line along the top */
+.site-footer > .footer-container::before {
+  content: "";
+  position: absolute;
+  inset: 0 0 auto;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, var(--gold), transparent);
+  opacity: 0.75;
+}
+
+.site-footer svg {
+  width: 1.1rem;
+  height: 1.1rem;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.8;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  flex: none;
+}
+
+/* ---- Grid ---- */
+.footer-container {
+  position: relative;
+  display: grid;
+  grid-template-columns: 1.5fr 1fr 1fr 1.3fr;
+  gap: clamp(1.5rem, 4vw, 3.5rem);
+  max-width: var(--container-max);
+  margin-inline: auto;
+  padding: clamp(2.2rem, 5vw, 3.5rem) var(--gutter) clamp(1.6rem, 3vw, 2.4rem);
+}
+
+/* ---- Brand ---- */
+.footer-logo {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.65rem;
+  font-size: 1.2rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  color: var(--footer-text);
+  text-decoration: none;
+  border-radius: var(--radius-md);
+}
+
+.footer-logo .brand-icon {
+  transition: transform var(--dur-med) var(--ease-out);
+}
+
+.footer-logo:hover .brand-icon {
+  transform: rotate(-6deg) scale(1.06);
+}
+
+.footer-brand p {
+  max-width: 36ch;
+  margin: 1rem 0;
+  font-size: 0.93rem;
+  color: var(--footer-muted);
+}
+
+.footer-motto {
+  display: inline-block;
+  padding: 0.35rem 0.85rem;
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  color: var(--gold);
+  background: color-mix(in srgb, var(--gold) 12%, transparent);
+  border: 1px solid color-mix(in srgb, var(--gold) 40%, transparent);
+  border-radius: var(--radius-pill);
+}
+
+/* ---- Columns ---- */
+.footer-column {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.55rem;
+  min-width: 0;
+}
+
+.footer-column h3 {
+  position: relative;
+  margin: 0 0 0.6rem;
+  padding-bottom: 0.6rem;
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--footer-text);
+}
+
+.footer-column h3::after {
+  content: "";
+  position: absolute;
+  inset: auto auto 0 0;
+  width: 28px;
+  height: 2px;
+  border-radius: 2px;
+  background: linear-gradient(90deg, var(--accent), var(--gold));
+}
+
+/* Link with animated underline */
+.footer-column > a,
+.footer-contact > a {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+  padding-block: 0.1rem;
+  font-size: 0.92rem;
+  color: var(--footer-muted);
+  text-decoration: none;
+  background: linear-gradient(90deg, var(--accent), var(--gold)) left bottom / 0
+    1.5px no-repeat;
+  transition:
+    color var(--dur-med) ease,
+    background-size var(--dur-med) var(--ease-out),
+    transform var(--dur-med) var(--ease-out);
+}
+
+.footer-column > a:hover,
+.footer-contact > a:hover {
+  color: var(--accent);
+  background-size: 100% 1.5px;
+  transform: translateX(4px);
+}
+
+/* ---- Contact ---- */
+.footer-contact p {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.55rem;
+  margin: 0;
+  font-size: 0.92rem;
+  color: var(--footer-muted);
+}
+
+.footer-contact p svg,
+.footer-contact > a svg {
+  margin-top: 0.15em;
+  color: var(--accent);
+  transition: transform var(--dur-med) var(--ease-out);
+}
+
+.footer-contact > a:hover svg {
+  transform: scale(1.15) rotate(-6deg);
+}
+
+/* ---- Socials ---- */
+.footer-socials {
+  display: flex;
+  gap: 0.6rem;
+  margin-top: 0.7rem;
+}
+
+.footer-socials a {
+  display: inline-grid;
+  place-items: center;
+  width: 2.5rem;
+  height: 2.5rem;
+  color: var(--footer-text);
+  background: color-mix(in srgb, var(--footer-text) 6%, transparent);
+  border: 1px solid var(--footer-border);
+  border-radius: 50%;
+  text-decoration: none;
+  -webkit-backdrop-filter: blur(6px);
+  backdrop-filter: blur(6px);
+  transition:
+    transform var(--dur-med) var(--ease-out),
+    color var(--dur-med) ease,
+    border-color var(--dur-med) ease,
+    background-color var(--dur-med) ease,
+    box-shadow var(--dur-med) ease;
+}
+
+.footer-socials a svg {
+  transition: transform var(--dur-med) var(--ease-out);
+}
+
+.footer-socials a:hover {
+  color: #fff;
+  background: linear-gradient(135deg, var(--emerald-500), var(--forest-700));
+  border-color: transparent;
+  transform: translateY(-4px);
+  box-shadow:
+    0 10px 22px var(--glow),
+    0 0 0 4px var(--accent-soft);
+}
+
+.footer-socials a:hover svg {
+  transform: scale(1.12) rotate(-8deg);
+}
+/* ==========================================================================
+   Back To Top Floating Button (Bottom-Right Pinned)
+   ========================================================================== */
+.back-to-top {
+  position: fixed;
+  bottom: clamp(1.5rem, 3vw, 2.5rem);
+  right: clamp(1.5rem, 3vw, 2.5rem);
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background: linear-gradient(
+    135deg,
+    var(--color-emerald, #1f6547) 0%,
+    var(--color-forest, #153d2b) 100%
+  );
+  color: var(--color-cream, #f6f4ec);
+  border: 1px solid var(--color-gold, #c4a35a);
+  box-shadow:
+    0 8px 24px rgba(0, 0, 0, 0.28),
+    0 0 10px rgba(196, 163, 90, 0.2);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 999;
+  cursor: pointer;
+
+  /* Hidden by default at top of page */
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  transform: translateY(16px) scale(0.9);
+  transition:
+    opacity 0.3s cubic-bezier(0.2, 1, 0.3, 1),
+    visibility 0.3s cubic-bezier(0.2, 1, 0.3, 1),
+    transform 0.3s cubic-bezier(0.2, 1, 0.3, 1),
+    background-color 0.25s ease,
+    box-shadow 0.25s ease;
+}
+
+/* Shown when user scrolls down */
+.back-to-top.visible {
+  opacity: 1;
+  visibility: visible;
+  pointer-events: auto;
+  transform: translateY(0) scale(1);
+}
+
+/* Hover & Active States */
+.back-to-top:hover {
+  background: linear-gradient(
+    135deg,
+    #28845d 0%,
+    var(--color-emerald, #1f6547) 100%
+  );
+  color: #ffffff;
+  transform: translateY(-4px) scale(1.06);
+  box-shadow:
+    0 12px 28px rgba(31, 101, 71, 0.45),
+    0 0 16px rgba(196, 163, 90, 0.4);
+  border-color: #dfca88;
+}
+
+.back-to-top:active {
+  transform: translateY(-1px) scale(0.98);
+}
+
+/* Arrow SVG Icon */
+.back-to-top svg {
+  width: 20px;
+  height: 20px;
+  stroke: currentColor;
+  stroke-width: 2.4;
+  fill: none;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  transition: transform 0.25s ease;
+}
+
+.back-to-top:hover svg {
+  transform: translateY(-2px);
+}
+
+/* Small screens adjustments */
+@media (max-width: 480px) {
+  .back-to-top {
+    bottom: 1.25rem;
+    right: 1.25rem;
+    width: 42px;
+    height: 42px;
+  }
+
+  .back-to-top svg {
+    width: 18px;
+    height: 18px;
+  }
+}
+
+/* ---- Bottom bar ---- */
+.footer-bottom {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.4rem 1.5rem;
+  max-width: var(--container-max);
+  margin-inline: auto;
+  padding: 1.1rem var(--gutter);
+  border-top: 1px solid var(--footer-border);
+  background: linear-gradient(
+    90deg,
+    transparent,
+    color-mix(in srgb, var(--footer-text) 4%, transparent),
+    transparent
+  );
+}
+
+.footer-bottom p {
+  margin: 0;
+  font-size: 0.82rem;
+  color: var(--footer-muted);
+}
+
+/* ---- Focus ---- */
+.footer-logo:focus-visible,
+.footer-column > a:focus-visible,
+.footer-contact > a:focus-visible,
+.footer-socials a:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+  border-radius: 6px;
+}
+
+.footer-socials a:focus-visible {
+  border-radius: 50%;
+}
+
+/* ---- Responsive ---- */
+@media (max-width: 1024px) {
+  .footer-container {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .footer-brand {
+    grid-column: 1 / -1;
+  }
+}
+
+@media (max-width: 600px) {
+  .footer-container {
+    grid-template-columns: 1fr 1fr;
+    gap: 1.8rem 1.2rem;
+  }
+
+  .footer-contact {
+    grid-column: 1 / -1;
+  }
+
+  .footer-bottom {
+    flex-direction: column;
+    text-align: center;
+  }
+}
+
+@media (max-width: 380px) {
+  .footer-container {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .footer-column > a:hover,
+  .footer-contact > a:hover,
+  .footer-socials a:hover,
+  .footer-socials a:hover svg,
+  .footer-contact > a:hover svg,
+  .footer-logo:hover .brand-icon {
+    transform: none;
+  }
+}

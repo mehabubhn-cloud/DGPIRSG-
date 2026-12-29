@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 1200" width="960" height="1200" role="img" aria-label="Fire Safety Drill">
+<defs>
+<linearGradient id="g91475" x1="0" y1="0" x2="0.4" y2="1">
+<stop offset="0%" stop-color="#cfe1e5"/>
+<stop offset="68%" stop-color="#5c7d85"/>
+<stop offset="100%" stop-color="#253a40"/>
+</linearGradient>
+<linearGradient id="g91475b" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0%" stop-color="rgba(0,0,0,0)"/>
+<stop offset="100%" stop-color="rgba(0,0,0,0.58)"/>
+</linearGradient>
+</defs>
+<rect width="960" height="1200" fill="url(#g91475)"/>
+<circle cx="223.7" cy="291.2" r="96.0" fill="#eef6f7" opacity="0.65"/><circle cx="223.7" cy="291.2" r="153.6" fill="#eef6f7" opacity="0.18"/><rect x="0" y="770.9797051548957" width="960" height="477.02029484510433" fill="#253a40" opacity="0.88"/><rect x="393.6" y="350.4" width="172.79999999999998" height="57.599999999999994" rx="19.2" fill="none" stroke="#eef6f7" stroke-width="21.119999999999997"/><rect x="268.8" y="398.4" width="422.4" height="326.40000000000003" rx="38.4" fill="#eef6f7" opacity="0.95"/><rect x="436.8" y="463.68" width="86.39999999999999" height="195.84" rx="11.52" fill="#e63946"/><rect x="382.08" y="518.4" width="195.84" height="86.39999999999999" rx="11.52" fill="#e63946"/><path d="M76.8 732.5797051548957 H307.20000000000005 L364.8 665.3797051548956 L432 780.5797051548957 L499.2 703.7797051548956 H883.2" fill="none" stroke="#84d2c5" stroke-width="11.52" opacity="0.75"/>
+<rect x="0" y="864" width="960" height="336" fill="url(#g91475b)"/>
+<text x="43" y="80" font-family="system-ui,-apple-system,sans-serif" font-size="24" font-weight="700" letter-spacing="2" fill="#172529" opacity="0.62">DEMO ILLUSTRATION</text>
+<text x="43" y="1112" font-family="system-ui,-apple-system,sans-serif" font-size="36" font-weight="700" fill="#ffffff">Fire Safety Drill</text>
+<text x="43" y="1142" font-family="system-ui,-apple-system,sans-serif" font-size="24" fill="rgba(255,255,255,0.82)">16 March 2026 · DPI North Practice Field</text>
+</svg>

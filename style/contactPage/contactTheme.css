@@ -1,0 +1,737 @@
+/* ==========================================================================
+   Contact page theme: six scenes, a wooden signpost, 3D cards, a flying
+   paper plane and reveals. The switch in the dock turns all of it off.
+   ========================================================================== */
+body[data-page="contact"]:not(.ct-plain) {
+  --ct-main: #0f6b5c;
+}
+
+.ctWorld {
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  overflow: hidden;
+  pointer-events: none;
+}
+.ctScene {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  visibility: hidden;
+  transition:
+    opacity 0.9s,
+    visibility 0.9s;
+  --a: #cbeaf6;
+  --b: #fdf6e6;
+  --c: #a5d3b4;
+  --d: #6fae8b;
+  background: linear-gradient(var(--a), var(--b));
+}
+.ctScene.on {
+  opacity: 1;
+  visibility: visible;
+}
+.ctScene:not(.on) * {
+  animation-play-state: paused !important;
+}
+.ctS-reach {
+  --a: #d6f0f4;
+  --b: #f4fbf4;
+}
+.ctS-write {
+  --a: #fbead2;
+  --b: #fdf8ee;
+}
+.ctS-find {
+  --a: #e3f1df;
+  --b: #f8f7ea;
+  --c: #9dbf9f;
+}
+.ctS-family {
+  --a: #d9dcf6;
+  --b: #f6eef8;
+  --c: #b3aedb;
+  --d: #8a84bd;
+}
+.ctS-about {
+  --a: #ffe2bd;
+  --b: #fff5e4;
+  --c: #d5b27a;
+  --d: #a8834f;
+}
+html[data-theme="dark"] .ctScene {
+  --a: #071a2a;
+  --b: #102c33;
+  --c: #15352c;
+  --d: #0c241e;
+}
+html[data-theme="dark"] .ctS-reach {
+  --a: #06202a;
+  --b: #0f2f30;
+}
+html[data-theme="dark"] .ctS-write {
+  --a: #1c140c;
+  --b: #2b2014;
+}
+html[data-theme="dark"] .ctS-find {
+  --a: #0a1b14;
+  --b: #15291d;
+  --c: #4d7a58;
+}
+html[data-theme="dark"] .ctS-family {
+  --a: #0b0d24;
+  --b: #201a3a;
+  --c: #2a2550;
+  --d: #171434;
+}
+html[data-theme="dark"] .ctS-about {
+  --a: #1d100a;
+  --b: #33200f;
+  --c: #3d2a16;
+  --d: #261a0d;
+}
+
+.ctHills {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 26vh;
+}
+.ctHills .back {
+  fill: var(--c);
+  opacity: 0.6;
+}
+.ctHills .front {
+  fill: var(--d);
+}
+.ctSun {
+  position: absolute;
+  top: 14%;
+  right: 9%;
+  width: 82px;
+  height: 82px;
+  border-radius: 50%;
+  background: #ffd35a;
+  box-shadow: 0 0 50px 20px rgba(255, 211, 90, 0.45);
+  animation: ctRiseSun 2.4s var(--ease-out) backwards;
+}
+@keyframes ctRiseSun {
+  from {
+    translate: 0 160px;
+    opacity: 0;
+  }
+}
+.ctSun.low {
+  top: auto;
+  bottom: 18vh;
+  right: 16%;
+  background: #ffab48;
+}
+html[data-theme="dark"] .ctSun {
+  background: #eef2ff;
+  box-shadow: 0 0 30px 8px rgba(214, 226, 255, 0.3);
+}
+.ctCloud {
+  position: absolute;
+  left: -180px;
+  width: 130px;
+  height: 40px;
+  border-radius: 40px;
+  background: rgba(255, 255, 255, 0.85);
+  scale: var(--s);
+  animation: ctDrift var(--d) var(--delay) linear infinite;
+}
+.ctCloud::before,
+.ctCloud::after {
+  content: "";
+  position: absolute;
+  border-radius: 50%;
+  background: inherit;
+}
+.ctCloud::before {
+  width: 56px;
+  height: 56px;
+  left: 22px;
+  top: -24px;
+}
+.ctCloud::after {
+  width: 42px;
+  height: 42px;
+  right: 22px;
+  top: -16px;
+}
+html[data-theme="dark"] .ctCloud {
+  background: rgba(200, 220, 255, 0.09);
+}
+@keyframes ctDrift {
+  to {
+    translate: calc(100vw + 360px) 0;
+  }
+}
+.ctFly {
+  position: absolute;
+  left: -40px;
+  font-size: 1.5rem;
+  color: rgba(15, 107, 92, 0.55);
+  animation: ctFlyBy var(--d) var(--delay) linear infinite;
+}
+html[data-theme="dark"] .ctFly {
+  color: rgba(180, 240, 225, 0.4);
+}
+@keyframes ctFlyBy {
+  25% {
+    transform: translate(27vw, -50px) rotate(8deg);
+  }
+  50% {
+    transform: translate(53vw, 10px) rotate(-6deg);
+  }
+  75% {
+    transform: translate(80vw, -40px) rotate(7deg);
+  }
+  to {
+    transform: translate(110vw, 0);
+  }
+}
+.ctKite {
+  position: absolute;
+  width: 40px;
+  height: 40px;
+  background:
+    linear-gradient(90deg, var(--c) 50%, rgba(255, 255, 255, 0.55) 50%),
+    var(--c);
+  rotate: 45deg;
+  border-radius: 4px;
+  opacity: 0.85;
+  animation: ctSway 6s var(--delay) ease-in-out infinite alternate;
+}
+.ctKite::after {
+  content: "";
+  position: absolute;
+  left: 100%;
+  top: 100%;
+  width: 2px;
+  height: 110px;
+  background: linear-gradient(var(--c), transparent);
+  transform-origin: top;
+  rotate: -45deg;
+}
+@keyframes ctSway {
+  to {
+    translate: 22px -26px;
+    rotate: 56deg;
+  }
+}
+.ctMail {
+  position: absolute;
+  bottom: -40px;
+  font-size: var(--s);
+  color: #c98b45;
+  opacity: 0.6;
+  animation: ctUp var(--d) var(--delay) linear infinite;
+}
+@keyframes ctUp {
+  50% {
+    translate: 30px -56vh;
+    rotate: 16deg;
+  }
+  to {
+    translate: -10px -114vh;
+    rotate: -14deg;
+  }
+}
+.ctContour {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  fill: none;
+  stroke: var(--c);
+  stroke-width: 1;
+  opacity: 0.55;
+}
+.ctContour path {
+  stroke-dasharray: 14 5;
+  animation: ctDash 6s linear infinite;
+}
+@keyframes ctDash {
+  to {
+    stroke-dashoffset: -38;
+  }
+}
+.ctRose {
+  position: absolute;
+  right: 5%;
+  top: 12%;
+  font-size: 6rem;
+  line-height: 1;
+  color: var(--c);
+  animation: ctSpin 40s linear infinite;
+}
+@keyframes ctSpin {
+  to {
+    rotate: 360deg;
+  }
+}
+.ctStar {
+  position: absolute;
+  width: 3px;
+  height: 3px;
+  border-radius: 50%;
+  background: #6c64b0;
+  animation: ctBlink 1.8s var(--delay) ease-in-out infinite alternate;
+}
+html[data-theme="dark"] .ctStar {
+  background: #fff;
+}
+@keyframes ctBlink {
+  to {
+    opacity: 0.15;
+    scale: 1.8;
+  }
+}
+.ctMoon {
+  position: absolute;
+  top: 13%;
+  left: 8%;
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  box-shadow: -16px 12px 0 0 #fff;
+  rotate: -20deg;
+}
+.ctFire {
+  position: absolute;
+  right: 9%;
+  bottom: 7vh;
+  width: 60px;
+  height: 60px;
+}
+.ctFire i {
+  position: absolute;
+  bottom: 0;
+  left: 12px;
+  width: 36px;
+  height: 36px;
+  border-radius: 0 50% 50% 50%;
+  rotate: 45deg;
+  background: #f08a2c;
+  transform-origin: bottom right;
+  animation: ctFlame 0.7s ease-in-out infinite alternate;
+}
+.ctFire i:nth-child(2) {
+  left: 19px;
+  width: 24px;
+  height: 24px;
+  background: #ffc53d;
+  animation-delay: -0.3s;
+}
+.ctFire i:nth-child(3) {
+  left: 24px;
+  width: 14px;
+  height: 14px;
+  background: #fff0b0;
+  animation-delay: -0.15s;
+}
+@keyframes ctFlame {
+  to {
+    scale: 0.86 1.18;
+  }
+}
+.ctFirefly {
+  position: absolute;
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #e0a526;
+  box-shadow: 0 0 10px 4px rgba(255, 200, 70, 0.55);
+  animation: ctWander var(--d) var(--delay) ease-in-out infinite alternate;
+}
+@keyframes ctWander {
+  50% {
+    opacity: 0.2;
+  }
+  to {
+    translate: 40px -46px;
+  }
+}
+
+@media (max-width: 600px) {
+  .ctSun:not(.low) {
+    top: 9%;
+    right: 4%;
+    width: 44px;
+    height: 44px;
+  }
+}
+
+/* ---------- warm headings ---------- */
+body[data-page="contact"]:not(.ct-plain) .ctHead {
+  box-shadow:
+    0 8px 0 rgba(15, 107, 92, 0.18),
+    var(--shadow-sm);
+  border-color: color-mix(in srgb, #0f6b5c 40%, transparent);
+}
+
+/* ---------- the clock and the wooden signpost ---------- */
+body:not(.ct-plain) .ctNow {
+  animation: ctIn 0.6s 0.1s backwards var(--ease-out);
+}
+@keyframes ctIn {
+  from {
+    opacity: 0;
+    translate: 0 20px;
+  }
+}
+body:not(.ct-plain) .ctPost {
+  position: relative;
+  gap: 0.75rem;
+  padding: 0.9rem 0 2.6rem;
+}
+body:not(.ct-plain) .ctPost::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 50%;
+  width: 18px;
+  margin-left: -9px;
+  border-radius: 9px 9px 2px 2px;
+  background: repeating-linear-gradient(90deg, #7a5330 0 5px, #8d6238 5px 9px);
+}
+body:not(.ct-plain) .ctPost::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  width: 120px;
+  height: 16px;
+  margin-left: -60px;
+  border-radius: 50%;
+  background: #5f9a72;
+}
+body[data-page="contact"]:not(.ct-plain) #contactPage .ctPost a {
+  position: relative;
+  z-index: 1;
+  width: min(84%, 270px);
+  border: 0;
+  border-radius: 6px;
+  background:
+    repeating-linear-gradient(
+      177deg,
+      transparent 0 9px,
+      rgba(90, 50, 15, 0.13) 9px 11px
+    ),
+    linear-gradient(#d6a163, #b8813f);
+  color: #2c1a08;
+  filter: drop-shadow(0 5px 0 #6d4a26);
+  clip-path: polygon(
+    0 0,
+    calc(100% - 22px) 0,
+    100% 50%,
+    calc(100% - 22px) 100%,
+    0 100%
+  );
+  transition:
+    translate 0.2s,
+    rotate 0.2s;
+  animation: ctSign 0.6s calc(var(--o, 0) * 90ms + 0.15s) backwards
+    var(--ease-out);
+}
+body[data-page="contact"]:not(.ct-plain) #contactPage .ctPost a:nth-child(odd) {
+  translate: 34px 0;
+  rotate: -1.2deg;
+}
+body[data-page="contact"]:not(.ct-plain)
+  #contactPage
+  .ctPost
+  a:nth-child(even) {
+  translate: -34px 0;
+  rotate: 1.2deg;
+  clip-path: polygon(22px 0, 100% 0, 100% 100%, 22px 100%, 0 50%);
+}
+body[data-page="contact"]:not(.ct-plain) #contactPage .ctPost a:hover {
+  rotate: 0deg;
+}
+body[data-page="contact"]:not(.ct-plain)
+  #contactPage
+  .ctPost
+  a:nth-child(odd):hover {
+  translate: 44px 0;
+}
+body[data-page="contact"]:not(.ct-plain)
+  #contactPage
+  .ctPost
+  a:nth-child(even):hover {
+  translate: -44px 0;
+}
+#contactPage .ctPost a:nth-child(2) {
+  --o: 1;
+}
+#contactPage .ctPost a:nth-child(3) {
+  --o: 2;
+}
+#contactPage .ctPost a:nth-child(4) {
+  --o: 3;
+}
+@keyframes ctSign {
+  from {
+    opacity: 0;
+    scale: 0.6 1;
+  }
+}
+@media (max-width: 420px) {
+  body[data-page="contact"]:not(.ct-plain)
+    #contactPage
+    .ctPost
+    a:nth-child(odd) {
+    translate: 20px 0;
+  }
+  body[data-page="contact"]:not(.ct-plain)
+    #contactPage
+    .ctPost
+    a:nth-child(even) {
+    translate: -20px 0;
+  }
+}
+
+/* ---------- 3D and movement ---------- */
+body.ct-ready .ctReveal {
+  opacity: 0;
+  translate: 0 28px;
+  transition:
+    opacity 0.55s,
+    translate 0.55s var(--ease-out);
+  transition-delay: calc(var(--i, 0) * 70ms);
+}
+body.ct-ready .ctReveal.seen {
+  opacity: 1;
+  translate: 0 0;
+}
+.ctTilt {
+  transform: perspective(700px) rotateX(var(--rx, 0deg))
+    rotateY(var(--ry, 0deg));
+  transition:
+    transform 0.18s,
+    box-shadow 0.2s,
+    border-color 0.2s;
+}
+.ctContact,
+.ctStat {
+  border-bottom: 5px solid var(--ct-main, #0f6b5c);
+}
+.ctContact:hover {
+  box-shadow: 0 18px 32px rgba(10, 80, 70, 0.22);
+}
+.ctIcon {
+  transition:
+    translate 0.25s,
+    rotate 0.25s;
+}
+.ctContact:hover .ctIcon {
+  translate: 0 -6px;
+  rotate: -8deg;
+}
+.ctContact.best .ctIcon {
+  animation: ctHop 2.6s ease-in-out infinite;
+}
+@keyframes ctHop {
+  0%,
+  70%,
+  100% {
+    translate: 0 0;
+  }
+  80% {
+    translate: 0 -8px;
+  }
+  90% {
+    translate: 0 2px;
+  }
+}
+.ctCardWrap {
+  perspective: 1100px;
+}
+.ctPostcard {
+  transform-style: preserve-3d;
+  transform: rotateX(var(--rx, 0deg)) rotateY(var(--ry, 0deg));
+  transition: transform 0.7s var(--ease-out);
+}
+/* both faces stay in the grid so the card can really turn over */
+body:not(.ct-plain) .ctFront {
+  display: block;
+  transform: rotateY(180deg);
+}
+body:not(.ct-plain) .ctBack,
+body:not(.ct-plain) .ctFront {
+  -webkit-backface-visibility: hidden;
+  backface-visibility: hidden;
+}
+body:not(.ct-plain) .turned .ctBack {
+  visibility: visible;
+}
+body:not(.ct-plain) .turned .ctPostcard {
+  transform: rotateY(180deg);
+}
+.ctPlane.go {
+  animation: ctSend 1.3s cubic-bezier(0.5, 0, 0.6, 1);
+}
+@keyframes ctSend {
+  0% {
+    opacity: 1;
+    translate: 0 60px;
+    scale: 0.6;
+  }
+  60% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 0;
+    translate: 80% -260px;
+    scale: 1.5;
+    rotate: -24deg;
+  }
+}
+body:not(.ct-plain) .ctRadar .sweep {
+  display: block;
+  transform-origin: 180px 180px;
+  animation: ctSpin 5s linear infinite;
+}
+.ctRadar .sweep path {
+  fill: rgba(31, 157, 95, 0.16);
+}
+.ctRadar .place circle {
+  transition: stroke 0.2s;
+}
+.ctRadar .place {
+  transform-box: fill-box;
+  transform-origin: center;
+  transition: scale 0.2s;
+}
+.ctRadar .place:hover,
+.ctRadar .place.on {
+  scale: 1.18;
+}
+.ctNear button,
+.ctTopics button {
+  transition:
+    translate 0.15s,
+    border-color 0.2s,
+    background 0.2s;
+}
+.ctNear button:hover {
+  translate: 5px 0;
+}
+.ctTopics button:hover {
+  translate: 0 -2px;
+}
+.ctKnot {
+  transition:
+    translate 0.2s,
+    border-color 0.2s;
+}
+.ctKnot:hover {
+  border-color: #b98a4e;
+}
+.ctKnot[open] .ctKnotBody {
+  animation: ctIn 0.35s var(--ease-out);
+}
+.ctKnot[open] .ctKnotIcon {
+  rotate: 360deg;
+}
+.ctKnotIcon {
+  transition: rotate 0.6s var(--ease-out);
+}
+.ctTrail li {
+  transition:
+    translate 0.2s,
+    box-shadow 0.2s;
+  border-left: 6px solid #d39b45;
+}
+.ctTrail li:hover {
+  translate: 0 -5px;
+  box-shadow: 0 14px 28px rgba(120, 80, 20, 0.2);
+}
+.ctQ[open] p {
+  animation: ctIn 0.35s var(--ease-out);
+}
+#ctPop[open] {
+  animation: ctPopIn 0.3s var(--ease-out);
+}
+@keyframes ctPopIn {
+  from {
+    opacity: 0;
+    transform: perspective(900px) rotateX(-14deg) translateY(24px) scale(0.95);
+  }
+}
+
+/* ---------- plain look: the site's own colours, no movement ---------- */
+body.ct-plain {
+  --ct-main: var(--accent-strong, #0f6b5c);
+}
+.ct-plain .ctWorld {
+  display: none;
+}
+.ct-plain .ctTilt,
+.ct-plain .ctPostcard {
+  transform: none;
+}
+.ct-plain .ctContact,
+.ct-plain .ctStat,
+.ct-plain .ctTrail li {
+  border-width: 1px;
+  box-shadow: none;
+}
+.ct-plain .ctContact.best {
+  border-width: 2px;
+}
+.ct-plain .ctContact.best .ctIcon,
+.ct-plain #ctPop,
+.ct-plain .ctKnot[open] .ctKnotBody,
+.ct-plain .ctQ[open] p {
+  animation: none;
+}
+.ct-plain .ctPostcard,
+.ct-plain .ctRadar .needle {
+  transition: none;
+}
+body.ct-ready.ct-plain .ctReveal {
+  opacity: 1;
+  translate: 0 0;
+  transition: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ctWorld *,
+  .ctContact.best .ctIcon,
+  .ctNow,
+  body:not(.ct-plain) .ctRadar .sweep,
+  #ctPop[open],
+  .ctKnot[open] .ctKnotBody,
+  .ctQ[open] p {
+    animation: none !important;
+  }
+  body[data-page="contact"]:not(.ct-plain) #contactPage .ctPost a {
+    animation: none;
+    transition: none;
+  }
+  .ctScene,
+  .ctReveal,
+  .ctPostcard,
+  .ctRadar .needle,
+  .ctRadar .place,
+  .ctIcon,
+  .ctKnotIcon,
+  .ctTrail li,
+  .ctKnot summary::after {
+    transition: none !important;
+  }
+  body.ct-ready .ctReveal {
+    opacity: 1;
+    translate: 0 0;
+  }
+  .ctFly,
+  .ctCloud,
+  .ctMail {
+    display: none;
+  }
+}

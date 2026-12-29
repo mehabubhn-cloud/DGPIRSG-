@@ -1,0 +1,2123 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#064e3b" />
+
+    <title>About Us | DGPIRS Hub</title>
+
+    <link rel="stylesheet" href="../../style/main.css" />
+    <link rel="stylesheet" href="../../style/CssComponent/header.css" />
+    <link rel="stylesheet" href="../../style/CssComponent/footer.css" />
+    <link rel="stylesheet" href="../../style/aboutPage/about.css" />
+    <link rel="stylesheet" href="../../style/aboutPage/aboutJourney.css" />
+    <link rel="stylesheet" href="../../style/aboutPage/aboutFX.css" />
+  </head>
+
+  <body data-page="about">
+    <header id="mainHeader"></header>
+
+    <main class="about-page" id="aboutPage">
+      <!-- =========================================
+           ABOUT PAGE NAVIGATION (TABLE OF CONTENTS)
+      ========================================== -->
+      <nav
+        class="aboutSectionNav"
+        id="aboutSectionNav"
+        aria-label="About page sections"
+      >
+        <div class="aboutNavContainer">
+          <span class="aboutNavLabel">Contents</span>
+          <ul class="aboutNavList">
+            <li><a href="#aboutHero" class="about-nav-link">Overview</a></li>
+            <li>
+              <a href="#understandingScouting" class="about-nav-link"
+                >Scouting</a
+              >
+            </li>
+            <li><a href="#scoutHistory" class="about-nav-link">History</a></li>
+            <li>
+              <a href="#roverProgramme" class="about-nav-link"
+                >Rover Programme</a
+              >
+            </li>
+            <li><a href="#scoutValues" class="about-nav-link">Values</a></li>
+            <li>
+              <a href="#scoutSections" class="about-nav-link">Sections</a>
+            </li>
+            <li>
+              <a href="#dpiOrganization" class="about-nav-link">Our Group</a>
+            </li>
+            <li><a href="#ourMission" class="about-nav-link">Mission</a></li>
+            <li><a href="#roverImpact" class="about-nav-link">Impact</a></li>
+          </ul>
+        </div>
+      </nav>
+
+      <!-- =========================================
+           SECTION 1: ABOUT HERO
+      ========================================== -->
+      <section
+        class="aboutHero section"
+        id="aboutHero"
+        data-ch="dawn"
+        data-reveal
+      >
+        <div
+          class="aboutHeroAnimation"
+          id="aboutHeroAnimation"
+          aria-hidden="true"
+        ></div>
+
+        <div class="aboutHeroContainer">
+          <div class="aboutHeroContent">
+            <span class="sectionEyebrow">Discover Our Story</span>
+
+            <h1>More Than Scouting, <span>A Journey of Service</span></h1>
+
+            <p id="aboutHeroDescription">
+              Discover the spirit, purpose, history and people behind the Dhaka
+              Polytechnic Institute Rover Scout Group.
+            </p>
+
+            <div class="aboutHeroActions">
+              <a href="#understandingScouting" class="btn">
+                Explore Scouting
+              </a>
+
+              <a href="#dpiRoverHistory" class="btn secondaryBtn">
+                Our History
+              </a>
+            </div>
+          </div>
+
+          <div class="aboutHeroVisual" id="aboutHeroSvg" aria-hidden="true">
+            <svg
+              class="heroCompassIllustration"
+              viewBox="0 0 460 380"
+              fill="none"
+              xmlns="http://www.w3.org/2000/svg"
+            >
+              <defs>
+                <linearGradient
+                  id="heroRidgeBack"
+                  x1="0"
+                  y1="150"
+                  x2="460"
+                  y2="360"
+                  gradientUnits="userSpaceOnUse"
+                >
+                  <stop
+                    offset="0%"
+                    stop-color="var(--emerald-500)"
+                    stop-opacity="0.24"
+                  />
+                  <stop
+                    offset="100%"
+                    stop-color="var(--forest-800)"
+                    stop-opacity="0.55"
+                  />
+                </linearGradient>
+                <linearGradient
+                  id="heroRidgeFront"
+                  x1="40"
+                  y1="210"
+                  x2="420"
+                  y2="370"
+                  gradientUnits="userSpaceOnUse"
+                >
+                  <stop
+                    offset="0%"
+                    stop-color="var(--forest-700)"
+                    stop-opacity="0.72"
+                  />
+                  <stop
+                    offset="100%"
+                    stop-color="var(--forest-950)"
+                    stop-opacity="0.92"
+                  />
+                </linearGradient>
+                <radialGradient id="heroSunGlow" cx="50%" cy="50%" r="50%">
+                  <stop
+                    offset="0%"
+                    stop-color="var(--gold)"
+                    stop-opacity="0.55"
+                  />
+                  <stop
+                    offset="100%"
+                    stop-color="var(--gold)"
+                    stop-opacity="0"
+                  />
+                </radialGradient>
+              </defs>
+
+              <!-- Topographic Rings -->
+              <circle
+                cx="230"
+                cy="185"
+                r="158"
+                stroke="var(--border)"
+                stroke-width="1.2"
+                stroke-dasharray="5 6"
+              />
+              <circle
+                cx="230"
+                cy="185"
+                r="118"
+                stroke="var(--accent)"
+                stroke-opacity="0.28"
+                stroke-width="1.2"
+              />
+              <circle cx="322" cy="96" r="56" fill="url(#heroSunGlow)" />
+              <circle
+                cx="322"
+                cy="96"
+                r="18"
+                fill="var(--gold)"
+                fill-opacity="0.85"
+              />
+
+              <!-- Mountain Horizon & Trail -->
+              <path
+                d="M28 310 L132 184 L208 242 L292 142 L432 310 Z"
+                fill="url(#heroRidgeBack)"
+              />
+              <path
+                d="M18 336 L104 236 L178 278 L252 192 L354 294 L442 254 L442 348 L18 348 Z"
+                fill="url(#heroRidgeFront)"
+              />
+              <path
+                class="heroTrailPath"
+                d="M72 344 C140 310, 165 288, 212 268 C258 248, 250 218, 290 198"
+                stroke="var(--gold)"
+                stroke-width="2.5"
+                stroke-linecap="round"
+                stroke-dasharray="6 6"
+              />
+
+              <!-- Compass Rose Badge -->
+              <g class="heroCompassNeedleGroup" transform="translate(230 148)">
+                <circle
+                  cx="0"
+                  cy="0"
+                  r="42"
+                  fill="var(--surface-solid)"
+                  stroke="var(--accent)"
+                  stroke-width="2"
+                />
+                <circle
+                  cx="0"
+                  cy="0"
+                  r="34"
+                  stroke="var(--gold)"
+                  stroke-opacity="0.55"
+                  stroke-width="1"
+                  stroke-dasharray="2 3"
+                />
+                <g class="heroNeedle">
+                  <path
+                    d="M0 -28 L7 -6 L28 0 L7 6 L0 28 L-7 6 L-28 0 L-7 -6 Z"
+                    fill="var(--accent)"
+                    fill-opacity="0.2"
+                    stroke="var(--accent)"
+                    stroke-width="1.4"
+                  />
+                  <polygon points="0,-24 5,0 -5,0" fill="var(--gold)" />
+                  <polygon points="0,24 5,0 -5,0" fill="var(--forest-700)" />
+                </g>
+                <circle
+                  cx="0"
+                  cy="0"
+                  r="3.5"
+                  fill="var(--surface-solid)"
+                  stroke="var(--gold)"
+                  stroke-width="1.5"
+                />
+              </g>
+
+              <!-- Cardinal Marks -->
+              <text
+                x="230"
+                y="22"
+                text-anchor="middle"
+                fill="var(--text-muted)"
+                font-size="11"
+                font-weight="700"
+                letter-spacing="2"
+              >
+                N
+              </text>
+              <text
+                x="230"
+                y="366"
+                text-anchor="middle"
+                fill="var(--text-muted)"
+                font-size="11"
+                font-weight="700"
+                letter-spacing="2"
+              >
+                S
+              </text>
+            </svg>
+          </div>
+        </div>
+
+        <!-- Integrated Editorial Statistics Strip -->
+        <div class="aboutHeroStatistics" id="aboutHeroStatistics">
+          <div class="aboutStatCard" data-reveal>
+            <span class="statNumber" id="aboutMemberCount">0</span>
+            <p>Rover Members</p>
+          </div>
+
+          <div class="aboutStatCard" data-reveal>
+            <span class="statNumber" id="aboutSubunitCount">0</span>
+            <p>Active Subunits</p>
+          </div>
+
+          <div class="aboutStatCard" data-reveal>
+            <span class="statNumber" id="aboutActivityCount">0</span>
+            <p>Activities Logged</p>
+          </div>
+
+          <div class="aboutStatCard" data-reveal>
+            <span class="statNumber" id="aboutAchievementCount">0</span>
+            <p>Achievements Earned</p>
+          </div>
+        </div>
+
+        <!-- Connected Subunit Overview -->
+        <div class="aboutSubunitOverview" id="aboutSubunitOverview">
+          <div class="sectionHeader" data-reveal>
+            <span class="sectionEyebrow">Together as One</span>
+            <h2>Our Subunits</h2>
+            <p>
+              Different subunits, one spirit, one purpose and a shared
+              commitment to service.
+            </p>
+          </div>
+
+          <div class="aboutSubunitGrid" id="aboutSubunitGrid">
+            <!-- Subunit cards generated by JavaScript -->
+          </div>
+        </div>
+      </section>
+
+      <!-- =========================================
+           SECTION 2: UNDERSTANDING SCOUTING
+      ========================================== -->
+      <section
+        class="understandingScouting section"
+        id="understandingScouting"
+        data-ch="meadow"
+        data-reveal
+      >
+        <div class="sectionHeader">
+          <span class="sectionEyebrow">The Scout Movement</span>
+          <h2>Understanding Scouting</h2>
+          <p>
+            Scouting is a worldwide movement that helps young people develop
+            character, skills, leadership and a commitment to making the world a
+            better place.
+          </p>
+        </div>
+
+        <div class="scoutingIntroduction">
+          <div class="scoutingIntroductionContent">
+            <h3>What Is Scouting?</h3>
+
+            <p id="scoutingIntroduction">
+              Scouting is a voluntary, non-political educational movement open
+              to all young people without distinction of origin, race or creed.
+              Guided by shared values, it places young people at the center of
+              their own learning through teamwork, outdoor challenge and active
+              citizenship.
+            </p>
+
+            <p id="scoutingPurpose">
+              Its purpose is to contribute to the holistic development of young
+              people—helping them achieve their full physical, intellectual,
+              emotional, social and spiritual potential as individuals and as
+              responsible members of local, national and global communities.
+            </p>
+          </div>
+
+          <div
+            class="scoutingIntroductionVisual"
+            id="scoutingIntroductionSvg"
+            aria-hidden="true"
+          >
+            <svg
+              viewBox="0 0 320 280"
+              fill="none"
+              xmlns="http://www.w3.org/2000/svg"
+            >
+              <circle
+                cx="160"
+                cy="140"
+                r="108"
+                stroke="var(--border)"
+                stroke-width="1.5"
+              />
+              <circle
+                cx="160"
+                cy="140"
+                r="76"
+                stroke="var(--accent)"
+                stroke-opacity="0.35"
+                stroke-width="1.5"
+                stroke-dasharray="4 4"
+              />
+              <!-- Three Pillars Ring -->
+              <g class="sviPillar" style="--i: 0">
+                <circle
+                  cx="160"
+                  cy="48"
+                  r="22"
+                  fill="var(--surface-solid)"
+                  stroke="var(--accent)"
+                  stroke-width="2"
+                />
+                <text
+                  x="160"
+                  y="52"
+                  text-anchor="middle"
+                  fill="var(--accent-strong)"
+                  font-size="10"
+                  font-weight="700"
+                >
+                  SERVICE
+                </text>
+              </g>
+              <g class="sviPillar" style="--i: 1">
+                <circle
+                  cx="80"
+                  cy="188"
+                  r="22"
+                  fill="var(--surface-solid)"
+                  stroke="var(--gold)"
+                  stroke-width="2"
+                />
+                <text
+                  x="80"
+                  y="192"
+                  text-anchor="middle"
+                  fill="var(--text)"
+                  font-size="10"
+                  font-weight="700"
+                >
+                  SKILL
+                </text>
+              </g>
+              <g class="sviPillar" style="--i: 2">
+                <circle
+                  cx="240"
+                  cy="188"
+                  r="22"
+                  fill="var(--surface-solid)"
+                  stroke="var(--accent)"
+                  stroke-width="2"
+                />
+                <text
+                  x="240"
+                  y="192"
+                  text-anchor="middle"
+                  fill="var(--accent-strong)"
+                  font-size="10"
+                  font-weight="700"
+                >
+                  LEAD
+                </text>
+              </g>
+              <!-- Central Emblem -->
+              <path
+                d="M160 88 C172 108, 184 122, 184 138 C184 152, 174 162, 160 162 C146 162, 136 152, 136 138 C136 122, 148 108, 160 88 Z"
+                fill="var(--accent-soft)"
+                stroke="var(--accent)"
+                stroke-width="2"
+              />
+              <path
+                d="M160 100 L160 182 M146 146 H174"
+                stroke="var(--gold)"
+                stroke-width="2"
+                stroke-linecap="round"
+              />
+            </svg>
+          </div>
+        </div>
+
+        <div class="scoutingMyths" data-reveal>
+          <div class="sectionHeader">
+            <h3>Beyond the Misconceptions</h3>
+            <p>
+              Scouting is much more than camping, uniforms and outdoor
+              activities.
+            </p>
+          </div>
+
+          <div class="scoutingMythGrid" id="scoutingMythGrid">
+            <!-- Myth vs Fact cards populated by JS -->
+          </div>
+        </div>
+
+        <div class="scoutMethod" data-reveal>
+          <div class="sectionHeader">
+            <h3>The Scout Method</h3>
+            <p>
+              A unique educational approach that helps young people learn
+              through experience, responsibility and teamwork.
+            </p>
+          </div>
+
+          <div class="scoutMethodGrid" id="scoutMethodGrid">
+            <!-- Scout Method framework populated by JS -->
+          </div>
+        </div>
+
+        <div class="scoutingDevelopment" data-reveal>
+          <div class="sectionHeader">
+            <h3>Developing Every Dimension</h3>
+            <p>
+              Scouting encourages balanced development across different areas of
+              life.
+            </p>
+          </div>
+
+          <div class="scoutingDevelopmentGrid" id="scoutingDevelopmentGrid">
+            <!-- Development areas populated by JS -->
+          </div>
+        </div>
+      </section>
+
+      <!-- =========================================
+           SECTION 3: HISTORY OF SCOUTING
+      ========================================== -->
+      <section
+        class="scoutHistory section"
+        id="scoutHistory"
+        data-ch="sea"
+        data-reveal
+      >
+        <div class="sectionHeader">
+          <span class="sectionEyebrow">From Our Roots to Our Present</span>
+          <h2>The History of Scouting</h2>
+          <p>
+            A journey that began with an experiment on an island and grew into a
+            worldwide movement of young people committed to learning,
+            leadership, friendship and service.
+          </p>
+        </div>
+
+        <!-- Chapter Quick Navigation -->
+        <div
+          class="historyChapterNav"
+          role="navigation"
+          aria-label="History chapters"
+        >
+          <a href="#worldScoutHistory" class="historyChapterChip active">
+            <span>01</span> World Scouting
+          </a>
+          <a href="#bangladeshScoutHistory" class="historyChapterChip">
+            <span>02</span> Bangladesh Scouting
+          </a>
+          <a href="#dpiRoverHistory" class="historyChapterChip">
+            <span>03</span> DPI Rover Scout Group
+          </a>
+        </div>
+
+        <!-- =========================================
+             CHAPTER 1: WORLD SCOUTING
+        ========================================== -->
+        <article class="historyChapter" id="worldScoutHistory">
+          <div class="historyChapterHeading">
+            <span class="historyChapterNumber">01</span>
+
+            <div>
+              <h3>The Birth of World Scouting</h3>
+              <p>From an experimental camp to a worldwide youth movement</p>
+            </div>
+          </div>
+
+          <div class="historyChapterContent">
+            <!-- INTRODUCTION -->
+            <div class="historyStoryBlock">
+              <h4>How It All Began</h4>
+
+              <p id="worldScoutHistoryIntro">
+                The Scout Movement was founded by Robert Stephenson Smyth
+                Baden-Powell, commonly known as B-P. His experiences as a
+                military officer, his interest in outdoor activities,
+                observation and self-reliance, and his ideas about educating
+                young people contributed to the development of Scouting.
+              </p>
+
+              <p>
+                Baden-Powell believed that young people could develop
+                independence, responsibility, practical skills and character
+                through learning by doing, working together and experiencing the
+                outdoors. Rather than relying entirely on classroom instruction,
+                he wanted young people to learn through activities, challenges
+                and responsibility.
+              </p>
+
+              <p>
+                His ideas eventually became the foundation of a movement that
+                would spread across countries, cultures and generations.
+              </p>
+            </div>
+
+            <!-- BROWNSEA ISLAND -->
+            <div class="historyStoryBlock historyStorySplit" data-reveal>
+              <div>
+                <h4>The Brownsea Island Experiment</h4>
+
+                <p>
+                  In August 1907, Baden-Powell organized an experimental camp on
+                  Brownsea Island in Dorset, England. Around twenty boys from
+                  different backgrounds participated in this camp.
+                </p>
+
+                <p>
+                  The participants were divided into small groups and took part
+                  in camping, cooking, observation, tracking, exploration,
+                  teamwork and practical outdoor activities.
+                </p>
+
+                <p>
+                  The camp allowed Baden-Powell to test his ideas about youth
+                  education and leadership in practice. The experience helped
+                  demonstrate how young people could learn through cooperation,
+                  adventure, responsibility and practical experience.
+                </p>
+
+                <p>
+                  The Brownsea Island camp is widely recognized as the beginning
+                  of the Scout Movement.
+                </p>
+              </div>
+
+              <figure class="historyStoryVisual archivalPlate">
+                <svg viewBox="0 0 280 210" fill="none" aria-hidden="true">
+                  <rect
+                    x="8"
+                    y="8"
+                    width="264"
+                    height="194"
+                    rx="10"
+                    stroke="var(--gold)"
+                    stroke-opacity="0.5"
+                    stroke-dasharray="4 4"
+                  />
+                  <path
+                    d="M26 156 Q95 142 140 156 T254 156"
+                    stroke="var(--accent)"
+                    stroke-width="2"
+                  />
+                  <path
+                    d="M84 148 L114 96 L144 148 Z"
+                    fill="var(--accent-soft)"
+                    stroke="var(--accent)"
+                    stroke-width="1.8"
+                  />
+                  <path
+                    d="M148 148 L174 106 L200 148 Z"
+                    fill="var(--gold)"
+                    fill-opacity="0.18"
+                    stroke="var(--gold)"
+                    stroke-width="1.8"
+                  />
+                  <circle
+                    cx="218"
+                    cy="64"
+                    r="14"
+                    fill="var(--gold)"
+                    fill-opacity="0.35"
+                    stroke="var(--gold)"
+                    stroke-width="1.5"
+                  />
+                  <text
+                    x="140"
+                    y="184"
+                    text-anchor="middle"
+                    fill="var(--text-muted)"
+                    font-size="11"
+                    font-weight="700"
+                    letter-spacing="1.5"
+                  >
+                    BROWNSEA ISLAND • AUG 1907
+                  </text>
+                </svg>
+                <figcaption>
+                  Experimental Camp, Poole Harbour, Dorset — August 1907
+                </figcaption>
+              </figure>
+            </div>
+
+            <!-- SCOUTING FOR BOYS -->
+            <div class="historyStoryBlock historyStorySplit" data-reveal>
+              <div>
+                <h4>Scouting for Boys</h4>
+
+                <p>
+                  Following the success of the experimental camp, Baden-Powell
+                  developed his ideas into a publication called
+                  <em>Scouting for Boys</em>.
+                </p>
+
+                <p>
+                  The book was first published in 1908. It introduced young
+                  readers to the ideas, activities, skills and principles
+                  associated with Scouting.
+                </p>
+
+                <p>
+                  Young people began forming Scout patrols and groups inspired
+                  by the book. Scouting gradually developed into an organized
+                  movement rather than remaining simply a collection of
+                  activities or a training idea.
+                </p>
+
+                <p>
+                  Its approach encouraged young people to become resourceful,
+                  observant, responsible, helpful and prepared for different
+                  challenges in life.
+                </p>
+              </div>
+
+              <figure class="historyStoryVisual archivalPlate">
+                <svg viewBox="0 0 280 210" fill="none" aria-hidden="true">
+                  <rect
+                    x="64"
+                    y="24"
+                    width="152"
+                    height="156"
+                    rx="8"
+                    fill="var(--bg-alt)"
+                    stroke="var(--accent)"
+                    stroke-width="2"
+                  />
+                  <line
+                    x1="80"
+                    y1="24"
+                    x2="80"
+                    y2="180"
+                    stroke="var(--gold)"
+                    stroke-width="2"
+                  />
+                  <text
+                    x="148"
+                    y="72"
+                    text-anchor="middle"
+                    fill="var(--text)"
+                    font-size="13"
+                    font-weight="800"
+                  >
+                    SCOUTING
+                  </text>
+                  <text
+                    x="148"
+                    y="90"
+                    text-anchor="middle"
+                    fill="var(--accent)"
+                    font-size="11"
+                    font-weight="700"
+                  >
+                    FOR BOYS
+                  </text>
+                  <line
+                    x1="110"
+                    y1="108"
+                    x2="186"
+                    y2="108"
+                    stroke="var(--gold)"
+                    stroke-width="1.5"
+                  />
+                  <text
+                    x="148"
+                    y="132"
+                    text-anchor="middle"
+                    fill="var(--text-muted)"
+                    font-size="10"
+                    font-weight="600"
+                  >
+                    Baden-Powell
+                  </text>
+                  <text
+                    x="148"
+                    y="152"
+                    text-anchor="middle"
+                    fill="var(--text-muted)"
+                    font-size="11"
+                    font-weight="700"
+                  >
+                    1908
+                  </text>
+                </svg>
+                <figcaption>
+                  First published in fortnightly parts — 1908
+                </figcaption>
+              </figure>
+            </div>
+
+            <!-- EXPANSION -->
+            <div class="historyStoryBlock" data-reveal>
+              <h4>Growing Beyond Its Beginning</h4>
+
+              <p>
+                Scouting began expanding rapidly. As more young people became
+                interested in the movement, new programmes and sections
+                developed to meet the needs of different age groups and
+                interests.
+              </p>
+
+              <p>
+                The movement also began expanding its opportunities for girls,
+                younger children and older young people. Over time, Scouting
+                developed into a broader educational movement with different
+                programmes and forms of participation.
+              </p>
+
+              <p>
+                As Scouting spread internationally, countries established their
+                own Scout organizations while sharing a common educational
+                foundation and commitment to the Scout ideals.
+              </p>
+            </div>
+
+            <!-- HISTORICAL TIMELINE -->
+            <div class="historyTimelineSection" data-reveal>
+              <div class="sectionHeader">
+                <h4>Important Milestones</h4>
+                <p>
+                  Major events in the development of the worldwide Scout
+                  Movement.
+                </p>
+              </div>
+
+              <div class="worldScoutTimeline" id="worldScoutTimeline">
+                <article class="historyTimelineItem">
+                  <span class="historyTimelineYear">1907</span>
+
+                  <div class="historyTimelineContent">
+                    <h5>Brownsea Island Camp</h5>
+
+                    <p>
+                      Baden-Powell organized an experimental camp for around
+                      twenty boys on Brownsea Island, testing the foundations of
+                      his Scout training ideas.
+                    </p>
+                  </div>
+                </article>
+
+                <article class="historyTimelineItem">
+                  <span class="historyTimelineYear">1908</span>
+
+                  <div class="historyTimelineContent">
+                    <h5>Scouting for Boys</h5>
+
+                    <p>
+                      The publication of Scouting for Boys helped inspire young
+                      people to organize themselves into Scout patrols and
+                      groups.
+                    </p>
+                  </div>
+                </article>
+
+                <article class="historyTimelineItem">
+                  <span class="historyTimelineYear">1910</span>
+
+                  <div class="historyTimelineContent">
+                    <h5>The Girl Guides Movement</h5>
+
+                    <p>
+                      The Girl Guides movement was established to provide a
+                      Scouting programme for girls.
+                    </p>
+                  </div>
+                </article>
+
+                <article class="historyTimelineItem">
+                  <span class="historyTimelineYear">1916</span>
+
+                  <div class="historyTimelineContent">
+                    <h5>The Cub Scout Section</h5>
+
+                    <p>
+                      The Cub Scout programme was developed for younger
+                      children, introducing them to the Scout spirit through
+                      age-appropriate activities.
+                    </p>
+                  </div>
+                </article>
+
+                <article class="historyTimelineItem">
+                  <span class="historyTimelineYear">1918</span>
+
+                  <div class="historyTimelineContent">
+                    <h5>The Rover Scout Section</h5>
+
+                    <p>
+                      Rover Scouts emerged as a programme for older young
+                      people, focusing on personal development, service and
+                      preparation for adult life.
+                    </p>
+                  </div>
+                </article>
+
+                <article class="historyTimelineItem">
+                  <span class="historyTimelineYear">1920</span>
+
+                  <div class="historyTimelineContent">
+                    <h5>The First World Scout Jamboree</h5>
+
+                    <p>
+                      The first World Scout Jamboree was held in London,
+                      bringing Scouts from different countries together. The
+                      first World Scout Conference also took place during this
+                      gathering.
+                    </p>
+                  </div>
+                </article>
+              </div>
+            </div>
+
+            <!-- INTERNATIONAL ORGANIZATION -->
+            <div class="historyStoryBlock" data-reveal>
+              <h4>A Movement Without Borders</h4>
+
+              <p>
+                As Scouting spread across the world, international cooperation
+                became increasingly important. National Scout organizations
+                began working together to maintain shared principles, strengthen
+                programmes and encourage international friendship.
+              </p>
+
+              <p>
+                The World Organization of the Scout Movement (WOSM) provides an
+                international framework for member Scout organizations,
+                supporting the development of Scouting, youth participation,
+                leadership and community engagement.
+              </p>
+
+              <p>
+                Scouting is now a worldwide educational movement in which young
+                people participate in activities designed to develop their
+                potential and contribute positively to society.
+              </p>
+            </div>
+
+            <!-- WORLD SCOUTING TODAY -->
+            <div class="historyStoryBlock worldScoutingToday" data-reveal>
+              <h4>Scouting in the Modern World</h4>
+
+              <p id="worldScoutingToday">
+                Modern Scouting continues to adapt to the changing world. While
+                outdoor adventure, teamwork and practical skills remain
+                important, programmes also address citizenship, environmental
+                responsibility, community development, inclusion, digital
+                awareness, leadership and sustainable development.
+              </p>
+
+              <p>
+                The central idea remains the same: helping young people become
+                capable, responsible and active citizens through experience,
+                service and personal development.
+              </p>
+            </div>
+
+            <!-- WORLD SCOUT ORGANIZATION -->
+            <div
+              class="worldScoutingOrganization"
+              id="worldScoutingOrganization"
+              data-reveal
+            >
+              <!-- Populated by JS -->
+            </div>
+
+            <!-- WORLD SCOUT GALLERY -->
+            <div class="historyGallerySection" data-reveal>
+              <div class="sectionHeader">
+                <h4>Through the Years</h4>
+                <p>
+                  Historical photographs and moments from the development of
+                  World Scouting.
+                </p>
+              </div>
+
+              <div class="worldScoutGallery" id="worldScoutGallery">
+                <!-- Populated by JS -->
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- =========================================
+             CHAPTER 2: BANGLADESH SCOUTING
+        ========================================== -->
+        <article
+          class="historyChapter"
+          id="bangladeshScoutHistory"
+          data-ch="delta"
+        >
+          <div class="historyChapterHeading">
+            <span class="historyChapterNumber">02</span>
+
+            <div>
+              <h3>The Story of Bangladesh Scouting</h3>
+              <p>
+                A movement shaped by history, service and national development
+              </p>
+            </div>
+          </div>
+
+          <div class="historyChapterContent">
+            <!-- INTRODUCTION -->
+            <div class="historyStoryBlock">
+              <h4>Scouting in the Land of Bangladesh</h4>
+
+              <p id="bangladeshScoutHistoryIntro">
+                The history of Scouting in Bangladesh has roots that extend back
+                to the period before the independence of Bangladesh. Scouting
+                developed in this region through organizations and activities
+                that existed during the British period and later in East
+                Pakistan.
+              </p>
+
+              <p>
+                After the independence of Bangladesh in 1971, the Scout Movement
+                entered a new chapter of its development. Scout leaders from
+                across the country came together to establish a national Scout
+                organization for the independent country.
+              </p>
+            </div>
+
+            <!-- EARLY ROOTS -->
+            <div class="historyStoryBlock" data-reveal>
+              <h4>The Early Roots</h4>
+
+              <p>
+                Before Bangladesh became an independent country, Scouting
+                activities were already taking place in the region. The East
+                Bengal Scout Association was established in Dhaka on 22 May 1948
+                under the leadership of Salimullah Fahmi.
+              </p>
+
+              <p>
+                This period formed part of the historical foundation from which
+                the Scout Movement continued to develop in the region.
+              </p>
+            </div>
+
+            <!-- INDEPENDENCE -->
+            <div class="historyStoryBlock" data-reveal>
+              <h4>After the Independence of Bangladesh</h4>
+
+              <p>
+                Following the independence of Bangladesh in 1971, the Scout
+                Movement began organizing itself under a national structure
+                appropriate for the newly independent country.
+              </p>
+
+              <p>
+                On 8 and 9 April 1972, Scout leaders from across Bangladesh met
+                in Dhaka and formed the Bangladesh Boy Scout Association.
+              </p>
+
+              <p>
+                The establishment of a national Scout organization provided a
+                foundation for coordinating Scout activities, developing
+                leadership, organizing programmes and expanding Scouting
+                throughout the country.
+              </p>
+            </div>
+
+            <!-- NATIONAL ORGANIZATION -->
+            <div class="historyStoryBlock" data-reveal>
+              <h4>Official Recognition and Development</h4>
+
+              <p>
+                The Bangladesh Scouts Order, 1972, was issued through
+                President's Order No. 111 of 1972. The order provided a legal
+                framework for the national Scout organization.
+              </p>
+
+              <p>
+                The organization subsequently developed its national identity
+                and structure, expanding its programmes and activities across
+                the country.
+              </p>
+
+              <p>
+                Bangladesh Scouting became internationally recognized by the
+                World Scout Organization in 1974.
+              </p>
+            </div>
+
+            <!-- BANGLADESH TIMELINE -->
+            <div class="historyTimelineSection" data-reveal>
+              <div class="sectionHeader">
+                <h4>Important Milestones</h4>
+                <p>Key events in the history of Bangladesh Scouting.</p>
+              </div>
+
+              <div class="bangladeshScoutTimeline" id="bangladeshScoutTimeline">
+                <article class="historyTimelineItem">
+                  <span class="historyTimelineYear">1948</span>
+
+                  <div class="historyTimelineContent">
+                    <h5>East Bengal Scout Association</h5>
+
+                    <p>
+                      The East Bengal Scout Association was established in Dhaka
+                      on 22 May 1948 under the leadership of Salimullah Fahmi.
+                    </p>
+                  </div>
+                </article>
+
+                <article class="historyTimelineItem">
+                  <span class="historyTimelineYear">1971</span>
+
+                  <div class="historyTimelineContent">
+                    <h5>Independent Bangladesh</h5>
+
+                    <p>
+                      Bangladesh became independent, marking a new chapter for
+                      the development and organization of the Scout Movement.
+                    </p>
+                  </div>
+                </article>
+
+                <article class="historyTimelineItem">
+                  <span class="historyTimelineYear">1972</span>
+
+                  <div class="historyTimelineContent">
+                    <h5>Formation of the National Association</h5>
+
+                    <p>
+                      Scout leaders gathered in Dhaka on 8 and 9 April and
+                      formed the Bangladesh Boy Scout Association.
+                    </p>
+                  </div>
+                </article>
+
+                <article class="historyTimelineItem">
+                  <span class="historyTimelineYear">1972</span>
+
+                  <div class="historyTimelineContent">
+                    <h5>Bangladesh Scouts Order</h5>
+
+                    <p>
+                      President's Order No. 111 of 1972 established the legal
+                      framework of Bangladesh Scouting.
+                    </p>
+                  </div>
+                </article>
+
+                <article class="historyTimelineItem">
+                  <span class="historyTimelineYear">1974</span>
+
+                  <div class="historyTimelineContent">
+                    <h5>International Recognition</h5>
+
+                    <p>
+                      Bangladesh was recognized as a member of the World Scout
+                      Organization.
+                    </p>
+                  </div>
+                </article>
+              </div>
+            </div>
+
+            <!-- BANGLADESH SCOUTS TODAY -->
+            <div class="historyStoryBlock" data-reveal>
+              <h4>Bangladesh Scouts Today</h4>
+
+              <p id="bangladeshScoutOrganizationDescription">
+                Bangladesh Scouts is the national Scout organization of
+                Bangladesh. It coordinates and supports Scouting programmes,
+                activities, training and development across the country.
+              </p>
+
+              <p>
+                Through its different levels, units and programmes, the
+                organization provides opportunities for young people to develop
+                leadership, practical skills, teamwork, discipline, citizenship
+                and a spirit of service.
+              </p>
+
+              <p>
+                Scouts in Bangladesh participate in community service, disaster
+                response, environmental initiatives, awareness programmes,
+                training, camps, national events and activities that contribute
+                to the development of society.
+              </p>
+            </div>
+
+            <!-- ORGANIZATION -->
+            <div
+              class="bangladeshScoutOrganizationVisual"
+              id="bangladeshScoutOrganization"
+              data-reveal
+            >
+              <!-- Populated by JS -->
+            </div>
+
+            <!-- BANGLADESH GALLERY -->
+            <div class="historyGallerySection" data-reveal>
+              <div class="sectionHeader">
+                <h4>Bangladesh Scouting Through the Years</h4>
+                <p>
+                  Historical moments, events and activities from Bangladesh
+                  Scouting.
+                </p>
+              </div>
+
+              <div class="bangladeshScoutGallery" id="bangladeshScoutGallery">
+                <!-- Populated by JS -->
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- =========================================
+             CHAPTER 3: DPI ROVER SCOUT GROUP
+        ========================================== -->
+        <article
+          class="historyChapter historyChapterArchive"
+          id="dpiRoverHistory"
+          data-ch="archive"
+        >
+          <div class="historyChapterHeading">
+            <span class="historyChapterNumber">03</span>
+
+            <div>
+              <h3>The History of DPI Rover Scout Group</h3>
+              <p>Our group, our generations and our journey of service</p>
+            </div>
+          </div>
+
+          <div class="historyChapterContent">
+            <!-- INTRODUCTION -->
+            <div class="historyStoryBlock">
+              <h4>The Beginning of Our Journey</h4>
+
+              <p id="dpiHistoryIntro">
+                The Dhaka Polytechnic Institute Rover Scout Group carries
+                forward the values of Bangladesh Scouts within a vibrant
+                technical and engineering campus community—uniting diploma
+                students across departments in service, leadership and outdoor
+                training.
+              </p>
+            </div>
+
+            <!-- FOUNDERS -->
+            <div class="historyStoryBlock" data-reveal>
+              <h4>The People Who Started It</h4>
+
+              <p>
+                Every organization begins with people who are willing to take
+                responsibility, dedicate their time and build something that
+                continues beyond their own generation.
+              </p>
+
+              <p>
+                This section will introduce the founders, early Scout leaders
+                and individuals whose contributions helped establish and develop
+                the DPI Rover Scout Group.
+              </p>
+
+              <div class="dpiHistoryFounders" id="dpiHistoryFounders">
+                <!-- Verified founders archive slot populated gracefully by JS -->
+              </div>
+            </div>
+
+            <!-- GROUP TIMELINE -->
+            <div class="historyTimelineSection" data-reveal>
+              <div class="sectionHeader">
+                <h4>Our Historical Timeline</h4>
+                <p>
+                  Important milestones that shaped the development of the DPI
+                  Rover Scout Group.
+                </p>
+              </div>
+
+              <div class="dpiRoverTimeline" id="dpiRoverTimeline">
+                <!-- Verified historical timeline slot populated gracefully by JS -->
+              </div>
+            </div>
+
+            <!-- GENERATIONS -->
+            <div class="historyStoryBlock" data-reveal>
+              <h4>Generations of Rovers</h4>
+
+              <p id="dpiHistoryEvolution">
+                A Rover Scout group is more than the members who are active
+                today. It is a continuous journey carried forward by generations
+                of young people, leaders and volunteers.
+              </p>
+
+              <p>
+                Each generation contributes its own experiences, skills, ideas
+                and memories. Some members lead activities, others organize
+                programmes, serve communities, develop new initiatives or help
+                strengthen the group.
+              </p>
+
+              <p>
+                As members move forward in life, the responsibilities they leave
+                behind are carried by the next generation. This continuity is an
+                important part of the identity and history of a Rover Scout
+                group.
+              </p>
+            </div>
+
+            <!-- SUBUNIT HISTORY -->
+            <div class="historyStoryBlock" data-reveal>
+              <h4>The Evolution of Our Subunits</h4>
+
+              <p>
+                Subunits are an important part of the organization and everyday
+                activities of the DPI Rover Scout Group. They create
+                opportunities for members to develop teamwork, responsibility,
+                leadership and a sense of belonging.
+              </p>
+
+              <div class="dpiHistorySubunits" id="dpiHistorySubunits">
+                <!-- Populated from verified subunit data by JS -->
+              </div>
+            </div>
+
+            <!-- EVENTS -->
+            <div class="historyStoryBlock" data-reveal>
+              <h4>Events That Shaped Our Group</h4>
+
+              <p>
+                Over the years, events, camps, training programmes, service
+                initiatives and institutional activities have contributed to the
+                development of the group.
+              </p>
+
+              <p>
+                Some events become important milestones because they bring
+                members together, introduce new experiences, strengthen
+                relationships or demonstrate the group's commitment to service.
+              </p>
+
+              <div class="dpiHistoryEvents" id="dpiHistoryEvents">
+                <!-- Archive slot populated gracefully by JS -->
+              </div>
+            </div>
+
+            <!-- ACHIEVEMENTS -->
+            <div class="historyStoryBlock" data-reveal>
+              <h4>Our Achievements and Recognition</h4>
+
+              <p>
+                Achievements reflect the dedication, participation and effort of
+                members across different generations. They may include
+                recognition, awards, participation in national programmes,
+                training accomplishments and contributions to the institution or
+                community.
+              </p>
+
+              <div class="dpiHistoryAchievements" id="dpiHistoryAchievements">
+                <!-- Populated from verified member/group records by JS -->
+              </div>
+            </div>
+
+            <!-- HISTORICAL ARCHIVE -->
+            <div class="historyGallerySection" data-reveal>
+              <div class="sectionHeader">
+                <h4>Our Historical Archive</h4>
+
+                <p>
+                  Photographs, documents, memories and records that preserve the
+                  history of our group.
+                </p>
+              </div>
+
+              <div class="dpiHistoryGallery" id="dpiHistoryGallery">
+                <!-- Archive slot populated gracefully by JS -->
+              </div>
+            </div>
+
+            <!-- CLOSING -->
+            <div
+              class="historyStoryBlock dpiHistoryClosing"
+              id="dpiHistoryClosing"
+              data-reveal
+            >
+              <h4>A Legacy That Continues</h4>
+
+              <p>
+                The history of DPI Rover Scout Group is not limited to the
+                events of the past. It is a legacy carried forward by every
+                member who contributes to the group.
+              </p>
+
+              <p>
+                The people who came before us built the foundation. The people
+                of today carry the responsibility of strengthening it, and the
+                generations to come will continue the journey.
+              </p>
+            </div>
+          </div>
+        </article>
+      </section>
+
+      <!-- =========================================
+           SECTION 4: ROVER SCOUT PROGRAMME
+      ========================================== -->
+      <section
+        class="roverProgramme section"
+        id="roverProgramme"
+        data-ch="trail"
+        data-reveal
+      >
+        <div class="sectionHeader">
+          <span class="sectionEyebrow">The Journey of a Rover</span>
+          <h2>The Rover Scout Programme</h2>
+          <p>
+            A programme designed to empower young adults through service,
+            adventure, personal development and leadership.
+          </p>
+        </div>
+
+        <div class="roverProgrammeIntroduction">
+          <div class="roverProgrammeContent">
+            <h3>Who Is a Rover Scout?</h3>
+
+            <p id="whoIsRoverDescription">
+              Rover Scouting is the senior youth section of Scouting for young
+              adults—typically between 17 and 25 years of age in colleges,
+              polytechnics and universities. A Rover Scout steps forward as an
+              independent, service-driven citizen guided by the motto "Service."
+            </p>
+
+            <h3>The Role of Rover Scouts</h3>
+
+            <p id="roverScoutRoleDescription">
+              Rovers serve both inside their educational institution and in the
+              wider community: organizing disaster relief, health and blood
+              donation camps, environmental initiatives, campus safety support
+              and mentoring younger Scouts while preparing for adult leadership.
+            </p>
+          </div>
+
+          <div
+            class="roverProgrammeIntroVisual"
+            id="roverProgrammeIntroVisual"
+            aria-hidden="true"
+          >
+            <svg
+              viewBox="0 0 300 240"
+              fill="none"
+              xmlns="http://www.w3.org/2000/svg"
+            >
+              <path
+                d="M24 196 Q90 120 156 146 T276 64"
+                stroke="var(--accent)"
+                stroke-width="2.5"
+                stroke-dasharray="6 5"
+              />
+              <circle
+                cx="52"
+                cy="170"
+                r="9"
+                fill="var(--surface-solid)"
+                stroke="var(--accent)"
+                stroke-width="2.5"
+              />
+              <circle
+                cx="136"
+                cy="142"
+                r="9"
+                fill="var(--surface-solid)"
+                stroke="var(--accent)"
+                stroke-width="2.5"
+              />
+              <circle
+                cx="212"
+                cy="112"
+                r="9"
+                fill="var(--surface-solid)"
+                stroke="var(--gold)"
+                stroke-width="2.5"
+              />
+              <circle
+                cx="268"
+                cy="70"
+                r="14"
+                fill="var(--gold)"
+                fill-opacity="0.22"
+                stroke="var(--gold)"
+                stroke-width="2.5"
+              />
+              <text
+                x="150"
+                y="220"
+                text-anchor="middle"
+                fill="var(--text-muted)"
+                font-size="11"
+                font-weight="700"
+                letter-spacing="1.5"
+              >
+                MOTTO: SERVICE
+              </text>
+            </svg>
+          </div>
+        </div>
+
+        <div class="roverJourney" data-reveal>
+          <div class="sectionHeader">
+            <h3>The Rover Journey</h3>
+            <p>
+              Explore the stages of growth, experience and responsibility within
+              the Rover programme.
+            </p>
+          </div>
+
+          <div class="roverJourneyTimeline" id="roverJourneyTimeline">
+            <!-- Interactive pathway populated by JS -->
+          </div>
+        </div>
+
+        <div class="roverProgrammeDetails" data-reveal>
+          <div class="sectionHeader">
+            <h3>Programme Activities</h3>
+          </div>
+
+          <div class="roverProgrammeGrid" id="roverProgrammeGrid">
+            <!-- Activity showcase populated by JS -->
+          </div>
+        </div>
+
+        <div class="roverResponsibilities" data-reveal>
+          <div class="sectionHeader">
+            <h3>Responsibilities of a Rover Scout</h3>
+          </div>
+
+          <div id="roverResponsibilitiesContent">
+            <!-- Responsibilities populated by JS -->
+          </div>
+        </div>
+      </section>
+
+      <!-- =========================================
+           SECTION 5: PROMISE, LAW & PRINCIPLES
+      ========================================== -->
+      <section
+        class="scoutValues section"
+        id="scoutValues"
+        data-ch="night"
+        data-reveal
+      >
+        <div class="sectionHeader">
+          <span class="sectionEyebrow">Our Foundation</span>
+          <h2>The Scout Promise, Law &amp; Principles</h2>
+          <p>
+            The foundation of Scouting is built upon commitments, principles and
+            values that guide Scouts throughout their lives.
+          </p>
+        </div>
+
+        <div class="scoutPromise">
+          <div
+            class="scoutPromiseVisual"
+            id="scoutPromiseVisual"
+            aria-hidden="true"
+          >
+            <svg
+              viewBox="0 0 220 220"
+              fill="none"
+              xmlns="http://www.w3.org/2000/svg"
+            >
+              <circle
+                cx="110"
+                cy="110"
+                r="94"
+                stroke="var(--gold)"
+                stroke-opacity="0.45"
+                stroke-width="1.5"
+                stroke-dasharray="4 4"
+              />
+              <circle
+                cx="110"
+                cy="110"
+                r="72"
+                fill="var(--accent-soft)"
+                stroke="var(--accent)"
+                stroke-width="2"
+              />
+              <path
+                d="M110 52 C126 78, 138 96, 138 114 C138 130, 126 142, 110 142 C94 142, 82 130, 82 114 C82 96, 94 78, 110 52 Z"
+                fill="var(--surface-solid)"
+                stroke="var(--accent)"
+                stroke-width="2"
+              />
+              <path
+                d="M90 142 H130 M110 68 V164"
+                stroke="var(--gold)"
+                stroke-width="2.2"
+                stroke-linecap="round"
+              />
+              <circle cx="94" cy="108" r="4" fill="var(--gold)" />
+              <circle cx="126" cy="108" r="4" fill="var(--gold)" />
+            </svg>
+          </div>
+
+          <div class="scoutPromiseContent">
+            <h3>The Scout Promise</h3>
+
+            <div id="scoutPromiseText">
+              <!-- Official Scout Promise populated by JS -->
+            </div>
+
+            <div id="scoutPromiseExplanation">
+              <!-- Explanation populated by JS -->
+            </div>
+          </div>
+        </div>
+
+        <div class="scoutLaw" data-reveal>
+          <div class="sectionHeader">
+            <h3>The Scout Law</h3>
+            <p>
+              Principles that shape the character, integrity and conduct of a
+              Scout.
+            </p>
+          </div>
+
+          <div class="scoutLawGrid" id="scoutLawGrid">
+            <!-- Scout Law populated by JS -->
+          </div>
+        </div>
+
+        <div class="scoutPrinciples" data-reveal>
+          <div class="sectionHeader">
+            <h3>The Principles of Scouting</h3>
+          </div>
+
+          <div class="scoutPrinciplesGrid" id="scoutPrinciplesGrid">
+            <!-- Scout Principles populated by JS -->
+          </div>
+        </div>
+
+        <div class="scoutValuesExamples" data-reveal>
+          <div class="sectionHeader">
+            <h3>Values in Everyday Life</h3>
+            <p>How Scout values are practiced beyond the uniform.</p>
+          </div>
+
+          <div id="scoutValuesExamples">
+            <!-- Everyday examples populated by JS -->
+          </div>
+        </div>
+      </section>
+
+      <!-- =========================================
+           SECTION 6: CUBS, SCOUTS & ROVERS
+      ========================================== -->
+      <section
+        class="scoutSections section"
+        id="scoutSections"
+        data-ch="camp"
+        data-reveal
+      >
+        <div class="sectionHeader">
+          <span class="sectionEyebrow">Growing Through Scouting</span>
+          <h2>Different Stages, One Movement</h2>
+          <p>
+            Scouting offers age-appropriate opportunities for young people to
+            learn, grow, explore and serve.
+          </p>
+        </div>
+
+        <div class="scoutSectionCards">
+          <!-- CUB SCOUTS -->
+          <article class="scoutSectionCard cubTheme" id="cubScoutSection">
+            <div
+              class="scoutSectionImage"
+              id="cubScoutSectionImage"
+              aria-hidden="true"
+            >
+              <svg viewBox="0 0 180 110" fill="none">
+                <circle
+                  cx="90"
+                  cy="55"
+                  r="36"
+                  fill="var(--high-soft)"
+                  stroke="var(--gold)"
+                  stroke-width="2"
+                />
+                <path
+                  d="M74 62 L90 36 L106 62 Z"
+                  stroke="var(--gold)"
+                  stroke-width="2"
+                  fill="none"
+                />
+                <circle cx="90" cy="68" r="4" fill="var(--gold)" />
+              </svg>
+            </div>
+
+            <div class="scoutSectionCardContent">
+              <span class="stageTag">Stage 01 • Ages 6–10+</span>
+              <h3>Cub Scouts</h3>
+
+              <p id="cubScoutSectionDescription">
+                A joyful introduction to Scouting built around curiosity, play,
+                storytelling, teamwork and good turns every day.
+              </p>
+
+              <div id="cubScoutSectionDetails">
+                <!-- Populated by JS -->
+              </div>
+            </div>
+          </article>
+
+          <!-- SCOUTS -->
+          <article class="scoutSectionCard scoutTheme" id="scoutSection">
+            <div
+              class="scoutSectionImage"
+              id="scoutSectionImage"
+              aria-hidden="true"
+            >
+              <svg viewBox="0 0 180 110" fill="none">
+                <circle
+                  cx="90"
+                  cy="55"
+                  r="36"
+                  fill="var(--accent-soft)"
+                  stroke="var(--accent)"
+                  stroke-width="2"
+                />
+                <path
+                  d="M58 76 L90 32 L122 76"
+                  stroke="var(--accent)"
+                  stroke-width="2.2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+                <line
+                  x1="90"
+                  y1="32"
+                  x2="90"
+                  y2="76"
+                  stroke="var(--gold)"
+                  stroke-width="1.8"
+                />
+              </svg>
+            </div>
+
+            <div class="scoutSectionCardContent">
+              <span class="stageTag">Stage 02 • Ages 11–16</span>
+              <h3>Scouts</h3>
+
+              <p id="scoutSectionDescription">
+                Patrol-based adventure, outdoor craft, first aid, pioneering and
+                community service where youth learn by doing together.
+              </p>
+
+              <div id="scoutSectionDetails">
+                <!-- Populated by JS -->
+              </div>
+            </div>
+          </article>
+
+          <!-- ROVER SCOUTS -->
+          <article class="scoutSectionCard roverTheme" id="roverScoutSection">
+            <div
+              class="scoutSectionImage"
+              id="roverScoutSectionImage"
+              aria-hidden="true"
+            >
+              <svg viewBox="0 0 180 110" fill="none">
+                <circle
+                  cx="90"
+                  cy="55"
+                  r="36"
+                  fill="var(--accent-soft)"
+                  stroke="var(--forest-700)"
+                  stroke-width="2"
+                />
+                <polygon points="90,26 97,52 90,84 83,52" fill="var(--gold)" />
+                <circle
+                  cx="90"
+                  cy="55"
+                  r="5"
+                  fill="var(--surface-solid)"
+                  stroke="var(--accent)"
+                  stroke-width="1.8"
+                />
+              </svg>
+            </div>
+
+            <div class="scoutSectionCardContent">
+              <span class="stageTag">Stage 03 • Ages 17–25</span>
+              <h3>Rover Scouts</h3>
+
+              <p id="roverScoutSectionDescription">
+                Young adult leadership, community service, institutional
+                support, career readiness and self-directed growth under the
+                motto "Service."
+              </p>
+
+              <div id="roverScoutSectionDetails">
+                <!-- Populated by JS -->
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div class="scoutSectionComparison" id="scoutSectionComparison">
+          <!-- Responsive comparison populated by JS -->
+        </div>
+      </section>
+
+      <!-- =========================================
+           SECTION 7: DPI ROVER ORGANIZATION
+      ========================================== -->
+      <section
+        class="dpiOrganization section"
+        id="dpiOrganization"
+        data-ch="blueprint"
+        data-reveal
+      >
+        <div class="sectionHeader">
+          <span class="sectionEyebrow">Our Group</span>
+          <h2>Inside DPI Rover Scout Group</h2>
+          <p>
+            Discover how our group is organized, how leadership works and how
+            every Rover contributes to our shared activities.
+          </p>
+        </div>
+
+        <div class="dpiGroupStructure" data-reveal>
+          <div class="sectionHeader">
+            <h3>Our Organizational Structure</h3>
+          </div>
+
+          <div id="dpiGroupStructureDiagram">
+            <!-- Interactive org hierarchy diagram populated by JS -->
+          </div>
+        </div>
+
+        <div class="dpiGroupLeadership" data-reveal>
+          <div class="sectionHeader">
+            <h3>Leadership &amp; Responsibilities</h3>
+          </div>
+
+          <div id="dpiGroupLeadershipGrid">
+            <!-- Leadership roster populated from memberData.js by JS -->
+          </div>
+        </div>
+
+        <div class="dpiOrganizationSubunits" data-reveal>
+          <div class="sectionHeader">
+            <h3>Our Subunits</h3>
+            <p>
+              Each subunit has its own identity while working together as part
+              of one Rover Scout group.
+            </p>
+          </div>
+
+          <div id="dpiOrganizationSubunitGrid">
+            <!-- Subunit cards populated by JS -->
+          </div>
+        </div>
+
+        <div class="dpiMemberParticipation" data-reveal>
+          <div class="sectionHeader">
+            <h3>Every Member Matters</h3>
+          </div>
+
+          <div id="dpiMemberParticipationContent">
+            <!-- Member participation highlights populated by JS -->
+          </div>
+        </div>
+      </section>
+
+      <!-- =========================================
+           SECTION 8: MISSION, VISION & VALUES
+      ========================================== -->
+      <section
+        class="ourMission section"
+        id="ourMission"
+        data-ch="sunrise"
+        data-reveal
+      >
+        <div class="sectionHeader">
+          <span class="sectionEyebrow">Our Purpose</span>
+          <h2>Our Mission, Vision &amp; Values</h2>
+          <p>
+            The purpose and aspirations that guide our group toward a meaningful
+            future.
+          </p>
+        </div>
+
+        <div class="roverMissionIntroduction">
+          <div class="roverMissionContent">
+            <p id="roverMissionDescription">
+              Every activity at Dhaka Polytechnic Institute Rover Scout Group is
+              anchored in developing skilled, compassionate and accountable
+              young leaders who serve both campus and country.
+            </p>
+
+            <div class="missionVisionStatements">
+              <article class="missionStatementCard">
+                <h3>Our Mission</h3>
+
+                <div id="missionStatement">
+                  <!-- Populated by JS -->
+                </div>
+              </article>
+
+              <article class="missionStatementCard">
+                <h3>Our Vision</h3>
+
+                <div id="visionStatement">
+                  <!-- Populated by JS -->
+                </div>
+              </article>
+            </div>
+          </div>
+
+          <div
+            class="missionVisual"
+            id="missionSvgAnimation"
+            aria-hidden="true"
+          >
+            <svg
+              viewBox="0 0 280 280"
+              fill="none"
+              xmlns="http://www.w3.org/2000/svg"
+            >
+              <circle
+                cx="140"
+                cy="140"
+                r="115"
+                stroke="var(--border)"
+                stroke-width="1.5"
+              />
+              <circle
+                cx="140"
+                cy="140"
+                r="80"
+                stroke="var(--accent)"
+                stroke-opacity="0.35"
+                stroke-width="1.5"
+                stroke-dasharray="5 5"
+              />
+              <path
+                d="M52 192 Q140 132 228 192"
+                stroke="var(--accent)"
+                stroke-width="2.2"
+              />
+              <circle
+                cx="140"
+                cy="112"
+                r="26"
+                fill="var(--gold)"
+                fill-opacity="0.22"
+                stroke="var(--gold)"
+                stroke-width="2"
+              />
+              <path
+                d="M140 72 V80 M140 144 V152 M100 112 H108 M172 112 H180"
+                stroke="var(--gold)"
+                stroke-width="2"
+                stroke-linecap="round"
+              />
+            </svg>
+          </div>
+        </div>
+
+        <div class="coreValues" data-reveal>
+          <div class="sectionHeader">
+            <h3>Our Core Values</h3>
+          </div>
+
+          <div id="coreValuesGrid">
+            <!-- Core values populated by JS -->
+          </div>
+        </div>
+
+        <div class="missionInAction" data-reveal>
+          <div class="sectionHeader">
+            <h3>Our Values in Action</h3>
+          </div>
+
+          <div id="missionInActionContent"></div>
+        </div>
+      </section>
+
+      <!-- =========================================
+           SECTION 9: OUR IMPACT
+      ========================================== -->
+      <section
+        class="roverImpact section"
+        id="roverImpact"
+        data-ch="seeds"
+        data-reveal
+      >
+        <div class="sectionHeader">
+          <span class="sectionEyebrow">Our Impact</span>
+          <h2>Service You Can See</h2>
+          <p>
+            From campus drives to community relief, Rover service leaves
+            something behind.
+          </p>
+        </div>
+
+        <div class="roverImpactShowcase" data-reveal>
+          <div class="sectionHeader">
+            <h3>What We Do on the Ground</h3>
+          </div>
+          <div id="roverImpactActivityGrid">
+            <!-- Populated by JS -->
+          </div>
+        </div>
+
+        <div class="roverImpactPlant" id="roverImpactPlant" data-reveal>
+          <!-- Plant-a-tree toy populated by JS -->
+        </div>
+
+        <div class="historyGallerySection" data-reveal>
+          <div class="sectionHeader">
+            <h4>Moments of Service</h4>
+            <p>Photographs from camps, drives and community work.</p>
+          </div>
+          <div class="roverImpactGallery" id="roverImpactGallery">
+            <!-- Populated by JS -->
+          </div>
+        </div>
+      </section>
+
+      <!-- =========================================
+           CLOSING
+      ========================================== -->
+      <section
+        class="aboutClosing"
+        id="aboutClosing"
+        data-ch="dawn"
+        data-reveal
+      >
+        <div class="aboutClosingVisual" aria-hidden="true">
+          <svg
+            viewBox="0 0 190 120"
+            fill="none"
+            xmlns="http://www.w3.org/2000/svg"
+          >
+            <circle
+              class="acRing"
+              cx="95"
+              cy="60"
+              r="50"
+              stroke="var(--gold-400)"
+              stroke-opacity="0.5"
+              stroke-dasharray="4 5"
+            />
+            <path
+              class="acStar"
+              d="M95 20 L103 52 L135 60 L103 68 L95 100 L87 68 L55 60 L87 52 Z"
+              fill="var(--gold-400)"
+              fill-opacity="0.22"
+              stroke="var(--gold-400)"
+              stroke-width="2"
+              stroke-linejoin="round"
+            />
+            <circle cx="95" cy="60" r="5" fill="var(--gold-400)" />
+          </svg>
+        </div>
+        <div class="aboutClosingContent">
+          <span class="sectionEyebrow">The Journey Continues</span>
+          <h2>Every Rover Adds a Chapter</h2>
+          <p>
+            Scouting began on an island, travelled across continents and now
+            lives on our campus. The next chapter is written by the people who
+            show up and serve.
+          </p>
+          <div class="aboutClosingActions">
+            <a href="./activity.html" class="btn">See Our Activities</a>
+            <button type="button" class="btn secondaryBtn" id="aboutRestart">
+              Walk the Journey Again
+            </button>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Archive viewer -->
+    <div
+      class="aboutLightbox"
+      id="aboutLightbox"
+      role="dialog"
+      aria-modal="true"
+      aria-label="Archive viewer"
+      hidden
+    >
+      <div class="aboutLightboxBackdrop" id="aboutLightboxBackdrop"></div>
+      <div class="aboutLightboxDialog">
+        <button
+          type="button"
+          class="aboutLightboxClose"
+          id="aboutLightboxClose"
+          aria-label="Close viewer"
+        >
+          &times;
+        </button>
+        <figure class="aboutLightboxFigure">
+          <img id="aboutLightboxImage" alt="" hidden />
+          <div class="aboutLightboxSlot" aria-hidden="true">
+            Archival photograph slot
+          </div>
+          <figcaption id="aboutLightboxCaption"></figcaption>
+        </figure>
+        <div class="aboutLightboxNav">
+          <button type="button" id="aboutLightboxPrev">&larr; Previous</button>
+          <span id="aboutLightboxCounter"></span>
+          <button type="button" id="aboutLightboxNext">Next &rarr;</button>
+        </div>
+      </div>
+    </div>
+
+    <button
+      type="button"
+      class="aboutBackToTop"
+      id="aboutBackToTop"
+      aria-label="Back to top"
+      data-ch="dawn"
+      hidden
+    >
+      <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+        <circle
+          cx="12"
+          cy="12"
+          r="9.5"
+          stroke="currentColor"
+          stroke-width="1.6"
+        />
+        <path class="btNeedle" d="M12 5.5 L15 12 H9 Z" fill="currentColor" />
+        <path
+          d="M12 18.5 L9 12 H15 Z"
+          fill="currentColor"
+          fill-opacity="0.35"
+        />
+      </svg>
+    </button>
+    <header id="mainFooter"></header>
+    <script type="module" src="../../scripts/aboutPage/about.js"></script>
+    <script
+      type="module"
+      src="../../scripts/aboutPage/aboutEffects.js"
+    ></script>
+    <script
+      type="module"
+      src="../../scripts/aboutPage/aboutInteractive.js"
+    ></script>
+    <script
+      type="module"
+      src="../../scripts/aboutPage/aboutJourney.js"
+    ></script>
+  </body>
+</html>

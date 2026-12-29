@@ -1,0 +1,1498 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Explore your Rover Scout subunit, its members, activities, notices, achievements and memories."
+    />
+
+    <title>My Subunit | DGPIRS Rover Hub</title>
+
+    <!-- Shared styles -->
+    <link rel="stylesheet" href="../../style/main.css" />
+    <link rel="stylesheet" href="../../style/CssComponent/header.css" />
+    <link rel="stylesheet" href="../../style/CssComponent/footer.css" />
+
+    <!-- Page styles -->
+    <link
+      rel="stylesheet"
+      href="../../style/subUnitsPage/mySubUnitPage/mySubUnit.css"
+    />
+    <link
+      rel="stylesheet"
+      href="../../style/subUnitsPage/mySubUnitPage/mySubUnitTheme.css"
+    />
+  </head>
+
+  <body>
+    <!-- Shared Header -->
+    <header id="mainHeader"></header>
+
+    <main id="mySubunitPage">
+      <!-- =========================================
+         1. SUBUNIT PAGE NAVIGATION
+    ========================================== -->
+      <nav class="my-subunit-nav" id="mySubunitNav">
+        <div class="my-subunit-nav-inner">
+          <a href="#mySubunitHero" class="subunit-nav-brand">
+            <span class="subunit-nav-code" id="navSubunitCode">A</span>
+            <span id="navSubunitName">My Subunit</span>
+          </a>
+
+          <div class="subunit-nav-links" id="subunitNavLinks">
+            <a href="#subunitAbout" class="active">Overview</a>
+            <a href="#subunitNotices">Notices</a>
+            <a href="#subunitLeadership">Leaders</a>
+            <a href="#subunitMembers">Members</a>
+            <a href="#subunitActivities">Activities</a>
+            <a href="#subunitGallery">Gallery</a>
+            <a href="#subunitAchievements">Achievements</a>
+          </div>
+
+          <button
+            class="subunit-nav-menu-btn"
+            id="subunitNavMenuBtn"
+            type="button"
+            aria-label="Toggle subunit navigation"
+            aria-expanded="false"
+          >
+            <span></span>
+            <span></span>
+            <span></span>
+          </button>
+        </div>
+        <span class="subunit-nav-progress" aria-hidden="true"></span>
+      </nav>
+
+      <!-- =========================================
+         2. HERO SECTION
+    ========================================== -->
+      <section class="my-subunit-hero" id="mySubunitHero">
+        <div class="subunit-hero-background">
+          <img src="" alt="" id="mySubunitHeroImage" />
+          <div class="subunit-hero-overlay"></div>
+        </div>
+
+        <div class="subunit-hero-content">
+          <div class="subunit-hero-identity">
+            <div class="subunit-hero-logo" id="mySubunitLogo">
+              <span id="heroSubunitCode">A</span>
+            </div>
+
+            <div class="subunit-hero-text">
+              <p class="subunit-institution-name">
+                Dhaka Polytechnic Institute
+              </p>
+
+              <h1 id="mySubunitName">Subunit Name</h1>
+
+              <p id="mySubunitTagline">Together We Serve. Together We Lead.</p>
+            </div>
+          </div>
+
+          <p class="subunit-hero-description" id="mySubunitShortDescription">
+            Welcome to your Rover Scout subunit.
+          </p>
+
+          <div class="subunit-hero-actions">
+            <a href="#subunitMembers" class="subunit-primary-btn">
+              Meet Your Team
+            </a>
+
+            <a href="#subunitAbout" class="subunit-outline-btn">
+              Explore Your Subunit
+            </a>
+          </div>
+        </div>
+
+        <svg
+          class="hero-compass"
+          viewBox="0 0 400 400"
+          aria-hidden="true"
+          focusable="false"
+        >
+          <circle class="compass-ring" cx="200" cy="200" r="186" />
+          <circle
+            class="compass-ring compass-ring-inner"
+            cx="200"
+            cy="200"
+            r="132"
+          />
+          <g class="compass-ticks">
+            <line
+              x1="200"
+              y1="26"
+              x2="200"
+              y2="44"
+              transform="rotate(0 200 200)"
+            />
+            <line
+              x1="200"
+              y1="26"
+              x2="200"
+              y2="36"
+              transform="rotate(5 200 200)"
+            />
+            <line
+              x1="200"
+              y1="26"
+              x2="200"
+              y2="36"
+              transform="rotate(10 200 200)"
+            />
+            <line
+              x1="200"
+              y1="26"
+              x2="200"
+              y2="36"
+              transform="rotate(15 200 200)"
+            />
+            <line
+              x1="200"
+              y1="26"
+              x2="200"
+              y2="36"
+              transform="rotate(20 200 200)"
+            />
+            <line
+              x1="200"
+              y1="26"
+              x2="200"
+              y2="36"
+              transform="rotate(25 200 200)"
+            />
+            <line
+              x1="200"
+              y1="26"
+              x2="200"
+              y2="44"
+              transform="rotate(30 200 200)"
+            />
+            <line
+              x1="200"
+              y1="26"
+              x2="200"
+              y2="36"
+              transform="rotate(35 200 200)"
+            />
+            <line
+              x1="200"
+              y1="26"
+              x2="200"
+              y2="36"
+              transform="rotate(40 200 200)"
+            />
+            <line
+              x1="200"
+              y1="26"
+              x2="200"
+              y2="36"
+              transform="rotate(45 200 200)"
+            />
+            <line
+              x1="200"
+              y1="26"
+              x2="200"
+              y2="36"
+              transform="rotate(50 200 200)"
+            />
+            <line
+              x1="200"
+              y1="26"
+              x2="200"
+              y2="36"
+              transform="rotate(55 200 200)"
+            />
+            <line
+              x1="200"
+              y1="26"
+              x2="200"
+              y2="44"
+              transform="rotate(60 200 200)"
+            />
+            <line
+              x1="200"
+              y1="26"
+              x2="200"
+              y2="36"
+              transform="rotate(65 200 200)"
+            />
+            <line
+              x1="200"
+              y1="26"
+              x2="200"
+              y2="36"
+              transform="rotate(70 200 200)"
+            />
+            <line
+              x1="200"
+              y1="26"
+              x2="200"
+              y2="36"
+              transform="rotate(75 200 200)"
+            />
+            <line
+              x1="200"
+              y1="26"
+              x2="200"
+              y2="36"
+              transform="rotate(80 200 200)"
+            />
+            <line
+              x1="200"
+              y1="26"
+              x2="200"
+              y2="36"
+              transform="rotate(85 200 200)"
+            />
+            <line
+              x1="200"
+              y1="26"
+              x2="200"
+              y2="44"
+              transform="rotate(90 200 200)"
+            />
+            <line
+              x1="200"
+              y1="26"
+              x2="200"
+              y2="36"
+              transform="rotate(95 200 200)"
+            />
+            <line
+              x1="200"
+              y1="26"
+              x2="200"
+              y2="36"
+              transform="rotate(100 200 200)"
+            />
+            <line
+              x1="200"
+              y1="26"
+              x2="200"
+              y2="36"
+              transform="rotate(105 200 200)"
+            />
+            <line
+              x1="200"
+              y1="26"
+              x2="200"
+              y2="36"
+              transform="rotate(110 200 200)"
+            />
+            <line
+              x1="200"
+              y1="26"
+              x2="200"
+              y2="36"
+              transform="rotate(115 200 200)"
+            />
+            <line
+              x1="200"
+              y1="26"
+              x2="200"
+              y2="44"
+              transform="rotate(120 200 200)"
+            />
+            <line
+              x1="200"
+              y1="26"
+              x2="200"
+              y2="36"
+              transform="rotate(125 200 200)"
+            />
+            <line
+              x1="200"
+              y1="26"
+              x2="200"
+              y2="36"
+              transform="rotate(130 200 200)"
+            />
+            <line
+              x1="200"
+              y1="26"
+              x2="200"
+              y2="36"
+              transform="rotate(135 200 200)"
+            />
+            <line
+              x1="200"
+              y1="26"
+              x2="200"
+              y2="36"
+              transform="rotate(140 200 200)"
+            />
+            <line
+              x1="200"
+              y1="26"
+              x2="200"
+              y2="36"
+              transform="rotate(145 200 200)"
+            />
+            <line
+              x1="200"
+              y1="26"
+              x2="200"
+              y2="44"
+              transform="rotate(150 200 200)"
+            />
+            <line
+              x1="200"
+              y1="26"
+              x2="200"
+              y2="36"
+              transform="rotate(155 200 200)"
+            />
+            <line
+              x1="200"
+              y1="26"
+              x2="200"
+              y2="36"
+              transform="rotate(160 200 200)"
+            />
+            <line
+              x1="200"
+              y1="26"
+              x2="200"
+              y2="36"
+              transform="rotate(165 200 200)"
+            />
+            <line
+              x1="200"
+              y1="26"
+              x2="200"
+              y2="36"
+              transform="rotate(170 200 200)"
+            />
+            <line
+              x1="200"
+              y1="26"
+              x2="200"
+              y2="36"
+              transform="rotate(175 200 200)"
+            />
+            <line
+              x1="200"
+              y1="26"
+              x2="200"
+              y2="44"
+              transform="rotate(180 200 200)"
+            />
+            <line
+              x1="200"
+              y1="26"
+              x2="200"
+              y2="36"
+              transform="rotate(185 200 200)"
+            />
+            <line
+              x1="200"
+              y1="26"
+              x2="200"
+              y2="36"
+              transform="rotate(190 200 200)"
+            />
+            <line
+              x1="200"
+              y1="26"
+              x2="200"
+              y2="36"
+              transform="rotate(195 200 200)"
+            />
+            <line
+              x1="200"
+              y1="26"
+              x2="200"
+              y2="36"
+              transform="rotate(200 200 200)"
+            />
+            <line
+              x1="200"
+              y1="26"
+              x2="200"
+              y2="36"
+              transform="rotate(205 200 200)"
+            />
+            <line
+              x1="200"
+              y1="26"
+              x2="200"
+              y2="44"
+              transform="rotate(210 200 200)"
+            />
+            <line
+              x1="200"
+              y1="26"
+              x2="200"
+              y2="36"
+              transform="rotate(215 200 200)"
+            />
+            <line
+              x1="200"
+              y1="26"
+              x2="200"
+              y2="36"
+              transform="rotate(220 200 200)"
+            />
+            <line
+              x1="200"
+              y1="26"
+              x2="200"
+              y2="36"
+              transform="rotate(225 200 200)"
+            />
+            <line
+              x1="200"
+              y1="26"
+              x2="200"
+              y2="36"
+              transform="rotate(230 200 200)"
+            />
+            <line
+              x1="200"
+              y1="26"
+              x2="200"
+              y2="36"
+              transform="rotate(235 200 200)"
+            />
+            <line
+              x1="200"
+              y1="26"
+              x2="200"
+              y2="44"
+              transform="rotate(240 200 200)"
+            />
+            <line
+              x1="200"
+              y1="26"
+              x2="200"
+              y2="36"
+              transform="rotate(245 200 200)"
+            />
+            <line
+              x1="200"
+              y1="26"
+              x2="200"
+              y2="36"
+              transform="rotate(250 200 200)"
+            />
+            <line
+              x1="200"
+              y1="26"
+              x2="200"
+              y2="36"
+              transform="rotate(255 200 200)"
+            />
+            <line
+              x1="200"
+              y1="26"
+              x2="200"
+              y2="36"
+              transform="rotate(260 200 200)"
+            />
+            <line
+              x1="200"
+              y1="26"
+              x2="200"
+              y2="36"
+              transform="rotate(265 200 200)"
+            />
+            <line
+              x1="200"
+              y1="26"
+              x2="200"
+              y2="44"
+              transform="rotate(270 200 200)"
+            />
+            <line
+              x1="200"
+              y1="26"
+              x2="200"
+              y2="36"
+              transform="rotate(275 200 200)"
+            />
+            <line
+              x1="200"
+              y1="26"
+              x2="200"
+              y2="36"
+              transform="rotate(280 200 200)"
+            />
+            <line
+              x1="200"
+              y1="26"
+              x2="200"
+              y2="36"
+              transform="rotate(285 200 200)"
+            />
+            <line
+              x1="200"
+              y1="26"
+              x2="200"
+              y2="36"
+              transform="rotate(290 200 200)"
+            />
+            <line
+              x1="200"
+              y1="26"
+              x2="200"
+              y2="36"
+              transform="rotate(295 200 200)"
+            />
+            <line
+              x1="200"
+              y1="26"
+              x2="200"
+              y2="44"
+              transform="rotate(300 200 200)"
+            />
+            <line
+              x1="200"
+              y1="26"
+              x2="200"
+              y2="36"
+              transform="rotate(305 200 200)"
+            />
+            <line
+              x1="200"
+              y1="26"
+              x2="200"
+              y2="36"
+              transform="rotate(310 200 200)"
+            />
+            <line
+              x1="200"
+              y1="26"
+              x2="200"
+              y2="36"
+              transform="rotate(315 200 200)"
+            />
+            <line
+              x1="200"
+              y1="26"
+              x2="200"
+              y2="36"
+              transform="rotate(320 200 200)"
+            />
+            <line
+              x1="200"
+              y1="26"
+              x2="200"
+              y2="36"
+              transform="rotate(325 200 200)"
+            />
+            <line
+              x1="200"
+              y1="26"
+              x2="200"
+              y2="44"
+              transform="rotate(330 200 200)"
+            />
+            <line
+              x1="200"
+              y1="26"
+              x2="200"
+              y2="36"
+              transform="rotate(335 200 200)"
+            />
+            <line
+              x1="200"
+              y1="26"
+              x2="200"
+              y2="36"
+              transform="rotate(340 200 200)"
+            />
+            <line
+              x1="200"
+              y1="26"
+              x2="200"
+              y2="36"
+              transform="rotate(345 200 200)"
+            />
+            <line
+              x1="200"
+              y1="26"
+              x2="200"
+              y2="36"
+              transform="rotate(350 200 200)"
+            />
+            <line
+              x1="200"
+              y1="26"
+              x2="200"
+              y2="36"
+              transform="rotate(355 200 200)"
+            />
+          </g>
+          <g class="compass-letters">
+            <text x="200" y="76">N</text>
+            <text x="336" y="209">E</text>
+            <text x="200" y="342">S</text>
+            <text x="64" y="209">W</text>
+          </g>
+          <g class="compass-needle">
+            <path class="needle-north" d="M200 82 222 200H178Z" />
+            <path class="needle-south" d="M200 318 178 200h44Z" />
+          </g>
+          <circle class="compass-hub" cx="200" cy="200" r="42" />
+          <text class="compass-code" id="compassCode" x="200" y="213">A</text>
+        </svg>
+
+        <div class="subunit-hero-bottom">
+          <span id="subunitEstablishedLabel">Established</span>
+          <span class="hero-bottom-divider"></span>
+          <span id="subunitMottoLabel">Service Before Self</span>
+        </div>
+
+        <a href="#subunitAbout" class="hero-scroll-indicator">
+          <span>Scroll to explore</span>
+          <span class="scroll-indicator-icon">↓</span>
+        </a>
+      </section>
+
+      <!-- =========================================
+         3. QUICK STATISTICS
+    ========================================== -->
+      <section class="my-subunit-stats-section" id="subunitStats">
+        <div class="subunit-container">
+          <div class="my-subunit-stats" id="mySubunitStats">
+            <article class="subunit-stat-card">
+              <span class="stat-icon">♙</span>
+              <div>
+                <strong data-stat="members">00</strong>
+                <span>Total Members</span>
+              </div>
+            </article>
+
+            <article class="subunit-stat-card">
+              <span class="stat-icon">★</span>
+              <div>
+                <strong data-stat="activities">00</strong>
+                <span>Activities</span>
+              </div>
+            </article>
+
+            <article class="subunit-stat-card">
+              <span class="stat-icon">✦</span>
+              <div>
+                <strong data-stat="achievements">00</strong>
+                <span>Achievements</span>
+              </div>
+            </article>
+
+            <article class="subunit-stat-card">
+              <span class="stat-icon">◷</span>
+              <div>
+                <strong data-stat="years">00</strong>
+                <span>Years of Service</span>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- =========================================
+         BASE CAMP (interactive map)
+    ========================================== -->
+      <section class="subunit-camp-section section-padding" id="subunitCamp">
+        <div class="subunit-container">
+          <div class="section-heading">
+            <h2>Explore your base camp</h2>
+            <p>Pick a spot around the camp to see what is happening there.</p>
+          </div>
+
+          <div class="camp-layout">
+            <svg
+              class="camp-map"
+              viewBox="0 0 800 400"
+              role="group"
+              aria-label="Base camp map"
+            >
+              <rect class="c-sky" width="800" height="400" />
+              <g class="c-stars">
+                <circle cx="5" cy="10" r="1.0" />
+                <circle cx="142" cy="63" r="1.5" />
+                <circle cx="279" cy="116" r="2.0" />
+                <circle cx="416" cy="49" r="1.0" />
+                <circle cx="553" cy="102" r="1.5" />
+                <circle cx="690" cy="35" r="2.0" />
+                <circle cx="37" cy="88" r="1.0" />
+                <circle cx="174" cy="21" r="1.5" />
+                <circle cx="311" cy="74" r="2.0" />
+                <circle cx="448" cy="127" r="1.0" />
+                <circle cx="585" cy="60" r="1.5" />
+                <circle cx="722" cy="113" r="2.0" />
+                <circle cx="69" cy="46" r="1.0" />
+                <circle cx="206" cy="99" r="1.5" />
+                <circle cx="343" cy="32" r="2.0" />
+                <circle cx="480" cy="85" r="1.0" />
+                <circle cx="617" cy="18" r="1.5" />
+                <circle cx="754" cy="71" r="2.0" />
+                <circle cx="101" cy="124" r="1.0" />
+                <circle cx="238" cy="57" r="1.5" />
+                <circle cx="375" cy="110" r="2.0" />
+                <circle cx="512" cy="43" r="1.0" />
+                <circle cx="649" cy="96" r="1.5" />
+                <circle cx="786" cy="29" r="2.0" />
+                <circle cx="133" cy="82" r="1.0" />
+                <circle cx="270" cy="15" r="1.5" />
+                <circle cx="407" cy="68" r="2.0" />
+                <circle cx="544" cy="121" r="1.0" />
+                <circle cx="681" cy="54" r="1.5" />
+                <circle cx="28" cy="107" r="2.0" />
+              </g>
+              <circle class="c-sun" cx="678" cy="72" r="34" />
+              <path
+                class="c-cloud"
+                d="M110 82a22 22 0 0 1 40-12 27 27 0 0 1 50 10 17 17 0 0 1-2 34h-84a16 16 0 0 1-4-32Z"
+              />
+              <path
+                class="c-hill-far"
+                d="M0 230 130 120l90 80 120-112 150 130 100-90 210 130v142H0Z"
+              />
+              <path
+                class="c-hill-near"
+                d="M0 250c120-55 250-30 390-5s280-45 410-15v170H0Z"
+              />
+              <g class="c-trees">
+                <path
+                  d="m40 262 22-60 22 60Zm30 4 17-46 17 46Zm300-24 20-56 20 56Zm28 5 15-40 15 40Zm350 5 24-66 24 66Z"
+                />
+              </g>
+              <g
+                class="camp-spot"
+                data-spot="about"
+                role="button"
+                tabindex="0"
+                aria-label="Our story"
+                aria-pressed="false"
+              >
+                <rect
+                  class="spot-hit"
+                  x="55"
+                  y="160"
+                  width="120"
+                  height="170"
+                />
+                <ellipse class="spot-ring" cx="115" cy="285" rx="58" ry="15" />
+                <g class="spot-art">
+                  <path class="c-tent" d="M58 284 115 200l57 84Z" />
+                  <path class="c-tent-door" d="M115 232 93 284h44Z" />
+                  <path class="c-pole" d="M115 200v-16" />
+                </g>
+                <g class="spot-label">
+                  <rect x="57" y="303" width="116" height="26" rx="13" />
+                  <text x="115" y="321">Our story</text>
+                </g>
+              </g>
+              <g
+                class="camp-spot"
+                data-spot="leadership"
+                role="button"
+                tabindex="0"
+                aria-label="Leaders"
+                aria-pressed="false"
+              >
+                <rect
+                  class="spot-hit"
+                  x="190"
+                  y="127"
+                  width="120"
+                  height="170"
+                />
+                <ellipse class="spot-ring" cx="250" cy="252" rx="58" ry="15" />
+                <g class="spot-art">
+                  <path class="c-pole" d="M240 252V130" />
+                  <path class="c-flag" d="M242 134h54l-12 17 12 17h-54Z" />
+                </g>
+                <g class="spot-label">
+                  <rect x="192" y="270" width="116" height="26" rx="13" />
+                  <text x="250" y="288">Leaders</text>
+                </g>
+              </g>
+              <g
+                class="camp-spot"
+                data-spot="members"
+                role="button"
+                tabindex="0"
+                aria-label="Members"
+                aria-pressed="false"
+              >
+                <rect
+                  class="spot-hit"
+                  x="340"
+                  y="193"
+                  width="120"
+                  height="170"
+                />
+                <ellipse class="spot-ring" cx="400" cy="318" rx="58" ry="15" />
+                <g class="spot-art">
+                  <path
+                    class="c-flame c-flame-a"
+                    d="M400 248c5 22 27 27 23 48-3 13-12 19-23 19s-22-6-23-19c-1-12 7-18 11-28 4 6 6 9 6 14 7-9 9-20 6-34Z"
+                  />
+                  <path
+                    class="c-flame c-flame-b"
+                    d="M400 280c3 9 12 13 11 22-1 7-5 10-11 10s-11-4-11-11c0-8 8-11 11-21Z"
+                  />
+                  <path class="c-log" d="m370 310 60 12m0-12-60 12" />
+                </g>
+                <g class="spot-label">
+                  <rect x="342" y="336" width="116" height="26" rx="13" />
+                  <text x="400" y="354">Members</text>
+                </g>
+              </g>
+              <g
+                class="camp-spot"
+                data-spot="notices"
+                role="button"
+                tabindex="0"
+                aria-label="Notices"
+                aria-pressed="false"
+              >
+                <rect
+                  class="spot-hit"
+                  x="485"
+                  y="137"
+                  width="120"
+                  height="170"
+                />
+                <ellipse class="spot-ring" cx="545" cy="262" rx="58" ry="15" />
+                <g class="spot-art">
+                  <path class="c-pole" d="M515 262v-60m60 60v-60" />
+                  <rect
+                    class="c-board"
+                    x="503"
+                    y="178"
+                    width="84"
+                    height="56"
+                    rx="4"
+                  />
+                  <path
+                    class="c-paper"
+                    d="M513 187h28v36h-28zM549 190h28v28h-28z"
+                  />
+                </g>
+                <g class="spot-label">
+                  <rect x="487" y="280" width="116" height="26" rx="13" />
+                  <text x="545" y="298">Notices</text>
+                </g>
+              </g>
+              <g
+                class="camp-spot"
+                data-spot="activities"
+                role="button"
+                tabindex="0"
+                aria-label="Activities"
+                aria-pressed="false"
+              >
+                <rect
+                  class="spot-hit"
+                  x="630"
+                  y="180"
+                  width="120"
+                  height="170"
+                />
+                <ellipse class="spot-ring" cx="690" cy="305" rx="58" ry="15" />
+                <g class="spot-art">
+                  <path
+                    class="c-trail"
+                    d="M640 312c24-26 70 2 92-28s-6-42 22-60"
+                  />
+                  <path class="c-pole" d="M668 302v-82" />
+                  <path
+                    class="c-sign"
+                    d="M650 224h42l12 11-12 11h-42Zm36 30h-40l-12 10 12 10h40Z"
+                  />
+                </g>
+                <g class="spot-label">
+                  <rect x="632" y="323" width="116" height="26" rx="13" />
+                  <text x="690" y="341">Activities</text>
+                </g>
+              </g>
+              <g
+                class="camp-spot"
+                data-spot="achievements"
+                role="button"
+                tabindex="0"
+                aria-label="Awards"
+                aria-pressed="false"
+              >
+                <g transform="translate(95 10)">
+                  <rect
+                    class="spot-hit"
+                    x="115"
+                    y="221"
+                    width="120"
+                    height="170"
+                  />
+                  <ellipse
+                    class="spot-ring"
+                    cx="175"
+                    cy="346"
+                    rx="58"
+                    ry="15"
+                  />
+                  <g class="spot-art">
+                    <path class="c-stump" d="M150 332h50v16h-50z" />
+                    <path
+                      class="c-trophy"
+                      d="M160 292h30v10c0 12-6 19-15 19s-15-7-15-19Zm15 29v11m-10 0h20M160 297h-9c0 10 4 13 12 13m27-13h9c0 10-4 13-12 13"
+                    />
+                  </g>
+                  <g class="spot-label">
+                    <rect x="117" y="364" width="116" height="26" rx="13" />
+                    <text x="175" y="382">Awards</text>
+                  </g>
+                </g>
+              </g>
+            </svg>
+
+            <div class="camp-panel" id="campPanel" aria-live="polite">
+              <h3 id="campTitle">Our story</h3>
+              <p id="campText">Choose a spot on the map.</p>
+              <a href="#subunitAbout" id="campLink">Go to this section</a>
+            </div>
+          </div>
+
+          <div class="camp-chips" id="campChips" aria-label="Camp spots"></div>
+        </div>
+      </section>
+
+      <!-- =========================================
+         4. ABOUT YOUR SUBUNIT
+    ========================================== -->
+      <section class="subunit-about-section section-padding" id="subunitAbout">
+        <div class="subunit-container">
+          <div class="section-heading">
+            <h2>
+              A Little About <span id="aboutSubunitName">Our Subunit</span>
+            </h2>
+            <p>
+              Every great journey begins with a community. Discover the
+              identity, values and purpose that bring our members together.
+            </p>
+          </div>
+
+          <div class="subunit-about-grid">
+            <div class="subunit-about-main">
+              <h3 id="subunitAboutTitle">A Community Built on Service</h3>
+
+              <p id="subunitFullDescription">
+                Our subunit is a community of Rover Scouts dedicated to
+                leadership, teamwork, personal development and service.
+              </p>
+
+              <div class="subunit-motto-block">
+                <span>Our motto</span>
+                <h3 id="subunitMotto">Service Before Self</h3>
+              </div>
+
+              <div class="subunit-about-details">
+                <div>
+                  <span>Established</span>
+                  <strong id="aboutEstablishedDate">--</strong>
+                </div>
+
+                <div>
+                  <span>Subunit Identity</span>
+                  <strong id="aboutSubunitCode">--</strong>
+                </div>
+
+                <div>
+                  <span>Institution</span>
+                  <strong>Dhaka Polytechnic Institute</strong>
+                </div>
+              </div>
+            </div>
+
+            <div class="subunit-about-side">
+              <article class="subunit-purpose-card">
+                <span class="purpose-icon">◎</span>
+                <h3>Our vision</h3>
+                <p id="subunitVision">
+                  To develop responsible, confident and service-minded
+                  individuals.
+                </p>
+              </article>
+
+              <article class="subunit-purpose-card">
+                <span class="purpose-icon">✧</span>
+                <h3>Our mission</h3>
+                <p id="subunitMission">
+                  To learn, lead, serve and grow together through Rovering.
+                </p>
+              </article>
+            </div>
+          </div>
+
+          <!-- Core Values -->
+          <div class="subunit-values-wrapper">
+            <div class="values-heading">
+              <h3>Values That Guide Us</h3>
+            </div>
+
+            <div class="subunit-values-list" id="subunitValues">
+              <!-- Generated from subunit identity.values -->
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- =========================================
+         5. NOTICE BOARD
+    ========================================== -->
+      <section
+        class="subunit-notices-section section-padding"
+        id="subunitNotices"
+      >
+        <div class="subunit-container">
+          <div class="section-heading section-heading-row">
+            <div>
+              <h2>Subunit Notice Board</h2>
+              <p>
+                Important announcements, upcoming programs and updates from your
+                subunit.
+              </p>
+            </div>
+
+            <a href="./notice.html" class="section-view-all-btn">
+              All Notices <span>↗</span>
+            </a>
+          </div>
+
+          <!-- Notice Highlights -->
+          <div class="notice-featured" id="featuredSubunitNotice">
+            <!-- Featured notice generated by JavaScript -->
+          </div>
+
+          <!-- Notice List -->
+          <div class="subunit-notice-list" id="subunitNoticeList">
+            <!-- Notice cards generated by JavaScript -->
+          </div>
+
+          <div class="notice-empty-state" id="subunitNoticeEmpty" hidden>
+            <span class="empty-state-icon">◷</span>
+            <h3>No New Notices</h3>
+            <p>
+              There are no announcements at the moment. Check back later for
+              updates.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- =========================================
+         6. LEADERSHIP
+    ========================================== -->
+      <section
+        class="subunit-leadership-section section-padding"
+        id="subunitLeadership"
+      >
+        <div class="subunit-container">
+          <div class="section-heading">
+            <h2>Meet Our Leadership</h2>
+            <p>
+              Dedicated Rover Scouts who guide, support and inspire the members
+              of this subunit.
+            </p>
+          </div>
+
+          <div class="subunit-leadership-highlight" id="subunitSeniorLeader">
+            <!-- Senior Rover Mate profile generated by JavaScript -->
+          </div>
+
+          <div class="subunit-leadership-grid" id="subunitLeadershipGrid">
+            <!-- Rover Mates and Assistant Rover Mates -->
+          </div>
+        </div>
+      </section>
+
+      <!-- =========================================
+         7. MEMBERS
+    ========================================== -->
+      <section
+        class="subunit-members-section section-padding"
+        id="subunitMembers"
+      >
+        <div class="subunit-container">
+          <div class="section-heading section-heading-row">
+            <div>
+              <h2>The People Behind Our Subunit</h2>
+              <p>Meet the Rover Scouts who make this community special.</p>
+            </div>
+
+            <a href="./members.html" class="section-view-all-btn">
+              All Members <span>↗</span>
+            </a>
+          </div>
+
+          <!-- Member Summary -->
+          <div class="member-summary" id="subunitMemberSummary">
+            <div class="member-summary-item">
+              <strong id="memberCountTotal">00</strong>
+              <span>Total Members</span>
+            </div>
+
+            <div class="member-summary-item">
+              <strong id="memberCountBoys">00</strong>
+              <span>Male Members</span>
+            </div>
+
+            <div class="member-summary-item">
+              <strong id="memberCountGirls">00</strong>
+              <span>Female Members</span>
+            </div>
+          </div>
+
+          <!-- Featured Members -->
+          <div class="subunit-members-grid" id="subunitMembersGrid">
+            <!-- Featured member cards generated by JavaScript -->
+          </div>
+
+          <p class="section-footnote">
+            Showing selected members of this subunit. Visit the Members page to
+            explore the complete member directory.
+          </p>
+        </div>
+      </section>
+
+      <!-- =========================================
+         8. ACTIVITIES
+    ========================================== -->
+      <section
+        class="subunit-activities-section section-padding"
+        id="subunitActivities"
+      >
+        <div class="subunit-container">
+          <div class="section-heading section-heading-row">
+            <div>
+              <h2>Life Beyond Meetings</h2>
+              <p>
+                From training sessions to community service, every activity
+                creates an opportunity to learn and grow.
+              </p>
+            </div>
+
+            <a href="./activity.html" class="section-view-all-btn">
+              Explore Activities <span>↗</span>
+            </a>
+          </div>
+
+          <!-- Featured Activity -->
+          <div class="featured-subunit-activity" id="featuredSubunitActivity">
+            <!-- Featured activity generated by JavaScript -->
+          </div>
+
+          <!-- Recent Activities -->
+          <div class="subunit-activities-grid" id="subunitActivitiesGrid">
+            <!-- Recent activity cards generated by JavaScript -->
+          </div>
+
+          <div class="activity-empty-state" id="subunitActivityEmpty" hidden>
+            <span class="empty-state-icon">✧</span>
+            <h3>New Adventures Await</h3>
+            <p>There are no activities to display yet.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- =========================================
+         9. GALLERY PREVIEW
+    ========================================== -->
+      <section
+        class="subunit-gallery-section section-padding"
+        id="subunitGallery"
+      >
+        <div class="subunit-container">
+          <div class="section-heading section-heading-row">
+            <div>
+              <h2>Memories From Our Journey</h2>
+              <p>
+                A few moments captured during our activities, training sessions
+                and Rover Scout adventures.
+              </p>
+            </div>
+
+            <a href="./activity.html" class="section-view-all-btn">
+              View Full Gallery <span>↗</span>
+            </a>
+          </div>
+
+          <!-- Gallery Preview -->
+          <div class="subunit-gallery-grid" id="subunitGalleryGrid">
+            <!-- Selected images generated by JavaScript -->
+          </div>
+
+          <div class="gallery-bottom-note">
+            <span>Every picture tells a story.</span>
+            <a href="./activity.html"> Explore all memories <span>→</span> </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- =========================================
+         10. ACHIEVEMENTS
+    ========================================== -->
+      <section
+        class="subunit-achievements-section section-padding"
+        id="subunitAchievements"
+      >
+        <div class="subunit-container">
+          <div class="section-heading">
+            <h2>Our Achievements</h2>
+            <p>
+              Every achievement represents dedication, teamwork and the spirit
+              of service.
+            </p>
+          </div>
+
+          <!-- Achievement Statistics -->
+          <div class="achievement-summary" id="subunitAchievementSummary">
+            <button type="button" data-kind="all" aria-pressed="true">
+              <strong id="achievementTotal">00</strong>
+              <span>All milestones</span>
+            </button>
+            <button type="button" data-kind="Award" aria-pressed="false">
+              <strong data-achievement="awards">00</strong>
+              <span>Awards</span>
+            </button>
+            <button type="button" data-kind="Recognition" aria-pressed="false">
+              <strong data-achievement="recognitions">00</strong>
+              <span>Recognitions</span>
+            </button>
+            <button type="button" data-kind="Certificate" aria-pressed="false">
+              <strong data-achievement="certificates">00</strong>
+              <span>Certificates</span>
+            </button>
+          </div>
+
+          <!-- Achievement Cards -->
+          <div class="subunit-achievements-grid" id="subunitAchievementsGrid">
+            <!-- Achievement cards generated by JavaScript -->
+          </div>
+        </div>
+      </section>
+
+      <!-- =========================================
+         11. SUBUNIT HISTORY
+    ========================================== -->
+      <section
+        class="subunit-history-section section-padding"
+        id="subunitHistory"
+      >
+        <div class="subunit-container">
+          <div class="section-heading">
+            <h2>A Journey Worth Remembering</h2>
+            <p>
+              Every subunit has a story. Here are some of the moments that
+              shaped ours.
+            </p>
+          </div>
+
+          <div class="subunit-history-content">
+            <div class="history-introduction">
+              <h3 id="subunitHistoryTitle">Our Beginning</h3>
+              <p id="subunitFoundingStory">
+                Every journey starts somewhere. Discover how our subunit began.
+              </p>
+            </div>
+
+            <div class="subunit-history-timeline" id="subunitHistoryTimeline">
+              <!-- Milestones generated by JavaScript -->
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- =========================================
+         12. FACILITIES & FOCUS AREAS
+    ========================================== -->
+      <section class="subunit-focus-section section-padding" id="subunitFocus">
+        <div class="subunit-container">
+          <div class="section-heading">
+            <h2>Our Focus & Opportunities</h2>
+            <p>
+              The areas where our members learn, contribute and develop their
+              skills.
+            </p>
+          </div>
+
+          <div class="subunit-focus-grid">
+            <div class="subunit-focus-card">
+              <span class="focus-card-icon">✧</span>
+              <h3>Our Focus Areas</h3>
+              <div class="subunit-focus-tags" id="subunitFocusAreas">
+                <!-- Focus areas generated by JavaScript -->
+              </div>
+            </div>
+
+            <div class="subunit-focus-card">
+              <span class="focus-card-icon">⌂</span>
+              <h3>Our Facilities</h3>
+              <ul class="subunit-facilities-list" id="subunitFacilities">
+                <!-- Facilities generated by JavaScript -->
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- =========================================
+         13. UPCOMING EVENTS
+    ========================================== -->
+      <section
+        class="subunit-upcoming-section section-padding"
+        id="subunitUpcoming"
+      >
+        <div class="subunit-container">
+          <div class="section-heading section-heading-row">
+            <div>
+              <h2>Upcoming Programs</h2>
+              <p>
+                Stay ready for the next opportunity to learn, serve and explore.
+              </p>
+            </div>
+
+            <a href="./activity.html" class="section-view-all-btn">
+              All Programs <span>↗</span>
+            </a>
+          </div>
+
+          <div class="subunit-upcoming-grid" id="subunitUpcomingGrid">
+            <!-- Upcoming programs generated by JavaScript -->
+          </div>
+
+          <div class="upcoming-empty-state" id="subunitUpcomingEmpty" hidden>
+            <span class="empty-state-icon">◷</span>
+            <h3>Nothing Scheduled Yet</h3>
+            <p>New opportunities will appear here when they are announced.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- =========================================
+         14. CONTACT & SUBUNIT INFORMATION
+    ========================================== -->
+      <section
+        class="subunit-contact-section section-padding"
+        id="subunitContact"
+      >
+        <div class="subunit-container">
+          <div class="subunit-contact-card">
+            <div class="subunit-contact-content">
+              <h2>One Community. One Rover Spirit.</h2>
+              <p>
+                Have a question about your subunit, an upcoming activity or a
+                Rover Scout program? Find the relevant contact information
+                below.
+              </p>
+
+              <div class="subunit-contact-details" id="subunitContactDetails">
+                <!-- Contact information generated by JavaScript -->
+              </div>
+            </div>
+
+            <div class="subunit-contact-decoration">
+              <div class="contact-decoration-circle"></div>
+              <div class="contact-decoration-inner">
+                <span id="contactSubunitCode">A</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- =========================================
+         15. CLOSING SECTION
+    ========================================== -->
+      <section class="subunit-closing-section">
+        <div class="subunit-container">
+          <svg
+            class="closing-campfire"
+            viewBox="0 0 160 140"
+            aria-hidden="true"
+            focusable="false"
+          >
+            <circle class="fire-glow" cx="80" cy="90" r="50" />
+            <g class="fire-embers">
+              <circle cx="66" cy="62" r="2.5" />
+              <circle cx="92" cy="54" r="2" />
+              <circle cx="80" cy="40" r="1.8" />
+              <circle cx="100" cy="72" r="1.5" />
+            </g>
+            <path
+              class="flame flame-outer"
+              d="M80 30C86 54 112 66 108 91c-3 18-16 27-28 27s-27-9-28-27c-1-16 10-24 14-36 5 7 7 12 7 18 9-11 10-26 7-43Z"
+            />
+            <path
+              class="flame flame-middle"
+              d="M82 60c2 16 18 23 16 38-1 12-9 18-18 18s-18-7-18-18c0-10 7-15 10-23 3 4 4 7 4 11 5-6 7-15 6-26Z"
+            />
+            <path
+              class="flame flame-core"
+              d="M80 86c2 9 10 13 9 21-1 6-4 9-9 9s-9-4-9-10c0-7 7-10 9-20Z"
+            />
+            <path class="fire-logs" d="M42 112l76 20M118 112l-76 20" />
+          </svg>
+
+          <h2>
+            Be Prepared.
+            <span>Be Responsible.</span>
+            Be the Change.
+          </h2>
+
+          <p>
+            Your journey as a Rover Scout is more than membership. It is a
+            commitment to learning, leadership and service.
+          </p>
+
+          <a href="#mySubunitHero" class="closing-back-to-top">
+            Back to Top ↑
+          </a>
+        </div>
+      </section>
+
+      <!-- =========================================
+         16. NO SUBUNIT STATE
+         Display only when the logged-in member has
+         no valid subunit assigned.
+    ========================================== -->
+      <section class="my-subunit-empty-page" id="mySubunitEmptyState" hidden>
+        <div class="empty-page-content">
+          <span class="empty-page-icon">⌂</span>
+
+          <h1>No Subunit Assigned Yet</h1>
+
+          <p>
+            Your profile is not currently connected to a subunit. Please contact
+            your group administration for assistance.
+          </p>
+
+          <a href="./profile.html" class="subunit-primary-btn">
+            View My Profile
+          </a>
+        </div>
+      </section>
+    </main>
+
+    <!-- Shared Footer -->
+    <footer id="mainFooter"></footer>
+
+    <!-- Page JavaScript -->
+    <script
+      type="module"
+      src="../../scripts/subUnitPage/mySubUnit/mySubUnitPage.js"
+    ></script>
+    <script
+      type="module"
+      src="../../scripts/subUnitPage/mySubUnit/mySubUnitPageEffect.js"
+    ></script>
+    <script
+      type="module"
+      src="../../scripts/subUnitPage/mySubUnit/mySubUnitTheme.js"
+    ></script>
+  </body>
+</html>

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1200" width="800" height="1200" role="img" aria-label="Day Hike">
+<defs>
+<linearGradient id="g22939" x1="0" y1="0" x2="0.4" y2="1">
+<stop offset="0%" stop-color="#d8f3dc"/>
+<stop offset="68%" stop-color="#52b788"/>
+<stop offset="100%" stop-color="#1b4332"/>
+</linearGradient>
+<linearGradient id="g22939b" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0%" stop-color="rgba(0,0,0,0)"/>
+<stop offset="100%" stop-color="rgba(0,0,0,0.58)"/>
+</linearGradient>
+</defs>
+<rect width="800" height="1200" fill="url(#g22939)"/>
+<circle cx="215.2" cy="224.0" r="80.0" fill="#fefae0" opacity="0.65"/><circle cx="215.2" cy="224.0" r="128.0" fill="#fefae0" opacity="0.18"/><path d="M0 695.5732722729445 L176 519.5732722729445 L384 663.5732722729445 L576 487.57327227294445 L800 647.5732722729445 V1200 H0 Z" fill="#52b788" opacity="0.65"/><path d="M0 767.5732722729445 Q320 663.5732722729445 800 775.5732722729445 V1200 H0 Z" fill="#1b4332"/><path d="M352 727.5732722729445 Q496 823.5732722729445 288 935.5732722729445 T448.00000000000006 1200" fill="none" stroke="#f4a261" stroke-width="36" stroke-linecap="round" opacity="0.78"/><circle cx="352" cy="679.5732722729445" r="20.8" fill="#fefae0"/><rect x="334.4" y="703.5732722729445" width="35.199999999999996" height="68" rx="12" fill="#fefae0"/><line x1="380" y1="695.5732722729445" x2="396" y2="791.5732722729445" stroke="#fefae0" stroke-width="6.4"/><circle cx="440" cy="679.5732722729445" r="20.8" fill="#fefae0"/><rect x="422.4" y="703.5732722729445" width="35.199999999999996" height="68" rx="12" fill="#fefae0"/><line x1="468" y1="695.5732722729445" x2="484" y2="791.5732722729445" stroke="#fefae0" stroke-width="6.4"/>
+<rect x="0" y="864" width="800" height="336" fill="url(#g22939b)"/>
+<text x="36" y="78" font-family="system-ui,-apple-system,sans-serif" font-size="20" font-weight="700" letter-spacing="2" fill="#132a13" opacity="0.62">DEMO ILLUSTRATION</text>
+<text x="36" y="1116" font-family="system-ui,-apple-system,sans-serif" font-size="30" font-weight="700" fill="#ffffff">Day Hike</text>
+<text x="36" y="1141" font-family="system-ui,-apple-system,sans-serif" font-size="20" fill="rgba(255,255,255,0.82)">13 September 2023 · Savar Heritage Trail (Demo)</text>
+</svg>

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" role="img" aria-label="Day Hike">
+<defs>
+<linearGradient id="g63666" x1="0" y1="0" x2="0.4" y2="1">
+<stop offset="0%" stop-color="#fde4cf"/>
+<stop offset="68%" stop-color="#f4a261"/>
+<stop offset="100%" stop-color="#6c3b2a"/>
+</linearGradient>
+<linearGradient id="g63666b" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0%" stop-color="rgba(0,0,0,0)"/>
+<stop offset="100%" stop-color="rgba(0,0,0,0.58)"/>
+</linearGradient>
+</defs>
+<rect width="1280" height="720" fill="url(#g63666)"/>
+<circle cx="683.3" cy="139.9" r="72.0" fill="#fff8f0" opacity="0.65"/><circle cx="683.3" cy="139.9" r="115.2" fill="#fff8f0" opacity="0.18"/><path d="M0 434.5152017265558 L281.6 276.1152017265558 L614.4 405.7152017265558 L921.5999999999999 247.3152017265558 L1280 391.3152017265558 V720 H0 Z" fill="#f4a261" opacity="0.65"/><path d="M0 499.3152017265558 Q512 405.7152017265558 1280 506.5152017265558 V720 H0 Z" fill="#6c3b2a"/><path d="M563.2 463.3152017265558 Q793.6 549.7152017265558 460.79999999999995 650.5152017265558 T716.8000000000001 720" fill="none" stroke="#e9c46a" stroke-width="32.4" stroke-linecap="round" opacity="0.78"/><circle cx="596.8" cy="420.11520172655577" r="18.72" fill="#fff8f0"/><rect x="580.9599999999999" y="441.7152017265558" width="31.68" height="61.2" rx="10.799999999999999" fill="#fff8f0"/><line x1="622" y1="434.5152017265558" x2="636.4" y2="520.9152017265558" stroke="#fff8f0" stroke-width="5.76"/><circle cx="676" cy="420.11520172655577" r="18.72" fill="#fff8f0"/><rect x="660.16" y="441.7152017265558" width="31.68" height="61.2" rx="10.799999999999999" fill="#fff8f0"/><line x1="701.2" y1="434.5152017265558" x2="715.6" y2="520.9152017265558" stroke="#fff8f0" stroke-width="5.76"/><circle cx="640" cy="345.6" r="68.4" fill="rgba(0,0,0,0.45)" stroke="#fff" stroke-width="5.76"/><polygon points="622,315.36 622,375.84 673.12,345.6" fill="#fff"/><rect x="1121.6" y="36" width="122.4" height="54" rx="26.639999999999997" fill="rgba(0,0,0,0.62)"/><text x="1182.8" y="70.56" font-family="system-ui,sans-serif" font-size="27" font-weight="700" fill="#fff" text-anchor="middle">1:24</text>
+<rect x="0" y="518" width="1280" height="202" fill="url(#g63666b)"/>
+<text x="58" y="51" font-family="system-ui,-apple-system,sans-serif" font-size="18" font-weight="700" letter-spacing="2" fill="#3d2118" opacity="0.62">DEMO VIDEO</text>
+<text x="58" y="664" font-family="system-ui,-apple-system,sans-serif" font-size="27" font-weight="700" fill="#ffffff">Day Hike</text>
+<text x="58" y="686" font-family="system-ui,-apple-system,sans-serif" font-size="18" fill="rgba(255,255,255,0.82)">22 February 2023 · Purbachal Green Trail (Demo)</text>
+</svg>

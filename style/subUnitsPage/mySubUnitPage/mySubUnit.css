@@ -1,0 +1,2239 @@
+/* ==========================================================================
+   DGPIRS Hub — My Subunit page
+   Uses the tokens from main.css, so light and dark follow data-theme.
+   1 Base  2 Page nav  3 Hero  4 Stats  5 Camp map  6 About  7 Notices
+   8 Leadership  9 Members  10 Activities  11 Gallery  12 Achievements
+   13 History  14 Focus  15 Upcoming  16 Contact and closing
+   17 Empty states  18 Motion  19 Responsive
+   ========================================================================== */
+
+/* 1. BASE ---------------------------------------------------------------- */
+#mySubunitPage {
+  --unit: var(--emerald-600);
+  --unit-ink: var(--accent);
+  --tint: color-mix(in srgb, var(--unit) 10%, var(--surface-solid));
+  --deep: #0a2a1d;
+  --card-shadow: var(--shadow-sm);
+  --sub-top: var(--header-h);
+  width: 100%;
+  overflow: clip;
+  background: var(--bg);
+  color: var(--text);
+}
+#mySubunitPage [hidden] {
+  display: none !important;
+} /* layout rules below must not un-hide */
+#mySubunitPage :where(h1, h2, h3, p, ul) {
+  margin: 0;
+  padding: 0;
+  overflow-wrap: anywhere;
+}
+#mySubunitPage :where(h1, h2, h3) {
+  text-wrap: balance;
+  line-height: 1.2;
+}
+#mySubunitPage :where(a) {
+  text-decoration: none;
+}
+#mySubunitPage :where(a, button, [tabindex]):focus-visible {
+  outline: 3px solid var(--gold);
+  outline-offset: 3px;
+}
+#mySubunitPage button {
+  font: inherit;
+}
+
+#mySubunitPage .subunit-container {
+  width: min(1160px, 100% - 2 * clamp(1rem, 4vw, 2.5rem));
+  margin-inline: auto;
+}
+#mySubunitPage .section-padding {
+  padding-block: clamp(56px, 8vw, 96px);
+}
+#mySubunitPage > section:not(.my-subunit-hero) {
+  scroll-margin-top: calc(var(--sub-top) + 64px);
+}
+
+#mySubunitPage .section-heading {
+  max-width: 40rem;
+  margin-bottom: 36px;
+}
+#mySubunitPage .section-heading h2 {
+  font-size: clamp(1.8rem, 4vw, 2.7rem);
+  font-weight: 800;
+  letter-spacing: -0.025em;
+}
+#mySubunitPage .section-heading h2 span {
+  color: var(--unit-ink);
+}
+#mySubunitPage .section-heading h2::after {
+  content: "";
+  display: block;
+  width: 46px;
+  height: 4px;
+  margin-top: 14px;
+  border-radius: 4px;
+  background: var(--gold);
+  transition: width 0.4s var(--ease-out);
+}
+#mySubunitPage section:hover .section-heading h2::after {
+  width: 92px;
+}
+#mySubunitPage .section-heading p {
+  margin-top: 14px;
+  color: var(--text-muted);
+}
+#mySubunitPage .section-heading-row {
+  display: flex;
+  max-width: none;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 24px;
+}
+#mySubunitPage .section-heading-row > div {
+  max-width: 40rem;
+}
+
+#mySubunitPage .section-view-all-btn {
+  display: inline-flex;
+  flex-shrink: 0;
+  align-items: center;
+  gap: 10px;
+  min-height: 44px;
+  padding: 0 18px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  background: var(--surface-solid);
+  font-weight: 700;
+  font-size: 0.9rem;
+  transition: 0.25s var(--ease-out);
+}
+#mySubunitPage .section-view-all-btn:hover {
+  border-color: var(--unit);
+  background: var(--unit);
+  color: #fff;
+}
+#mySubunitPage .section-view-all-btn span {
+  transition: transform 0.25s var(--ease-out);
+}
+#mySubunitPage .section-view-all-btn:hover span {
+  transform: translate(3px, -3px);
+}
+
+#mySubunitPage .section-footnote {
+  grid-column: 1 / -1;
+  margin-top: 18px;
+  color: var(--text-muted);
+  font-size: 0.87rem;
+}
+
+/* 2. PAGE NAV ------------------------------------------------------------ */
+/* sits right under the main header; --sub-top is the header's current height */
+#mySubunitPage .my-subunit-nav {
+  position: sticky;
+  top: var(--sub-top);
+  z-index: 20;
+  border-bottom: 1px solid var(--border);
+  background: color-mix(in srgb, var(--surface-solid) 92%, transparent);
+  -webkit-backdrop-filter: blur(14px);
+  backdrop-filter: blur(14px);
+  transition:
+    top 0.3s var(--ease-out),
+    box-shadow 0.3s;
+}
+#mySubunitPage .my-subunit-nav.is-scrolled {
+  box-shadow: 0 8px 20px -14px rgba(10, 33, 24, 0.45);
+}
+#mySubunitPage .my-subunit-nav-inner {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  width: min(1160px, 100% - 2 * clamp(1rem, 4vw, 2.5rem));
+  height: 48px;
+  margin-inline: auto;
+}
+#mySubunitPage .subunit-nav-brand {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  min-width: 0;
+  font-size: 0.92rem;
+  font-weight: 800;
+}
+#mySubunitPage #navSubunitName {
+  max-width: 14rem;
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+#mySubunitPage .subunit-nav-code {
+  display: grid;
+  flex-shrink: 0;
+  place-items: center;
+  width: 26px;
+  height: 30px;
+  font-size: 0.82rem;
+  color: #fff;
+  background: var(--unit);
+  clip-path: polygon(0 0, 100% 0, 100% 72%, 50% 100%, 0 72%);
+}
+#mySubunitPage .subunit-nav-links {
+  display: flex;
+  gap: 2px;
+  min-width: 0;
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+#mySubunitPage .subunit-nav-links a {
+  padding: 6px 11px;
+  border-radius: var(--radius-pill);
+  white-space: nowrap;
+  color: var(--text-muted);
+  font-size: 0.84rem;
+  font-weight: 650;
+  transition:
+    color 0.2s,
+    background-color 0.2s;
+}
+#mySubunitPage .subunit-nav-links a:hover {
+  color: var(--text);
+  background: color-mix(in srgb, var(--unit) 12%, transparent);
+}
+#mySubunitPage .subunit-nav-links a.active {
+  color: #fff;
+  background: var(--unit);
+}
+/* the main header already shows scroll progress */
+#mySubunitPage .subunit-nav-progress {
+  display: none;
+}
+#mySubunitPage .subunit-nav-menu-btn {
+  display: none;
+  width: 36px;
+  height: 36px;
+  padding: 8px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  background: transparent;
+  color: inherit;
+  cursor: pointer;
+}
+#mySubunitPage .subunit-nav-menu-btn span {
+  display: block;
+  height: 2px;
+  margin: 3px 0;
+  background: currentColor;
+  transition: 0.25s;
+}
+#mySubunitPage .subunit-nav-menu-btn.is-active span:nth-child(1) {
+  transform: translateY(5px) rotate(45deg);
+}
+#mySubunitPage .subunit-nav-menu-btn.is-active span:nth-child(2) {
+  opacity: 0;
+}
+#mySubunitPage .subunit-nav-menu-btn.is-active span:nth-child(3) {
+  transform: translateY(-5px) rotate(-45deg);
+}
+
+/* 3. HERO ---------------------------------------------------------------- */
+#mySubunitPage .my-subunit-hero {
+  position: relative;
+  isolation: isolate;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  min-height: clamp(540px, calc(100svh - var(--header-h) - 49px), 720px);
+  padding: 64px 0 0;
+  overflow: hidden;
+  background: var(--deep);
+  color: #fff;
+}
+#mySubunitPage .subunit-hero-background {
+  position: absolute;
+  z-index: -2;
+  inset: 0;
+}
+#mySubunitPage .subunit-hero-background img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  animation: kenBurns 24s ease-in-out infinite alternate;
+}
+#mySubunitPage .subunit-hero-overlay {
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(
+      90deg,
+      rgba(5, 28, 19, 0.95),
+      rgba(8, 42, 29, 0.78) 55%,
+      rgba(8, 42, 29, 0.45)
+    ),
+    linear-gradient(0deg, rgba(3, 18, 12, 0.8), transparent 45%);
+}
+#mySubunitPage .subunit-hero-content,
+#mySubunitPage .subunit-hero-bottom {
+  width: min(1160px, 100% - 2 * clamp(1rem, 4vw, 2.5rem));
+  margin-inline: auto;
+}
+#mySubunitPage .subunit-hero-content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding-bottom: 56px;
+}
+#mySubunitPage .subunit-hero-content > * {
+  max-width: 700px;
+  animation: rise 0.8s var(--ease-out) backwards;
+}
+#mySubunitPage .subunit-hero-content > :nth-child(2) {
+  animation-delay: 0.12s;
+}
+#mySubunitPage .subunit-hero-content > :nth-child(3) {
+  animation-delay: 0.24s;
+}
+#mySubunitPage .subunit-hero-identity {
+  display: flex;
+  align-items: center;
+  gap: 22px;
+}
+#mySubunitPage .subunit-hero-logo {
+  display: grid;
+  flex-shrink: 0;
+  place-items: center;
+  width: 92px;
+  height: 108px;
+  overflow: hidden;
+  background: var(--unit);
+  font-size: 2.6rem;
+  font-weight: 850;
+  clip-path: polygon(0 0, 100% 0, 100% 74%, 50% 100%, 0 74%);
+  filter: drop-shadow(0 10px 20px rgba(0, 0, 0, 0.35));
+}
+#mySubunitPage .subunit-hero-logo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+#mySubunitPage .subunit-hero-logo.image-failed::after {
+  content: "✦";
+}
+#mySubunitPage .subunit-hero-text {
+  min-width: 0;
+}
+#mySubunitPage .subunit-institution-name {
+  color: var(--gold-400);
+  font-weight: 700;
+  font-size: 0.9rem;
+}
+#mySubunitPage .subunit-hero-text h1 {
+  margin: 6px 0;
+  font-size: clamp(2.2rem, 6vw, 4.4rem);
+  font-weight: 850;
+  line-height: 1.04;
+  letter-spacing: -0.035em;
+}
+#mySubunitPage #mySubunitTagline {
+  color: #e4efe8;
+  font-size: clamp(1rem, 2vw, 1.3rem);
+}
+#mySubunitPage .subunit-hero-description {
+  margin-top: 24px;
+  max-width: 36rem;
+  color: #c8dbd0;
+  line-height: 1.75;
+}
+#mySubunitPage .subunit-hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 30px;
+}
+#mySubunitPage .subunit-primary-btn,
+#mySubunitPage .subunit-outline-btn {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 50px;
+  padding: 0 26px;
+  overflow: hidden;
+  border-radius: var(--radius-sm);
+  font-weight: 750;
+  transition: 0.25s var(--ease-out);
+}
+#mySubunitPage .subunit-primary-btn {
+  background: var(--gold-400);
+  color: var(--forest-900);
+}
+#mySubunitPage .subunit-primary-btn::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  transform: translateX(-110%);
+  background: linear-gradient(
+    110deg,
+    transparent 35%,
+    rgba(255, 255, 255, 0.7) 50%,
+    transparent 65%
+  );
+}
+#mySubunitPage .subunit-primary-btn:hover {
+  transform: translateY(-3px);
+}
+#mySubunitPage .subunit-primary-btn:hover::after {
+  transform: translateX(110%);
+  transition: transform 0.7s;
+}
+#mySubunitPage .subunit-outline-btn {
+  border: 1px solid rgba(255, 255, 255, 0.4);
+  color: #fff;
+}
+#mySubunitPage .subunit-outline-btn:hover {
+  transform: translateY(-3px);
+  border-color: #fff;
+  background: rgba(255, 255, 255, 0.12);
+}
+#mySubunitPage .subunit-hero-bottom {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 14px;
+  padding: 20px 0 24px;
+  border-top: 1px solid rgba(255, 255, 255, 0.18);
+  font-size: 0.9rem;
+  font-weight: 650;
+  color: #d5e5dc;
+}
+#mySubunitPage .hero-bottom-divider {
+  width: 34px;
+  height: 2px;
+  background: var(--gold-400);
+}
+#mySubunitPage .hero-scroll-indicator {
+  position: absolute;
+  right: clamp(1rem, 4vw, 2.5rem);
+  bottom: 22px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #d5e5dc;
+  font-size: 0.82rem;
+}
+#mySubunitPage .scroll-indicator-icon {
+  animation: bob 1.6s ease-in-out infinite;
+}
+
+#mySubunitPage .hero-compass {
+  position: absolute;
+  z-index: -1;
+  right: max(2vw, calc((100% - 1200px) / 2));
+  top: 45%;
+  width: min(34vw, 420px);
+  transform: translateY(-50%);
+  color: #fff;
+}
+#mySubunitPage .compass-ring {
+  fill: rgba(4, 30, 20, 0.35);
+  stroke: var(--gold-400);
+  stroke-width: 2;
+}
+#mySubunitPage .compass-ring-inner {
+  fill: none;
+  stroke: rgba(255, 255, 255, 0.25);
+  stroke-dasharray: 3 8;
+  transform-origin: 200px 200px;
+  animation: spin 60s linear infinite;
+}
+#mySubunitPage .compass-ticks line {
+  stroke: rgba(255, 255, 255, 0.55);
+  stroke-width: 1.5;
+}
+#mySubunitPage .compass-letters text {
+  fill: #fff;
+  font-size: 24px;
+  font-weight: 800;
+  text-anchor: middle;
+}
+#mySubunitPage .compass-needle {
+  transform-origin: 200px 200px;
+  animation: seek 7s ease-in-out infinite;
+}
+#mySubunitPage .compass-needle.is-following {
+  animation: none;
+  transition: transform 0.35s ease-out;
+}
+#mySubunitPage .needle-north {
+  fill: var(--gold-400);
+}
+#mySubunitPage .needle-south {
+  fill: rgba(255, 255, 255, 0.45);
+}
+#mySubunitPage .compass-hub {
+  fill: var(--unit);
+  stroke: #fff;
+  stroke-width: 3;
+}
+#mySubunitPage .compass-code {
+  fill: #fff;
+  font-size: 38px;
+  font-weight: 850;
+  text-anchor: middle;
+}
+
+/* 4. STATS --------------------------------------------------------------- */
+#mySubunitPage .my-subunit-stats-section {
+  padding-top: 36px;
+}
+#mySubunitPage .my-subunit-stats {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 16px;
+}
+#mySubunitPage .subunit-stat-card {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  min-width: 0;
+  padding: 22px;
+  overflow: hidden;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  background: var(--surface-solid);
+  box-shadow: var(--card-shadow);
+  transition: 0.3s var(--ease-out);
+}
+#mySubunitPage .subunit-stat-card::after {
+  content: "";
+  position: absolute;
+  inset: auto 0 0;
+  height: 4px;
+  background: var(--gold);
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.35s var(--ease-out);
+}
+#mySubunitPage .subunit-stat-card:hover {
+  transform: translateY(-5px);
+  box-shadow: var(--shadow-md);
+}
+#mySubunitPage .subunit-stat-card:hover::after {
+  transform: none;
+}
+#mySubunitPage .stat-icon {
+  display: grid;
+  flex-shrink: 0;
+  place-items: center;
+  width: 46px;
+  height: 46px;
+  border-radius: 50%;
+  background: var(--tint);
+  color: var(--unit-ink);
+  font-size: 1.3rem;
+  transition: 0.35s var(--ease-out);
+}
+#mySubunitPage .subunit-stat-card:hover .stat-icon {
+  background: var(--unit);
+  color: #fff;
+  transform: rotate(-12deg) scale(1.1);
+}
+#mySubunitPage .subunit-stat-card strong {
+  display: block;
+  font-size: 2rem;
+  font-weight: 850;
+  line-height: 1.1;
+  font-variant-numeric: tabular-nums;
+}
+#mySubunitPage .subunit-stat-card div span {
+  color: var(--text-muted);
+  font-size: 0.85rem;
+}
+
+/* 5. BASE CAMP MAP ------------------------------------------------------- */
+#mySubunitPage .camp-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 2.4fr) minmax(0, 1fr);
+  gap: 20px;
+  align-items: stretch;
+}
+#mySubunitPage .camp-map {
+  --sky: #d6ebe4;
+  --far: #9cc3ae;
+  --near: #5f9a78;
+  --tree: #2c6448;
+  --orb: #f2c65e;
+  --cloud: #fff;
+  --stars: 0;
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+}
+:root[data-theme="dark"] #mySubunitPage .camp-map {
+  --sky: #0b1d2a;
+  --far: #15372b;
+  --near: #1c4a35;
+  --tree: #0c2b1e;
+  --orb: #e8eedc;
+  --cloud: #1d3546;
+  --stars: 1;
+}
+#mySubunitPage .c-sky {
+  fill: var(--sky);
+}
+#mySubunitPage .c-hill-far {
+  fill: var(--far);
+}
+#mySubunitPage .c-hill-near {
+  fill: var(--near);
+}
+#mySubunitPage .c-trees {
+  fill: var(--tree);
+}
+#mySubunitPage .c-sun {
+  fill: var(--orb);
+}
+#mySubunitPage .c-cloud {
+  fill: var(--cloud);
+  animation: drift 18s ease-in-out infinite alternate;
+}
+#mySubunitPage .c-stars {
+  fill: #fff;
+  opacity: var(--stars);
+}
+#mySubunitPage .c-stars circle {
+  animation: twinkle 3s ease-in-out infinite alternate;
+}
+#mySubunitPage .c-stars circle:nth-child(3n) {
+  animation-delay: -1.4s;
+}
+#mySubunitPage .camp-spot {
+  cursor: pointer;
+  outline: none;
+}
+#mySubunitPage .spot-hit {
+  fill: transparent;
+}
+#mySubunitPage .spot-art {
+  transition: transform 0.3s var(--ease-out);
+}
+#mySubunitPage .camp-spot:hover .spot-art,
+#mySubunitPage .camp-spot:focus-visible .spot-art,
+#mySubunitPage .camp-spot[aria-pressed="true"] .spot-art {
+  transform: translateY(-8px);
+}
+#mySubunitPage .spot-ring {
+  fill: rgba(0, 0, 0, 0.18);
+  stroke: transparent;
+  stroke-width: 3;
+  stroke-dasharray: 8 6;
+}
+#mySubunitPage .camp-spot:is(:hover, :focus-visible) .spot-ring {
+  stroke: #fff;
+}
+#mySubunitPage .camp-spot[aria-pressed="true"] .spot-ring {
+  stroke: var(--gold-400);
+  animation: march 1s linear infinite;
+}
+#mySubunitPage .spot-label rect {
+  fill: #0a2a1d;
+  transition: fill 0.2s;
+}
+#mySubunitPage .spot-label text {
+  fill: #fff;
+  font-size: 15px;
+  font-weight: 700;
+  text-anchor: middle;
+}
+#mySubunitPage .camp-spot[aria-pressed="true"] .spot-label rect {
+  fill: var(--gold-400);
+}
+#mySubunitPage .camp-spot[aria-pressed="true"] .spot-label text {
+  fill: #10241a;
+}
+#mySubunitPage .c-tent {
+  fill: #d9a441;
+}
+#mySubunitPage .c-tent-door {
+  fill: #6b4a1e;
+}
+#mySubunitPage .c-pole {
+  stroke: #5b4327;
+  stroke-width: 6;
+  stroke-linecap: round;
+}
+#mySubunitPage .c-flag {
+  fill: var(--unit);
+  stroke: #fff;
+  stroke-width: 2;
+  transform-origin: 242px 151px;
+  animation: breeze 2.4s ease-in-out infinite alternate;
+}
+#mySubunitPage .c-flame {
+  transform-origin: 400px 314px;
+  animation: flicker 0.8s ease-in-out infinite alternate;
+}
+#mySubunitPage .c-flame-a {
+  fill: #e6842f;
+}
+#mySubunitPage .c-flame-b {
+  fill: #ffe39a;
+  animation-duration: 0.5s;
+}
+#mySubunitPage .c-log {
+  stroke: #6e4a26;
+  stroke-width: 9;
+  stroke-linecap: round;
+}
+#mySubunitPage .c-board {
+  fill: #7a5530;
+}
+#mySubunitPage .c-paper {
+  fill: #fdf6e3;
+}
+#mySubunitPage .c-trail {
+  fill: none;
+  stroke: #e8d9b0;
+  stroke-width: 7;
+  stroke-linecap: round;
+  stroke-dasharray: 2 14;
+  animation: march 1.4s linear infinite;
+}
+#mySubunitPage .c-sign {
+  fill: #e8c577;
+  stroke: #5b4327;
+  stroke-width: 2;
+}
+#mySubunitPage .c-stump {
+  fill: #7a5530;
+}
+#mySubunitPage .c-trophy {
+  fill: #f0c356;
+  stroke: #8a6519;
+  stroke-width: 3;
+  stroke-linecap: round;
+}
+#mySubunitPage .camp-panel {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 14px;
+  padding: 30px;
+  border-radius: var(--radius-lg);
+  background: var(--deep);
+  color: #fff;
+  border-top: 5px solid var(--gold-400);
+}
+#mySubunitPage .camp-panel h3 {
+  font-size: 1.6rem;
+  font-weight: 800;
+}
+#mySubunitPage .camp-panel p {
+  color: #cfe0d6;
+  font-size: 1.02rem;
+}
+#mySubunitPage .camp-panel a {
+  margin-top: 6px;
+  padding: 10px 18px;
+  border-radius: var(--radius-sm);
+  background: var(--gold-400);
+  color: var(--forest-900);
+  font-weight: 750;
+  transition: transform 0.2s;
+}
+#mySubunitPage .camp-panel a:hover {
+  transform: translateY(-3px);
+}
+#mySubunitPage .camp-panel.is-changing > * {
+  animation: rise 0.4s var(--ease-out) backwards;
+}
+#mySubunitPage .camp-chips {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+  margin-top: 18px;
+}
+#mySubunitPage .camp-chips button {
+  min-height: 42px;
+  padding: 0 16px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-pill);
+  background: var(--surface-solid);
+  color: inherit;
+  font-weight: 650;
+  font-size: 0.88rem;
+  cursor: pointer;
+  transition: 0.2s;
+}
+#mySubunitPage .camp-chips button:hover {
+  border-color: var(--unit);
+  transform: translateY(-2px);
+}
+#mySubunitPage .camp-chips button[aria-pressed="true"] {
+  background: var(--unit);
+  border-color: var(--unit);
+  color: #fff;
+}
+
+/* 6. ABOUT --------------------------------------------------------------- */
+#mySubunitPage .subunit-about-section,
+#mySubunitPage .subunit-leadership-section,
+#mySubunitPage .subunit-activities-section,
+#mySubunitPage .subunit-achievements-section,
+#mySubunitPage .subunit-focus-section,
+#mySubunitPage .subunit-contact-section {
+  background: var(--bg-alt);
+}
+#mySubunitPage .subunit-about-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr);
+  gap: clamp(28px, 5vw, 64px);
+}
+#mySubunitPage .subunit-about-main > h3 {
+  font-size: clamp(1.4rem, 3vw, 2rem);
+  font-weight: 800;
+}
+#mySubunitPage #subunitFullDescription {
+  margin-top: 16px;
+  max-width: 66ch;
+  color: var(--text-muted);
+  line-height: 1.85;
+}
+#mySubunitPage .subunit-motto-block {
+  margin: 30px 0;
+  padding: 4px 0 4px 22px;
+  border-left: 4px solid var(--gold);
+}
+#mySubunitPage .subunit-motto-block span {
+  color: var(--text-muted);
+  font-size: 0.85rem;
+}
+#mySubunitPage .subunit-motto-block h3 {
+  color: var(--unit-ink);
+  font-size: clamp(1.4rem, 3vw, 2rem);
+}
+#mySubunitPage .subunit-about-details {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px 40px;
+  padding-top: 22px;
+  border-top: 1px solid var(--border);
+}
+#mySubunitPage .subunit-about-details span {
+  display: block;
+  color: var(--text-muted);
+  font-size: 0.82rem;
+}
+#mySubunitPage .subunit-about-side {
+  display: grid;
+  gap: 16px;
+  align-content: start;
+}
+#mySubunitPage .subunit-purpose-card {
+  position: relative;
+  padding: 28px;
+  overflow: hidden;
+  border-radius: var(--radius-md);
+  transition: 0.3s var(--ease-out);
+}
+#mySubunitPage .subunit-purpose-card:first-child {
+  background: var(--deep);
+  color: #fff;
+}
+#mySubunitPage .subunit-purpose-card:last-child {
+  border: 2px solid var(--gold);
+  background: var(--surface-solid);
+}
+#mySubunitPage .subunit-purpose-card:hover {
+  transform: translateY(-5px);
+  box-shadow: var(--shadow-md);
+}
+#mySubunitPage .purpose-icon {
+  position: absolute;
+  right: -8px;
+  top: -22px;
+  font-size: 7rem;
+  line-height: 1;
+  opacity: 0.12;
+  transition: transform 0.6s var(--ease-out);
+}
+#mySubunitPage .subunit-purpose-card:hover .purpose-icon {
+  transform: rotate(90deg) scale(1.15);
+}
+#mySubunitPage .subunit-purpose-card h3 {
+  margin-bottom: 10px;
+  font-size: 1.15rem;
+}
+#mySubunitPage .subunit-purpose-card p {
+  opacity: 0.85;
+  line-height: 1.75;
+}
+#mySubunitPage .subunit-values-wrapper {
+  display: grid;
+  grid-template-columns: 220px minmax(0, 1fr);
+  gap: 24px;
+  align-items: center;
+  margin-top: 48px;
+  padding-top: 32px;
+  border-top: 1px solid var(--border);
+}
+#mySubunitPage .values-heading h3 {
+  font-size: 1.15rem;
+}
+#mySubunitPage .subunit-values-list,
+#mySubunitPage .subunit-focus-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+#mySubunitPage .subunit-value-item,
+#mySubunitPage .focus-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 9px 16px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: var(--surface-solid);
+  font-weight: 650;
+  font-size: 0.9rem;
+  transition: 0.25s var(--ease-out);
+}
+#mySubunitPage .subunit-value-item > span {
+  color: var(--gold);
+}
+#mySubunitPage .subunit-value-item:hover,
+#mySubunitPage .focus-tag:hover {
+  transform: translateY(-4px);
+  border-color: var(--unit);
+  background: var(--unit);
+  color: #fff;
+}
+
+/* 7. NOTICES ------------------------------------------------------------- */
+#mySubunitPage .subunit-notice-card {
+  --flag: var(--unit-ink);
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  min-width: 0;
+  height: 100%;
+  padding: 22px 24px;
+  border: 1px solid var(--border);
+  border-left: 4px solid var(--flag);
+  border-radius: var(--radius-md);
+  background: var(--surface-solid);
+  transition: 0.25s var(--ease-out);
+}
+#mySubunitPage
+  .subunit-notice-card:is([data-priority="high"], [data-priority="important"]) {
+  --flag: var(--gold);
+}
+#mySubunitPage .subunit-notice-card[data-priority="urgent"] {
+  --flag: #d9534f;
+}
+#mySubunitPage .subunit-notice-card:hover {
+  transform: translateX(6px);
+  box-shadow: var(--shadow-md);
+}
+#mySubunitPage .notice-card-top {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  font-size: 0.8rem;
+  font-weight: 700;
+  text-transform: capitalize;
+}
+#mySubunitPage .notice-category {
+  color: var(--unit-ink);
+}
+#mySubunitPage .notice-priority {
+  padding: 2px 10px;
+  border: 1px solid var(--flag);
+  border-radius: var(--radius-pill);
+}
+#mySubunitPage .subunit-notice-card h3 {
+  font-size: 1.1rem;
+}
+#mySubunitPage .subunit-notice-card p {
+  color: var(--text-muted);
+  font-size: 0.92rem;
+}
+#mySubunitPage .notice-extra,
+#mySubunitPage .notice-card-footer {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 6px 16px;
+  font-size: 0.82rem;
+}
+#mySubunitPage .notice-card-footer {
+  margin-top: auto;
+  padding-top: 12px;
+  border-top: 1px solid var(--border);
+  color: var(--text-muted);
+}
+#mySubunitPage .notice-deadline {
+  color: var(--text);
+  font-weight: 750;
+}
+#mySubunitPage .featured-notice-card {
+  margin-bottom: 18px;
+  padding: 8px;
+  border-radius: var(--radius-lg);
+  background: var(--deep);
+}
+#mySubunitPage .featured-notice-label {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 8px 14px 14px;
+  color: var(--gold-400);
+  font-size: 0.85rem;
+  font-weight: 750;
+}
+#mySubunitPage .featured-notice-label::before {
+  content: "";
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: var(--gold-400);
+  animation: ping 1.8s infinite;
+}
+#mySubunitPage .featured-notice-card .subunit-notice-card:hover {
+  transform: none;
+}
+#mySubunitPage .featured-notice-card h3 {
+  font-size: clamp(1.3rem, 3vw, 1.8rem);
+}
+#mySubunitPage .subunit-notice-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr));
+  gap: 16px;
+}
+
+/* 8. LEADERSHIP ---------------------------------------------------------- */
+#mySubunitPage .subunit-leader-card,
+#mySubunitPage .subunit-member-card,
+#mySubunitPage .subunit-achievement-card {
+  position: relative;
+  min-width: 0;
+  overflow: hidden;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  background: var(--surface-solid);
+  transition:
+    transform 0.3s var(--ease-out),
+    box-shadow 0.3s,
+    border-color 0.3s;
+}
+#mySubunitPage
+  :is(
+    .subunit-leader-card,
+    .subunit-member-card,
+    .subunit-achievement-card
+  )::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 0.3s;
+  background: radial-gradient(
+    220px circle at var(--mx, 50%) var(--my, 50%),
+    color-mix(in srgb, var(--gold) 20%, transparent),
+    transparent 70%
+  );
+}
+#mySubunitPage
+  :is(
+    .subunit-leader-card,
+    .subunit-member-card,
+    .subunit-achievement-card
+  ):hover {
+  transform: translateY(-7px);
+  border-color: var(--unit);
+  box-shadow: var(--shadow-lg);
+}
+#mySubunitPage
+  :is(
+    .subunit-leader-card,
+    .subunit-member-card,
+    .subunit-achievement-card
+  ):hover::after {
+  opacity: 1;
+}
+#mySubunitPage .subunit-leadership-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 18px;
+}
+#mySubunitPage .subunit-leadership-grid > .subunit-leader-card {
+  width: min(100%, 275px);
+}
+#mySubunitPage .subunit-leader-card {
+  padding: 28px 20px;
+  text-align: center;
+}
+#mySubunitPage .leader-card-image {
+  display: grid;
+  place-items: center;
+  width: 108px;
+  height: 108px;
+  margin: 0 auto 16px;
+  overflow: hidden;
+  border: 3px solid var(--gold);
+  border-radius: 50%;
+  background: var(--tint);
+  color: var(--unit-ink);
+  font-size: 2.4rem;
+}
+#mySubunitPage .leader-card-image img,
+#mySubunitPage .member-preview-image img,
+#mySubunitPage .activity-card-image img,
+#mySubunitPage .achievement-card-image img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.6s var(--ease-out);
+}
+#mySubunitPage .subunit-leader-card:hover img,
+#mySubunitPage .subunit-member-card:hover img {
+  transform: scale(1.08);
+}
+#mySubunitPage
+  .image-failed:not(.subunit-gallery-item, .subunit-hero-logo)::before {
+  content: "✦";
+  font-size: 2rem;
+  opacity: 0.55;
+}
+#mySubunitPage .leader-position {
+  color: var(--unit-ink);
+  font-size: 0.83rem;
+  font-weight: 750;
+}
+#mySubunitPage .leader-card-content h3 {
+  margin: 4px 0;
+  font-size: 1.15rem;
+}
+#mySubunitPage .leader-card-content p,
+#mySubunitPage .leader-department {
+  display: block;
+  color: var(--text-muted);
+  font-size: 0.87rem;
+}
+#mySubunitPage .subunit-leadership-highlight {
+  margin-bottom: 18px;
+}
+#mySubunitPage .subunit-leadership-highlight .subunit-leader-card {
+  display: flex;
+  align-items: center;
+  gap: 32px;
+  max-width: 640px;
+  margin-inline: auto;
+  padding: 32px;
+  border: 0;
+  background: var(--deep);
+  color: #fff;
+  text-align: left;
+}
+#mySubunitPage .subunit-leadership-highlight .leader-card-image {
+  flex-shrink: 0;
+  width: 150px;
+  height: 150px;
+  margin: 0;
+  background: #14543a;
+  color: #fff;
+  animation: halo 3s ease-in-out infinite;
+}
+#mySubunitPage .subunit-leadership-highlight h3 {
+  font-size: clamp(1.4rem, 3vw, 2rem);
+}
+#mySubunitPage
+  .subunit-leadership-highlight
+  .subunit-leader-card
+  :is(p, .leader-department) {
+  color: #c8dbd0;
+}
+#mySubunitPage .subunit-leadership-highlight .leader-position {
+  color: var(--gold-400);
+}
+
+/* 9. MEMBERS ------------------------------------------------------------- */
+#mySubunitPage .member-summary {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px 48px;
+  margin-bottom: 30px;
+  padding-block: 20px;
+  border-block: 1px solid var(--border);
+}
+#mySubunitPage .member-summary-item {
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+}
+#mySubunitPage .member-summary-item strong {
+  color: var(--unit-ink);
+  font-size: 2.2rem;
+  font-weight: 850;
+}
+#mySubunitPage .member-summary-item span {
+  color: var(--text-muted);
+}
+#mySubunitPage .subunit-members-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 320px), 1fr));
+  gap: 18px;
+}
+#mySubunitPage .subunit-member-card {
+  display: grid;
+  grid-template-columns: 112px minmax(0, 1fr);
+}
+#mySubunitPage .member-preview-image {
+  position: relative;
+  display: grid;
+  place-items: center;
+  min-height: 170px;
+  overflow: hidden;
+  background: var(--tint);
+  color: var(--unit-ink);
+  font-size: 2.5rem;
+}
+#mySubunitPage .member-preview-image img {
+  position: absolute;
+  inset: 0;
+}
+#mySubunitPage .member-preview-rank {
+  position: absolute;
+  z-index: 1;
+  inset: auto 0 0;
+  padding: 5px;
+  background: var(--unit);
+  color: #fff;
+  font-size: 0.75rem;
+  font-weight: 750;
+  text-align: center;
+}
+#mySubunitPage .member-preview-content {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 6px;
+  min-width: 0;
+  padding: 18px;
+}
+#mySubunitPage .member-preview-content h3 {
+  font-size: 1.05rem;
+}
+#mySubunitPage .member-preview-position {
+  color: var(--unit-ink);
+  font-size: 0.85rem;
+  font-weight: 700;
+}
+#mySubunitPage .member-preview-academic {
+  display: flex;
+  flex-direction: column;
+  color: var(--text-muted);
+  font-size: 0.82rem;
+}
+#mySubunitPage .member-preview-achievements {
+  font-size: 0.8rem;
+  font-weight: 700;
+}
+
+/* 10. ACTIVITIES --------------------------------------------------------- */
+#mySubunitPage .featured-activity-card,
+#mySubunitPage .subunit-activity-card {
+  min-width: 0;
+  overflow: hidden;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  background: var(--surface-solid);
+  transition: 0.3s var(--ease-out);
+}
+#mySubunitPage .featured-activity-card:hover,
+#mySubunitPage .subunit-activity-card:hover {
+  transform: translateY(-6px);
+  box-shadow: var(--shadow-lg);
+}
+#mySubunitPage .featured-activity-card {
+  display: grid;
+  grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr);
+  margin-bottom: 18px;
+}
+#mySubunitPage .activity-card-image {
+  position: relative;
+  display: grid;
+  place-items: center;
+  min-height: 200px;
+  overflow: hidden;
+  background: linear-gradient(135deg, var(--unit), var(--deep));
+  color: #fff;
+  font-size: 2rem;
+}
+#mySubunitPage .activity-card-image img {
+  position: absolute;
+  inset: 0;
+}
+#mySubunitPage .featured-activity-card .activity-card-image {
+  min-height: 360px;
+}
+#mySubunitPage .featured-activity-card:hover img,
+#mySubunitPage .subunit-activity-card:hover img {
+  transform: scale(1.08);
+}
+#mySubunitPage .activity-card-content {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 12px;
+  padding: 22px;
+}
+#mySubunitPage .featured-activity-card .activity-card-content {
+  padding: clamp(24px, 4vw, 44px);
+}
+#mySubunitPage .activity-card-meta {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  color: var(--unit-ink);
+  font-size: 0.82rem;
+  font-weight: 750;
+}
+#mySubunitPage .activity-status {
+  padding: 1px 10px;
+  border-radius: var(--radius-pill);
+  background: var(--accent-soft);
+  color: var(--text);
+  text-transform: capitalize;
+}
+#mySubunitPage .featured-activity-card h3 {
+  font-size: clamp(1.4rem, 3vw, 2.1rem);
+  font-weight: 800;
+}
+#mySubunitPage .activity-card-content p {
+  color: var(--text-muted);
+  font-size: 0.92rem;
+}
+#mySubunitPage .activity-card-details {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 18px;
+  font-size: 0.83rem;
+  font-weight: 650;
+}
+#mySubunitPage .subunit-activities-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr));
+  gap: 18px;
+}
+#mySubunitPage .subunit-activity-card {
+  display: flex;
+  flex-direction: column;
+}
+
+/* 11. GALLERY ------------------------------------------------------------ */
+#mySubunitPage .subunit-gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr));
+  grid-auto-rows: 210px;
+  gap: 12px;
+}
+#mySubunitPage .subunit-gallery-grid:has(> :nth-child(6)) {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+#mySubunitPage .subunit-gallery-grid:has(> :nth-child(6)) > .gallery-item-1 {
+  grid-area: span 2 / span 2;
+}
+#mySubunitPage .subunit-gallery-grid:has(> :nth-child(6)) > :nth-child(n + 4) {
+  grid-column: span 2;
+}
+#mySubunitPage .subunit-gallery-item {
+  position: relative;
+  min-width: 0;
+  overflow: hidden;
+  border-radius: var(--radius-md);
+  background: linear-gradient(135deg, var(--unit), var(--deep));
+  color: #fff;
+}
+#mySubunitPage .subunit-gallery-item img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.7s var(--ease-out);
+}
+#mySubunitPage .subunit-gallery-item:hover img {
+  transform: scale(1.1) rotate(1.2deg);
+}
+#mySubunitPage .gallery-item-overlay {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  padding: 16px;
+  background: linear-gradient(transparent 45%, rgba(3, 20, 13, 0.88));
+}
+#mySubunitPage .gallery-item-title {
+  font-weight: 750;
+  transition: transform 0.3s var(--ease-out);
+}
+#mySubunitPage .gallery-item-date {
+  font-size: 0.8rem;
+  color: #d3e3da;
+}
+#mySubunitPage .gallery-item-open {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  display: grid;
+  place-items: center;
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  background: var(--gold-400);
+  color: var(--forest-900);
+  opacity: 0;
+  transform: translateY(-10px) rotate(-45deg);
+  transition: 0.3s var(--ease-out);
+}
+#mySubunitPage
+  .subunit-gallery-item:is(:hover, :focus-visible)
+  .gallery-item-open {
+  opacity: 1;
+  transform: none;
+}
+#mySubunitPage .subunit-gallery-item:hover .gallery-item-title {
+  transform: translateY(-4px);
+}
+#mySubunitPage .gallery-bottom-note {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 10px;
+  margin-top: 20px;
+  color: var(--text-muted);
+}
+#mySubunitPage .gallery-bottom-note a {
+  color: var(--unit-ink);
+  font-weight: 750;
+}
+#mySubunitPage .gallery-bottom-note a span {
+  display: inline-block;
+  transition: transform 0.25s;
+}
+#mySubunitPage .gallery-bottom-note a:hover span {
+  transform: translateX(6px);
+}
+
+/* 12. ACHIEVEMENTS ------------------------------------------------------- */
+#mySubunitPage .achievement-summary {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 10px;
+  margin-bottom: 26px;
+}
+#mySubunitPage .achievement-summary button {
+  min-width: 0;
+  padding: 14px 16px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  background: var(--surface-solid);
+  color: inherit;
+  text-align: left;
+  cursor: pointer;
+  transition: 0.25s var(--ease-out);
+}
+#mySubunitPage .achievement-summary button:hover:not(:disabled) {
+  transform: translateY(-4px);
+  border-color: var(--gold);
+}
+#mySubunitPage .achievement-summary button[aria-pressed="true"] {
+  background: var(--deep);
+  border-color: var(--gold);
+  color: #fff;
+}
+#mySubunitPage .achievement-summary button:disabled {
+  cursor: default;
+  opacity: 0.55;
+}
+#mySubunitPage .achievement-summary strong {
+  display: block;
+  font-size: 1.9rem;
+  line-height: 1.1;
+  font-weight: 850;
+}
+#mySubunitPage .achievement-summary span {
+  font-size: 0.82rem;
+}
+#mySubunitPage .subunit-achievements-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 320px), 1fr));
+  gap: 18px;
+}
+#mySubunitPage .subunit-achievement-card {
+  display: flex;
+  flex-direction: column;
+  border-top: 4px solid var(--gold);
+  animation: fade 0.4s;
+}
+#mySubunitPage .subunit-achievement-card[data-achievement-type="Recognition"] {
+  border-top-color: var(--unit-ink);
+}
+#mySubunitPage .subunit-achievement-card[data-achievement-type="Certificate"] {
+  border-top-color: var(--text-muted);
+}
+#mySubunitPage .achievement-card-image {
+  display: grid;
+  place-items: center;
+  height: 160px;
+  overflow: hidden;
+}
+#mySubunitPage .achievement-icon {
+  display: grid;
+  place-items: center;
+  width: 62px;
+  height: 62px;
+  margin: 24px 24px 0;
+  border: 2px dashed var(--gold);
+  border-radius: 50%;
+  color: var(--gold);
+  font-size: 1.6rem;
+  transition: transform 0.7s var(--ease-out);
+}
+#mySubunitPage .subunit-achievement-card:hover .achievement-icon {
+  transform: rotate(180deg) scale(1.1);
+}
+#mySubunitPage .achievement-card-content {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  gap: 8px;
+  padding: 18px 24px 22px;
+}
+#mySubunitPage .achievement-category {
+  color: var(--unit-ink);
+  font-size: 0.8rem;
+  font-weight: 750;
+}
+#mySubunitPage .achievement-card-content p {
+  color: var(--text-muted);
+  font-size: 0.9rem;
+}
+#mySubunitPage .achievement-card-footer {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  margin-top: auto;
+  padding-top: 12px;
+  border-top: 1px solid var(--border);
+  font-size: 0.82rem;
+}
+
+/* 13. HISTORY ------------------------------------------------------------ */
+#mySubunitPage .subunit-history-content {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.4fr);
+  gap: clamp(28px, 6vw, 80px);
+  align-items: start;
+}
+#mySubunitPage .history-introduction {
+  position: sticky;
+  top: calc(var(--sub-top) + 90px);
+}
+#mySubunitPage .history-introduction h3 {
+  margin-bottom: 14px;
+  font-size: 1.5rem;
+}
+#mySubunitPage .history-introduction p {
+  color: var(--text-muted);
+  line-height: 1.85;
+}
+#mySubunitPage .subunit-history-timeline {
+  position: relative;
+  display: grid;
+  gap: 22px;
+  padding-left: 40px;
+}
+#mySubunitPage .subunit-history-timeline:has(.history-timeline-item)::before,
+#mySubunitPage .subunit-history-timeline:has(.history-timeline-item)::after {
+  content: "";
+  position: absolute;
+  left: 9px;
+  top: 0;
+  width: 4px;
+  height: 100%;
+  border-radius: 4px;
+  background: var(--border);
+}
+#mySubunitPage .subunit-history-timeline:has(.history-timeline-item)::after {
+  background: linear-gradient(var(--unit-ink), var(--gold));
+  transform: scaleY(var(--trail, 1));
+  transform-origin: top;
+}
+#mySubunitPage .history-timeline-item {
+  position: relative;
+}
+#mySubunitPage .history-timeline-dot {
+  position: absolute;
+  z-index: 1;
+  left: -38px;
+  top: 22px;
+  width: 18px;
+  height: 18px;
+  border: 4px solid var(--border);
+  border-radius: 50%;
+  background: var(--surface-solid);
+  transition: 0.35s var(--ease-out);
+}
+#mySubunitPage .history-timeline-item.is-reached .history-timeline-dot {
+  border-color: var(--gold);
+  transform: scale(1.3);
+}
+#mySubunitPage .history-timeline-content {
+  padding: 20px 24px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  background: var(--surface-solid);
+  transition: 0.3s var(--ease-out);
+}
+#mySubunitPage .history-timeline-content:hover {
+  transform: translateX(8px);
+  border-color: var(--unit);
+}
+#mySubunitPage .history-timeline-date {
+  color: var(--unit-ink);
+  font-size: 0.83rem;
+  font-weight: 750;
+}
+#mySubunitPage .history-timeline-content h3 {
+  margin: 4px 0 6px;
+  font-size: 1.1rem;
+}
+#mySubunitPage .history-timeline-content p {
+  color: var(--text-muted);
+  font-size: 0.9rem;
+}
+
+/* 14. FOCUS AND FACILITIES ----------------------------------------------- */
+#mySubunitPage .subunit-focus-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+#mySubunitPage .subunit-focus-card {
+  min-width: 0;
+  padding: clamp(22px, 3vw, 34px);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  background: var(--surface-solid);
+}
+#mySubunitPage .focus-card-icon {
+  display: inline-grid;
+  place-items: center;
+  width: 46px;
+  height: 46px;
+  margin-bottom: 14px;
+  border-radius: 50%;
+  background: var(--tint);
+  color: var(--unit-ink);
+  font-size: 1.3rem;
+}
+#mySubunitPage .subunit-focus-card h3 {
+  margin-bottom: 18px;
+}
+#mySubunitPage .subunit-facilities-list {
+  list-style: none;
+  display: grid;
+  gap: 6px;
+}
+#mySubunitPage .facility-item {
+  display: flex;
+  gap: 14px;
+  padding: 10px;
+  border-radius: var(--radius-sm);
+  transition: 0.25s var(--ease-out);
+}
+#mySubunitPage .facility-item:hover {
+  background: var(--tint);
+  transform: translateX(6px);
+}
+#mySubunitPage .facility-icon {
+  display: grid;
+  flex-shrink: 0;
+  place-items: center;
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  background: var(--unit);
+  color: #fff;
+  font-size: 0.8rem;
+}
+#mySubunitPage .facility-item p {
+  color: var(--text-muted);
+  font-size: 0.87rem;
+}
+
+/* 15. UPCOMING ----------------------------------------------------------- */
+#mySubunitPage .subunit-upcoming-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr));
+  gap: 18px;
+}
+#mySubunitPage .upcoming-program-card {
+  display: flex;
+  gap: 18px;
+  min-width: 0;
+  padding: 20px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  background: var(--surface-solid);
+  transition: 0.3s var(--ease-out);
+}
+#mySubunitPage .upcoming-program-card:hover {
+  transform: translateY(-6px);
+  border-color: var(--unit);
+  box-shadow: var(--shadow-md);
+}
+#mySubunitPage .upcoming-date {
+  display: flex;
+  flex-shrink: 0;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 72px;
+  height: 82px;
+  border-radius: var(--radius-sm);
+  border-top: 6px solid var(--gold);
+  background: var(--deep);
+  color: #fff;
+}
+#mySubunitPage .upcoming-date strong {
+  font-size: 1.8rem;
+  line-height: 1;
+}
+#mySubunitPage .upcoming-program-content {
+  min-width: 0;
+}
+#mySubunitPage .upcoming-program-content > span {
+  color: var(--unit-ink);
+  font-size: 0.8rem;
+  font-weight: 750;
+}
+#mySubunitPage .upcoming-program-content p {
+  color: var(--text-muted);
+  font-size: 0.87rem;
+}
+#mySubunitPage .upcoming-countdown {
+  display: inline-block;
+  margin-top: 8px;
+  padding: 2px 12px;
+  border-radius: var(--radius-pill);
+  background: var(--accent-soft);
+  font-size: 0.78rem;
+}
+
+/* 16. CONTACT AND CLOSING ------------------------------------------------ */
+#mySubunitPage .subunit-contact-card {
+  display: grid;
+  grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr);
+  gap: 32px;
+  align-items: center;
+  padding: clamp(24px, 5vw, 56px);
+  border-radius: var(--radius-lg);
+  background: var(--deep);
+  color: #fff;
+}
+#mySubunitPage .subunit-contact-content h2 {
+  font-size: clamp(1.6rem, 3.5vw, 2.4rem);
+}
+#mySubunitPage .subunit-contact-content p {
+  margin-top: 14px;
+  color: #c8dbd0;
+}
+#mySubunitPage .subunit-contact-details {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 26px;
+}
+#mySubunitPage .subunit-contact-details > :is(a, div) {
+  display: flex;
+  gap: 10px;
+  max-width: 100%;
+  padding: 11px 16px;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: var(--radius-sm);
+  overflow-wrap: anywhere;
+  transition: 0.25s var(--ease-out);
+}
+#mySubunitPage .subunit-contact-details > a:hover {
+  transform: translateY(-4px);
+  background: var(--gold-400);
+  border-color: var(--gold-400);
+  color: var(--forest-900);
+}
+#mySubunitPage .subunit-contact-decoration {
+  position: relative;
+  display: grid;
+  place-items: center;
+  min-height: 220px;
+}
+#mySubunitPage .contact-decoration-circle {
+  position: absolute;
+  width: 210px;
+  height: 210px;
+  border: 2px dashed var(--gold-400);
+  border-radius: 50%;
+  animation: spin 40s linear infinite;
+}
+#mySubunitPage .contact-decoration-inner {
+  display: grid;
+  place-items: center;
+  width: 140px;
+  height: 140px;
+  border-radius: 50%;
+  background: var(--unit);
+  font-size: 4rem;
+  font-weight: 850;
+}
+#mySubunitPage .subunit-closing-section {
+  padding-block: 80px;
+  background: linear-gradient(#071a12, #103d2b);
+  color: #fff;
+  text-align: center;
+}
+#mySubunitPage .subunit-closing-section h2 {
+  font-size: clamp(2rem, 6vw, 3.8rem);
+  font-weight: 850;
+  letter-spacing: -0.03em;
+}
+#mySubunitPage .subunit-closing-section h2 span {
+  display: block;
+  color: var(--gold-400);
+}
+#mySubunitPage .subunit-closing-section p {
+  max-width: 36rem;
+  margin: 20px auto 28px;
+  color: #c8dbd0;
+}
+#mySubunitPage .closing-back-to-top {
+  display: inline-block;
+  padding: 11px 22px;
+  border: 1px solid rgba(255, 255, 255, 0.35);
+  border-radius: var(--radius-pill);
+  transition: 0.25s var(--ease-out);
+}
+#mySubunitPage .closing-back-to-top:hover {
+  transform: translateY(-5px);
+  background: #fff;
+  color: var(--forest-900);
+}
+#mySubunitPage .closing-campfire {
+  display: block;
+  width: 150px;
+  margin: 0 auto 18px;
+  overflow: visible;
+}
+#mySubunitPage .fire-glow {
+  fill: #f0a33a;
+  opacity: 0.16;
+  transform-origin: 80px 90px;
+  animation: glow 2s ease-in-out infinite alternate;
+}
+#mySubunitPage .flame {
+  transform-origin: 80px 118px;
+  animation: flicker 0.9s ease-in-out infinite alternate;
+}
+#mySubunitPage .flame-outer {
+  fill: #e6842f;
+}
+#mySubunitPage .flame-middle {
+  fill: #f3b546;
+  animation-duration: 0.65s;
+}
+#mySubunitPage .flame-core {
+  fill: #ffe9a3;
+  animation-duration: 0.5s;
+}
+#mySubunitPage .fire-logs {
+  stroke: #a9773f;
+  stroke-width: 10;
+  stroke-linecap: round;
+}
+#mySubunitPage .fire-embers circle {
+  fill: #ffd36b;
+  opacity: 0;
+  animation: ember 2.6s ease-out infinite;
+}
+#mySubunitPage .fire-embers circle:nth-child(2) {
+  animation-delay: 0.6s;
+}
+#mySubunitPage .fire-embers circle:nth-child(3) {
+  animation-delay: 1.3s;
+}
+#mySubunitPage .fire-embers circle:nth-child(4) {
+  animation-delay: 1.9s;
+}
+
+/* 17. EMPTY STATES ------------------------------------------------------- */
+#mySubunitPage
+  :is(
+    .section-empty-message,
+    .notice-empty-state,
+    .activity-empty-state,
+    .upcoming-empty-state
+  ) {
+  grid-column: 1 / -1;
+  grid-row: auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  padding: 44px 24px;
+  border: 2px dashed var(--border);
+  border-radius: var(--radius-lg);
+  background: var(--surface-solid);
+  text-align: center;
+}
+#mySubunitPage
+  :is(
+    .section-empty-message,
+    .notice-empty-state,
+    .activity-empty-state,
+    .upcoming-empty-state
+  )
+  > span {
+  display: grid;
+  place-items: center;
+  width: 58px;
+  height: 58px;
+  border-radius: 50%;
+  background: var(--tint);
+  color: var(--unit-ink);
+  font-size: 1.6rem;
+}
+#mySubunitPage
+  :is(
+    .section-empty-message,
+    .notice-empty-state,
+    .activity-empty-state,
+    .upcoming-empty-state
+  )
+  p {
+  color: var(--text-muted);
+}
+#mySubunitPage .section-empty-message a {
+  color: var(--unit-ink);
+  font-weight: 750;
+}
+#mySubunitPage .subunit-gallery-grid:has(.section-empty-message) {
+  grid-auto-rows: auto;
+}
+#mySubunitPage .contact-information-empty {
+  color: #c8dbd0;
+}
+#mySubunitPage .my-subunit-empty-page {
+  display: grid;
+  place-items: center;
+  min-height: 70vh;
+  padding: 64px 20px;
+  text-align: center;
+}
+#mySubunitPage .empty-page-content {
+  max-width: 34rem;
+}
+#mySubunitPage .empty-page-icon {
+  display: inline-grid;
+  place-items: center;
+  width: 92px;
+  height: 92px;
+  margin-bottom: 22px;
+  border: 2px dashed var(--gold);
+  border-radius: 50%;
+  color: var(--unit-ink);
+  font-size: 2.6rem;
+}
+#mySubunitPage .empty-page-content p {
+  margin: 14px 0 26px;
+  color: var(--text-muted);
+}
+#mySubunitPage .empty-page-content .subunit-primary-btn {
+  background: var(--forest-700);
+  color: #fff;
+}
+
+/* 18. MOTION ------------------------------------------------------------- */
+#mySubunitPage .reveal > * {
+  opacity: 0;
+}
+#mySubunitPage .reveal.is-visible > * {
+  opacity: 1;
+  animation: rise 0.6s var(--ease-out) backwards;
+  animation-delay: calc(var(--i, 0) * 80ms);
+}
+
+@keyframes rise {
+  from {
+    opacity: 0;
+    translate: 0 28px;
+  }
+}
+@keyframes fade {
+  from {
+    opacity: 0;
+    scale: 0.96;
+  }
+}
+@keyframes kenBurns {
+  to {
+    transform: scale(1.1);
+  }
+}
+@keyframes bob {
+  50% {
+    translate: 0 6px;
+  }
+}
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+@keyframes seek {
+  0%,
+  100% {
+    transform: rotate(-12deg);
+  }
+  30% {
+    transform: rotate(16deg);
+  }
+  60% {
+    transform: rotate(-4deg);
+  }
+  80% {
+    transform: rotate(8deg);
+  }
+}
+@keyframes drift {
+  to {
+    transform: translateX(120px);
+  }
+}
+@keyframes twinkle {
+  to {
+    opacity: 0.2;
+  }
+}
+@keyframes march {
+  to {
+    stroke-dashoffset: -28;
+  }
+}
+@keyframes breeze {
+  to {
+    transform: skewY(5deg) scaleX(0.92);
+  }
+}
+@keyframes flicker {
+  from {
+    transform: scale(1, 0.93) skewX(-3deg);
+  }
+  to {
+    transform: scale(0.96, 1.08) skewX(3deg);
+  }
+}
+@keyframes glow {
+  to {
+    opacity: 0.28;
+    transform: scale(1.18);
+  }
+}
+@keyframes ember {
+  15% {
+    opacity: 1;
+  }
+  to {
+    opacity: 0;
+    transform: translate(8px, -55px);
+  }
+}
+@keyframes ping {
+  0% {
+    box-shadow: 0 0 0 0 rgba(224, 189, 108, 0.7);
+  }
+  100% {
+    box-shadow: 0 0 0 10px rgba(224, 189, 108, 0);
+  }
+}
+@keyframes halo {
+  50% {
+    box-shadow: 0 0 0 8px rgba(224, 189, 108, 0.2);
+  }
+}
+
+/* 19. RESPONSIVE --------------------------------------------------------- */
+@media (max-width: 1100px) {
+  #mySubunitPage #navSubunitName {
+    max-width: 8rem;
+  }
+}
+
+@media (max-width: 900px) {
+  /* matches the menu breakpoint in the JS */
+  #mySubunitPage .subunit-nav-menu-btn {
+    display: block;
+    flex-shrink: 0;
+  }
+  #mySubunitPage #navSubunitName {
+    max-width: 60vw;
+  }
+  #mySubunitPage .subunit-nav-links {
+    display: none;
+    position: absolute;
+    top: 100%;
+    inset-inline: 0;
+    flex-direction: column;
+    max-height: 65vh;
+    overflow-y: auto;
+    padding: 8px;
+    border: 1px solid var(--border);
+    border-radius: 0 0 var(--radius-md) var(--radius-md);
+    background: var(--surface-solid);
+    box-shadow: var(--shadow-lg);
+  }
+  #mySubunitPage .subunit-nav-links.is-open {
+    display: flex;
+  }
+  #mySubunitPage .subunit-nav-links a {
+    padding: 11px 14px;
+    border-radius: var(--radius-sm);
+  }
+  #mySubunitPage .subunit-nav-menu-btn {
+    margin-left: auto;
+  }
+
+  #mySubunitPage .hero-compass {
+    top: 30px;
+    right: -90px;
+    width: 340px;
+    transform: none;
+    opacity: 0.16;
+  }
+  #mySubunitPage .my-subunit-stats {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  #mySubunitPage .camp-layout,
+  #mySubunitPage .subunit-about-grid,
+  #mySubunitPage .subunit-history-content,
+  #mySubunitPage .subunit-contact-card,
+  #mySubunitPage .featured-activity-card,
+  #mySubunitPage .subunit-focus-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  #mySubunitPage .history-introduction {
+    position: static;
+  }
+  #mySubunitPage .featured-activity-card .activity-card-image {
+    min-height: 260px;
+  }
+}
+
+@media (max-width: 600px) {
+  #mySubunitPage .my-subunit-hero {
+    min-height: 0;
+    padding-top: 44px;
+  }
+  #mySubunitPage .subunit-hero-content {
+    padding-bottom: 32px;
+  }
+  #mySubunitPage .subunit-hero-identity {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 16px;
+  }
+  #mySubunitPage .subunit-hero-logo {
+    width: 68px;
+    height: 80px;
+    font-size: 1.9rem;
+  }
+  #mySubunitPage .subunit-hero-actions > a {
+    flex: 1 1 100%;
+  }
+  #mySubunitPage .hero-scroll-indicator {
+    display: none;
+  }
+  #mySubunitPage .section-heading-row {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  #mySubunitPage .subunit-stat-card {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+    padding: 16px;
+  }
+  #mySubunitPage .spot-label {
+    display: none;
+  } /* the buttons under the map name each spot */
+  #mySubunitPage .subunit-values-wrapper {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  #mySubunitPage .subunit-leadership-highlight .subunit-leader-card {
+    flex-direction: column;
+    gap: 18px;
+    text-align: center;
+  }
+  #mySubunitPage .achievement-summary {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  #mySubunitPage .subunit-gallery-grid,
+  #mySubunitPage .subunit-gallery-grid:has(> :nth-child(6)) {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-auto-rows: 150px;
+  }
+  #mySubunitPage .subunit-gallery-grid:has(> :nth-child(6)) > * {
+    grid-area: auto;
+  }
+  #mySubunitPage
+    .subunit-gallery-grid:has(> :nth-child(6))
+    > :is(.gallery-item-1, .gallery-item-6) {
+    grid-column: 1 / -1;
+  }
+  #mySubunitPage .gallery-item-date {
+    display: none;
+  }
+  #mySubunitPage .subunit-history-timeline {
+    padding-left: 32px;
+  }
+  #mySubunitPage .history-timeline-dot {
+    left: -30px;
+  }
+}
+
+@media (max-width: 380px) {
+  #mySubunitPage .subunit-member-card {
+    grid-template-columns: 92px minmax(0, 1fr);
+  }
+  #mySubunitPage .member-preview-content {
+    padding: 14px 12px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  #mySubunitPage *,
+  #mySubunitPage *::before,
+  #mySubunitPage *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+}

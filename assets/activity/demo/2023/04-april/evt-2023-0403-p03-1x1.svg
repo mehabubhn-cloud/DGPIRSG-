@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1080" width="1080" height="1080" role="img" aria-label="External Workshop">
+<defs>
+<linearGradient id="g29975" x1="0" y1="0" x2="0.4" y2="1">
+<stop offset="0%" stop-color="#e9f0e1"/>
+<stop offset="68%" stop-color="#709775"/>
+<stop offset="100%" stop-color="#2b4230"/>
+</linearGradient>
+<linearGradient id="g29975b" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0%" stop-color="rgba(0,0,0,0)"/>
+<stop offset="100%" stop-color="rgba(0,0,0,0.58)"/>
+</linearGradient>
+</defs>
+<rect width="1080" height="1080" fill="url(#g29975)"/>
+<circle cx="415.6" cy="217.6" r="108.0" fill="#f8fbf4" opacity="0.65"/><circle cx="415.6" cy="217.6" r="172.8" fill="#f8fbf4" opacity="0.18"/><path d="M0 740.1316450327636 Q378 632.1316450327636 734.4000000000001 740.1316450327636 T1080 664.5316450327635 V1080 H0 Z" fill="#2b4230"/><ellipse cx="270" cy="750.9316450327635" rx="73.44" ry="22.95" fill="#d4a373" opacity="0.45"/><rect x="258.984" y="556.5316450327635" width="22.032" height="192.77999999999997" rx="8.64" fill="#6c4a32"/><circle cx="270" cy="528.9916450327636" r="87.21" fill="#709775"/><circle cx="228.69" cy="574.8916450327636" r="59.67" fill="#52b788" opacity="0.9"/><circle cx="314.064" cy="565.7116450327636" r="55.08" fill="#f8fbf4" opacity="0.3"/><ellipse cx="540" cy="750.9316450327635" rx="99.36" ry="31.049999999999997" fill="#d4a373" opacity="0.45"/><rect x="525.096" y="491.7316450327636" width="29.808" height="260.81999999999994" rx="8.64" fill="#6c4a32"/><circle cx="540" cy="454.4716450327636" r="117.98999999999998" fill="#709775"/><circle cx="484.11" cy="516.5716450327636" r="80.73" fill="#52b788" opacity="0.9"/><circle cx="599.616" cy="504.1516450327636" r="74.52" fill="#f8fbf4" opacity="0.3"/><ellipse cx="820.8" cy="750.9316450327635" rx="77.76" ry="24.3" fill="#d4a373" opacity="0.45"/><rect x="809.136" y="545.7316450327636" width="23.328000000000003" height="204.11999999999998" rx="8.64" fill="#6c4a32"/><circle cx="820.8" cy="516.5716450327636" r="92.34" fill="#709775"/><circle cx="777.06" cy="565.1716450327635" r="63.18000000000001" fill="#52b788" opacity="0.9"/><circle cx="867.4559999999999" cy="555.4516450327635" r="58.32" fill="#f8fbf4" opacity="0.3"/>
+<rect x="0" y="778" width="1080" height="302" fill="url(#g29975b)"/>
+<text x="49" y="75" font-family="system-ui,-apple-system,sans-serif" font-size="27" font-weight="700" letter-spacing="2" fill="#1f3023" opacity="0.62">DEMO ILLUSTRATION</text>
+<text x="49" y="997" font-family="system-ui,-apple-system,sans-serif" font-size="41" font-weight="700" fill="#ffffff">External Workshop</text>
+<text x="49" y="1030" font-family="system-ui,-apple-system,sans-serif" font-size="27" fill="rgba(255,255,255,0.82)">23 April 2023 · Dhaka Youth Center (Demo Venue)</text>
+</svg>

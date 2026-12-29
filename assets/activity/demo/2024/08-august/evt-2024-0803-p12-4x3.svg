@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900" role="img" aria-label="District Fellowship">
+<defs>
+<linearGradient id="g57025" x1="0" y1="0" x2="0.4" y2="1">
+<stop offset="0%" stop-color="#3c3b6e"/>
+<stop offset="68%" stop-color="#6b4f8c"/>
+<stop offset="100%" stop-color="#191938"/>
+</linearGradient>
+<linearGradient id="g57025b" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0%" stop-color="rgba(0,0,0,0)"/>
+<stop offset="100%" stop-color="rgba(0,0,0,0.58)"/>
+</linearGradient>
+</defs>
+<rect width="1200" height="900" fill="url(#g57025)"/>
+<circle cx="349.1" cy="413.6" r="4.0" fill="#f8f9fa" opacity="0.45"/><circle cx="958.1" cy="67.2" r="3.2" fill="#f8f9fa" opacity="0.64"/><circle cx="619.9" cy="191.3" r="3.8" fill="#f8f9fa" opacity="0.70"/><circle cx="617.2" cy="246.9" r="4.3" fill="#f8f9fa" opacity="0.87"/><circle cx="342.9" cy="246.2" r="2.3" fill="#f8f9fa" opacity="0.79"/><circle cx="273.5" cy="192.5" r="3.1" fill="#f8f9fa" opacity="0.52"/><circle cx="335.7" cy="397.1" r="1.8" fill="#f8f9fa" opacity="0.70"/><circle cx="813.0" cy="189.7" r="2.4" fill="#f8f9fa" opacity="0.70"/><circle cx="695.2" cy="375.0" r="1.8" fill="#f8f9fa" opacity="0.59"/><circle cx="485.5" cy="56.8" r="2.6" fill="#f8f9fa" opacity="0.70"/><circle cx="886.2" cy="380.6" r="2.9" fill="#f8f9fa" opacity="0.51"/><circle cx="283.8" cy="175.5" r="1.6" fill="#f8f9fa" opacity="0.83"/><circle cx="932.2" cy="424.1" r="2.7" fill="#f8f9fa" opacity="0.72"/><circle cx="318.9" cy="194.6" r="3.0" fill="#f8f9fa" opacity="0.83"/><circle cx="314.7" cy="176.4" r="63.0" fill="#f8f9fa" opacity="0.9"/><circle cx="337.2" cy="162.9" r="55.8" fill="#3c3b6e"/><path d="M0 539.6064459253103 Q300 395.60644592531025 660 539.6064459253103 T1200 467.60644592531025 V900 H0 Z" fill="#191938" opacity="0.88"/><ellipse cx="600" cy="423" rx="216" ry="216" fill="none" stroke="#f8f9fa" stroke-width="7.2" opacity="0.45"/><ellipse cx="600" cy="423" rx="153" ry="153" fill="#f8f9fa" opacity="0.16"/><polygon points="600,261 640.5,423 600,585 559.5,423" fill="#f8f9fa" opacity="0.9"/><polygon points="600,261 640.5,423 559.5,423" fill="#e63946"/>
+<rect x="0" y="648" width="1200" height="252" fill="url(#g57025b)"/>
+<text x="54" y="64" font-family="system-ui,-apple-system,sans-serif" font-size="23" font-weight="700" letter-spacing="2" fill="#ffffff" opacity="0.62">DEMO ILLUSTRATION</text>
+<text x="54" y="829" font-family="system-ui,-apple-system,sans-serif" font-size="34" font-weight="700" fill="#ffffff">District Fellowship</text>
+<text x="54" y="858" font-family="system-ui,-apple-system,sans-serif" font-size="23" fill="rgba(255,255,255,0.82)">24 August 2024 · Dhaka Demo Rover Grounds</text>
+</svg>

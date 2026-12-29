@@ -1,0 +1,558 @@
+/* ==========================================================================
+   DGPIRS Hub — privateLooks.css
+   Private-profile styling for the random looks (scripts/component/themeEngine.js).
+   Everything is scoped to .look-on, so removing that class (the Effects switch)
+   gives back the standard page. Shared parts (colour tokens, backgrounds,
+   texture, mouse + ambient layers, intro) are in CssComponent/themeEngine.css.
+
+   Contents
+   01. Re-tint the page's own colour tokens
+   02. Cover scenery, sky orb
+   03. Photo shape + floating drawings
+   04. Cards: outline, shadow, frames
+   05. Headings: font, case, markers, dividers
+   06. Buttons
+   07. Reveal styles
+   08. Page viewing styles
+   09. Dialogs, toast, back-to-top
+   ========================================================================== */
+
+/* ==========================================================================
+   01. RE-TINT THE PAGE'S OWN COLOUR TOKENS
+   The page was written with emerald / forest / gold tokens; pointing them at
+   the rolled colours recolours buttons, rings, tabs and ID cards at once.
+   ========================================================================== */
+
+.privateProfilePage.look-on {
+  --emerald-400: hsl(var(--lk-h) var(--lk-s) 52%);
+  --emerald-500: hsl(var(--lk-h) var(--lk-s) 33%);
+  --emerald-600: hsl(var(--lk-h) var(--lk-s) 27%);
+  --forest-700: hsl(var(--lk-h) var(--lk-s) 20%);
+  --forest-900: hsl(var(--lk-h) var(--lk-s) 11%);
+  --forest-950: hsl(var(--lk-h) var(--lk-s) 6%);
+  --gold-400: var(--lk-hi-d);
+  --gold-500: color-mix(in srgb, var(--lk-hi-d) 65%, var(--lk-hi-l));
+
+  --pp-gold-text: color-mix(in srgb, var(--lk-hi-l) 60%, #000);
+  --pp-gold-soft: color-mix(in srgb, var(--lk-hi-l) 14%, transparent);
+  --pp-gold-line: color-mix(in srgb, var(--lk-hi-l) 45%, transparent);
+  --pp-track: hsl(var(--lk-h) var(--lk-s) 40% / 0.12);
+  --pp-card-bg-soft: hsl(var(--lk-h) 35% 96.5%);
+  --pp-paper: hsl(var(--lk-h) 30% 93%);
+  --pp-id-from: hsl(var(--lk-h) var(--lk-s) 19%);
+  --pp-id-mid: hsl(var(--lk-h) var(--lk-s) 10%);
+  --pp-id-to: hsl(var(--lk-h) var(--lk-s) 5%);
+
+  /* second colour of gradient buttons (keeps the button text readable) */
+  --lk-end: var(--lk-end-l);
+
+  /* cards use the rolled corner roundness */
+  --pp-card-radius: var(--lk-rlg);
+}
+
+html[data-theme="dark"] .privateProfilePage.look-on,
+html[data-theme="dark"] .look-scope {
+  --lk-end: var(--lk-end-d);
+}
+
+html[data-theme="dark"] .privateProfilePage.look-on {
+  --pp-gold-text: var(--lk-hi-d);
+  --pp-gold-soft: color-mix(in srgb, var(--lk-hi-d) 11%, transparent);
+  --pp-gold-line: color-mix(in srgb, var(--lk-hi-d) 34%, transparent);
+  --pp-track: hsl(var(--lk-h) var(--lk-s) 70% / 0.11);
+  --pp-card-bg-soft: rgba(255, 255, 255, 0.035);
+  --pp-paper: hsl(var(--lk-h) 25% 90%);
+  --pp-id-from: hsl(var(--lk-h) var(--lk-s) 15%);
+  --pp-id-mid: hsl(var(--lk-h) var(--lk-s) 8%);
+  --pp-id-to: hsl(var(--lk-h) var(--lk-s) 4%);
+}
+
+.look-on .profileCover {
+  background:
+    radial-gradient(120% 140% at 15% 0%, var(--emerald-600), transparent 55%),
+    radial-gradient(90% 120% at 100% 100%, color-mix(in srgb, var(--gold) 45%, transparent), transparent 60%),
+    linear-gradient(var(--lk-ang), var(--lk-deep-3), var(--lk-deep-1));
+}
+
+.look-on .profileCover::before {
+  background:
+    repeating-radial-gradient(circle at 92% 12%, rgba(255, 255, 255, 0.08) 0 1px, transparent 1px 22px),
+    linear-gradient(180deg, transparent 35%, hsl(var(--lk-h) 50% 5% / 0.6) 100%),
+    linear-gradient(90deg, hsl(var(--lk-h) 50% 5% / 0.35), transparent 45%);
+}
+
+.look-on .heroFact::after {
+  background-image: linear-gradient(105deg, transparent 35%, color-mix(in srgb, var(--gold) 28%, transparent) 50%, transparent 65%);
+}
+
+/* ==========================================================================
+   02. COVER SCENERY + SKY ORB
+   ========================================================================== */
+
+.look-on .csRidgeBack {
+  fill: color-mix(in srgb, var(--lk-hi-d) 16%, hsl(var(--lk-h) 50% 5% / 0.4));
+}
+
+.look-on .csRidgeFront {
+  fill: hsl(var(--lk-h) 50% 5% / 0.58);
+}
+
+.look-on .csTrees {
+  fill: hsl(var(--lk-h) 50% 4% / 0.72);
+}
+
+/* a colour wash so real cover photos pick up the rolled colours too */
+.look-on .coverScene::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(var(--lk-ang), hsl(var(--lk-h) var(--lk-s) 38% / 0.75), hsl(var(--lk-h2) var(--lk-s) 26% / 0.7));
+  mix-blend-mode: color;
+  opacity: 0.8;
+}
+
+/* trees only suit some scenes */
+.look-on:not([data-lk-scene="pines"], [data-lk-scene="camp"], [data-lk-scene="hills"], [data-lk-scene="alps"], [data-lk-scene="peaks"]) .csTrees {
+  display: none;
+}
+
+[data-lk-scene="alps"] .csRidgeBack {
+  fill: rgba(255, 255, 255, 0.22);
+}
+
+[data-lk-scene="waves"] .csRidgeBack,
+[data-lk-scene="islands"] .csRidgeBack {
+  fill: color-mix(in srgb, var(--emerald-400) 32%, transparent);
+}
+
+.look-on .csFly {
+  background: var(--lk-hi-d);
+  box-shadow: 0 0 8px 2px color-mix(in srgb, var(--lk-hi-d) 70%, transparent), 0 0 18px 4px color-mix(in srgb, var(--lk-hi-d) 30%, transparent);
+}
+
+.lkOrb {
+  position: absolute;
+  width: 46px;
+  height: 46px;
+  border-radius: 50%;
+  translate: calc(var(--cx, 0) * -22px) calc(var(--cy, 0) * -8px);
+  transition: translate 0.5s var(--pp-ease);
+}
+
+[data-lk-orb="sun"] .lkOrb {
+  background: radial-gradient(circle, #fff6d2 0 30%, var(--lk-hi-d) 70%);
+  box-shadow: 0 0 40px 14px color-mix(in srgb, var(--lk-hi-d) 55%, transparent);
+}
+
+[data-lk-orb="moon"] .lkOrb {
+  width: 40px;
+  height: 40px;
+  box-shadow: inset -13px -5px 0 0 #f6efd2, 0 0 30px rgba(246, 239, 210, 0.25);
+}
+
+[data-lk-orb="planet"] .lkOrb {
+  width: 38px;
+  height: 38px;
+  background: radial-gradient(circle at 32% 30%, #fff, var(--lk-hi-d) 55%, color-mix(in srgb, var(--lk-hi-d) 40%, #000));
+}
+
+[data-lk-orb="planet"] .lkOrb::after {
+  content: "";
+  position: absolute;
+  left: -16px;
+  right: -16px;
+  top: 42%;
+  height: 14px;
+  border: 2px solid rgba(255, 255, 255, 0.7);
+  border-radius: 50%;
+  transform: rotate(-18deg);
+}
+
+[data-lk-orb="eclipse"] .lkOrb {
+  width: 44px;
+  height: 44px;
+  background: #050806;
+  box-shadow: 0 0 0 3px color-mix(in srgb, var(--lk-hi-d) 80%, transparent), 0 0 46px 16px color-mix(in srgb, var(--lk-hi-d) 55%, transparent);
+}
+
+/* ==========================================================================
+   03. PHOTO SHAPE + FLOATING DRAWINGS
+   ========================================================================== */
+
+.look-on .profileAvatarWrapper::before,
+.look-on .profileAvatarWrapper::after,
+.look-on .profileAvatarWrapper > img {
+  border-radius: var(--lk-rad);
+}
+
+.look-on .profileAvatarWrapper::before,
+.look-on .profileAvatarWrapper > img {
+  clip-path: var(--lk-clip);
+}
+
+[data-lk-shape="blob"] .profileAvatarWrapper::before,
+[data-lk-shape="blob"] .profileAvatarWrapper > img {
+  animation: lkBlobShape 9s ease-in-out infinite alternate;
+}
+
+[data-lk-shape="blob"] .profileAvatarWrapper::before {
+  animation-name: lkBlobShape, ppSpin;
+  animation-duration: 9s, 14s;
+  animation-timing-function: ease-in-out, linear;
+  animation-iteration-count: infinite;
+  animation-direction: alternate, normal;
+}
+
+@keyframes lkBlobShape {
+  50% { border-radius: 40% 60% 42% 58% / 56% 44% 56% 44%; }
+  100% { border-radius: 56% 44% 62% 38% / 42% 60% 40% 58%; }
+}
+
+.lkFloat {
+  position: absolute;
+  inset: 0;
+  z-index: 3;
+  pointer-events: none;
+  --r: calc(var(--pp-avatar) / 2 + 20px);
+}
+
+.lf {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: calc(1.05rem * var(--sz));
+  height: calc(1.05rem * var(--sz));
+  margin: calc(-0.525rem * var(--sz)) 0 0 calc(-0.525rem * var(--sz));
+  color: var(--gold);
+  transform: rotate(var(--a)) translateX(var(--r)) rotate(calc(var(--a) * -1));
+}
+
+.lf[data-alt="1"] { color: var(--accent); }
+
+.lf svg {
+  width: 100%;
+  height: 100%;
+  max-width: none;
+  fill: currentColor;
+  stroke: none;
+  filter: drop-shadow(0 0 4px color-mix(in srgb, currentColor 60%, transparent));
+}
+
+[data-lk-motion="orbit"] .lkFloat { animation: ppSpin 26s linear infinite; }
+[data-lk-motion="orbit"] .lf svg { animation: ppSpin 26s linear infinite reverse; }
+[data-lk-motion="drift"] .lf { animation: lkBob var(--du) ease-in-out var(--dl) infinite; }
+@keyframes lkBob { 50% { translate: 0 -9px; } }
+[data-lk-motion="twinkle"] .lf { animation: lkPulse var(--du) ease-in-out var(--dl) infinite; }
+@keyframes lkPulse { 0%, 100% { scale: 0.4; opacity: 0.25; } 50% { scale: 1.2; opacity: 1; } }
+[data-lk-motion="rise"] .lf { left: calc(var(--x) * 100%); top: 96%; transform: none; opacity: 0; animation: lkRise var(--du) ease-in var(--dl) infinite; }
+@keyframes lkRise { 0% { translate: 0 0; opacity: 0; rotate: 0deg; } 15% { opacity: 1; } 100% { translate: calc((var(--x) - 0.5) * 40px) calc(var(--pp-avatar) * -1.05); opacity: 0; rotate: 120deg; } }
+[data-lk-motion="swing"] .lkFloat { animation: lkSwing 5s ease-in-out infinite alternate; }
+[data-lk-motion="swing"] .lf svg { animation: lkSwing 5s ease-in-out infinite alternate-reverse; }
+@keyframes lkSwing { from { rotate: -28deg; } to { rotate: 28deg; } }
+
+@media (max-width: 767px) {
+  .lkFloat { --r: calc(var(--pp-avatar) / 2 + 14px); }
+}
+
+/* ==========================================================================
+   04. CARDS: OUTLINE, SHADOW, FRAMES
+   ========================================================================== */
+
+.look-on :is(.profileSection, .sidebarCard:not(.passCard), .overviewCard, .chartCard, .informationItem, .achievementCard, .noticeItem, .createPostCard, .heroFact) {
+  border-style: var(--lk-bs);
+  border-width: var(--lk-bw);
+}
+
+[data-lk-shadow="flat"].look-on { --shadow-sm: none; --shadow-md: 0 0 0 1px var(--border); --shadow-lg: 0 0 0 1px var(--border); }
+[data-lk-shadow="hard"].look-on { --shadow-sm: 3px 3px 0 color-mix(in srgb, var(--accent) 45%, transparent); --shadow-md: 6px 6px 0 color-mix(in srgb, var(--accent) 55%, transparent); --shadow-lg: 8px 8px 0 color-mix(in srgb, var(--accent) 55%, transparent); }
+[data-lk-shadow="glow"].look-on { --shadow-sm: 0 0 0 1px var(--accent-soft), 0 6px 20px var(--glow); --shadow-md: 0 0 30px var(--glow); --shadow-lg: 0 0 44px var(--glow); }
+[data-lk-shadow="lifted"].look-on { --shadow-sm: 0 14px 26px -12px rgba(0, 0, 0, 0.35); --shadow-md: 0 26px 44px -18px rgba(0, 0, 0, 0.45); --shadow-lg: 0 34px 60px -20px rgba(0, 0, 0, 0.5); }
+
+/* the section / card ornament lives in ::before (::after is the cursor glow) */
+.look-on :is(.profileSection, .sidebarCard:not(.passCard))::before {
+  content: none;
+  position: absolute;
+  z-index: 0;
+  pointer-events: none;
+}
+
+[data-lk-frame="corners"] :is(.profileSection, .sidebarCard:not(.passCard))::before {
+  content: "";
+  inset: 9px;
+  background:
+    linear-gradient(var(--gold), var(--gold)) 0 0 / 16px 2px,
+    linear-gradient(var(--gold), var(--gold)) 0 0 / 2px 16px,
+    linear-gradient(var(--gold), var(--gold)) 100% 0 / 16px 2px,
+    linear-gradient(var(--gold), var(--gold)) 100% 0 / 2px 16px,
+    linear-gradient(var(--gold), var(--gold)) 0 100% / 16px 2px,
+    linear-gradient(var(--gold), var(--gold)) 0 100% / 2px 16px,
+    linear-gradient(var(--gold), var(--gold)) 100% 100% / 16px 2px,
+    linear-gradient(var(--gold), var(--gold)) 100% 100% / 2px 16px;
+  background-repeat: no-repeat;
+  opacity: 0.8;
+}
+
+[data-lk-frame="tape"] :is(.profileSection, .sidebarCard:not(.passCard))::before {
+  content: "";
+  top: -10px;
+  left: 50%;
+  width: 92px;
+  height: 22px;
+  translate: -50% 0;
+  rotate: -2deg;
+  background: color-mix(in srgb, var(--gold) 38%, transparent);
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.15);
+  clip-path: polygon(0 12%, 4% 0, 8% 12%, 12% 0, 16% 12%, 20% 0, 24% 12%, 28% 0, 32% 12%, 36% 0, 40% 12%, 44% 0, 48% 12%, 52% 0, 56% 12%, 60% 0, 64% 12%, 68% 0, 72% 12%, 76% 0, 80% 12%, 84% 0, 88% 12%, 92% 0, 96% 12%, 100% 0, 100% 100%, 0 100%);
+}
+
+[data-lk-frame="stitch"] :is(.profileSection, .sidebarCard:not(.passCard))::before {
+  content: "";
+  inset: 7px;
+  border: 1px dashed color-mix(in srgb, var(--gold) 70%, transparent);
+  border-radius: calc(var(--pp-card-radius) - 5px);
+}
+
+[data-lk-frame="inset"] :is(.profileSection, .sidebarCard:not(.passCard))::before {
+  content: "";
+  inset: 6px;
+  border: 1px solid var(--border);
+  border-radius: calc(var(--pp-card-radius) - 4px);
+}
+
+[data-lk-frame="ticks"] :is(.profileSection, .sidebarCard:not(.passCard))::before {
+  content: "";
+  top: 0;
+  left: 1.5rem;
+  right: 1.5rem;
+  height: 9px;
+  background: repeating-linear-gradient(90deg, var(--gold) 0 2px, transparent 2px 12px);
+  -webkit-mask-image: linear-gradient(90deg, transparent, #000 15%, #000 85%, transparent);
+  mask-image: linear-gradient(90deg, transparent, #000 15%, #000 85%, transparent);
+  opacity: 0.8;
+}
+
+/* ==========================================================================
+   05. HEADINGS: FONT, CASE, MARKERS, DIVIDERS
+   ========================================================================== */
+
+.look-on :is(.sectionHeading h2, .profileIdentityInfo h1, .achievementCategory > h3, .overviewCard h3, .heroFact strong) {
+  font-family: var(--lk-font);
+  letter-spacing: var(--lk-ls);
+}
+
+[data-lk-case="upper"] .sectionHeading h2,
+[data-lk-case="upper"] .profileIdentityInfo h1 { text-transform: uppercase; letter-spacing: 0.04em; }
+[data-lk-case="smallcaps"] .sectionHeading h2,
+[data-lk-case="smallcaps"] .profileIdentityInfo h1 { font-variant: small-caps; letter-spacing: 0.03em; }
+
+/* eyebrow bullet + timeline dots */
+[data-lk-marker="dot"] .sectionEyebrow::before { width: 8px; height: 8px; border-radius: 50%; }
+[data-lk-marker="diamond"] .sectionEyebrow::before { width: 8px; height: 8px; border-radius: 2px; rotate: 45deg; }
+[data-lk-marker="square"] .sectionEyebrow::before { width: 8px; height: 8px; border-radius: 2px; }
+[data-lk-marker="ring"] .sectionEyebrow::before { width: 10px; height: 10px; border-radius: 50%; background: transparent; border: 2px solid currentColor; }
+[data-lk-marker="diamond"] .activityItem::before { border-radius: 2px; rotate: 45deg; }
+[data-lk-marker="square"] .activityItem::before { border-radius: 3px; }
+[data-lk-marker="ring"] .activityItem::before { background: transparent; box-shadow: 0 0 0 5px var(--accent-soft); }
+
+/* the line under each section heading */
+.look-on .sectionHeading h2::after { background: var(--gold); }
+
+[data-lk-divider="wave"] .sectionHeading h2::after,
+[data-lk-divider="zigzag"] .sectionHeading h2::after,
+[data-lk-divider="dots"] .sectionHeading h2::after,
+[data-lk-divider="peaks"] .sectionHeading h2::after {
+  height: 9px;
+  border-radius: 0;
+  -webkit-mask-repeat: repeat-x;
+  mask-repeat: repeat-x;
+}
+
+[data-lk-divider="wave"] .sectionHeading h2::after {
+  -webkit-mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='9'%3E%3Cpath d='M0 4.5Q6 0 12 4.5T24 4.5' fill='none' stroke='black' stroke-width='2'/%3E%3C/svg%3E");
+  mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='9'%3E%3Cpath d='M0 4.5Q6 0 12 4.5T24 4.5' fill='none' stroke='black' stroke-width='2'/%3E%3C/svg%3E");
+}
+
+[data-lk-divider="zigzag"] .sectionHeading h2::after {
+  -webkit-mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='9'%3E%3Cpath d='M0 7 4 2 12 7 16 2' fill='none' stroke='black' stroke-width='2' stroke-linejoin='round'/%3E%3C/svg%3E");
+  mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='9'%3E%3Cpath d='M0 7 4 2 12 7 16 2' fill='none' stroke='black' stroke-width='2' stroke-linejoin='round'/%3E%3C/svg%3E");
+}
+
+[data-lk-divider="dots"] .sectionHeading h2::after {
+  -webkit-mask-image: radial-gradient(circle at 50% 50%, #000 2.2px, transparent 2.6px);
+  mask-image: radial-gradient(circle at 50% 50%, #000 2.2px, transparent 2.6px);
+  -webkit-mask-size: 12px 9px;
+  mask-size: 12px 9px;
+}
+
+[data-lk-divider="peaks"] .sectionHeading h2::after {
+  -webkit-mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='9'%3E%3Cpath d='M0 9 7 1 14 9Z'/%3E%3C/svg%3E");
+  mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='9'%3E%3Cpath d='M0 9 7 1 14 9Z'/%3E%3C/svg%3E");
+}
+
+[data-lk-divider="dash"] .sectionHeading h2::after {
+  background: repeating-linear-gradient(90deg, var(--gold) 0 10px, transparent 10px 16px);
+}
+
+/* ==========================================================================
+   06. BUTTONS
+   ========================================================================== */
+
+.look-scope { --lk-end: var(--lk-end-l); }
+
+.look-on .btn-primary,
+.look-scope .cpPost {
+  color: var(--lk-btn-t);
+  background: var(--lk-btn);
+  border-color: var(--lk-btn);
+  box-shadow: 0 6px 18px var(--glow), inset 0 1px 0 rgba(255, 255, 255, 0.18);
+}
+
+[data-lk-btn="gradient"] .btn-primary,
+.look-scope .cpPost {
+  background: linear-gradient(135deg, var(--lk-btn), color-mix(in oklab, var(--lk-btn) 72%, var(--lk-end)));
+}
+
+[data-lk-btn="outline"] .btn-primary { color: var(--accent-strong); background: transparent; border-width: 2px; box-shadow: none; }
+[data-lk-btn="highlight"] .btn-primary { background: var(--gold); color: var(--lk-hi-t); border-color: transparent; }
+[data-lk-btn="hard"] .btn-primary { box-shadow: 4px 4px 0 color-mix(in srgb, var(--lk-btn) 40%, #000); border-radius: calc(var(--radius-sm) * 0.6); }
+[data-lk-btn="hard"] .btn-primary:hover { box-shadow: 6px 6px 0 color-mix(in srgb, var(--lk-btn) 40%, #000); }
+[data-lk-btn="glass"] .btn-primary { color: var(--text); background: color-mix(in srgb, var(--lk-btn) 22%, transparent); border-color: var(--lk-btn); -webkit-backdrop-filter: blur(8px); backdrop-filter: blur(8px); }
+
+/* active tab + pill indicator follow the button colour */
+.look-on .profileNavIndicator,
+.look-on .noticeTabs button[aria-selected="true"] {
+  background: var(--lk-btn);
+  box-shadow: 0 4px 14px var(--glow);
+}
+
+.look-on .profileNavigation a.active,
+.look-on .noticeTabs button[aria-selected="true"] {
+  color: var(--lk-btn-t);
+}
+
+.look-on .profileNavigation.has-indicator a.active {
+  background: transparent;
+  box-shadow: none;
+}
+
+.look-on .profileNavigation.has-indicator a.active {
+  color: var(--lk-btn-t);
+}
+
+/* ==========================================================================
+   07. REVEAL STYLES (how sections arrive)
+   ========================================================================== */
+
+.fx-ready.look-on [data-reveal] {
+  transition-property: opacity, translate, scale, rotate, filter, transform, box-shadow;
+}
+
+[data-lk-reveal="fan"].fx-ready [data-reveal]:not(.is-revealed) { rotate: -3.5deg; transform-origin: 0 100%; }
+[data-lk-reveal="zoom"].fx-ready [data-reveal]:not(.is-revealed) { scale: 0.84; translate: 0 12px; }
+[data-lk-reveal="slide"].fx-ready [data-reveal]:not(.is-revealed) { translate: 70px 0; }
+[data-lk-reveal="slide"].fx-ready .sidebarCard[data-reveal]:not(.is-revealed) { translate: -50px 0; }
+[data-lk-reveal="blur"].fx-ready [data-reveal]:not(.is-revealed) { filter: blur(14px); translate: 0 14px; }
+[data-lk-reveal="flip"].fx-ready [data-reveal]:not(.is-revealed) { transform: perspective(1100px) rotateX(-20deg); transform-origin: 50% 0; translate: 0 20px; }
+[data-lk-reveal="swing"].fx-ready [data-reveal]:not(.is-revealed) { rotate: 5deg; transform-origin: 50% 0; translate: 0 24px; }
+
+/* ==========================================================================
+   08. PAGE VIEWING STYLES (how the whole page behaves)
+   ========================================================================== */
+
+/* spotlight: the card under the pointer stays bright, the rest dims */
+[data-lk-view="spotlight"] .profileContentLayout:has(:is(.profileSection, .sidebarCard):hover) :is(.profileSection, .sidebarCard):not(:hover):not(:focus-within) {
+  opacity: 0.45;
+  filter: saturate(0.55);
+  transition: opacity 0.35s ease, filter 0.35s ease, translate 0.8s var(--pp-ease), scale 0.8s var(--pp-ease);
+}
+
+/* stack + zoomscroll: scroll-driven (Chrome / Edge / Safari 26); others keep the normal flow */
+@supports (animation-timeline: view()) {
+  [data-lk-view="stack"] .profileSection {
+    animation: lkStack linear both;
+    animation-timeline: view();
+    animation-range: exit 0% exit 75%;
+    transform-origin: 50% 100%;
+  }
+
+  [data-lk-view="zoomscroll"] .profileSection {
+    animation: lkZoom linear both;
+    animation-timeline: view();
+    animation-range: entry 0% entry 90%;
+  }
+
+  @keyframes lkStack {
+    to { scale: 0.92; opacity: 0.25; filter: blur(2px); }
+  }
+
+  @keyframes lkZoom {
+    from { scale: 0.9; opacity: 0.25; }
+  }
+}
+
+/* perspective: the whole layout leans toward the pointer */
+[data-lk-view="perspective"] .profileContentLayout {
+  transform: perspective(1700px) rotateX(calc(var(--lk-vy, 0) * -1.6deg)) rotateY(calc(var(--lk-vx, 0) * 2.4deg));
+  transition: transform 0.5s ease-out;
+}
+
+[data-lk-view="perspective"] .profileHero {
+  transform: perspective(1700px) rotateX(calc(var(--lk-vy, 0) * -1deg)) rotateY(calc(var(--lk-vx, 0) * 1.6deg));
+  transition: transform 0.5s ease-out;
+}
+
+/* stagger: sections alternate left and right */
+@media (min-width: 1024px) {
+  [data-lk-view="stagger"] .profileMainContent > .profileSection:nth-child(odd) { margin-right: 1.75rem; }
+  [data-lk-view="stagger"] .profileMainContent > .profileSection:nth-child(even) { margin-left: 1.75rem; }
+}
+
+/* cinema: dark vignette, deeper shadows, taller cover */
+[data-lk-view="cinema"] { --pp-cover-h: clamp(220px, 32vw, 420px); }
+
+[data-lk-view="cinema"] .look-bg::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(ellipse at 50% 40%, transparent 45%, hsl(var(--lk-h) 50% 4% / 0.45) 100%);
+}
+
+[data-lk-view="cinema"] .profileSection,
+[data-lk-view="cinema"] .sidebarCard:not(.passCard) {
+  box-shadow: var(--shadow-lg);
+}
+
+/* ==========================================================================
+   09. DIALOGS, TOAST, BACK-TO-TOP (outside <main>, wear the colours too)
+   ========================================================================== */
+
+.look-scope.composer {
+  background: var(--surface-solid);
+}
+
+.look-scope .toast,
+.look-scope.toTop {
+  background: var(--surface-solid);
+}
+
+.look-scope.toTop:hover {
+  background: var(--accent);
+  color: var(--lk-btn-t);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  [data-lk-shape="blob"] .profileAvatarWrapper::before,
+  [data-lk-shape="blob"] .profileAvatarWrapper > img,
+  .lkFloat,
+  .lf,
+  .lf svg {
+    animation: none !important;
+  }
+
+  [data-lk-motion="rise"] .lf { opacity: 0.8; top: 50%; }
+
+  [data-lk-view="stack"] .profileSection,
+  [data-lk-view="zoomscroll"] .profileSection {
+    animation: none;
+  }
+}

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" role="img" aria-label="Orienteering">
+<defs>
+<linearGradient id="g14617" x1="0" y1="0" x2="0.4" y2="1">
+<stop offset="0%" stop-color="#f9edc8"/>
+<stop offset="68%" stop-color="#c9973e"/>
+<stop offset="100%" stop-color="#4f3613"/>
+</linearGradient>
+<linearGradient id="g14617b" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0%" stop-color="rgba(0,0,0,0)"/>
+<stop offset="100%" stop-color="rgba(0,0,0,0.58)"/>
+</linearGradient>
+</defs>
+<rect width="1280" height="720" fill="url(#g14617)"/>
+<circle cx="341.2" cy="218.4" r="72.0" fill="#fffbef" opacity="0.65"/><circle cx="341.2" cy="218.4" r="115.2" fill="#fffbef" opacity="0.18"/><rect x="0" y="478.4297710418701" width="1280" height="263.17022895812994" fill="#4f3613" opacity="0.9"/><line x1="539.2" y1="158.4" x2="424.00000000000006" y2="543.2297710418701" stroke="#8d6e63" stroke-width="17.28" stroke-linecap="round"/><line x1="539.2" y1="158.4" x2="654.4000000000001" y2="543.2297710418701" stroke="#a1887f" stroke-width="17.28" stroke-linecap="round"/><line x1="539.2" y1="158.4" x2="546.4000000000001" y2="564.8297710418701" stroke="#6d4c41" stroke-width="15.84" stroke-linecap="round"/><circle cx="539.2" cy="172.8" r="28.8" fill="none" stroke="#2a9d8f" stroke-width="12.959999999999999"/><circle cx="751.6" cy="316.8" r="57.6" fill="none" stroke="#fffbef" stroke-width="15.84"/><circle cx="845.1999999999999" cy="316.8" r="57.6" fill="none" stroke="#2a9d8f" stroke-width="15.84"/><circle cx="640" cy="345.6" r="68.4" fill="rgba(0,0,0,0.45)" stroke="#fff" stroke-width="5.76"/><polygon points="622,315.36 622,375.84 673.12,345.6" fill="#fff"/><rect x="1121.6" y="36" width="122.4" height="54" rx="26.639999999999997" fill="rgba(0,0,0,0.62)"/><text x="1182.8" y="70.56" font-family="system-ui,sans-serif" font-size="27" font-weight="700" fill="#fff" text-anchor="middle">0:40</text>
+<rect x="0" y="518" width="1280" height="202" fill="url(#g14617b)"/>
+<text x="58" y="51" font-family="system-ui,-apple-system,sans-serif" font-size="18" font-weight="700" letter-spacing="2" fill="#38260c" opacity="0.62">DEMO VIDEO</text>
+<text x="58" y="664" font-family="system-ui,-apple-system,sans-serif" font-size="27" font-weight="700" fill="#ffffff">Orienteering</text>
+<text x="58" y="686" font-family="system-ui,-apple-system,sans-serif" font-size="18" fill="rgba(255,255,255,0.82)">14 September 2026 · Botanical Garden Outer Loop (Demo)</text>
+</svg>

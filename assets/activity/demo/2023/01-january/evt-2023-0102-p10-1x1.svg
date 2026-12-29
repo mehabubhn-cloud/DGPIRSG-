@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1080" width="1080" height="1080" role="img" aria-label="Day Camp">
+<defs>
+<linearGradient id="g36036" x1="0" y1="0" x2="0.4" y2="1">
+<stop offset="0%" stop-color="#fae1dd"/>
+<stop offset="68%" stop-color="#d06a52"/>
+<stop offset="100%" stop-color="#5c261b"/>
+</linearGradient>
+<linearGradient id="g36036b" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0%" stop-color="rgba(0,0,0,0)"/>
+<stop offset="100%" stop-color="rgba(0,0,0,0.58)"/>
+</linearGradient>
+</defs>
+<rect width="1080" height="1080" fill="url(#g36036)"/>
+<circle cx="723.4" cy="172.8" r="108.0" fill="#fff7f5" opacity="0.65"/><circle cx="723.4" cy="172.8" r="172.8" fill="#fff7f5" opacity="0.18"/><rect x="0" y="667.2072552636266" width="1080" height="445.19274473637336" fill="#5c261b" opacity="0.9"/><line x1="388.79999999999995" y1="237.6" x2="215.99999999999994" y2="764.4072552636267" stroke="#8d6e63" stroke-width="25.92" stroke-linecap="round"/><line x1="388.79999999999995" y1="237.6" x2="561.5999999999999" y2="764.4072552636267" stroke="#a1887f" stroke-width="25.92" stroke-linecap="round"/><line x1="388.79999999999995" y1="237.6" x2="399.59999999999997" y2="796.8072552636266" stroke="#6d4c41" stroke-width="23.759999999999998" stroke-linecap="round"/><circle cx="388.79999999999995" cy="259.2" r="43.2" fill="none" stroke="#ffd166" stroke-width="19.439999999999998"/><circle cx="707.4" cy="475.2" r="86.4" fill="none" stroke="#fff7f5" stroke-width="23.759999999999998"/><circle cx="847.8000000000001" cy="475.2" r="86.4" fill="none" stroke="#ffd166" stroke-width="23.759999999999998"/>
+<rect x="0" y="778" width="1080" height="302" fill="url(#g36036b)"/>
+<text x="49" y="75" font-family="system-ui,-apple-system,sans-serif" font-size="27" font-weight="700" letter-spacing="2" fill="#3d1810" opacity="0.62">DEMO ILLUSTRATION</text>
+<text x="49" y="997" font-family="system-ui,-apple-system,sans-serif" font-size="41" font-weight="700" fill="#ffffff">Day Camp</text>
+<text x="49" y="1030" font-family="system-ui,-apple-system,sans-serif" font-size="27" fill="rgba(255,255,255,0.82)">13 January 2023 · Savar Eco Field (Demo Site)</text>
+</svg>

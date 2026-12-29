@@ -1,0 +1,1774 @@
+/* ==========================================================================
+   DGPIRS Hub — privateProfileFX.css
+   Immersive layer for the private profile: 3D, tilt, transitions, new parts.
+   Load AFTER privateProfile.css. Delete the <link> and the page is plain again.
+
+   Contents
+   01. Tokens + keyframes
+   02. Hero: scenery, compass, spotlight, name, facts, avatar
+   03. Section navigation
+   04. Reveal + heading transitions
+   05. Pointer glow + tilt targets
+   06. Overview cards (depth)
+   07. Charts
+   08. Posts
+   09. Information items (click to copy)
+   10. Rover ID card
+   11. Achievements
+   12. Events & notices
+   13. Membership pass (flips)
+   14. Profile completion checklist
+   15. Buttons: ripple + magnetic
+   16. Floating parts: to-top, toast, viewer, composer
+   17. Responsive + reduced motion
+   ========================================================================== */
+
+/* ==========================================================================
+   01. TOKENS + KEYFRAMES
+   ========================================================================== */
+
+.privateProfilePage {
+  --fx-spring: cubic-bezier(0.34, 1.56, 0.64, 1);
+  --fx-ink: #eaf3ec;
+}
+
+@keyframes fxChar {
+  from {
+    opacity: 0;
+    translate: 0 0.7em;
+    rotate: 8deg;
+    filter: blur(6px);
+  }
+}
+
+@keyframes fxItemIn {
+  from {
+    opacity: 0;
+    transform: perspective(900px) rotateX(-14deg) translateY(26px) scale(0.94);
+    filter: blur(4px);
+  }
+}
+
+@keyframes fxSpin {
+  to {
+    transform: perspective(700px) rotateY(360deg) scale(1.04);
+  }
+}
+
+@keyframes fxTwinkle {
+  50% {
+    opacity: 0.25;
+    scale: 0.6;
+  }
+}
+
+@keyframes fxFly {
+  0%,
+  100% {
+    translate: 0 0;
+    opacity: 0.15;
+  }
+  25% {
+    opacity: 1;
+  }
+  50% {
+    translate: 18px -22px;
+    opacity: 0.35;
+  }
+  75% {
+    translate: -14px -8px;
+    opacity: 1;
+  }
+}
+
+@keyframes fxRipple {
+  to {
+    scale: 1;
+    opacity: 0;
+  }
+}
+
+@keyframes fxToast {
+  from {
+    opacity: 0;
+    translate: 0 14px;
+    scale: 0.92;
+  }
+}
+
+@keyframes fxLightbox {
+  from {
+    opacity: 0;
+    transform: perspective(1100px) rotateX(14deg) scale(0.9);
+  }
+}
+
+@keyframes fxFade {
+  from {
+    opacity: 0;
+  }
+}
+
+@keyframes fxDraw {
+  from {
+    transform: scaleX(0);
+  }
+}
+
+@keyframes fxShine {
+  from {
+    background-position: 160% 0;
+  }
+  to {
+    background-position: -60% 0;
+  }
+}
+
+@keyframes fxBob {
+  50% {
+    translate: 0 -3px;
+  }
+}
+
+/* Global-token helpers for parts that live outside <main> (dialogs, toast) */
+.lightbox .icon,
+.composer .icon,
+.toTop .icon,
+.toast .icon {
+  width: 1.15em;
+  height: 1.15em;
+  flex: none;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.composer .srOnly {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+
+/* ==========================================================================
+   02. HERO
+   ========================================================================== */
+
+.profileHero {
+  --cx: 0;
+  --cy: 0;
+  --hx: 50%;
+  --hy: 40%;
+}
+
+/* ---- Cover: pointer + scroll parallax on the photo ---- */
+.profileCover img {
+  translate: 0 calc(var(--scroll, 0) * 0.18px);
+  transform: translate3d(calc(var(--cx) * -8px), calc(var(--cy) * -5px), 0)
+    scale(1.1);
+  transition: transform 0.8s var(--pp-ease);
+}
+
+.profileCover:hover img {
+  transform: translate3d(calc(var(--cx) * -8px), calc(var(--cy) * -5px), 0)
+    scale(1.13);
+}
+
+/* ---- Scenery ---- */
+.coverScene {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.csLayer {
+  position: absolute;
+  max-width: none;
+  transition: translate 0.6s var(--pp-ease);
+}
+
+.csStars {
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  opacity: 0.7;
+  translate: calc(var(--cx) * 5px) calc(var(--cy) * 3px);
+}
+
+.csStars circle {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: fxTwinkle 3.4s ease-in-out infinite;
+}
+
+.csStars circle:nth-child(2n) {
+  animation-delay: -1.2s;
+}
+.csStars circle:nth-child(3n) {
+  animation-delay: -2.1s;
+}
+
+/* Stars only make sense when there is no photo behind them */
+.profileCover:not(:has(img[src=""])) .csStars {
+  display: none;
+}
+
+.csRidgeBack,
+.csRidgeFront,
+.csTrees {
+  left: -3%;
+  width: 106%;
+  bottom: -1px;
+}
+
+.csRidgeBack {
+  height: 62%;
+  fill: rgba(6, 21, 15, 0.38);
+  translate: calc(var(--cx) * 10px) calc(var(--cy) * 4px);
+}
+
+.csRidgeFront {
+  height: 44%;
+  fill: rgba(6, 21, 15, 0.55);
+  translate: calc(var(--cx) * 18px) calc(var(--cy) * 6px);
+}
+
+.csTrees {
+  height: 46%;
+  fill: rgba(4, 15, 10, 0.7);
+  translate: calc(var(--cx) * 26px) calc(var(--cy) * 8px);
+}
+
+.csFly {
+  position: absolute;
+  left: var(--x);
+  top: var(--y);
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background: var(--gold-400);
+  box-shadow:
+    0 0 8px 2px rgba(224, 189, 108, 0.7),
+    0 0 18px 4px rgba(224, 189, 108, 0.3);
+  animation: fxFly var(--d) ease-in-out infinite;
+}
+
+.csFly:nth-of-type(2n) {
+  animation-delay: -3s;
+}
+
+/* ---- Soft spotlight that follows the pointer ---- */
+.coverSpot {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  pointer-events: none;
+  background: radial-gradient(
+    380px circle at var(--hx) var(--hy),
+    rgba(255, 255, 255, 0.18),
+    transparent 60%
+  );
+  opacity: 0;
+  transition: opacity 0.4s ease;
+}
+
+.profileHero:hover .coverSpot {
+  opacity: 1;
+}
+
+/* ---- Compass ---- */
+.coverCompass {
+  position: absolute;
+  top: clamp(0.75rem, 2vw, 1.1rem);
+  left: clamp(0.75rem, 2vw, 1.1rem);
+  z-index: 2;
+  width: clamp(54px, 6vw, 72px);
+  height: auto;
+  pointer-events: none;
+  filter: drop-shadow(0 6px 14px rgba(0, 0, 0, 0.35));
+}
+
+.ccRing {
+  fill: rgba(6, 21, 15, 0.5);
+  stroke: rgba(224, 189, 108, 0.75);
+  stroke-width: 1.5;
+}
+
+.ccTicks path {
+  stroke: rgba(255, 255, 255, 0.6);
+  stroke-width: 1.5;
+  stroke-linecap: round;
+}
+
+.ccN {
+  fill: var(--gold-400);
+  font-size: 9px;
+  font-weight: 800;
+}
+
+.ccNeedle {
+  transform-origin: 40px 40px;
+  transform: rotate(var(--needle, -20deg));
+  transition: transform 0.35s var(--fx-spring);
+}
+
+.ccNorth {
+  fill: #ef6b5b;
+}
+
+.ccSouth {
+  fill: rgba(255, 255, 255, 0.8);
+}
+
+.ccPin {
+  fill: var(--forest-950);
+  stroke: var(--gold-400);
+  stroke-width: 1.2;
+}
+
+/* ---- Name: letters rise in, then react to the pointer ---- */
+.nameWord {
+  display: inline-block;
+  white-space: nowrap;
+}
+
+.nameChar {
+  display: inline-block;
+  animation: fxChar 0.75s var(--fx-spring) backwards;
+  animation-delay: calc(var(--n) * 30ms + 250ms);
+  transition:
+    translate 0.35s var(--fx-spring),
+    color 0.25s ease;
+}
+
+.profileIdentityInfo h1:hover .nameChar:hover {
+  translate: 0 -5px;
+  color: var(--accent);
+}
+
+/* ---- Quick facts ---- */
+.heroFacts {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  margin: 1rem 0 0;
+}
+
+.heroFact {
+  position: relative;
+  min-width: 108px;
+  padding: 0.6rem 0.95rem;
+  overflow: hidden;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  background: var(--pp-card-bg-soft);
+  transition:
+    transform 0.35s var(--fx-spring),
+    border-color 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+.heroFact::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: linear-gradient(
+    105deg,
+    transparent 35%,
+    color-mix(in srgb, var(--gold) 28%, transparent) 50%,
+    transparent 65%
+  );
+  background-size: 260% 100%;
+  background-position: 160% 0;
+}
+
+.heroFact:hover {
+  transform: translateY(-3px) rotateX(6deg);
+  border-color: var(--pp-gold-line);
+  box-shadow: var(--shadow-sm);
+}
+
+.heroFact:hover::after {
+  animation: fxShine 0.9s ease;
+}
+
+.heroFact dt {
+  color: var(--text-muted);
+  font-size: 0.66rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.heroFact dd {
+  margin: 0.1rem 0 0;
+}
+
+.heroFact strong {
+  font-size: 1.35rem;
+  font-weight: 800;
+  line-height: 1.1;
+  letter-spacing: -0.02em;
+  font-variant-numeric: tabular-nums;
+}
+
+/* ---- Avatar: follows the pointer like a coin, click to spin ---- */
+.profileAvatarWrapper {
+  transform: perspective(700px) rotateX(var(--rx, 0deg))
+    rotateY(var(--ry, 0deg));
+  transition: transform 0.35s var(--pp-ease);
+  cursor: pointer;
+}
+
+.profileAvatarWrapper:hover {
+  transform: perspective(700px) rotateX(var(--rx, 0deg))
+    rotateY(var(--ry, 0deg)) scale(1.04);
+}
+
+.profileAvatarWrapper.isSpinning {
+  animation: fxSpin 0.9s var(--pp-ease);
+}
+
+.profileAvatarWrapper::after {
+  transition: opacity 0.4s ease;
+}
+
+.profileAvatarWrapper:hover::after {
+  opacity: 0.95;
+}
+
+/* ==========================================================================
+   03. SECTION NAVIGATION
+   ========================================================================== */
+
+.profileNavigation {
+  transition:
+    box-shadow 0.4s ease,
+    background-color 0.4s ease,
+    border-color 0.4s ease;
+}
+
+.profileNavigation.isStuck {
+  border-color: color-mix(in srgb, var(--accent) 30%, var(--border));
+  background: color-mix(in srgb, var(--surface-solid) 90%, transparent);
+  box-shadow: var(--shadow-md);
+}
+
+.profileNavigation a {
+  transition:
+    color var(--dur-med) ease,
+    background-color var(--dur-med) ease,
+    translate 0.3s var(--fx-spring);
+}
+
+.profileNavigation a:hover {
+  translate: 0 -1px;
+}
+
+/* ==========================================================================
+   04. REVEAL + HEADING TRANSITIONS
+   ========================================================================== */
+
+.fx-ready [data-reveal] {
+  transition:
+    opacity 0.8s var(--pp-ease),
+    translate 0.8s var(--pp-ease),
+    scale 0.8s var(--pp-ease),
+    filter 0.8s var(--pp-ease),
+    box-shadow var(--dur-med) ease;
+}
+
+.fx-ready [data-reveal]:not(.is-revealed) {
+  opacity: 0;
+  translate: 0 44px;
+  scale: 0.975;
+  filter: blur(6px);
+}
+
+.fx-ready .is-revealed [data-reveal-item] {
+  animation-name: fxItemIn;
+  animation-duration: 0.75s;
+  animation-timing-function: var(--pp-ease);
+  animation-fill-mode: backwards;
+  animation-delay: calc(var(--i, 0) * 70ms + 150ms);
+}
+
+/* Notice rows arrive when their section does (also after a tab switch) */
+.noticeItem {
+  animation: fxItemIn 0.65s var(--pp-ease) backwards;
+  animation-delay: calc(var(--i, 0) * 60ms);
+}
+
+.fx-ready [data-reveal]:not(.is-revealed) .noticeItem {
+  animation: none;
+  opacity: 0;
+}
+
+/* Heading details draw themselves in */
+.sectionEyebrow::before {
+  transform-origin: left;
+}
+
+.fx-ready [data-reveal]:not(.is-revealed) .sectionEyebrow::before {
+  transform: scaleX(0);
+}
+
+.fx-ready .is-revealed .sectionEyebrow::before {
+  animation: fxDraw 0.7s 0.25s var(--pp-ease) backwards;
+}
+
+.sectionHeading h2 {
+  position: relative;
+  display: block;
+  width: fit-content;
+}
+
+.sectionHeading h2::after {
+  content: "";
+  display: block;
+  width: 100%;
+  height: 3px;
+  margin-top: 0.4rem;
+  border-radius: 3px;
+  background: linear-gradient(
+    90deg,
+    var(--gold-400),
+    var(--emerald-400),
+    transparent
+  );
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.7s var(--pp-ease);
+}
+
+.fx-ready .is-revealed .sectionHeading h2::after {
+  transform: scaleX(0.38);
+  transition-delay: 0.35s;
+}
+
+.profileSection:hover .sectionHeading h2::after {
+  transform: scaleX(1);
+  transition-delay: 0s;
+}
+
+/* ==========================================================================
+   05. POINTER GLOW + TILT TARGETS
+   --mx / --my / --rx / --ry / --px / --py are written by profileEffects.js
+   ========================================================================== */
+
+/* Cursor-lit border on whole sections */
+.profileSection::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  padding: 1px;
+  border-radius: inherit;
+  pointer-events: none;
+  background: radial-gradient(
+    420px circle at var(--mx, 50%) var(--my, 50%),
+    var(--accent),
+    transparent 45%
+  );
+  -webkit-mask:
+    linear-gradient(#000 0 0) content-box,
+    linear-gradient(#000 0 0);
+  mask-composite: xor;
+  mask:
+    linear-gradient(#000 0 0) content-box exclude,
+    linear-gradient(#000 0 0);
+  opacity: 0;
+  transition: opacity 0.4s ease;
+}
+
+.profileSection:hover::after {
+  opacity: 0.85;
+}
+
+/* Soft light inside smaller cards */
+:is(.informationItem, .chartCard, .noticeItem):hover {
+  background-image: radial-gradient(
+    260px circle at var(--mx, 50%) var(--my, 50%),
+    color-mix(in srgb, var(--accent) 11%, transparent),
+    transparent 65%
+  );
+}
+
+/* Tilting cards share one transform recipe */
+:is(.chartCard, .noticeItem, .roverInformationCard, .mediaItem) {
+  transform: perspective(900px) rotateX(var(--rx, 0deg))
+    rotateY(var(--ry, 0deg)) translateY(var(--lift, 0px));
+}
+
+:is(.chartCard, .roverInformationCard) {
+  transition:
+    transform 0.3s var(--pp-ease),
+    box-shadow 0.3s ease,
+    border-color 0.3s ease;
+}
+
+.chartCard:hover {
+  --lift: -3px;
+  box-shadow: var(--shadow-md);
+}
+
+.noticeItem:hover {
+  --lift: -2px;
+  transform: perspective(900px) rotateX(var(--rx, 0deg))
+    rotateY(var(--ry, 0deg)) translateY(var(--lift));
+}
+
+.mediaItem:hover {
+  --lift: -3px;
+  transform: perspective(900px) rotateX(var(--rx, 0deg))
+    rotateY(var(--ry, 0deg)) translateY(var(--lift));
+}
+
+/* ==========================================================================
+   06. OVERVIEW CARDS (parallax depth inside the tilt)
+   ========================================================================== */
+
+.overviewIcon {
+  translate: calc(var(--px, 0) * -7px) calc(var(--py, 0) * -7px);
+  transition:
+    transform 0.45s var(--pp-spring),
+    translate 0.25s ease-out;
+}
+
+.overviewCard > div {
+  translate: calc(var(--px, 0) * 5px) calc(var(--py, 0) * 5px);
+  transition: translate 0.25s ease-out;
+}
+
+.overviewCard::before {
+  translate: calc(var(--px, 0) * -12px) calc(var(--py, 0) * -12px);
+}
+
+.overviewCard:active {
+  scale: 0.97;
+}
+
+.overviewCard {
+  cursor: default;
+}
+
+/* ==========================================================================
+   07. CHARTS
+   ========================================================================== */
+
+.progressChartCircle {
+  cursor: pointer;
+  transition: scale 0.4s var(--fx-spring);
+}
+
+.progressChartCircle:hover {
+  scale: 1.04;
+}
+
+.progressChartCircle:active {
+  scale: 0.97;
+}
+
+.progressChartCircle:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 10px;
+}
+
+.progressChartCircle:hover::before,
+.attendanceChartCircle:hover::before {
+  animation-duration: 8s;
+  border-color: var(--gold);
+}
+
+.attendanceChartCircle {
+  transition: scale 0.4s var(--fx-spring);
+}
+
+.attendanceChartCircle:hover {
+  scale: 1.04;
+}
+
+.progressChartInner strong.isSwapping {
+  animation: fxChar 0.5s var(--fx-spring) backwards;
+}
+
+/* ==========================================================================
+   08. POSTS
+   ========================================================================== */
+
+.createPostCard {
+  transition:
+    box-shadow 0.35s ease,
+    border-color 0.35s ease,
+    transform 0.35s var(--pp-ease);
+}
+
+.createPostCard:hover {
+  transform: translateY(-2px);
+  border-color: color-mix(in srgb, var(--accent) 35%, var(--border));
+  box-shadow: var(--shadow-sm);
+}
+
+#openPostComposer {
+  position: relative;
+}
+
+#openPostComposer .promptText {
+  display: inline-block;
+  transition:
+    opacity 0.35s ease,
+    translate 0.35s var(--pp-ease);
+}
+
+#openPostComposer .promptText.isOut {
+  opacity: 0;
+  translate: 0 -8px;
+}
+
+.postCard.isDraft {
+  animation: fxItemIn 0.7s var(--pp-ease) backwards;
+}
+
+.draftTag {
+  margin-left: auto;
+  padding: 0.2rem 0.6rem;
+  border: 1px dashed var(--pp-gold-line);
+  border-radius: var(--radius-pill);
+  background: var(--pp-gold-soft);
+  color: var(--pp-gold-text);
+  font-size: 0.7rem;
+  font-weight: 700;
+}
+
+.postCard .postMedia {
+  max-height: 420px;
+}
+
+/* ==========================================================================
+   09. INFORMATION ITEMS (click to copy)
+   ========================================================================== */
+
+[data-copy] {
+  position: relative;
+  width: fit-content;
+  max-width: 100%;
+  cursor: copy;
+  border-radius: 6px;
+  transition:
+    color 0.25s ease,
+    background-color 0.25s ease;
+}
+
+[data-copy]:hover {
+  color: var(--accent);
+}
+
+[data-copy]::after {
+  content: "Copy";
+  position: absolute;
+  right: 0;
+  bottom: 100%;
+  margin-bottom: 0.2rem;
+  padding: 0.1rem 0.5rem;
+  border-radius: var(--radius-pill);
+  background: var(--accent-soft);
+  color: var(--accent-strong);
+  font-size: 0.64rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  white-space: nowrap;
+  opacity: 0;
+  translate: 0 4px;
+  pointer-events: none;
+  transition:
+    opacity 0.25s ease,
+    translate 0.3s var(--fx-spring);
+}
+
+[data-copy]:hover::after {
+  opacity: 1;
+  translate: 0 0;
+}
+
+[data-copy].isCopied::after {
+  content: "Copied";
+  opacity: 1;
+  translate: 0 0;
+  background: var(--accent);
+  color: #fff;
+}
+
+.roverInfoItem [data-copy]:hover {
+  color: var(--gold-400);
+}
+
+.roverInfoItem [data-copy]::after {
+  background: rgba(224, 189, 108, 0.18);
+  color: var(--gold-400);
+}
+
+.roverInfoItem [data-copy].isCopied::after {
+  background: var(--gold-400);
+  color: var(--forest-950);
+}
+
+.informationItem {
+  transform-style: flat;
+}
+
+/* ==========================================================================
+   10. ROVER ID CARD (holographic sheen)
+   ========================================================================== */
+
+.roverInformationCard::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  background:
+    radial-gradient(
+      480px circle at var(--mx, 50%) var(--my, 0%),
+      rgba(224, 189, 108, 0.22),
+      transparent 45%
+    ),
+    linear-gradient(
+      115deg,
+      transparent 30%,
+      rgba(143, 214, 180, 0.12) 44%,
+      rgba(224, 189, 108, 0.14) 56%,
+      transparent 70%
+    );
+  mix-blend-mode: screen;
+  opacity: 0;
+  transition: opacity 0.4s ease;
+}
+
+.roverInformationCard:hover::after {
+  opacity: 1;
+}
+
+.roverInfoItem {
+  position: relative;
+  z-index: 1;
+  transition:
+    background-color var(--dur-med) ease,
+    translate 0.3s var(--fx-spring);
+}
+
+.roverInfoItem:hover {
+  translate: 0 -2px;
+}
+
+/* ==========================================================================
+   11. ACHIEVEMENTS
+   ========================================================================== */
+
+#certificateList .achievementCard::before {
+  content: "";
+  position: absolute;
+  top: 1.35rem;
+  right: 1.35rem;
+  z-index: 3;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  pointer-events: none;
+  background:
+    linear-gradient(#fff, #fff) center / 12px 2px no-repeat,
+    linear-gradient(#fff, #fff) center / 2px 12px no-repeat,
+    rgba(6, 21, 15, 0.55);
+  opacity: 0;
+  scale: 0.8;
+  transition:
+    opacity var(--dur-med) ease,
+    scale var(--dur-med) var(--fx-spring);
+}
+
+#certificateList .achievementCard:hover::before {
+  opacity: 1;
+  scale: 1;
+}
+
+.achievementImage {
+  cursor: zoom-in;
+}
+
+#awardList .achievementCard:hover .achievementIcon {
+  animation: fxBob 1.6s ease-in-out infinite;
+}
+
+/* ==========================================================================
+   12. EVENTS & NOTICES
+   ========================================================================== */
+
+.noticeDate {
+  transition: transform 0.6s var(--fx-spring);
+  transform-style: preserve-3d;
+}
+
+.noticeItem:hover .noticeDate {
+  transform: rotateY(360deg);
+}
+
+.noticeTabs button,
+.filterChip {
+  position: relative;
+  overflow: hidden;
+}
+
+.noticeTabs button:active,
+.filterChip:active {
+  scale: 0.96;
+}
+
+.noticeList {
+  perspective: 1200px;
+}
+
+/* ==========================================================================
+   13. MEMBERSHIP PASS (flip card)
+   ========================================================================== */
+
+.passCard.sidebarCard:has(#sidebarMemberId) {
+  position: relative;
+  z-index: 1;
+  overflow: visible;
+  padding: 0;
+  border: 0;
+  background: none;
+  box-shadow: none;
+  perspective: 1300px;
+}
+
+.passCard::after {
+  display: none !important;
+}
+
+.passInner {
+  position: relative;
+  display: grid;
+  transform-style: preserve-3d;
+  transform: rotateX(var(--rx, 0deg))
+    rotateY(calc(var(--ry, 0deg) + var(--flip, 0deg)));
+  transition: transform 0.7s var(--fx-spring);
+}
+
+.passCard.isTilting .passInner {
+  transition: transform 0.18s ease-out;
+}
+
+.passCard.isFlipped {
+  --flip: 180deg;
+}
+
+.passFace {
+  position: relative;
+  grid-area: 1 / 1;
+  overflow: hidden;
+  padding: 1.35rem;
+  border: 1px solid rgba(224, 189, 108, 0.3);
+  border-radius: var(--pp-card-radius);
+  background: linear-gradient(
+    150deg,
+    var(--pp-id-from),
+    var(--pp-id-mid) 60%,
+    var(--pp-id-to)
+  );
+  color: var(--fx-ink);
+  box-shadow: var(--shadow-md);
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+}
+
+.passFace::after {
+  content: "";
+  position: absolute;
+  top: -60px;
+  right: -60px;
+  width: 180px;
+  height: 180px;
+  border-radius: 50%;
+  pointer-events: none;
+  background: repeating-radial-gradient(
+    circle,
+    rgba(224, 189, 108, 0.14) 0 1px,
+    transparent 1px 14px
+  );
+}
+
+/* Moving foil shine across the front */
+.passFront::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: radial-gradient(
+    360px circle at var(--mx, 50%) var(--my, 0%),
+    rgba(255, 255, 255, 0.14),
+    transparent 55%
+  );
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+.passCard:hover .passFront::before {
+  opacity: 1;
+}
+
+.passBack {
+  transform: rotateY(180deg);
+}
+
+.passFace h3 {
+  color: #fff;
+}
+
+.passFace .sidebarInfo {
+  border-color: rgba(255, 255, 255, 0.1);
+}
+
+.passFace .sidebarInfo span {
+  color: rgba(224, 189, 108, 0.9);
+}
+
+.passFlip {
+  position: absolute;
+  top: 1rem;
+  right: 1rem;
+  z-index: 2;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  min-height: 32px;
+  padding: 0.2rem 0.7rem;
+  border: 1px solid rgba(224, 189, 108, 0.4);
+  border-radius: var(--radius-pill);
+  background: rgba(224, 189, 108, 0.12);
+  color: var(--gold-400);
+  font: inherit;
+  font-size: 0.74rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition:
+    background-color 0.25s ease,
+    scale 0.25s var(--fx-spring);
+}
+
+.passFlip .icon {
+  width: 1em;
+  height: 1em;
+  transition: rotate 0.6s var(--fx-spring);
+}
+
+.passFlip:hover {
+  background: rgba(224, 189, 108, 0.24);
+  scale: 1.05;
+}
+
+.passFlip:hover .icon {
+  rotate: 180deg;
+}
+
+.passCode {
+  display: block;
+  width: 100%;
+  height: 34px;
+  margin-top: 0.9rem;
+  fill: rgba(234, 243, 236, 0.85);
+  opacity: 0.9;
+}
+
+.passBack .sidebarInfo:last-of-type {
+  padding-bottom: 0;
+}
+
+/* ==========================================================================
+   14. PROFILE COMPLETION CHECKLIST
+   ========================================================================== */
+
+.completionDetails {
+  margin-top: 0.9rem;
+  border-top: 1px solid var(--border);
+}
+
+.completionDetails summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  min-height: 44px;
+  color: var(--text);
+  font-size: 0.86rem;
+  font-weight: 700;
+  list-style: none;
+  cursor: pointer;
+}
+
+.completionDetails summary::-webkit-details-marker {
+  display: none;
+}
+
+.completionDetails summary .icon {
+  width: 1.1em;
+  height: 1.1em;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2.2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  color: var(--text-muted);
+  transition: rotate 0.4s var(--fx-spring);
+}
+
+.completionDetails[open] summary .icon {
+  rotate: 180deg;
+}
+
+.completionDetails[data-complete] summary span::before {
+  content: "";
+  display: inline-block;
+  width: 0.55rem;
+  height: 0.55rem;
+  margin-right: 0.5rem;
+  border-radius: 50%;
+  background: var(--emerald-500);
+  animation: ppPulse 1.8s ease-out infinite;
+}
+
+.completionList {
+  display: grid;
+  gap: 0.3rem;
+  margin: 0;
+  padding: 0 0 0.25rem;
+  list-style: none;
+}
+
+.completionDetails[open] .completionList li {
+  animation: fxItemIn 0.5s var(--pp-ease) backwards;
+  animation-delay: calc(var(--i, 0) * 35ms);
+}
+
+.completionList a {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  padding: 0.4rem 0.55rem;
+  border-radius: 10px;
+  color: var(--text-muted);
+  font-size: 0.84rem;
+  font-weight: 600;
+  text-decoration: none;
+  transition:
+    background-color 0.25s ease,
+    color 0.25s ease,
+    translate 0.3s var(--fx-spring);
+}
+
+.completionList a:hover {
+  background: var(--surface-hover);
+  color: var(--text);
+  translate: 3px 0;
+}
+
+.completionMark {
+  display: grid;
+  place-items: center;
+  width: 22px;
+  height: 22px;
+  flex: none;
+  border: 1.5px dashed var(--pp-gold-line);
+  border-radius: 50%;
+  color: var(--pp-gold-text);
+}
+
+.completionMark .icon {
+  width: 12px;
+  height: 12px;
+  stroke-width: 3;
+}
+
+.completionList .isDone .completionMark {
+  border: 0;
+  background: var(--accent-soft);
+  color: var(--accent-strong);
+}
+
+.completionList em {
+  margin-left: auto;
+  font-size: 0.72rem;
+  font-style: normal;
+  font-weight: 700;
+  opacity: 0.8;
+}
+
+.completionList .isMissing {
+  color: var(--text);
+}
+
+.completionList .isMissing em {
+  color: var(--pp-gold-text);
+}
+
+.completionList .icon {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+/* ==========================================================================
+   15. BUTTONS: ripple + magnetic
+   ========================================================================== */
+
+:is(
+  .privateProfilePage .btn,
+  .sectionEditBtn,
+  .createPostActions button,
+  .cpPost
+) {
+  position: relative;
+  overflow: hidden;
+}
+
+.privateProfilePage .btn,
+.editCoverBtn {
+  translate: var(--tx, 0) var(--ty, 0);
+}
+
+.fxRipple {
+  position: absolute;
+  z-index: 0;
+  width: 160px;
+  height: 160px;
+  margin: -80px 0 0 -80px;
+  border-radius: 50%;
+  background: radial-gradient(
+    circle,
+    color-mix(in srgb, currentColor 35%, transparent),
+    transparent 70%
+  );
+  scale: 0;
+  opacity: 0.8;
+  pointer-events: none;
+  animation: fxRipple 0.65s ease-out forwards;
+}
+
+/* ==========================================================================
+   16. FLOATING PARTS
+   ========================================================================== */
+
+/* ---- Back to top ---- */
+.toTop {
+  position: fixed;
+  right: clamp(0.75rem, 2vw, 1.5rem);
+  bottom: clamp(0.75rem, 2vw, 1.5rem);
+  z-index: 60;
+  display: grid;
+  place-items: center;
+  width: 48px;
+  height: 48px;
+  border: 1px solid color-mix(in srgb, var(--accent) 35%, var(--border));
+  border-radius: 50%;
+  background: color-mix(in srgb, var(--surface-solid) 88%, transparent);
+  -webkit-backdrop-filter: blur(12px);
+  backdrop-filter: blur(12px);
+  color: var(--accent-strong);
+  box-shadow: var(--shadow-md);
+  cursor: pointer;
+  opacity: 0;
+  translate: 0 24px;
+  scale: 0.8;
+  pointer-events: none;
+  transition:
+    opacity 0.4s ease,
+    translate 0.5s var(--fx-spring),
+    scale 0.5s var(--fx-spring),
+    background-color 0.25s ease;
+}
+
+.toTop.isShown {
+  opacity: 1;
+  translate: 0 0;
+  scale: 1;
+  pointer-events: auto;
+}
+
+.toTop:hover {
+  background: var(--accent);
+  color: #fff;
+}
+
+.toTop:hover .icon {
+  animation: fxBob 0.9s ease-in-out infinite;
+}
+
+.toTop:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+}
+
+/* ---- Toast ---- */
+.toastHost {
+  position: fixed;
+  left: 50%;
+  bottom: clamp(1rem, 3vw, 1.75rem);
+  z-index: 300;
+  display: grid;
+  justify-items: center;
+  gap: 0.5rem;
+  width: max-content;
+  max-width: calc(100vw - 2rem);
+  translate: -50% 0;
+  pointer-events: none;
+}
+
+.toast {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+  padding: 0.6rem 1.1rem;
+  border: 1px solid color-mix(in srgb, var(--accent) 35%, var(--border));
+  border-radius: var(--radius-pill);
+  background: var(--surface-solid);
+  color: var(--text);
+  font-size: 0.88rem;
+  font-weight: 600;
+  box-shadow: var(--shadow-lg);
+  animation: fxToast 0.45s var(--fx-spring);
+  transition:
+    opacity 0.35s ease,
+    translate 0.35s ease;
+}
+
+.toast .icon {
+  color: var(--accent);
+}
+
+.toast.isLeaving {
+  opacity: 0;
+  translate: 0 10px;
+}
+
+/* ---- Photo / certificate viewer ---- */
+.lightbox {
+  width: 100%;
+  max-width: none;
+  height: 100%;
+  max-height: none;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: #fff;
+  overflow: hidden;
+}
+
+.lightbox::backdrop {
+  background: rgba(3, 11, 7, 0.86);
+  -webkit-backdrop-filter: blur(10px);
+  backdrop-filter: blur(10px);
+}
+
+.lightbox[open] {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 1rem;
+  animation: fxFade 0.3s ease;
+}
+
+.lbStage {
+  display: grid;
+  justify-items: center;
+  gap: 0.75rem;
+  min-width: 0;
+  margin: 0;
+  animation: fxLightbox 0.55s var(--fx-spring);
+}
+
+.lbStage img {
+  max-width: 100%;
+  max-height: calc(100vh - 8rem);
+  object-fit: contain;
+  border-radius: 14px;
+  background: rgba(255, 255, 255, 0.06);
+  box-shadow: 0 30px 80px rgba(0, 0, 0, 0.55);
+  cursor: zoom-in;
+  transition:
+    scale 0.4s var(--pp-ease),
+    translate 0.4s var(--pp-ease);
+}
+
+.lbStage img.isZoomed {
+  scale: 1.9;
+  cursor: zoom-out;
+}
+
+.lbStage img.isSwitching {
+  animation: fxLightbox 0.45s var(--fx-spring);
+}
+
+.lbStage figcaption {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  color: rgba(255, 255, 255, 0.9);
+  font-size: 0.92rem;
+  font-weight: 600;
+}
+
+.lbStage figcaption b {
+  padding: 0.1rem 0.6rem;
+  border-radius: var(--radius-pill);
+  background: rgba(255, 255, 255, 0.14);
+  font-size: 0.76rem;
+}
+
+.lbBtn {
+  display: grid;
+  place-items: center;
+  width: 46px;
+  height: 46px;
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.1);
+  color: #fff;
+  cursor: pointer;
+  transition:
+    background-color 0.25s ease,
+    scale 0.3s var(--fx-spring);
+}
+
+.lbBtn:hover {
+  background: rgba(255, 255, 255, 0.24);
+  scale: 1.1;
+}
+
+.lbBtn:focus-visible {
+  outline: 2px solid var(--gold-400);
+  outline-offset: 3px;
+}
+
+.lbBtn[hidden] {
+  display: none;
+}
+
+.lbClose {
+  position: absolute;
+  top: 1rem;
+  right: 1rem;
+  z-index: 2;
+}
+
+/* ---- Post composer ---- */
+.composer {
+  width: min(560px, calc(100% - 2rem));
+  max-width: none;
+  padding: 0;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  background: var(--surface-solid);
+  color: var(--text);
+  box-shadow: var(--shadow-lg);
+}
+
+.composer::backdrop {
+  background: rgba(3, 11, 7, 0.55);
+  -webkit-backdrop-filter: blur(6px);
+  backdrop-filter: blur(6px);
+}
+
+.composer[open] {
+  animation: fxLightbox 0.5s var(--fx-spring);
+}
+
+.composer form {
+  display: grid;
+  gap: 0.9rem;
+  padding: 1.15rem;
+}
+
+.cpHead {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.cpHead img {
+  width: 46px;
+  height: 46px;
+  object-fit: cover;
+  border-radius: 50%;
+  background: var(--bg-alt);
+  box-shadow: 0 0 0 2px var(--accent);
+}
+
+.cpHead h2 {
+  margin: 0;
+  font-size: 1.05rem;
+}
+
+.cpHead p {
+  margin: 0;
+  color: var(--text-muted);
+  font-size: 0.82rem;
+}
+
+.cpClose {
+  display: grid;
+  place-items: center;
+  width: 38px;
+  height: 38px;
+  margin-left: auto;
+  border: 0;
+  border-radius: 50%;
+  background: transparent;
+  color: var(--text-muted);
+  cursor: pointer;
+  transition:
+    background-color 0.25s ease,
+    rotate 0.4s var(--fx-spring);
+}
+
+.cpClose:hover {
+  background: var(--surface-hover);
+  color: var(--text);
+  rotate: 90deg;
+}
+
+.composer textarea {
+  width: 100%;
+  min-height: 110px;
+  max-height: 40vh;
+  padding: 0.85rem 1rem;
+  resize: none;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  background: var(--bg-alt);
+  color: var(--text);
+  font: inherit;
+  font-size: 0.98rem;
+  line-height: 1.6;
+  transition:
+    border-color 0.25s ease,
+    box-shadow 0.25s ease;
+}
+
+.composer textarea:focus {
+  outline: 0;
+  border-color: var(--accent);
+  box-shadow: 0 0 0 4px var(--accent-soft);
+}
+
+.cpPreview {
+  position: relative;
+  overflow: hidden;
+  border-radius: var(--radius-md);
+  animation: fxItemIn 0.5s var(--pp-ease) backwards;
+}
+
+.cpPreview[hidden] {
+  display: none;
+}
+
+.cpPreview :is(img, video) {
+  display: block;
+  width: 100%;
+  max-height: 260px;
+  object-fit: cover;
+}
+
+.cpPreview button {
+  position: absolute;
+  top: 0.5rem;
+  right: 0.5rem;
+  display: grid;
+  place-items: center;
+  width: 32px;
+  height: 32px;
+  border: 0;
+  border-radius: 50%;
+  background: rgba(6, 21, 15, 0.65);
+  color: #fff;
+  cursor: pointer;
+}
+
+.cpFoot {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.cpTools {
+  display: flex;
+  gap: 0.25rem;
+  margin-right: auto;
+}
+
+.cpTools button {
+  display: grid;
+  place-items: center;
+  width: 40px;
+  height: 40px;
+  border: 0;
+  border-radius: 50%;
+  background: transparent;
+  color: var(--accent);
+  cursor: pointer;
+  transition:
+    background-color 0.25s ease,
+    scale 0.3s var(--fx-spring);
+}
+
+.cpTools button:hover {
+  background: var(--accent-soft);
+  scale: 1.1;
+}
+
+.cpCount {
+  color: var(--text-muted);
+  font-size: 0.8rem;
+  font-variant-numeric: tabular-nums;
+}
+
+.cpCount.isNear {
+  color: var(--accent-strong);
+  font-weight: 700;
+}
+
+.cpPost {
+  min-height: 42px;
+  padding: 0.5rem 1.2rem;
+  border: 0;
+  border-radius: var(--radius-pill);
+  background: linear-gradient(135deg, var(--emerald-500), var(--forest-700));
+  color: #fff;
+  font: inherit;
+  font-size: 0.9rem;
+  font-weight: 700;
+  cursor: pointer;
+  box-shadow: 0 6px 18px var(--glow);
+  transition:
+    opacity 0.25s ease,
+    scale 0.3s var(--fx-spring);
+}
+
+.cpPost:hover:not(:disabled) {
+  scale: 1.05;
+}
+
+.cpPost:disabled {
+  opacity: 0.4;
+  box-shadow: none;
+  cursor: not-allowed;
+}
+
+.composer :is(button, textarea):focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+/* ==========================================================================
+   17. RESPONSIVE + REDUCED MOTION
+   ========================================================================== */
+
+@media (max-width: 767px) {
+  .heroFacts {
+    justify-content: center;
+  }
+
+  .heroFact {
+    flex: 1 1 96px;
+    min-width: 0;
+  }
+
+  .coverCompass {
+    width: 46px;
+  }
+
+  .lightbox[open] {
+    grid-template-columns: minmax(0, 1fr);
+    align-content: center;
+  }
+
+  .lbPrev,
+  .lbNext {
+    position: absolute;
+    bottom: 1.25rem;
+    z-index: 2;
+  }
+
+  .lbPrev {
+    left: calc(50% - 56px);
+  }
+
+  .lbNext {
+    right: calc(50% - 56px);
+  }
+
+  .lbStage img {
+    max-height: calc(100vh - 10rem);
+  }
+
+  [data-copy]::after {
+    display: none;
+  }
+}
+
+/* Touch screens: no hover-only tricks, keep layout simple */
+@media (hover: none) {
+  .profileSection::after,
+  .coverSpot {
+    display: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .fx-ready [data-reveal]:not(.is-revealed) {
+    filter: none;
+    scale: 1;
+  }
+
+  .nameChar,
+  .noticeItem,
+  .csStars circle,
+  .csFly,
+  .toast,
+  .lbStage,
+  .composer[open] {
+    animation: none;
+  }
+
+  .passInner,
+  .profileAvatarWrapper,
+  .profileCover img,
+  .csLayer {
+    transition: none;
+  }
+
+  .profileCover img,
+  .profileCover:hover img {
+    transform: scale(1.04);
+    translate: none;
+  }
+
+  :is(.chartCard, .noticeItem, .roverInformationCard, .mediaItem),
+  .profileAvatarWrapper,
+  .profileAvatarWrapper:hover {
+    transform: none;
+  }
+
+  .noticeItem:hover .noticeDate {
+    transform: none;
+  }
+}

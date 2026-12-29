@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1200" width="900" height="1200" role="img" aria-label="Leadership Meeting">
+<defs>
+<linearGradient id="g15898" x1="0" y1="0" x2="0.4" y2="1">
+<stop offset="0%" stop-color="#f9edc8"/>
+<stop offset="68%" stop-color="#c9973e"/>
+<stop offset="100%" stop-color="#4f3613"/>
+</linearGradient>
+<linearGradient id="g15898b" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0%" stop-color="rgba(0,0,0,0)"/>
+<stop offset="100%" stop-color="rgba(0,0,0,0.58)"/>
+</linearGradient>
+</defs>
+<rect width="900" height="1200" fill="url(#g15898)"/>
+<circle cx="268.5" cy="381.7" r="90.0" fill="#fffbef" opacity="0.65"/><circle cx="268.5" cy="381.7" r="144.0" fill="#fffbef" opacity="0.18"/><rect x="0" y="707.3104342594742" width="900" height="492.68956574052584" fill="#4f3613" opacity="0.88"/><ellipse cx="450" cy="725.3104342594742" rx="324" ry="117" fill="#c9973e"/><ellipse cx="450" cy="707.3104342594742" rx="234" ry="76.5" fill="#2a9d8f" opacity="0.85"/><circle cx="703.6" cy="651.3" r="34.2" fill="#fffbef"/><rect x="665.8" y="687.3" width="75.6" height="85.5" rx="25.2" fill="#c9973e" opacity="0.92"/><circle cx="496.6" cy="714.8" r="34.2" fill="#f9edc8"/><rect x="458.8" y="750.8" width="75.6" height="85.5" rx="25.2" fill="#fffbef" opacity="0.92"/><circle cx="243.0" cy="680.9" r="34.2" fill="#fffbef"/><rect x="205.2" y="716.9" width="75.6" height="85.5" rx="25.2" fill="#c9973e" opacity="0.92"/><circle cx="196.4" cy="583.4" r="34.2" fill="#f9edc8"/><rect x="158.6" y="619.4" width="75.6" height="85.5" rx="25.2" fill="#fffbef" opacity="0.92"/><circle cx="403.4" cy="519.8" r="34.2" fill="#fffbef"/><rect x="365.6" y="555.8" width="75.6" height="85.5" rx="25.2" fill="#c9973e" opacity="0.92"/><circle cx="657.0" cy="553.7" r="34.2" fill="#f9edc8"/><rect x="619.2" y="589.7" width="75.6" height="85.5" rx="25.2" fill="#fffbef" opacity="0.92"/><rect x="306" y="192" width="288" height="198" rx="18" fill="#fffbef" opacity="0.9"/><line x1="351" y1="264" x2="540" y2="264" stroke="#4f3613" stroke-width="10.8" opacity="0.5"/><line x1="351" y1="324" x2="504" y2="324" stroke="#c9973e" stroke-width="10.8" opacity="0.5"/>
+<rect x="0" y="864" width="900" height="336" fill="url(#g15898b)"/>
+<text x="41" y="80" font-family="system-ui,-apple-system,sans-serif" font-size="23" font-weight="700" letter-spacing="2" fill="#38260c" opacity="0.62">DEMO ILLUSTRATION</text>
+<text x="41" y="1113" font-family="system-ui,-apple-system,sans-serif" font-size="34" font-weight="700" fill="#ffffff">Leadership Meeting</text>
+<text x="41" y="1142" font-family="system-ui,-apple-system,sans-serif" font-size="23" fill="rgba(255,255,255,0.82)">23 March 2023 · DPI Conference Hall</text>
+</svg>

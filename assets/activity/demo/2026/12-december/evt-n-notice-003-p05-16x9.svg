@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" role="img" aria-label="First Aid &amp; CPR">
+<defs>
+<linearGradient id="g50567" x1="0" y1="0" x2="0.4" y2="1">
+<stop offset="0%" stop-color="#fae1dd"/>
+<stop offset="68%" stop-color="#d06a52"/>
+<stop offset="100%" stop-color="#5c261b"/>
+</linearGradient>
+<linearGradient id="g50567b" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0%" stop-color="rgba(0,0,0,0)"/>
+<stop offset="100%" stop-color="rgba(0,0,0,0.58)"/>
+</linearGradient>
+</defs>
+<rect width="1280" height="720" fill="url(#g50567)"/>
+<circle cx="389.2" cy="137.4" r="72.0" fill="#fff7f5" opacity="0.65"/><circle cx="389.2" cy="137.4" r="115.2" fill="#fff7f5" opacity="0.18"/><rect x="0" y="490.205683632195" width="1280" height="251.394316367805" fill="#5c261b" opacity="0.9"/><line x1="539.2" y1="158.4" x2="424.00000000000006" y2="555.005683632195" stroke="#8d6e63" stroke-width="17.28" stroke-linecap="round"/><line x1="539.2" y1="158.4" x2="654.4000000000001" y2="555.005683632195" stroke="#a1887f" stroke-width="17.28" stroke-linecap="round"/><line x1="539.2" y1="158.4" x2="546.4000000000001" y2="576.605683632195" stroke="#6d4c41" stroke-width="15.84" stroke-linecap="round"/><circle cx="539.2" cy="172.8" r="28.8" fill="none" stroke="#ffd166" stroke-width="12.959999999999999"/><circle cx="751.6" cy="316.8" r="57.6" fill="none" stroke="#fff7f5" stroke-width="15.84"/><circle cx="845.1999999999999" cy="316.8" r="57.6" fill="none" stroke="#ffd166" stroke-width="15.84"/>
+<rect x="0" y="518" width="1280" height="202" fill="url(#g50567b)"/>
+<text x="58" y="51" font-family="system-ui,-apple-system,sans-serif" font-size="18" font-weight="700" letter-spacing="2" fill="#3d1810" opacity="0.62">DEMO ILLUSTRATION</text>
+<text x="58" y="664" font-family="system-ui,-apple-system,sans-serif" font-size="27" font-weight="700" fill="#ffffff">First Aid &amp; CPR</text>
+<text x="58" y="686" font-family="system-ui,-apple-system,sans-serif" font-size="18" fill="rgba(255,255,255,0.82)">5 December 2026 · DPI Central Auditorium</text>
+</svg>

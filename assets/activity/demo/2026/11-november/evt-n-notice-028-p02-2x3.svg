@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1200" width="800" height="1200" role="img" aria-label="National Youth Service Day O">
+<defs>
+<linearGradient id="g9308" x1="0" y1="0" x2="0.4" y2="1">
+<stop offset="0%" stop-color="#caf0f8"/>
+<stop offset="68%" stop-color="#0096c7"/>
+<stop offset="100%" stop-color="#023e8a"/>
+</linearGradient>
+<linearGradient id="g9308b" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0%" stop-color="rgba(0,0,0,0)"/>
+<stop offset="100%" stop-color="rgba(0,0,0,0.58)"/>
+</linearGradient>
+</defs>
+<rect width="800" height="1200" fill="url(#g9308)"/>
+<circle cx="246.3" cy="383.4" r="80.0" fill="#f0fbff" opacity="0.65"/><circle cx="246.3" cy="383.4" r="128.0" fill="#f0fbff" opacity="0.18"/><path d="M0 768.8717808127404 Q400 672.8717808127404 800 768.8717808127404 V1200 H0 Z" fill="#023e8a" opacity="0.9"/><circle cx="168.00000000000003" cy="648.8717808127404" r="33.6" fill="#f0fbff" opacity="0.72"/><rect x="129.60000000000002" y="684.8717808127404" width="76.8" height="88" rx="24" fill="#0096c7" opacity="0.88"/><circle cx="284" cy="648.8717808127404" r="33.6" fill="#f0fbff" opacity="0.72"/><rect x="245.6" y="684.8717808127404" width="76.8" height="88" rx="24" fill="#0096c7" opacity="0.88"/><circle cx="400" cy="648.8717808127404" r="33.6" fill="#f0fbff" opacity="0.72"/><rect x="361.6" y="684.8717808127404" width="76.8" height="88" rx="24" fill="#0096c7" opacity="0.88"/><circle cx="516" cy="648.8717808127404" r="33.6" fill="#f0fbff" opacity="0.72"/><rect x="477.6" y="684.8717808127404" width="76.8" height="88" rx="24" fill="#0096c7" opacity="0.88"/><circle cx="632" cy="648.8717808127404" r="33.6" fill="#f0fbff" opacity="0.72"/><rect x="593.6" y="684.8717808127404" width="76.8" height="88" rx="24" fill="#0096c7" opacity="0.88"/><circle cx="192" cy="728.8717808127404" r="35.199999999999996" fill="#f0fbff"/><rect x="152" y="767.2717808127404" width="80" height="96" rx="24" fill="#f0fbff" opacity="0.94"/><polygon points="172,768.8717808127404 212,768.8717808127404 192,812.8717808127404" fill="#90e0ef"/><circle cx="296" cy="728.8717808127404" r="35.199999999999996" fill="#f0fbff"/><rect x="256" y="767.2717808127404" width="80" height="96" rx="24" fill="#f0fbff" opacity="0.94"/><polygon points="276,768.8717808127404 316,768.8717808127404 296,812.8717808127404" fill="#90e0ef"/><circle cx="400" cy="728.8717808127404" r="35.199999999999996" fill="#f0fbff"/><rect x="360" y="767.2717808127404" width="80" height="96" rx="24" fill="#f0fbff" opacity="0.94"/><polygon points="380,768.8717808127404 420,768.8717808127404 400,812.8717808127404" fill="#90e0ef"/><circle cx="504" cy="728.8717808127404" r="35.199999999999996" fill="#f0fbff"/><rect x="464" y="767.2717808127404" width="80" height="96" rx="24" fill="#f0fbff" opacity="0.94"/><polygon points="484,768.8717808127404 524,768.8717808127404 504,812.8717808127404" fill="#90e0ef"/><circle cx="608" cy="728.8717808127404" r="35.199999999999996" fill="#f0fbff"/><rect x="568" y="767.2717808127404" width="80" height="96" rx="24" fill="#f0fbff" opacity="0.94"/><polygon points="588,768.8717808127404 628,768.8717808127404 608,812.8717808127404" fill="#90e0ef"/>
+<rect x="0" y="864" width="800" height="336" fill="url(#g9308b)"/>
+<text x="36" y="78" font-family="system-ui,-apple-system,sans-serif" font-size="20" font-weight="700" letter-spacing="2" fill="#072a40" opacity="0.62">DEMO ILLUSTRATION</text>
+<text x="36" y="1116" font-family="system-ui,-apple-system,sans-serif" font-size="30" font-weight="700" fill="#ffffff">National Youth Service Day O</text>
+<text x="36" y="1141" font-family="system-ui,-apple-system,sans-serif" font-size="20" fill="rgba(255,255,255,0.82)">8 November 2026 · Tejgaon Community Zone</text>
+</svg>

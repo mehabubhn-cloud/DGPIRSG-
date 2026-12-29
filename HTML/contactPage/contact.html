@@ -1,0 +1,253 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact Us | DGPIRS Rover Hub</title>
+    <meta
+      name="description"
+      content="Contact the Dhaka Polytechnic Institute Rover Scout Group and find the campus in Tejgaon, Dhaka."
+    />
+    <link rel="stylesheet" href="../../style/main.css" />
+    <link rel="stylesheet" href="../../style/CssComponent/header.css" />
+    <link rel="stylesheet" href="../../style/CssComponent/footer.css" />
+    <link rel="stylesheet" href="../../style/contactPage/contact.css" />
+    <link rel="stylesheet" href="../../style/contactPage/contactTheme.css" />
+  </head>
+  <body data-page="contact">
+    <header id="mainHeader"></header>
+
+    <main id="contactPage">
+      <section class="ctHero" data-scene="hero">
+        <p class="ctKicker">Contact Us</p>
+        <h1>Every trail leads <span>to Tejgaon</span></h1>
+        <p class="ctLead">
+          Reach the Dhaka Polytechnic Institute Rover Scout Group, find the
+          campus, or send us a postcard.
+        </p>
+
+        <div class="ctNow">
+          <svg class="ctClock" viewBox="0 0 100 100" aria-hidden="true">
+            <circle cx="50" cy="50" r="46" class="face" />
+            <path class="ticks" d="M50 9v7M50 84v7M9 50h7M84 50h7" />
+            <line id="ctHandH" x1="50" y1="50" x2="50" y2="28" class="h" />
+            <line id="ctHandM" x1="50" y1="50" x2="50" y2="18" class="m" />
+            <circle cx="50" cy="50" r="4" class="pin" />
+          </svg>
+          <div>
+            <p class="ctTime" id="ctTime"></p>
+            <p class="ctOpen" id="ctOpen"></p>
+          </div>
+        </div>
+
+        <nav class="ctPost" aria-label="Quick ways">
+          <a href="#s-write" data-go="write"
+            ><span aria-hidden="true">✉️</span> Send a postcard</a
+          >
+          <a href="#s-find" data-go="find"
+            ><span aria-hidden="true">🗺️</span> Find the campus</a
+          >
+          <a href="#s-reach" data-go="reach"
+            ><span aria-hidden="true">📞</span> Call or email</a
+          >
+          <a href="#s-family" data-go="family"
+            ><span aria-hidden="true">⚜️</span> Scout family</a
+          >
+        </nav>
+      </section>
+
+      <div class="ctDock">
+        <nav id="ctNav" aria-label="Sections"></nav>
+        <button
+          type="button"
+          class="ctSwitch"
+          id="ctSwitch"
+          role="switch"
+          aria-checked="true"
+          aria-label="Theme"
+        >
+          <i></i>
+        </button>
+      </div>
+
+      <section class="ctSection" id="s-reach" data-scene="reach">
+        <header class="ctHead ctReveal">
+          <p>Ways to reach us</p>
+          <h2>Pick what suits you</h2>
+          <span>Each card says where its detail comes from.</span>
+        </header>
+        <div class="ctCards" id="ctCards"></div>
+        <div class="ctRow ctCentre">
+          <button type="button" class="ctBtn ghost" id="ctCard">
+            ⬇ Save to my phone's contacts
+          </button>
+        </div>
+      </section>
+
+      <section class="ctSection" id="s-write" data-scene="write">
+        <header class="ctHead ctReveal">
+          <p>Write to us</p>
+          <h2>Send a postcard</h2>
+          <span
+            >Write it here, then send it through our page. This website does not
+            send anything by itself.</span
+          >
+        </header>
+        <div class="ctWrite">
+          <form class="ctPanel ctReveal" id="ctForm" novalidate>
+            <p class="ctLabel" id="ctTopicLabel">What is it about?</p>
+            <div
+              class="ctTopics"
+              id="ctTopics"
+              role="group"
+              aria-labelledby="ctTopicLabel"
+            ></div>
+            <p class="ctHint" id="ctHint"></p>
+            <label
+              >Your name<input name="name" maxlength="40" autocomplete="name"
+            /></label>
+            <label
+              >Phone or email, so we can answer<input
+                name="reply"
+                maxlength="60"
+                autocomplete="off"
+            /></label>
+            <label
+              >Message<textarea
+                name="message"
+                rows="5"
+                maxlength="400"
+              ></textarea>
+            </label>
+            <p class="ctLeft" id="ctLeft"></p>
+            <p class="ctErr" id="ctErr" role="alert"></p>
+          </form>
+          <div class="ctSide ctReveal">
+            <div class="ctCardWrap" id="ctWrap">
+              <div class="ctPostcard">
+                <div class="ctBack">
+                  <div class="ctText"><p id="ctPreview"></p></div>
+                  <div class="ctAddr">
+                    <span class="ctStamp" aria-hidden="true"
+                      ><b>⛺</b>ROVER</span
+                    >
+                    <span class="ctMark" id="ctMark" aria-hidden="true"></span>
+                    <p>
+                      To<br /><b>DPI Rover Scout Group</b><br />Tejgaon, Dhaka
+                      1208
+                    </p>
+                  </div>
+                </div>
+                <div class="ctFront" aria-hidden="true">
+                  <svg
+                    viewBox="0 0 320 200"
+                    preserveAspectRatio="xMidYMax meet"
+                  >
+                    <circle cx="258" cy="46" r="22" fill="#ffd35a" />
+                    <path
+                      d="M0 150Q80 108 170 142T320 126V200H0Z"
+                      fill="#7cb98d"
+                    />
+                    <path
+                      d="M0 176Q110 140 210 172T320 164V200H0Z"
+                      fill="#3f8a63"
+                    />
+                    <path d="M44 150V92h96v58Z" fill="#c96a4d" />
+                    <path d="M38 94 92 64l54 30Z" fill="#8f3f2c" />
+                    <path
+                      d="M56 106h16v16H56zM84 106h16v16H84zM112 106h16v16h-16zM84 130h16v20H84z"
+                      fill="#fdf1d8"
+                    />
+                    <path d="M188 168 222 110l34 58Z" fill="#f0a63c" />
+                    <path d="M222 110v58l12 0Z" fill="#8a5a1e" />
+                    <path d="M278 168v-66" stroke="#5b4632" stroke-width="4" />
+                    <path d="M278 102h30l-9 11 9 11h-30Z" fill="#c42638" />
+                  </svg>
+                  <p>Greetings from Tejgaon</p>
+                </div>
+              </div>
+            </div>
+            <div class="ctRow ctCentre">
+              <button
+                type="button"
+                class="ctBtn ghost small"
+                id="ctTurn"
+                aria-pressed="false"
+              >
+                ↻ Turn the postcard over
+              </button>
+            </div>
+            <div class="ctRow ctCentre" id="ctSend"></div>
+            <p class="ctSmall" id="ctSendNote"></p>
+            <span class="ctPlane" id="ctPlane" aria-hidden="true">✈</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="ctSection" id="s-find" data-scene="find">
+        <header class="ctHead ctReveal">
+          <p>Find us</p>
+          <h2>Our campus in Tejgaon</h2>
+          <span>Tap a place to point the compass to it.</span>
+        </header>
+        <div class="ctFind">
+          <div class="ctRadar ctReveal" id="ctRadar"></div>
+          <div class="ctPanel ctReveal">
+            <address id="ctAddress"></address>
+            <div class="ctRow" id="ctMapBtns"></div>
+            <ul class="ctNear" id="ctNear"></ul>
+            <p class="ctSay" id="ctSay" role="status"></p>
+            <p class="ctSmall">
+              Distances are straight lines, so the walk or ride is longer.
+            </p>
+          </div>
+        </div>
+        <div class="ctLive" id="ctLive"></div>
+      </section>
+
+      <section class="ctSection" id="s-family" data-scene="family">
+        <header class="ctHead ctReveal">
+          <p>Scout family</p>
+          <h2>One rope, three knots</h2>
+          <span>Our group, our region and the national headquarters.</span>
+        </header>
+        <div class="ctRope" id="ctRope"></div>
+        <p class="ctUrgent">
+          Is someone in danger right now? Do not send a message. Call
+          <a href="tel:999">999</a>.
+        </p>
+      </section>
+
+      <section class="ctSection" id="s-about" data-scene="about">
+        <header class="ctHead ctReveal">
+          <p>Who you are writing to</p>
+          <h2>Rovers of Dhaka Polytechnic</h2>
+          <span>From public records that anyone can check.</span>
+        </header>
+        <div class="ctStats" id="ctStats"></div>
+        <ol class="ctTrail" id="ctTrail"></ol>
+        <h3 class="ctSub">Quick questions</h3>
+        <div class="ctAsk" id="ctAsk"></div>
+        <details class="ctSources ctReveal">
+          <summary>Where this information comes from</summary>
+          <ul id="ctSources"></ul>
+          <p class="ctSmall" id="ctChecked"></p>
+        </details>
+      </section>
+
+      <dialog id="ctPop" tabindex="-1" aria-labelledby="ctPopTitle">
+        <div class="ctPopHead">
+          <span id="ctPopIcon" aria-hidden="true"></span>
+          <h2 id="ctPopTitle"></h2>
+          <button type="button" id="ctClose" aria-label="Close">✕</button>
+        </div>
+        <div class="ctPopBody" id="ctPopBody"></div>
+      </dialog>
+
+      <p class="ctToast" id="ctToast" role="status"></p>
+    </main>
+
+    <footer id="footer"></footer>
+    <script type="module" src="../../scripts/contactPage/contact.js"></script>
+  </body>
+</html>

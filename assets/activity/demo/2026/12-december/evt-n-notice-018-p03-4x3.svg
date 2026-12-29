@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900" role="img" aria-label="Compass Navigation">
+<defs>
+<linearGradient id="g60999" x1="0" y1="0" x2="0.4" y2="1">
+<stop offset="0%" stop-color="#3c3b6e"/>
+<stop offset="68%" stop-color="#6b4f8c"/>
+<stop offset="100%" stop-color="#191938"/>
+</linearGradient>
+<linearGradient id="g60999b" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0%" stop-color="rgba(0,0,0,0)"/>
+<stop offset="100%" stop-color="rgba(0,0,0,0.58)"/>
+</linearGradient>
+</defs>
+<rect width="1200" height="900" fill="url(#g60999)"/>
+<circle cx="616.9" cy="122.0" r="2.2" fill="#f8f9fa" opacity="0.48"/><circle cx="232.5" cy="265.0" r="1.9" fill="#f8f9fa" opacity="0.82"/><circle cx="844.4" cy="163.7" r="2.3" fill="#f8f9fa" opacity="0.43"/><circle cx="598.7" cy="231.9" r="4.1" fill="#f8f9fa" opacity="0.51"/><circle cx="905.2" cy="174.4" r="4.1" fill="#f8f9fa" opacity="0.42"/><circle cx="489.0" cy="245.1" r="4.2" fill="#f8f9fa" opacity="0.57"/><circle cx="747.1" cy="386.5" r="3.5" fill="#f8f9fa" opacity="0.73"/><circle cx="550.7" cy="112.0" r="3.3" fill="#f8f9fa" opacity="0.77"/><circle cx="466.0" cy="165.0" r="2.4" fill="#f8f9fa" opacity="0.83"/><circle cx="970.0" cy="364.8" r="2.5" fill="#f8f9fa" opacity="0.88"/><circle cx="278.8" cy="382.0" r="3.4" fill="#f8f9fa" opacity="0.68"/><circle cx="226.4" cy="73.1" r="2.9" fill="#f8f9fa" opacity="0.59"/><circle cx="301.7" cy="102.3" r="1.8" fill="#f8f9fa" opacity="0.81"/><circle cx="888.8" cy="122.7" r="4.2" fill="#f8f9fa" opacity="0.56"/><circle cx="625.1" cy="235.3" r="63.0" fill="#f8f9fa" opacity="0.9"/><circle cx="647.6" cy="221.8" r="55.8" fill="#3c3b6e"/><path d="M0 572.4184524882585 Q300 428.4184524882585 660 572.4184524882585 T1200 500.4184524882585 V900 H0 Z" fill="#191938" opacity="0.88"/><ellipse cx="600" cy="423" rx="216" ry="216" fill="none" stroke="#f8f9fa" stroke-width="7.2" opacity="0.45"/><ellipse cx="600" cy="423" rx="153" ry="153" fill="#f8f9fa" opacity="0.16"/><polygon points="600,261 640.5,423 600,585 559.5,423" fill="#f8f9fa" opacity="0.9"/><polygon points="600,261 640.5,423 559.5,423" fill="#e63946"/>
+<rect x="0" y="648" width="1200" height="252" fill="url(#g60999b)"/>
+<text x="54" y="64" font-family="system-ui,-apple-system,sans-serif" font-size="23" font-weight="700" letter-spacing="2" fill="#ffffff" opacity="0.62">DEMO ILLUSTRATION</text>
+<text x="54" y="829" font-family="system-ui,-apple-system,sans-serif" font-size="34" font-weight="700" fill="#ffffff">Compass Navigation</text>
+<text x="54" y="858" font-family="system-ui,-apple-system,sans-serif" font-size="23" fill="rgba(255,255,255,0.82)">13 December 2026 · Ramna Park Perimeter Trail</text>
+</svg>

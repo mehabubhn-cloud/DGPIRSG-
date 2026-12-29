@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1200" width="800" height="1200" role="img" aria-label="Annual Planning">
+<defs>
+<linearGradient id="g12990" x1="0" y1="0" x2="0.4" y2="1">
+<stop offset="0%" stop-color="#d7e8fb"/>
+<stop offset="68%" stop-color="#4f86c6"/>
+<stop offset="100%" stop-color="#1d3557"/>
+</linearGradient>
+<linearGradient id="g12990b" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0%" stop-color="rgba(0,0,0,0)"/>
+<stop offset="100%" stop-color="rgba(0,0,0,0.58)"/>
+</linearGradient>
+</defs>
+<rect width="800" height="1200" fill="url(#g12990)"/>
+<circle cx="319.2" cy="193.2" r="80.0" fill="#f4f9ff" opacity="0.65"/><circle cx="319.2" cy="193.2" r="128.0" fill="#f4f9ff" opacity="0.18"/><rect x="0" y="778.2031354755164" width="800" height="421.79686452448357" fill="#1d3557" opacity="0.88"/><ellipse cx="400" cy="794.2031354755164" rx="288" ry="104" fill="#4f86c6"/><ellipse cx="400" cy="778.2031354755164" rx="208" ry="68" fill="#f4d35e" opacity="0.85"/><circle cx="625.4" cy="728.4" r="30.4" fill="#f4f9ff"/><rect x="591.8" y="760.4" width="67.2" height="76.0" rx="22.4" fill="#4f86c6" opacity="0.92"/><circle cx="441.5" cy="784.9" r="30.4" fill="#d7e8fb"/><rect x="407.9" y="816.9" width="67.2" height="76.0" rx="22.4" fill="#f4f9ff" opacity="0.92"/><circle cx="216.0" cy="754.7" r="30.4" fill="#f4f9ff"/><rect x="182.4" y="786.7" width="67.2" height="76.0" rx="22.4" fill="#4f86c6" opacity="0.92"/><circle cx="174.6" cy="668.0" r="30.4" fill="#d7e8fb"/><rect x="141.0" y="700.0" width="67.2" height="76.0" rx="22.4" fill="#f4f9ff" opacity="0.92"/><circle cx="358.5" cy="611.5" r="30.4" fill="#f4f9ff"/><rect x="324.9" y="643.5" width="67.2" height="76.0" rx="22.4" fill="#4f86c6" opacity="0.92"/><circle cx="584.0" cy="641.7" r="30.4" fill="#d7e8fb"/><rect x="550.4" y="673.7" width="67.2" height="76.0" rx="22.4" fill="#f4f9ff" opacity="0.92"/><rect x="272" y="192" width="256" height="176" rx="16" fill="#f4f9ff" opacity="0.9"/><line x1="312" y1="264" x2="480" y2="264" stroke="#1d3557" stroke-width="9.6" opacity="0.5"/><line x1="312" y1="324" x2="448" y2="324" stroke="#4f86c6" stroke-width="9.6" opacity="0.5"/>
+<rect x="0" y="864" width="800" height="336" fill="url(#g12990b)"/>
+<text x="36" y="78" font-family="system-ui,-apple-system,sans-serif" font-size="20" font-weight="700" letter-spacing="2" fill="#102542" opacity="0.62">DEMO ILLUSTRATION</text>
+<text x="36" y="1116" font-family="system-ui,-apple-system,sans-serif" font-size="30" font-weight="700" fill="#ffffff">Annual Planning</text>
+<text x="36" y="1141" font-family="system-ui,-apple-system,sans-serif" font-size="20" fill="rgba(255,255,255,0.82)">6 January 2022 · DPI Seminar Room 1</text>
+</svg>

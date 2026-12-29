@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1680 720" width="1680" height="720" role="img" aria-label="Public Speaking">
+<defs>
+<linearGradient id="g14667" x1="0" y1="0" x2="0.4" y2="1">
+<stop offset="0%" stop-color="#e9f0e1"/>
+<stop offset="68%" stop-color="#709775"/>
+<stop offset="100%" stop-color="#2b4230"/>
+</linearGradient>
+<linearGradient id="g14667b" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0%" stop-color="rgba(0,0,0,0)"/>
+<stop offset="100%" stop-color="rgba(0,0,0,0.58)"/>
+</linearGradient>
+</defs>
+<rect width="1680" height="720" fill="url(#g14667)"/>
+<circle cx="633.8" cy="193.6" r="72.0" fill="#f8fbf4" opacity="0.65"/><circle cx="633.8" cy="193.6" r="115.2" fill="#f8fbf4" opacity="0.18"/><rect x="0" y="448.29653280973434" width="1680" height="271.70346719026566" fill="#2b4230" opacity="0.88"/><ellipse cx="840" cy="462.6965328097343" rx="259.2" ry="93.60000000000001" fill="#709775"/><ellipse cx="840" cy="448.29653280973434" rx="187.20000000000002" ry="61.2" fill="#d4a373" opacity="0.85"/><circle cx="1042.9" cy="403.5" r="27.4" fill="#f8fbf4"/><rect x="1012.7" y="432.3" width="60.5" height="68.4" rx="20.2" fill="#709775" opacity="0.92"/><circle cx="877.3" cy="454.3" r="27.4" fill="#e9f0e1"/><rect x="847.1" y="483.1" width="60.5" height="68.4" rx="20.2" fill="#f8fbf4" opacity="0.92"/><circle cx="674.4" cy="427.1" r="27.4" fill="#f8fbf4"/><rect x="644.2" y="455.9" width="60.5" height="68.4" rx="20.2" fill="#709775" opacity="0.92"/><circle cx="637.1" cy="349.1" r="27.4" fill="#e9f0e1"/><rect x="606.9" y="377.9" width="60.5" height="68.4" rx="20.2" fill="#f8fbf4" opacity="0.92"/><circle cx="802.7" cy="298.3" r="27.4" fill="#f8fbf4"/><rect x="772.5" y="327.1" width="60.5" height="68.4" rx="20.2" fill="#709775" opacity="0.92"/><circle cx="1005.6" cy="325.4" r="27.4" fill="#e9f0e1"/><rect x="975.4" y="354.2" width="60.5" height="68.4" rx="20.2" fill="#f8fbf4" opacity="0.92"/><rect x="724.8" y="115.2" width="230.4" height="158.4" rx="14.4" fill="#f8fbf4" opacity="0.9"/><line x1="760.8" y1="158.4" x2="912" y2="158.4" stroke="#2b4230" stroke-width="8.64" opacity="0.5"/><line x1="760.8" y1="194.4" x2="883.2" y2="194.4" stroke="#709775" stroke-width="8.64" opacity="0.5"/>
+<rect x="0" y="518" width="1680" height="202" fill="url(#g14667b)"/>
+<text x="76" y="51" font-family="system-ui,-apple-system,sans-serif" font-size="18" font-weight="700" letter-spacing="2" fill="#1f3023" opacity="0.62">DEMO ILLUSTRATION</text>
+<text x="76" y="664" font-family="system-ui,-apple-system,sans-serif" font-size="27" font-weight="700" fill="#ffffff">Public Speaking</text>
+<text x="76" y="686" font-family="system-ui,-apple-system,sans-serif" font-size="18" fill="rgba(255,255,255,0.82)">11 June 2022 · DPI Conference Hall</text>
+</svg>

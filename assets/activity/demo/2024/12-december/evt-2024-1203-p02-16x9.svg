@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" role="img" aria-label="Hill Camp">
+<defs>
+<linearGradient id="g43577" x1="0" y1="0" x2="0.4" y2="1">
+<stop offset="0%" stop-color="#fde4cf"/>
+<stop offset="68%" stop-color="#f4a261"/>
+<stop offset="100%" stop-color="#6c3b2a"/>
+</linearGradient>
+<linearGradient id="g43577b" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0%" stop-color="rgba(0,0,0,0)"/>
+<stop offset="100%" stop-color="rgba(0,0,0,0.58)"/>
+</linearGradient>
+</defs>
+<rect width="1280" height="720" fill="url(#g43577)"/>
+<circle cx="1013.9" cy="150.5" r="72.0" fill="#fff8f0" opacity="0.65"/><circle cx="1013.9" cy="150.5" r="115.2" fill="#fff8f0" opacity="0.18"/><path d="M0 440.07512748688464 Q320 238.47512748688462 665.6 382.4751274868846 T1280 324.87512748688465 V720 H0 Z" fill="#f4a261" opacity="0.55"/><path d="M0 483.2751274868846 Q384 396.87512748688465 832 476.07512748688464 T1280 440.07512748688464 V720 H0 Z" fill="#6c3b2a"/><polygon points="481.6,339.2751274868847 359.20000000000005,526.4751274868846 604,526.4751274868846" fill="#e9c46a"/><polygon points="481.6,339.2751274868847 445.6,526.4751274868846 517.6,526.4751274868846" fill="#6c3b2a" opacity="0.82"/><polygon points="820,389.67512748688466 740.8,519.2751274868847 899.2,519.2751274868847" fill="#fff8f0" opacity="0.85"/><circle cx="668.8" cy="548.0751274868846" r="72" fill="#ff9f1c" opacity="0.25"/><path d="M668.8 490.4751274868847 C712 555.2751274868847 697.5999999999999 598.4751274868846 668.8 598.4751274868846 C640 598.4751274868846 625.5999999999999 555.2751274868847 668.8 490.4751274868847 Z" fill="#ff7f2a"/><line x1="632.8" y1="605.6751274868847" x2="704.8" y2="584.0751274868846" stroke="#5c3a21" stroke-width="10.799999999999999" stroke-linecap="round"/><line x1="632.8" y1="584.0751274868846" x2="704.8" y2="605.6751274868847" stroke="#3d2616" stroke-width="10.799999999999999" stroke-linecap="round"/>
+<rect x="0" y="518" width="1280" height="202" fill="url(#g43577b)"/>
+<text x="58" y="51" font-family="system-ui,-apple-system,sans-serif" font-size="18" font-weight="700" letter-spacing="2" fill="#3d2118" opacity="0.62">DEMO ILLUSTRATION</text>
+<text x="58" y="664" font-family="system-ui,-apple-system,sans-serif" font-size="27" font-weight="700" fill="#ffffff">Hill Camp</text>
+<text x="58" y="686" font-family="system-ui,-apple-system,sans-serif" font-size="18" fill="rgba(255,255,255,0.82)">19 December 2024 · Bandarban Demo Base Camp</text>
+</svg>

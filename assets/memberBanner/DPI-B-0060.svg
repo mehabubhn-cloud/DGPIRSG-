@@ -1,0 +1,127 @@
+
+    <svg xmlns="http://www.w3.org/2000/svg"
+      width="1200"
+      height="400"
+      viewBox="0 0 1200 400">
+
+      <defs>
+        
+    <linearGradient id="background"
+      gradientTransform="rotate(256 0.5 0.5)">
+      <stop offset="0%" stop-color="#581c87"/>
+      <stop offset="50%" stop-color="#c026d3"/>
+      <stop offset="100%" stop-color="#fb7185"/>
+    </linearGradient>
+
+    <radialGradient id="glow">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+  
+      </defs>
+
+      <rect width="1200" height="400"
+        fill="url(#background)"/>
+
+      <circle cx="447"
+        cy="122"
+        r="258"
+        fill="url(#glow)"/>
+
+      
+      <line x1="513" y1="329"
+        x2="279" y2="420"
+        stroke="#ffffff"
+        stroke-width="1"
+        opacity="0.18"/>
+    
+      <line x1="647" y1="340"
+        x2="581" y2="322"
+        stroke="#ffffff"
+        stroke-width="1"
+        opacity="0.18"/>
+    
+      <line x1="655" y1="18"
+        x2="564" y2="80"
+        stroke="#ffffff"
+        stroke-width="4"
+        opacity="0.18"/>
+    
+      <line x1="479" y1="51"
+        x2="392" y2="79"
+        stroke="#ffffff"
+        stroke-width="3"
+        opacity="0.18"/>
+    
+      <line x1="1163" y1="134"
+        x2="1205" y2="213"
+        stroke="#ffffff"
+        stroke-width="2"
+        opacity="0.18"/>
+    
+      <line x1="411" y1="59"
+        x2="497" y2="192"
+        stroke="#ffffff"
+        stroke-width="4"
+        opacity="0.18"/>
+    
+      <line x1="600" y1="80"
+        x2="707" y2="47"
+        stroke="#ffffff"
+        stroke-width="4"
+        opacity="0.18"/>
+    
+      <line x1="705" y1="225"
+        x2="610" y2="253"
+        stroke="#ffffff"
+        stroke-width="4"
+        opacity="0.18"/>
+    
+      <line x1="919" y1="252"
+        x2="690" y2="265"
+        stroke="#ffffff"
+        stroke-width="2"
+        opacity="0.18"/>
+    
+      <line x1="42" y1="196"
+        x2="-36" y2="245"
+        stroke="#ffffff"
+        stroke-width="2"
+        opacity="0.18"/>
+    
+      <line x1="545" y1="66"
+        x2="357" y2="-45"
+        stroke="#ffffff"
+        stroke-width="1"
+        opacity="0.18"/>
+    
+      <circle cx="995" cy="57" r="60"
+        fill="#ffffff" opacity="0.06"/>
+    
+      <circle cx="361" cy="90" r="66"
+        fill="#ffffff" opacity="0.07"/>
+    
+      <circle cx="840" cy="94" r="120"
+        fill="#ffffff" opacity="0.23"/>
+    
+      <circle cx="917" cy="138" r="103"
+        fill="#ffffff" opacity="0.07"/>
+    
+      <circle cx="992" cy="331" r="97"
+        fill="#ffffff" opacity="0.12"/>
+    
+      <circle cx="722" cy="31" r="132"
+        fill="#ffffff" opacity="0.13"/>
+    
+      <circle cx="571" cy="120" r="95"
+        fill="#ffffff" opacity="0.14"/>
+    
+
+      <rect width="1200" height="400"
+        fill="none"
+        stroke="#ffffff"
+        stroke-opacity="0.08"
+        stroke-width="2"/>
+
+    </svg>
+  

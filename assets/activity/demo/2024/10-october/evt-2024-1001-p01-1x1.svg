@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1080" width="1080" height="1080" role="img" aria-label="Map &amp; Compass">
+<defs>
+<linearGradient id="g77318" x1="0" y1="0" x2="0.4" y2="1">
+<stop offset="0%" stop-color="#caf0f8"/>
+<stop offset="68%" stop-color="#0096c7"/>
+<stop offset="100%" stop-color="#023e8a"/>
+</linearGradient>
+<linearGradient id="g77318b" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0%" stop-color="rgba(0,0,0,0)"/>
+<stop offset="100%" stop-color="rgba(0,0,0,0.58)"/>
+</linearGradient>
+</defs>
+<rect width="1080" height="1080" fill="url(#g77318)"/>
+<circle cx="815.6" cy="381.9" r="108.0" fill="#f0fbff" opacity="0.65"/><circle cx="815.6" cy="381.9" r="172.8" fill="#f0fbff" opacity="0.18"/><path d="M0 665.5507658779621 Q270 492.7507658779621 594 665.5507658779621 T1080 579.1507658779622 V1080 H0 Z" fill="#023e8a" opacity="0.88"/><ellipse cx="540" cy="507.6" rx="259.2" ry="259.2" fill="none" stroke="#f0fbff" stroke-width="8.64" opacity="0.45"/><ellipse cx="540" cy="507.6" rx="183.60000000000002" ry="183.60000000000002" fill="#f0fbff" opacity="0.16"/><polygon points="540,313.20000000000005 588.6,507.6 540,702 491.4,507.6" fill="#f0fbff" opacity="0.9"/><polygon points="540,313.20000000000005 588.6,507.6 491.4,507.6" fill="#e63946"/>
+<rect x="0" y="778" width="1080" height="302" fill="url(#g77318b)"/>
+<text x="49" y="75" font-family="system-ui,-apple-system,sans-serif" font-size="27" font-weight="700" letter-spacing="2" fill="#072a40" opacity="0.62">DEMO ILLUSTRATION</text>
+<text x="49" y="997" font-family="system-ui,-apple-system,sans-serif" font-size="41" font-weight="700" fill="#ffffff">Map &amp; Compass</text>
+<text x="49" y="1030" font-family="system-ui,-apple-system,sans-serif" font-size="27" fill="rgba(255,255,255,0.82)">5 October 2024 · DPI Central Field</text>
+</svg>

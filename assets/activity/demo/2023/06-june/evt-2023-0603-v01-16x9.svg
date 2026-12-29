@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" role="img" aria-label="Crew Meeting">
+<defs>
+<linearGradient id="g34372" x1="0" y1="0" x2="0.4" y2="1">
+<stop offset="0%" stop-color="#f9edc8"/>
+<stop offset="68%" stop-color="#c9973e"/>
+<stop offset="100%" stop-color="#4f3613"/>
+</linearGradient>
+<linearGradient id="g34372b" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0%" stop-color="rgba(0,0,0,0)"/>
+<stop offset="100%" stop-color="rgba(0,0,0,0.58)"/>
+</linearGradient>
+</defs>
+<rect width="1280" height="720" fill="url(#g34372)"/>
+<circle cx="596.1" cy="165.6" r="72.0" fill="#fffbef" opacity="0.65"/><circle cx="596.1" cy="165.6" r="115.2" fill="#fffbef" opacity="0.18"/><rect x="0" y="470.5873343333602" width="1280" height="249.41266566663978" fill="#4f3613" opacity="0.88"/><ellipse cx="640" cy="484.9873343333602" rx="259.2" ry="93.60000000000001" fill="#c9973e"/><ellipse cx="640" cy="470.5873343333602" rx="187.20000000000002" ry="61.2" fill="#2a9d8f" opacity="0.85"/><circle cx="842.9" cy="425.7" r="27.4" fill="#fffbef"/><rect x="812.7" y="454.5" width="60.5" height="68.4" rx="20.2" fill="#c9973e" opacity="0.92"/><circle cx="677.3" cy="476.6" r="27.4" fill="#f9edc8"/><rect x="647.1" y="505.4" width="60.5" height="68.4" rx="20.2" fill="#fffbef" opacity="0.92"/><circle cx="474.4" cy="449.4" r="27.4" fill="#fffbef"/><rect x="444.2" y="478.2" width="60.5" height="68.4" rx="20.2" fill="#c9973e" opacity="0.92"/><circle cx="437.1" cy="371.4" r="27.4" fill="#f9edc8"/><rect x="406.9" y="400.2" width="60.5" height="68.4" rx="20.2" fill="#fffbef" opacity="0.92"/><circle cx="602.7" cy="320.6" r="27.4" fill="#fffbef"/><rect x="572.5" y="349.4" width="60.5" height="68.4" rx="20.2" fill="#c9973e" opacity="0.92"/><circle cx="805.6" cy="347.7" r="27.4" fill="#f9edc8"/><rect x="775.4" y="376.5" width="60.5" height="68.4" rx="20.2" fill="#fffbef" opacity="0.92"/><rect x="524.8" y="115.2" width="230.4" height="158.4" rx="14.4" fill="#fffbef" opacity="0.9"/><line x1="560.8" y1="158.4" x2="712" y2="158.4" stroke="#4f3613" stroke-width="8.64" opacity="0.5"/><line x1="560.8" y1="194.4" x2="683.2" y2="194.4" stroke="#c9973e" stroke-width="8.64" opacity="0.5"/><circle cx="640" cy="345.6" r="68.4" fill="rgba(0,0,0,0.45)" stroke="#fff" stroke-width="5.76"/><polygon points="622,315.36 622,375.84 673.12,345.6" fill="#fff"/><rect x="1121.6" y="36" width="122.4" height="54" rx="26.639999999999997" fill="rgba(0,0,0,0.62)"/><text x="1182.8" y="70.56" font-family="system-ui,sans-serif" font-size="27" font-weight="700" fill="#fff" text-anchor="middle">2:52</text>
+<rect x="0" y="518" width="1280" height="202" fill="url(#g34372b)"/>
+<text x="58" y="51" font-family="system-ui,-apple-system,sans-serif" font-size="18" font-weight="700" letter-spacing="2" fill="#38260c" opacity="0.62">DEMO VIDEO</text>
+<text x="58" y="664" font-family="system-ui,-apple-system,sans-serif" font-size="27" font-weight="700" fill="#ffffff">Crew Meeting</text>
+<text x="58" y="686" font-family="system-ui,-apple-system,sans-serif" font-size="18" fill="rgba(255,255,255,0.82)">20 June 2023 · DPI Seminar Room 1</text>
+</svg>

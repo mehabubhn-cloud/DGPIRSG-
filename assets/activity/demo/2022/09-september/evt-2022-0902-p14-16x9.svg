@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" role="img" aria-label="Orienteering">
+<defs>
+<linearGradient id="g26933" x1="0" y1="0" x2="0.4" y2="1">
+<stop offset="0%" stop-color="#fde4cf"/>
+<stop offset="68%" stop-color="#f4a261"/>
+<stop offset="100%" stop-color="#6c3b2a"/>
+</linearGradient>
+<linearGradient id="g26933b" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0%" stop-color="rgba(0,0,0,0)"/>
+<stop offset="100%" stop-color="rgba(0,0,0,0.58)"/>
+</linearGradient>
+</defs>
+<rect width="1280" height="720" fill="url(#g26933)"/>
+<circle cx="506.9" cy="177.0" r="72.0" fill="#fff8f0" opacity="0.65"/><circle cx="506.9" cy="177.0" r="115.2" fill="#fff8f0" opacity="0.18"/><path d="M0 441.632403691113 L281.6 283.23240369111295 L614.4 412.832403691113 L921.5999999999999 254.432403691113 L1280 398.432403691113 V720 H0 Z" fill="#f4a261" opacity="0.65"/><path d="M0 506.432403691113 Q512 412.832403691113 1280 513.632403691113 V720 H0 Z" fill="#6c3b2a"/><path d="M563.2 470.432403691113 Q793.6 556.832403691113 460.79999999999995 657.632403691113 T716.8000000000001 720" fill="none" stroke="#e9c46a" stroke-width="32.4" stroke-linecap="round" opacity="0.78"/><circle cx="596.8" cy="427.23240369111295" r="18.72" fill="#fff8f0"/><rect x="580.9599999999999" y="448.832403691113" width="31.68" height="61.2" rx="10.799999999999999" fill="#fff8f0"/><line x1="622" y1="441.632403691113" x2="636.4" y2="528.032403691113" stroke="#fff8f0" stroke-width="5.76"/><circle cx="676" cy="427.23240369111295" r="18.72" fill="#fff8f0"/><rect x="660.16" y="448.832403691113" width="31.68" height="61.2" rx="10.799999999999999" fill="#fff8f0"/><line x1="701.2" y1="441.632403691113" x2="715.6" y2="528.032403691113" stroke="#fff8f0" stroke-width="5.76"/>
+<rect x="0" y="518" width="1280" height="202" fill="url(#g26933b)"/>
+<text x="58" y="51" font-family="system-ui,-apple-system,sans-serif" font-size="18" font-weight="700" letter-spacing="2" fill="#3d2118" opacity="0.62">DEMO ILLUSTRATION</text>
+<text x="58" y="664" font-family="system-ui,-apple-system,sans-serif" font-size="27" font-weight="700" fill="#ffffff">Orienteering</text>
+<text x="58" y="686" font-family="system-ui,-apple-system,sans-serif" font-size="18" fill="rgba(255,255,255,0.82)">15 September 2022 · Botanical Garden Outer Loop (Demo)</text>
+</svg>

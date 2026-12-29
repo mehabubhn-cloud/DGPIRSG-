@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900" role="img" aria-label="First Aid Training">
+<defs>
+<linearGradient id="g19676" x1="0" y1="0" x2="0.4" y2="1">
+<stop offset="0%" stop-color="#caf0f8"/>
+<stop offset="68%" stop-color="#0096c7"/>
+<stop offset="100%" stop-color="#023e8a"/>
+</linearGradient>
+<linearGradient id="g19676b" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0%" stop-color="rgba(0,0,0,0)"/>
+<stop offset="100%" stop-color="rgba(0,0,0,0.58)"/>
+</linearGradient>
+</defs>
+<rect width="1200" height="900" fill="url(#g19676)"/>
+<circle cx="685.5" cy="247.1" r="90.0" fill="#f0fbff" opacity="0.65"/><circle cx="685.5" cy="247.1" r="144.0" fill="#f0fbff" opacity="0.18"/><path d="M0 590.489718966186 Q600 482.48971896618605 1200 590.489718966186 V900 H0 Z" fill="#023e8a" opacity="0.9"/><circle cx="339" cy="455.48971896618605" r="37.800000000000004" fill="#f0fbff" opacity="0.72"/><rect x="295.8" y="495.98971896618605" width="86.4" height="99" rx="27" fill="#0096c7" opacity="0.88"/><circle cx="469.5" cy="455.48971896618605" r="37.800000000000004" fill="#f0fbff" opacity="0.72"/><rect x="426.3" y="495.98971896618605" width="86.4" height="99" rx="27" fill="#0096c7" opacity="0.88"/><circle cx="600" cy="455.48971896618605" r="37.800000000000004" fill="#f0fbff" opacity="0.72"/><rect x="556.8" y="495.98971896618605" width="86.4" height="99" rx="27" fill="#0096c7" opacity="0.88"/><circle cx="730.5" cy="455.48971896618605" r="37.800000000000004" fill="#f0fbff" opacity="0.72"/><rect x="687.3" y="495.98971896618605" width="86.4" height="99" rx="27" fill="#0096c7" opacity="0.88"/><circle cx="861" cy="455.48971896618605" r="37.800000000000004" fill="#f0fbff" opacity="0.72"/><rect x="817.8" y="495.98971896618605" width="86.4" height="99" rx="27" fill="#0096c7" opacity="0.88"/><circle cx="366" cy="545.489718966186" r="39.599999999999994" fill="#f0fbff"/><rect x="321" y="588.6897189661861" width="90" height="108" rx="27" fill="#f0fbff" opacity="0.94"/><polygon points="343.5,590.489718966186 388.5,590.489718966186 366,639.989718966186" fill="#90e0ef"/><circle cx="483" cy="545.489718966186" r="39.599999999999994" fill="#f0fbff"/><rect x="438" y="588.6897189661861" width="90" height="108" rx="27" fill="#f0fbff" opacity="0.94"/><polygon points="460.5,590.489718966186 505.5,590.489718966186 483,639.989718966186" fill="#90e0ef"/><circle cx="600" cy="545.489718966186" r="39.599999999999994" fill="#f0fbff"/><rect x="555" y="588.6897189661861" width="90" height="108" rx="27" fill="#f0fbff" opacity="0.94"/><polygon points="577.5,590.489718966186 622.5,590.489718966186 600,639.989718966186" fill="#90e0ef"/><circle cx="717" cy="545.489718966186" r="39.599999999999994" fill="#f0fbff"/><rect x="672" y="588.6897189661861" width="90" height="108" rx="27" fill="#f0fbff" opacity="0.94"/><polygon points="694.5,590.489718966186 739.5,590.489718966186 717,639.989718966186" fill="#90e0ef"/><circle cx="834" cy="545.489718966186" r="39.599999999999994" fill="#f0fbff"/><rect x="789" y="588.6897189661861" width="90" height="108" rx="27" fill="#f0fbff" opacity="0.94"/><polygon points="811.5,590.489718966186 856.5,590.489718966186 834,639.989718966186" fill="#90e0ef"/>
+<rect x="0" y="648" width="1200" height="252" fill="url(#g19676b)"/>
+<text x="54" y="64" font-family="system-ui,-apple-system,sans-serif" font-size="23" font-weight="700" letter-spacing="2" fill="#072a40" opacity="0.62">DEMO ILLUSTRATION</text>
+<text x="54" y="829" font-family="system-ui,-apple-system,sans-serif" font-size="34" font-weight="700" fill="#ffffff">First Aid Training</text>
+<text x="54" y="858" font-family="system-ui,-apple-system,sans-serif" font-size="23" fill="rgba(255,255,255,0.82)">15 February 2024 · DPI Rover Den</text>
+</svg>

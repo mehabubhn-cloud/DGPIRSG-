@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1080" width="1080" height="1080" role="img" aria-label="Subunit Meeting">
+<defs>
+<linearGradient id="g8503" x1="0" y1="0" x2="0.4" y2="1">
+<stop offset="0%" stop-color="#fde4cf"/>
+<stop offset="68%" stop-color="#f4a261"/>
+<stop offset="100%" stop-color="#6c3b2a"/>
+</linearGradient>
+<linearGradient id="g8503b" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0%" stop-color="rgba(0,0,0,0)"/>
+<stop offset="100%" stop-color="rgba(0,0,0,0.58)"/>
+</linearGradient>
+</defs>
+<rect width="1080" height="1080" fill="url(#g8503)"/>
+<circle cx="400.7" cy="250.8" r="108.0" fill="#fff8f0" opacity="0.65"/><circle cx="400.7" cy="250.8" r="172.8" fill="#fff8f0" opacity="0.18"/><rect x="0" y="701.3383888833225" width="1080" height="378.6616111166775" fill="#6c3b2a" opacity="0.88"/><ellipse cx="540" cy="722.9383888833225" rx="388.8" ry="140.4" fill="#f4a261"/><ellipse cx="540" cy="701.3383888833225" rx="280.8" ry="91.80000000000001" fill="#e9c46a" opacity="0.85"/><circle cx="844.4" cy="634.1" r="41.0" fill="#fff8f0"/><rect x="799.0" y="677.3" width="90.7" height="102.6" rx="30.2" fill="#f4a261" opacity="0.92"/><circle cx="596.0" cy="710.4" r="41.0" fill="#fde4cf"/><rect x="550.6" y="753.6" width="90.7" height="102.6" rx="30.2" fill="#fff8f0" opacity="0.92"/><circle cx="291.6" cy="669.6" r="41.0" fill="#fff8f0"/><rect x="246.2" y="712.8" width="90.7" height="102.6" rx="30.2" fill="#f4a261" opacity="0.92"/><circle cx="235.6" cy="552.6" r="41.0" fill="#fde4cf"/><rect x="190.3" y="595.8" width="90.7" height="102.6" rx="30.2" fill="#fff8f0" opacity="0.92"/><circle cx="484.0" cy="476.3" r="41.0" fill="#fff8f0"/><rect x="438.7" y="519.5" width="90.7" height="102.6" rx="30.2" fill="#f4a261" opacity="0.92"/><circle cx="788.4" cy="517.1" r="41.0" fill="#fde4cf"/><rect x="743.0" y="560.3" width="90.7" height="102.6" rx="30.2" fill="#fff8f0" opacity="0.92"/><rect x="367.2" y="172.8" width="345.6" height="237.6" rx="21.6" fill="#fff8f0" opacity="0.9"/><line x1="421.2" y1="237.6" x2="648" y2="237.6" stroke="#6c3b2a" stroke-width="12.96" opacity="0.5"/><line x1="421.2" y1="291.6" x2="604.8" y2="291.6" stroke="#f4a261" stroke-width="12.96" opacity="0.5"/>
+<rect x="0" y="778" width="1080" height="302" fill="url(#g8503b)"/>
+<text x="49" y="75" font-family="system-ui,-apple-system,sans-serif" font-size="27" font-weight="700" letter-spacing="2" fill="#3d2118" opacity="0.62">DEMO ILLUSTRATION</text>
+<text x="49" y="997" font-family="system-ui,-apple-system,sans-serif" font-size="41" font-weight="700" fill="#ffffff">Subunit Meeting</text>
+<text x="49" y="1030" font-family="system-ui,-apple-system,sans-serif" font-size="27" fill="rgba(255,255,255,0.82)">17 March 2023 · DPI Shade Pavilion</text>
+</svg>

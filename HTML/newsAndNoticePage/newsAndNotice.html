@@ -1,0 +1,514 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>DGPIRS | Notice &amp; News</title>
+    <link rel="stylesheet" href="../../style/CssComponent/header.css" />
+    <link rel="stylesheet" href="../../style/CssComponent/footer.css" />
+    <link rel="stylesheet" href="../../style/main.css" />
+    <link rel="stylesheet" href="../../style/newsAndNortics/pageFX.css" />
+    <link rel="stylesheet" href="../../style/newsAndNortics/moodStage.css" />
+    <link
+      rel="stylesheet"
+      href="../../style/newsAndNortics/newsAndNotices.css"
+    />
+  </head>
+  <body data-page="notices">
+    <header id="mainHeader"></header>
+
+    <!-- Floating header live search (notice + news) -->
+    <section
+      class="header-notice-search"
+      id="headerNoticeSearchSection"
+      aria-label="Live search results"
+      hidden
+    >
+      <div class="header-search-dropdown">
+        <div class="header-search-dropdown-head">
+          <div class="header-search-dropdown-title">
+            <span class="header-search-kicker">Search notices &amp; news</span>
+            <p id="headerSearchSummary">Matching results</p>
+          </div>
+          <div class="header-search-dropdown-actions">
+            <span class="header-search-count" id="headerSearchCount">0</span>
+            <button
+              type="button"
+              class="header-search-close"
+              id="closeHeaderSearch"
+              aria-label="Close search results"
+            >
+              &times;
+            </button>
+          </div>
+        </div>
+
+        <div
+          class="header-search-scope"
+          role="radiogroup"
+          aria-label="Search in"
+        >
+          <button
+            type="button"
+            role="radio"
+            aria-checked="true"
+            data-hscope="all"
+            class="on"
+          >
+            All
+          </button>
+          <button
+            type="button"
+            role="radio"
+            aria-checked="false"
+            data-hscope="notice"
+          >
+            Notice
+          </button>
+          <button
+            type="button"
+            role="radio"
+            aria-checked="false"
+            data-hscope="news"
+          >
+            News
+          </button>
+        </div>
+
+        <div
+          class="header-search-stack"
+          id="headerSearchResults"
+          role="list"
+        ></div>
+
+        <div class="header-search-empty" id="headerSearchEmpty" hidden>
+          <p>Nothing matches. Try another title, category or tag.</p>
+        </div>
+
+        <div class="header-search-dropdown-foot" id="headerSearchFooter">
+          <button
+            type="button"
+            class="header-search-apply-btn"
+            id="headerSearchApplyToBoard"
+          >
+            Show all results on the board &rarr;
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <main class="nn-page" id="noticePage">
+      <!-- 01 HERO -->
+      <section class="nnHero" data-hero aria-labelledby="noticeIntroTitle">
+        <div class="nnHeroText">
+          <span class="nnEyebrow">DPI Rover Scout Group</span>
+          <h1 id="noticeIntroTitle">Notice <span>&amp;</span> News Center</h1>
+          <p>
+            Official announcements, urgent duty calls and upcoming programs in
+            one place, with the stories of what the group has done.
+          </p>
+          <div class="nnHeroBtns">
+            <a class="nnBtn nnBtnSolid" href="#noticeBoard">Open the board</a>
+            <a class="nnBtn nnBtnGhost" href="#nnSpot">See the spotlight</a>
+          </div>
+        </div>
+
+        <div class="nnHeroArt" data-par="0.12" aria-hidden="true">
+          <svg viewBox="0 0 420 340">
+            <g class="artBell">
+              <path
+                class="aFill"
+                d="M210 40c-48 0-84 36-84 86v62l-26 40h220l-26-40v-62c0-50-36-86-84-86z"
+              />
+              <path class="aGold" d="M178 248a32 32 0 0 0 64 0z" />
+              <circle class="aGold" cx="210" cy="34" r="12" />
+              <path class="aLine" d="M160 118q20-44 62-50" />
+            </g>
+            <g class="artPaper">
+              <rect
+                class="aPaper"
+                x="250"
+                y="150"
+                width="150"
+                height="150"
+                rx="14"
+              />
+              <rect
+                class="aGold"
+                x="268"
+                y="172"
+                width="64"
+                height="48"
+                rx="6"
+              />
+              <path
+                class="aLine"
+                d="M344 178h38M344 196h38M344 214h30M268 244h114M268 262h114M268 280h80"
+              />
+            </g>
+            <g class="artDots">
+              <circle cx="62" cy="86" r="6" />
+              <circle cx="360" cy="70" r="5" />
+              <circle cx="46" cy="250" r="4" />
+              <circle cx="330" cy="318" r="5" />
+            </g>
+            <g class="artRings">
+              <circle cx="210" cy="140" r="150" />
+              <circle cx="210" cy="140" r="196" />
+            </g>
+          </svg>
+        </div>
+
+        <ul class="nnStats" aria-label="Overview">
+          <li>
+            <span class="nnStatIcon">▤</span>
+            <div>
+              <strong id="activeNoticeCount">0</strong
+              ><small>Active notices</small>
+            </div>
+          </li>
+          <li>
+            <span class="nnStatIcon">◷</span>
+            <div>
+              <strong id="upcomingEventCount">0</strong
+              ><small>Upcoming programs</small>
+            </div>
+          </li>
+          <li class="isUrgent">
+            <span class="nnStatIcon">!</span>
+            <div>
+              <strong id="urgentNoticeCount">0</strong
+              ><small>Urgent notices</small>
+            </div>
+          </li>
+          <li>
+            <span class="nnStatIcon">✦</span>
+            <div>
+              <strong id="newsCount">0</strong><small>News stories</small>
+            </div>
+          </li>
+        </ul>
+      </section>
+
+      <!-- 02 LIVE TICKER -->
+      <section
+        class="nnTicker"
+        id="nnTicker"
+        aria-label="Latest updates"
+        hidden
+      >
+        <span class="nnTickLabel"><i></i>Live</span>
+        <div class="nnTickView">
+          <div class="nnTickTrack" id="nnTickTrack"></div>
+        </div>
+      </section>
+
+      <!-- 03 SPOTLIGHT -->
+      <section class="nnSpot" id="nnSpot" aria-label="Spotlight" hidden>
+        <div class="nnSpotHead">
+          <span class="nnEyebrow">Spotlight</span>
+          <div class="nnSpotNav">
+            <button type="button" id="spotPrev" aria-label="Previous">‹</button>
+            <div class="nnSpotDots" id="spotDots"></div>
+            <button type="button" id="spotNext" aria-label="Next">›</button>
+          </div>
+        </div>
+        <div class="nnSpotStage" id="spotStage"></div>
+      </section>
+
+      <!-- 04 BOARD -->
+      <section class="nnBoard" id="noticeBoard">
+        <div class="nnBoardHead" data-reveal>
+          <span class="nnEyebrow">Stay informed</span>
+          <h2>The Rover Board</h2>
+          <p>
+            Pick a day on the calendar to see every notice and news story from
+            that date.
+          </p>
+        </div>
+
+        <section
+          class="nnControl"
+          id="noticeControlPanel"
+          aria-label="Search and filter"
+          data-reveal
+        >
+          <div class="nnSearchRow">
+            <div class="nnSearch">
+              <label for="noticeSearchInput" class="sr-only"
+                >Search notices and news</label
+              >
+              <span class="nnSearchIcon" aria-hidden="true">⌕</span>
+              <input
+                type="search"
+                id="noticeSearchInput"
+                placeholder="Search notices, news, tags or venues..."
+                autocomplete="off"
+              />
+              <button
+                type="button"
+                id="clearNoticeSearch"
+                aria-label="Clear search"
+                hidden
+              >
+                &times;
+              </button>
+            </div>
+            <div class="nnScope" role="radiogroup" aria-label="Show">
+              <button
+                type="button"
+                role="radio"
+                aria-checked="true"
+                data-scope="all"
+                class="on"
+              >
+                All
+              </button>
+              <button
+                type="button"
+                role="radio"
+                aria-checked="false"
+                data-scope="notice"
+              >
+                Notice
+              </button>
+              <button
+                type="button"
+                role="radio"
+                aria-checked="false"
+                data-scope="news"
+              >
+                News
+              </button>
+            </div>
+          </div>
+
+          <div class="nnFilters">
+            <label class="nnF"
+              ><span>Category</span>
+              <select id="noticeCategoryFilter">
+                <option value="all">All categories</option>
+                <option value="CREW_MEETING">Crew meeting</option>
+                <option value="TRAINING">Training</option>
+                <option value="COMMUNITY_SERVICE">Community service</option>
+                <option value="COMPETITION">Competition</option>
+                <option value="CAMPUS">Campus</option>
+                <option value="ADMINISTRATIVE">Administrative</option>
+                <option value="DUTY">Duty</option>
+                <option value="CAMP">Camp</option>
+                <option value="ACHIEVEMENT">Achievement</option>
+                <option value="GENERAL">General</option>
+                <option value="EMERGENCY">Emergency</option>
+              </select>
+            </label>
+            <label class="nnF"
+              ><span>Priority <em>notices</em></span>
+              <select id="noticePriorityFilter">
+                <option value="all">All priorities</option>
+                <option value="LOW">Low</option>
+                <option value="NORMAL">Normal</option>
+                <option value="HIGH">High</option>
+                <option value="URGENT">Urgent</option>
+              </select>
+            </label>
+            <label class="nnF"
+              ><span>Type <em>notices</em></span>
+              <select id="noticeTypeFilter">
+                <option value="all">All types</option>
+                <option value="ANNOUNCEMENT">Announcement</option>
+                <option value="EVENT">Event</option>
+                <option value="DUTY">Duty</option>
+                <option value="TRAINING">Training</option>
+              </select>
+            </label>
+            <label class="nnF"
+              ><span>Date</span>
+              <select id="noticeDateFilter">
+                <option value="all">All dates</option>
+                <option value="upcoming">Upcoming</option>
+                <option value="today">Today</option>
+                <option value="past">Previous</option>
+              </select>
+            </label>
+          </div>
+
+          <div class="nnFilterFoot">
+            <span id="noticeActiveFilterSummary">Showing everything</span>
+            <button type="button" id="clearNoticeFilters" class="nnReset">
+              Reset filters
+            </button>
+          </div>
+        </section>
+
+        <div class="nnDayBar" id="nnDayBar" hidden>
+          <div>
+            <strong id="nnDayTitle"></strong><span id="nnDaySub"></span>
+          </div>
+          <button type="button" id="clearCalendarDate">Clear date</button>
+        </div>
+
+        <div
+          class="nnPanelTabs"
+          id="nnPanelTabs"
+          role="tablist"
+          aria-label="Choose list"
+        >
+          <button
+            type="button"
+            role="tab"
+            data-ptab="notice"
+            class="on"
+            aria-selected="true"
+          >
+            Notices <b id="tabNoticeCount">0</b>
+          </button>
+          <button
+            type="button"
+            role="tab"
+            data-ptab="news"
+            aria-selected="false"
+          >
+            News <b id="tabNewsCount">0</b>
+          </button>
+        </div>
+
+        <div class="nnLayout" id="nnLayout" data-scope="all" data-ptab="notice">
+          <!-- CALENDAR -->
+          <aside class="nnCal" data-reveal data-tilt="2.2">
+            <div class="nnPanelHead">
+              <div>
+                <span class="nnEyebrow">Schedule</span>
+                <h3>Calendar</h3>
+              </div>
+            </div>
+            <div class="nnCalNav">
+              <button
+                type="button"
+                id="calendarPreviousMonth"
+                aria-label="Previous month"
+              >
+                &larr;
+              </button>
+              <h4 id="calendarMonthLabel">December 2026</h4>
+              <button
+                type="button"
+                id="calendarNextMonth"
+                aria-label="Next month"
+              >
+                &rarr;
+              </button>
+            </div>
+            <button type="button" id="calendarTodayButton" class="nnTodayBtn">
+              Today
+            </button>
+            <div class="nnLegend">
+              <span><i class="dot normal"></i>Normal</span>
+              <span><i class="dot high"></i>High</span>
+              <span><i class="dot urgent"></i>Urgent</span>
+              <span><i class="dot news"></i>News</span>
+            </div>
+            <div class="nnCalGrid">
+              <div class="calendar-weekdays">
+                <span>Sun</span><span>Mon</span><span>Tue</span><span>Wed</span
+                ><span>Thu</span><span>Fri</span><span>Sat</span>
+              </div>
+              <div class="calendar-days" id="noticeCalendarDays"></div>
+            </div>
+            <div class="nnCalInfo">
+              <p id="calendarSelectionMessage">
+                Select a date to see its notices and news.
+              </p>
+            </div>
+          </aside>
+
+          <!-- NOTICES -->
+          <section
+            class="nnPanel nnNotices"
+            id="noticePanel"
+            aria-labelledby="noticeListTitle"
+          >
+            <div class="nnPanelHead">
+              <div>
+                <span class="nnEyebrow">Official</span>
+                <h3 id="noticeListTitle">Notices</h3>
+                <p id="noticeListDescription">
+                  Announcements and programs from the group.
+                </p>
+              </div>
+              <span class="nnCount" id="noticeResultCount">0 notices</span>
+            </div>
+            <div class="nnTabs" role="tablist">
+              <button
+                type="button"
+                class="active"
+                id="publishedNoticesTab"
+                data-notice-view="published"
+                role="tab"
+                aria-selected="true"
+              >
+                Active
+              </button>
+              <button
+                type="button"
+                id="archivedNoticesTab"
+                data-notice-view="archived"
+                role="tab"
+                aria-selected="false"
+              >
+                Archive
+              </button>
+            </div>
+            <div class="nnList" id="noticeList"></div>
+            <div class="nnMore">
+              <button type="button" id="loadMoreNotices" class="nnMoreBtn">
+                Load more notices
+              </button>
+            </div>
+            <div class="nnEmpty" id="noticeEmptyState" hidden>
+              <div class="nnEmptyArt" aria-hidden="true">◌</div>
+              <h4>No notices found</h4>
+              <p>Nothing matches the current search, date or filters.</p>
+              <button type="button" id="emptyStateResetFilters">
+                Reset filters
+              </button>
+            </div>
+          </section>
+
+          <!-- NEWS -->
+          <section
+            class="nnPanel nnNews"
+            id="newsPanel"
+            aria-labelledby="newsListTitle"
+          >
+            <div class="nnPanelHead">
+              <div>
+                <span class="nnEyebrow">Stories</span>
+                <h3 id="newsListTitle">News</h3>
+                <p>What the group has been up to, told with photos.</p>
+              </div>
+              <span class="nnCount" id="newsResultCount">0 stories</span>
+            </div>
+            <div class="nnList nnNewsList" id="newsList"></div>
+            <div class="nnMore">
+              <button type="button" id="loadMoreNews" class="nnMoreBtn">
+                Load more stories
+              </button>
+            </div>
+            <div class="nnEmpty" id="newsEmptyState" hidden>
+              <div class="nnEmptyArt" aria-hidden="true">◌</div>
+              <h4>No news found</h4>
+              <p>No stories match the current search, date or filters.</p>
+              <button type="button" id="newsEmptyReset">Reset filters</button>
+            </div>
+          </section>
+        </div>
+      </section>
+    </main>
+
+    <footer id="mainFooter"></footer>
+    <script
+      type="module"
+      src="../../scripts/newsAndNotice/newsAndNotice.js"
+    ></script>
+  </body>
+</html>

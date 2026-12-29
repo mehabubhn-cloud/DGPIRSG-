@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Polls and Suggestions | DGPIRS Rover Hub</title>
+    <link rel="stylesheet" href="../../style/main.css" />
+    <link rel="stylesheet" href="../../style/CssComponent/header.css" />
+    <link rel="stylesheet" href="../../style/CssComponent/footer.css" />
+    <link rel="stylesheet" href="../../style/pollsPage/polls.css" />
+    <link rel="stylesheet" href="../../style/pollsPage/pollsTheme.css" />
+  </head>
+  <body data-page="polls">
+    <header id="mainHeader"></header>
+
+    <main id="pollsPage">
+      <section class="pgHero">
+        <p class="pgKicker">Demo data · nothing is sent</p>
+        <h1>Polls and suggestions</h1>
+        <p class="pgLead">
+          Gather round the fire. Vote on what comes next, or share your own
+          idea.
+        </p>
+        <p class="pgWho" id="pgWho"></p>
+      </section>
+
+      <div class="pgDock">
+        <div class="pgTabs" role="tablist" aria-label="Section">
+          <button
+            type="button"
+            role="tab"
+            id="tab-polls"
+            data-tab="polls"
+            aria-controls="panel-polls"
+            aria-selected="true"
+          >
+            Polls
+          </button>
+          <button
+            type="button"
+            role="tab"
+            id="tab-ideas"
+            data-tab="ideas"
+            aria-controls="panel-ideas"
+            aria-selected="false"
+          >
+            Suggestions
+          </button>
+        </div>
+        <button
+          type="button"
+          class="pgSwitch"
+          id="pgSwitch"
+          role="switch"
+          aria-checked="true"
+        >
+          <span>Theme</span><i></i>
+        </button>
+      </div>
+
+      <section
+        class="pgPanel"
+        id="panel-polls"
+        role="tabpanel"
+        aria-labelledby="tab-polls"
+      >
+        <h2 class="pgTitle">Open now</h2>
+        <div class="pgPolls" id="pgOpen"></div>
+        <h2 class="pgTitle">Closed polls</h2>
+        <div class="pgPolls" id="pgClosed"></div>
+      </section>
+
+      <section
+        class="pgPanel"
+        id="panel-ideas"
+        role="tabpanel"
+        aria-labelledby="tab-ideas"
+        hidden
+      >
+        <div class="pgComposer pgReveal" id="pgComposer"></div>
+        <div class="pgBoard">
+          <div class="pgTools">
+            <div class="pgSort" id="pgSort" role="group" aria-label="Order">
+              <button type="button" data-sort="votes" aria-pressed="true">
+                Most upvoted
+              </button>
+              <button type="button" data-sort="date" aria-pressed="false">
+                Newest
+              </button>
+            </div>
+            <select id="pgCategory" aria-label="Category">
+              <option value="">All categories</option>
+            </select>
+          </div>
+          <ul class="pgIdeas" id="pgIdeas"></ul>
+          <p class="pgEmpty" id="pgEmpty" hidden>
+            No idea in this category yet. Be the first.
+          </p>
+        </div>
+      </section>
+
+      <p class="pgToast" id="pgToast" role="status"></p>
+    </main>
+
+    <footer id="footer"></footer>
+    <script type="module" src="../../scripts/pollsPage/pollsTheme.js"></script>
+    <script type="module" src="../../scripts/pollsPage/polls.js"></script>
+  </body>
+</html>

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1200" width="800" height="1200" role="img" aria-label="Dhaka District Rover Quiz &amp; ">
+<defs>
+<linearGradient id="g84313" x1="0" y1="0" x2="0.4" y2="1">
+<stop offset="0%" stop-color="#fde4cf"/>
+<stop offset="68%" stop-color="#f4a261"/>
+<stop offset="100%" stop-color="#6c3b2a"/>
+</linearGradient>
+<linearGradient id="g84313b" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0%" stop-color="rgba(0,0,0,0)"/>
+<stop offset="100%" stop-color="rgba(0,0,0,0.58)"/>
+</linearGradient>
+</defs>
+<rect width="800" height="1200" fill="url(#g84313)"/>
+<circle cx="570.4" cy="278.9" r="80.0" fill="#fff8f0" opacity="0.65"/><circle cx="570.4" cy="278.9" r="128.0" fill="#fff8f0" opacity="0.18"/><path d="M0 746.4133210778236 Q400 650.4133210778236 800 746.4133210778236 V1200 H0 Z" fill="#6c3b2a" opacity="0.9"/><circle cx="168.00000000000003" cy="626.4133210778236" r="33.6" fill="#fff8f0" opacity="0.72"/><rect x="129.60000000000002" y="662.4133210778236" width="76.8" height="88" rx="24" fill="#f4a261" opacity="0.88"/><circle cx="284" cy="626.4133210778236" r="33.6" fill="#fff8f0" opacity="0.72"/><rect x="245.6" y="662.4133210778236" width="76.8" height="88" rx="24" fill="#f4a261" opacity="0.88"/><circle cx="400" cy="626.4133210778236" r="33.6" fill="#fff8f0" opacity="0.72"/><rect x="361.6" y="662.4133210778236" width="76.8" height="88" rx="24" fill="#f4a261" opacity="0.88"/><circle cx="516" cy="626.4133210778236" r="33.6" fill="#fff8f0" opacity="0.72"/><rect x="477.6" y="662.4133210778236" width="76.8" height="88" rx="24" fill="#f4a261" opacity="0.88"/><circle cx="632" cy="626.4133210778236" r="33.6" fill="#fff8f0" opacity="0.72"/><rect x="593.6" y="662.4133210778236" width="76.8" height="88" rx="24" fill="#f4a261" opacity="0.88"/><circle cx="192" cy="706.4133210778236" r="35.199999999999996" fill="#fff8f0"/><rect x="152" y="744.8133210778236" width="80" height="96" rx="24" fill="#fff8f0" opacity="0.94"/><polygon points="172,746.4133210778236 212,746.4133210778236 192,790.4133210778236" fill="#e9c46a"/><circle cx="296" cy="706.4133210778236" r="35.199999999999996" fill="#fff8f0"/><rect x="256" y="744.8133210778236" width="80" height="96" rx="24" fill="#fff8f0" opacity="0.94"/><polygon points="276,746.4133210778236 316,746.4133210778236 296,790.4133210778236" fill="#e9c46a"/><circle cx="400" cy="706.4133210778236" r="35.199999999999996" fill="#fff8f0"/><rect x="360" y="744.8133210778236" width="80" height="96" rx="24" fill="#fff8f0" opacity="0.94"/><polygon points="380,746.4133210778236 420,746.4133210778236 400,790.4133210778236" fill="#e9c46a"/><circle cx="504" cy="706.4133210778236" r="35.199999999999996" fill="#fff8f0"/><rect x="464" y="744.8133210778236" width="80" height="96" rx="24" fill="#fff8f0" opacity="0.94"/><polygon points="484,746.4133210778236 524,746.4133210778236 504,790.4133210778236" fill="#e9c46a"/><circle cx="608" cy="706.4133210778236" r="35.199999999999996" fill="#fff8f0"/><rect x="568" y="744.8133210778236" width="80" height="96" rx="24" fill="#fff8f0" opacity="0.94"/><polygon points="588,746.4133210778236 628,746.4133210778236 608,790.4133210778236" fill="#e9c46a"/>
+<rect x="0" y="864" width="800" height="336" fill="url(#g84313b)"/>
+<text x="36" y="78" font-family="system-ui,-apple-system,sans-serif" font-size="20" font-weight="700" letter-spacing="2" fill="#3d2118" opacity="0.62">DEMO ILLUSTRATION</text>
+<text x="36" y="1116" font-family="system-ui,-apple-system,sans-serif" font-size="30" font-weight="700" fill="#ffffff">Dhaka District Rover Quiz &amp; </text>
+<text x="36" y="1141" font-family="system-ui,-apple-system,sans-serif" font-size="20" fill="rgba(255,255,255,0.82)">14 November 2026 · DPI Seminar Room 2</text>
+</svg>

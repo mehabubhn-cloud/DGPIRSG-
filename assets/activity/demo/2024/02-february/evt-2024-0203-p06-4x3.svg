@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900" role="img" aria-label="Day Hike">
+<defs>
+<linearGradient id="g7048" x1="0" y1="0" x2="0.4" y2="1">
+<stop offset="0%" stop-color="#fde4cf"/>
+<stop offset="68%" stop-color="#f4a261"/>
+<stop offset="100%" stop-color="#6c3b2a"/>
+</linearGradient>
+<linearGradient id="g7048b" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0%" stop-color="rgba(0,0,0,0)"/>
+<stop offset="100%" stop-color="rgba(0,0,0,0.58)"/>
+</linearGradient>
+</defs>
+<rect width="1200" height="900" fill="url(#g7048)"/>
+<circle cx="714.8" cy="312.4" r="90.0" fill="#fff8f0" opacity="0.65"/><circle cx="714.8" cy="312.4" r="144.0" fill="#fff8f0" opacity="0.18"/><path d="M0 627.3801277019083 Q600 519.3801277019083 1200 627.3801277019083 V900 H0 Z" fill="#6c3b2a" opacity="0.9"/><circle cx="339" cy="492.38012770190835" r="37.800000000000004" fill="#fff8f0" opacity="0.72"/><rect x="295.8" y="532.8801277019083" width="86.4" height="99" rx="27" fill="#f4a261" opacity="0.88"/><circle cx="469.5" cy="492.38012770190835" r="37.800000000000004" fill="#fff8f0" opacity="0.72"/><rect x="426.3" y="532.8801277019083" width="86.4" height="99" rx="27" fill="#f4a261" opacity="0.88"/><circle cx="600" cy="492.38012770190835" r="37.800000000000004" fill="#fff8f0" opacity="0.72"/><rect x="556.8" y="532.8801277019083" width="86.4" height="99" rx="27" fill="#f4a261" opacity="0.88"/><circle cx="730.5" cy="492.38012770190835" r="37.800000000000004" fill="#fff8f0" opacity="0.72"/><rect x="687.3" y="532.8801277019083" width="86.4" height="99" rx="27" fill="#f4a261" opacity="0.88"/><circle cx="861" cy="492.38012770190835" r="37.800000000000004" fill="#fff8f0" opacity="0.72"/><rect x="817.8" y="532.8801277019083" width="86.4" height="99" rx="27" fill="#f4a261" opacity="0.88"/><circle cx="366" cy="582.3801277019083" r="39.599999999999994" fill="#fff8f0"/><rect x="321" y="625.5801277019084" width="90" height="108" rx="27" fill="#fff8f0" opacity="0.94"/><polygon points="343.5,627.3801277019083 388.5,627.3801277019083 366,676.8801277019083" fill="#e9c46a"/><circle cx="483" cy="582.3801277019083" r="39.599999999999994" fill="#fff8f0"/><rect x="438" y="625.5801277019084" width="90" height="108" rx="27" fill="#fff8f0" opacity="0.94"/><polygon points="460.5,627.3801277019083 505.5,627.3801277019083 483,676.8801277019083" fill="#e9c46a"/><circle cx="600" cy="582.3801277019083" r="39.599999999999994" fill="#fff8f0"/><rect x="555" y="625.5801277019084" width="90" height="108" rx="27" fill="#fff8f0" opacity="0.94"/><polygon points="577.5,627.3801277019083 622.5,627.3801277019083 600,676.8801277019083" fill="#e9c46a"/><circle cx="717" cy="582.3801277019083" r="39.599999999999994" fill="#fff8f0"/><rect x="672" y="625.5801277019084" width="90" height="108" rx="27" fill="#fff8f0" opacity="0.94"/><polygon points="694.5,627.3801277019083 739.5,627.3801277019083 717,676.8801277019083" fill="#e9c46a"/><circle cx="834" cy="582.3801277019083" r="39.599999999999994" fill="#fff8f0"/><rect x="789" y="625.5801277019084" width="90" height="108" rx="27" fill="#fff8f0" opacity="0.94"/><polygon points="811.5,627.3801277019083 856.5,627.3801277019083 834,676.8801277019083" fill="#e9c46a"/>
+<rect x="0" y="648" width="1200" height="252" fill="url(#g7048b)"/>
+<text x="54" y="64" font-family="system-ui,-apple-system,sans-serif" font-size="23" font-weight="700" letter-spacing="2" fill="#3d2118" opacity="0.62">DEMO ILLUSTRATION</text>
+<text x="54" y="829" font-family="system-ui,-apple-system,sans-serif" font-size="34" font-weight="700" fill="#ffffff">Day Hike</text>
+<text x="54" y="858" font-family="system-ui,-apple-system,sans-serif" font-size="23" fill="rgba(255,255,255,0.82)">23 February 2024 · Savar Heritage Trail (Demo)</text>
+</svg>

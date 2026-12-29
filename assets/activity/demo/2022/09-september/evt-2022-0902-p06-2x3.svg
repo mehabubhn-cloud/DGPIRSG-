@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1200" width="800" height="1200" role="img" aria-label="Orienteering">
+<defs>
+<linearGradient id="g62532" x1="0" y1="0" x2="0.4" y2="1">
+<stop offset="0%" stop-color="#d7e8fb"/>
+<stop offset="68%" stop-color="#4f86c6"/>
+<stop offset="100%" stop-color="#1d3557"/>
+</linearGradient>
+<linearGradient id="g62532b" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0%" stop-color="rgba(0,0,0,0)"/>
+<stop offset="100%" stop-color="rgba(0,0,0,0.58)"/>
+</linearGradient>
+</defs>
+<rect width="800" height="1200" fill="url(#g62532)"/>
+<circle cx="444.3" cy="257.3" r="80.0" fill="#f4f9ff" opacity="0.65"/><circle cx="444.3" cy="257.3" r="128.0" fill="#f4f9ff" opacity="0.18"/><rect x="0" y="810.0482614785433" width="800" height="413.9517385214567" fill="#1d3557" opacity="0.9"/><line x1="288" y1="264" x2="160" y2="882.0482614785433" stroke="#8d6e63" stroke-width="19.2" stroke-linecap="round"/><line x1="288" y1="264" x2="416" y2="882.0482614785433" stroke="#a1887f" stroke-width="19.2" stroke-linecap="round"/><line x1="288" y1="264" x2="296" y2="906.0482614785433" stroke="#6d4c41" stroke-width="17.599999999999998" stroke-linecap="round"/><circle cx="288" cy="280" r="32" fill="none" stroke="#f4d35e" stroke-width="14.399999999999999"/><circle cx="524" cy="528" r="64" fill="none" stroke="#f4f9ff" stroke-width="17.599999999999998"/><circle cx="628" cy="528" r="64" fill="none" stroke="#f4d35e" stroke-width="17.599999999999998"/>
+<rect x="0" y="864" width="800" height="336" fill="url(#g62532b)"/>
+<text x="36" y="78" font-family="system-ui,-apple-system,sans-serif" font-size="20" font-weight="700" letter-spacing="2" fill="#102542" opacity="0.62">DEMO ILLUSTRATION</text>
+<text x="36" y="1116" font-family="system-ui,-apple-system,sans-serif" font-size="30" font-weight="700" fill="#ffffff">Orienteering</text>
+<text x="36" y="1141" font-family="system-ui,-apple-system,sans-serif" font-size="20" fill="rgba(255,255,255,0.82)">15 September 2022 · Botanical Garden Outer Loop (Demo)</text>
+</svg>

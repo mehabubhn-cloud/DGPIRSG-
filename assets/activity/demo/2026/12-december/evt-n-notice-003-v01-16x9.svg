@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" role="img" aria-label="First Aid &amp; CPR">
+<defs>
+<linearGradient id="g90817" x1="0" y1="0" x2="0.4" y2="1">
+<stop offset="0%" stop-color="#d7e8fb"/>
+<stop offset="68%" stop-color="#4f86c6"/>
+<stop offset="100%" stop-color="#1d3557"/>
+</linearGradient>
+<linearGradient id="g90817b" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0%" stop-color="rgba(0,0,0,0)"/>
+<stop offset="100%" stop-color="rgba(0,0,0,0.58)"/>
+</linearGradient>
+</defs>
+<rect width="1280" height="720" fill="url(#g90817)"/>
+<circle cx="332.5" cy="212.3" r="72.0" fill="#f4f9ff" opacity="0.65"/><circle cx="332.5" cy="212.3" r="115.2" fill="#f4f9ff" opacity="0.18"/><rect x="0" y="472.29179182201625" width="1280" height="283.70820817798375" fill="#1d3557" opacity="0.88"/><rect x="575.2" y="172.79999999999998" width="129.6" height="43.199999999999996" rx="14.4" fill="none" stroke="#f4f9ff" stroke-width="15.84"/><rect x="481.6" y="208.79999999999998" width="316.8" height="244.8" rx="28.8" fill="#f4f9ff" opacity="0.95"/><rect x="607.6" y="257.76" width="64.8" height="146.88" rx="8.64" fill="#e63946"/><rect x="566.56" y="298.8" width="146.88" height="64.8" rx="8.64" fill="#e63946"/><path d="M102.4 443.49179182201624 H510.4 L553.6 393.09179182201626 L604 479.49179182201624 L654.4 421.8917918220163 H1177.6000000000001" fill="none" stroke="#f4d35e" stroke-width="8.64" opacity="0.75"/><circle cx="640" cy="345.6" r="68.4" fill="rgba(0,0,0,0.45)" stroke="#fff" stroke-width="5.76"/><polygon points="622,315.36 622,375.84 673.12,345.6" fill="#fff"/><rect x="1121.6" y="36" width="122.4" height="54" rx="26.639999999999997" fill="rgba(0,0,0,0.62)"/><text x="1182.8" y="70.56" font-family="system-ui,sans-serif" font-size="27" font-weight="700" fill="#fff" text-anchor="middle">1:19</text>
+<rect x="0" y="518" width="1280" height="202" fill="url(#g90817b)"/>
+<text x="58" y="51" font-family="system-ui,-apple-system,sans-serif" font-size="18" font-weight="700" letter-spacing="2" fill="#102542" opacity="0.62">DEMO VIDEO</text>
+<text x="58" y="664" font-family="system-ui,-apple-system,sans-serif" font-size="27" font-weight="700" fill="#ffffff">First Aid &amp; CPR</text>
+<text x="58" y="686" font-family="system-ui,-apple-system,sans-serif" font-size="18" fill="rgba(255,255,255,0.82)">5 December 2026 · DPI Central Auditorium</text>
+</svg>

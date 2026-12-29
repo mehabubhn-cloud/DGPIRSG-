@@ -1,0 +1,319 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Activity &amp; Gallery | DGPIRS Rover Scout Hub</title>
+    <meta
+      name="description"
+      content="Events, programmes and photo archive of Dhaka Polytechnic Institute Rover Scout Group."
+    />
+    <link rel="stylesheet" href="../../style/main.css" />
+    <link rel="stylesheet" href="../../style/CssComponent/header.css" />
+    <link rel="stylesheet" href="../../style/CssComponent/footer.css" />
+    <link rel="stylesheet" href="../../style/activityPage/activity.css" />
+    <link rel="stylesheet" href="../../style/activityPage/activityFX.css" />
+    <link rel="stylesheet" href="../../style/activityPage/activityTheme.css" />
+  </head>
+  <body data-page="activities">
+    <header id="mainHeader"></header>
+
+    <main class="activity-page" id="activityPage">
+      <section class="actHero" id="top">
+        <div class="actHeroText">
+          <p class="eyebrow">Activity &amp; Gallery</p>
+          <h1>
+            Every camp, clean-up and crew night, <em>kept in one place.</em>
+          </h1>
+          <p class="lead">
+            Browse the calendar, wander the photo tree, or jump to a year. Click
+            any photo for the full story behind it.
+          </p>
+          <div class="heroBtns">
+            <a class="btn btnSolid" href="#calendar">Open the calendar</a>
+            <a class="btn btnGhost" href="#gallery">Jump to gallery</a>
+          </div>
+        </div>
+        <div class="actHeroArt" aria-hidden="true"></div>
+        <div class="actDeco" aria-hidden="true">
+          <svg viewBox="0 0 48 48">
+            <rect x="5" y="14" width="38" height="26" rx="5" />
+            <circle cx="24" cy="27" r="8" />
+            <path d="M16 14l3-6h10l3 6" />
+          </svg>
+          <svg viewBox="0 0 48 48">
+            <path d="M4 40L24 8l20 32z" />
+            <path d="M24 8v32M14 40l10-14 10 14" />
+          </svg>
+          <svg viewBox="0 0 48 48">
+            <circle cx="24" cy="24" r="18" />
+            <path d="M24 10l4 14-4 14-4-14z" />
+          </svg>
+          <svg viewBox="0 0 48 48">
+            <rect x="6" y="8" width="36" height="32" rx="3" />
+            <path
+              d="M6 16h36M6 32h36M14 8v8M24 8v8M34 8v8M14 32v8M24 32v8M34 32v8"
+            />
+          </svg>
+        </div>
+        <ul class="actStats" aria-label="Archive statistics"></ul>
+      </section>
+
+      <nav class="actNav" id="actNav" aria-label="Page sections">
+        <div class="actNavIn">
+          <a href="#calendar">Calendar</a>
+          <a href="#featured">Featured</a>
+          <a href="#tree">Photo tree</a>
+          <a href="#reel">Film reel</a>
+          <a href="#deck">Memory deck</a>
+          <a href="#seasons">Seasons</a>
+          <a href="#years">By year</a>
+          <a href="#gallery">Gallery</a>
+        </div>
+      </nav>
+
+      <section class="sec" id="calendar">
+        <header class="secHead">
+          <p class="eyebrow">Calendar</p>
+          <h2>Find a day, open its memories</h2>
+          <p>
+            Only the event day is marked here, not the registration period.
+            Dates come from the same event list as the Notice calendar.
+          </p>
+        </header>
+        <div class="calWrap">
+          <div class="calCard">
+            <div class="calTop">
+              <button class="iconBtn" type="button" aria-label="Previous month">
+                ‹
+              </button>
+              <h3></h3>
+              <button class="iconBtn" type="button" aria-label="Next month">
+                ›
+              </button>
+              <button class="btn btnGhost btnSm" type="button">Today</button>
+              <div class="calJump">
+                <label class="sel selSm">
+                  <span>Month</span>
+                  <select aria-label="Select month"></select>
+                </label>
+                <label class="sel selSm">
+                  <span>Year</span>
+                  <select aria-label="Select year"></select>
+                </label>
+              </div>
+            </div>
+            <div class="calGrid"></div>
+            <ul class="legend">
+              <li><i class="lg past"></i>Past event with media</li>
+              <li><i class="lg nomedia"></i>Past, no media yet</li>
+              <li><i class="lg up"></i>Upcoming programme</li>
+              <li><i class="lg today"></i>Today</li>
+            </ul>
+          </div>
+          <aside class="dayPanel" aria-live="polite"></aside>
+        </div>
+        <ul class="agenda" aria-label="Monthly agenda"></ul>
+        <div class="heatCard">
+          <div class="heatTop">
+            <h3>Year at a glance</h3>
+            <small>Each square is a day. Darker means more media.</small>
+          </div>
+          <div class="heatWrap">
+            <div class="heat" aria-label="Daily media heatmap"></div>
+          </div>
+          <div class="heatScale">
+            <span>Less</span>
+            <i class="hl0"></i>
+            <i class="hl1"></i>
+            <i class="hl2"></i>
+            <i class="hl3"></i>
+            <i class="hl4"></i>
+            <span>More</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="sec" id="featured">
+        <header class="secHead">
+          <p class="eyebrow">Featured</p>
+          <h2>Moments we picked out</h2>
+          <p>A hand-picked mosaic. Each cell opens in the viewer.</p>
+        </header>
+        <div class="bento"></div>
+        <div class="otd" hidden>
+          <div class="otdHead">
+            <h3>On this day</h3>
+            <small></small>
+          </div>
+          <div class="otdRow"></div>
+        </div>
+      </section>
+
+      <section class="sec secTree" id="tree">
+        <header class="secHead">
+          <p class="eyebrow">Photo tree</p>
+          <h2>One branch for every year</h2>
+          <p>
+            Open a branch to see its events, then open an event to see its
+            photos. Branches are created automatically from your data.
+          </p>
+        </header>
+        <div class="tree"></div>
+      </section>
+
+      <section class="sec secReel" id="reel">
+        <header class="secHead">
+          <p class="eyebrow">Film reel</p>
+          <h2>Roll through a year</h2>
+          <p>
+            Pick a year, then scroll or drag the reel. The centre frame is the
+            event in focus; click it to open its photos.
+          </p>
+        </header>
+        <div class="reelTabs" role="tablist" aria-label="Choose a year"></div>
+        <div class="reelWrap">
+          <button
+            class="reelBtn"
+            type="button"
+            data-reel-prev
+            aria-label="Previous event"
+          >
+            ‹
+          </button>
+          <div class="reel" tabindex="0" aria-label="Film reel of events">
+            <div class="reelTrack"></div>
+          </div>
+          <button
+            class="reelBtn"
+            type="button"
+            data-reel-next
+            aria-label="Next event"
+          >
+            ›
+          </button>
+        </div>
+        <div class="reelInfo" aria-live="polite"></div>
+      </section>
+
+      <section class="sec secDeck" id="deck">
+        <div class="deckWrap">
+          <div class="deckText">
+            <p class="eyebrow">Memory deck</p>
+            <h2>Pull a memory from the pile</h2>
+            <p>
+              A random photo from the archive. Drag the top card away, flick it,
+              or press Next. Tap the card to open the whole event.
+            </p>
+            <div class="deckCount">
+              <b data-deck-count>0</b><span>memories drawn</span>
+            </div>
+            <div class="deckBtns">
+              <button class="btn btnSolid" type="button" data-deck-next>
+                Next memory <span aria-hidden="true">→</span>
+              </button>
+              <button class="btn btnGhost" type="button" data-deck-shuffle>
+                Shuffle the deck
+              </button>
+              <button class="btn btnGhost" type="button" data-deck-open>
+                Open this event
+              </button>
+            </div>
+            <p class="deckHint" data-deck-note></p>
+          </div>
+          <div class="deckStage">
+            <div class="deckStack" aria-live="polite"></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="sec secSeasons" id="seasons">
+        <header class="secHead">
+          <p class="eyebrow">Seasons</p>
+          <h2>Six seasons, every year</h2>
+          <p>
+            Bangladesh has six seasons of about two months each. Turn the wheel
+            to see what the group did in each, across all years.
+          </p>
+        </header>
+        <div class="seasonsWrap">
+          <div class="wheel" role="group" aria-label="Choose a season">
+            <div class="wheelCore" aria-live="polite"></div>
+          </div>
+          <div class="seasonsSide">
+            <div class="seasMonths"></div>
+            <div class="seasCollage"></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="sec" id="years">
+        <header class="secHead">
+          <p class="eyebrow">By year</p>
+          <h2>Year by year</h2>
+          <p>
+            Each year shows the cover photo of every event. More years appear
+            here automatically as media is added.
+          </p>
+        </header>
+      </section>
+
+      <section class="sec" id="gallery">
+        <header class="secHead">
+          <p class="eyebrow">Gallery</p>
+          <h2>All media</h2>
+          <p>Everything by default. Narrow it down with the filters.</p>
+        </header>
+        <div class="filters">
+          <div class="fRow">
+            <label class="sel">
+              <span>Year</span>
+              <select aria-label="Filter by year"></select>
+            </label>
+            <label class="sel">
+              <span>Month</span>
+              <select aria-label="Filter by month"></select>
+            </label>
+            <label class="sel">
+              <span>Subunit</span>
+              <select aria-label="Filter by subunit"></select>
+            </label>
+            <label class="sel">
+              <span>Sort</span>
+              <select aria-label="Sort media"></select>
+            </label>
+          </div>
+          <div class="chips" role="radiogroup" aria-label="Event type"></div>
+          <div class="fState">
+            <span class="count"><b>0</b> items</span>
+            <span class="active"></span>
+            <button class="linkBtn" type="button">Clear all</button>
+          </div>
+        </div>
+        <div class="masonry"></div>
+        <div class="loadMore">
+          <button class="btn btnGhost" type="button">Load more</button>
+          <small></small>
+        </div>
+      </section>
+
+      <section class="sec secPrivacy" id="privacy">
+        <div class="privacy">
+          <span class="pIcon" aria-hidden="true">🛡</span>
+          <div>
+            <h3>Your photo, your say</h3>
+            <p>
+              If you appear in a photo or video and want it removed or untagged,
+              send a request and the admin team will review it. Photos of minors
+              are only shown with guardian consent.
+            </p>
+          </div>
+          <a class="btn btnGhost" href="#privacy">Send a request</a>
+        </div>
+      </section>
+    </main>
+
+    <footer id="mainFooter"></footer>
+    <script type="module" src="../../scripts/activityPage/activity.js"></script>
+  </body>
+</html>

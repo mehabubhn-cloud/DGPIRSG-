@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900" role="img" aria-label="Fire Safety Drill">
+<defs>
+<linearGradient id="g5553" x1="0" y1="0" x2="0.4" y2="1">
+<stop offset="0%" stop-color="#cfe1e5"/>
+<stop offset="68%" stop-color="#5c7d85"/>
+<stop offset="100%" stop-color="#253a40"/>
+</linearGradient>
+<linearGradient id="g5553b" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0%" stop-color="rgba(0,0,0,0)"/>
+<stop offset="100%" stop-color="rgba(0,0,0,0.58)"/>
+</linearGradient>
+</defs>
+<rect width="1200" height="900" fill="url(#g5553)"/>
+<circle cx="523.4" cy="243.9" r="90.0" fill="#eef6f7" opacity="0.65"/><circle cx="523.4" cy="243.9" r="144.0" fill="#eef6f7" opacity="0.18"/><rect x="0" y="581.6571701634675" width="1200" height="363.3428298365325" fill="#253a40" opacity="0.88"/><rect x="519" y="216" width="162" height="54" rx="18" fill="none" stroke="#eef6f7" stroke-width="19.799999999999997"/><rect x="402" y="261" width="396" height="306" rx="36" fill="#eef6f7" opacity="0.95"/><rect x="559.5" y="322.2" width="81" height="183.6" rx="10.8" fill="#e63946"/><rect x="508.2" y="373.5" width="183.6" height="81" rx="10.8" fill="#e63946"/><path d="M96 545.6571701634675 H438 L492 482.6571701634675 L555 590.6571701634675 L618 518.6571701634675 H1104" fill="none" stroke="#84d2c5" stroke-width="10.8" opacity="0.75"/>
+<rect x="0" y="648" width="1200" height="252" fill="url(#g5553b)"/>
+<text x="54" y="64" font-family="system-ui,-apple-system,sans-serif" font-size="23" font-weight="700" letter-spacing="2" fill="#172529" opacity="0.62">DEMO ILLUSTRATION</text>
+<text x="54" y="829" font-family="system-ui,-apple-system,sans-serif" font-size="34" font-weight="700" fill="#ffffff">Fire Safety Drill</text>
+<text x="54" y="858" font-family="system-ui,-apple-system,sans-serif" font-size="23" fill="rgba(255,255,255,0.82)">11 March 2022 · DPI North Practice Field</text>
+</svg>

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 1200" width="960" height="1200" role="img" aria-label="Winter Camp">
+<defs>
+<linearGradient id="g3525" x1="0" y1="0" x2="0.4" y2="1">
+<stop offset="0%" stop-color="#e9f0e1"/>
+<stop offset="68%" stop-color="#709775"/>
+<stop offset="100%" stop-color="#2b4230"/>
+</linearGradient>
+<linearGradient id="g3525b" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0%" stop-color="rgba(0,0,0,0)"/>
+<stop offset="100%" stop-color="rgba(0,0,0,0.58)"/>
+</linearGradient>
+</defs>
+<rect width="960" height="1200" fill="url(#g3525)"/>
+<circle cx="207.1" cy="237.2" r="96.0" fill="#f8fbf4" opacity="0.65"/><circle cx="207.1" cy="237.2" r="153.6" fill="#f8fbf4" opacity="0.18"/><rect x="0" y="782.6644768595695" width="960" height="446.13552314043045" fill="#2b4230" opacity="0.9"/><line x1="345.6" y1="264" x2="192.00000000000003" y2="869.0644768595696" stroke="#8d6e63" stroke-width="23.04" stroke-linecap="round"/><line x1="345.6" y1="264" x2="499.20000000000005" y2="869.0644768595696" stroke="#a1887f" stroke-width="23.04" stroke-linecap="round"/><line x1="345.6" y1="264" x2="355.20000000000005" y2="897.8644768595695" stroke="#6d4c41" stroke-width="21.119999999999997" stroke-linecap="round"/><circle cx="345.6" cy="283.2" r="38.4" fill="none" stroke="#d4a373" stroke-width="17.279999999999998"/><circle cx="628.8000000000001" cy="528" r="76.8" fill="none" stroke="#f8fbf4" stroke-width="21.119999999999997"/><circle cx="753.6" cy="528" r="76.8" fill="none" stroke="#d4a373" stroke-width="21.119999999999997"/>
+<rect x="0" y="864" width="960" height="336" fill="url(#g3525b)"/>
+<text x="43" y="80" font-family="system-ui,-apple-system,sans-serif" font-size="24" font-weight="700" letter-spacing="2" fill="#1f3023" opacity="0.62">DEMO ILLUSTRATION</text>
+<text x="43" y="1112" font-family="system-ui,-apple-system,sans-serif" font-size="36" font-weight="700" fill="#ffffff">Winter Camp</text>
+<text x="43" y="1142" font-family="system-ui,-apple-system,sans-serif" font-size="24" fill="rgba(255,255,255,0.82)">17 December 2025 · Bhawal Forest Camp Site (Demo)</text>
+</svg>

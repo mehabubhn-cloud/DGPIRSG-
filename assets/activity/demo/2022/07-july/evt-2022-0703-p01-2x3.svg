@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1200" width="800" height="1200" role="img" aria-label="Group Assembly">
+<defs>
+<linearGradient id="g60027" x1="0" y1="0" x2="0.4" y2="1">
+<stop offset="0%" stop-color="#caf0f8"/>
+<stop offset="68%" stop-color="#0096c7"/>
+<stop offset="100%" stop-color="#023e8a"/>
+</linearGradient>
+<linearGradient id="g60027b" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0%" stop-color="rgba(0,0,0,0)"/>
+<stop offset="100%" stop-color="rgba(0,0,0,0.58)"/>
+</linearGradient>
+</defs>
+<rect width="800" height="1200" fill="url(#g60027)"/>
+<circle cx="294.9" cy="430.6" r="80.0" fill="#f0fbff" opacity="0.65"/><circle cx="294.9" cy="430.6" r="128.0" fill="#f0fbff" opacity="0.18"/><path d="M0 766.414020255208 Q400 670.414020255208 800 766.414020255208 V1200 H0 Z" fill="#023e8a" opacity="0.9"/><circle cx="168.00000000000003" cy="646.414020255208" r="33.6" fill="#f0fbff" opacity="0.72"/><rect x="129.60000000000002" y="682.414020255208" width="76.8" height="88" rx="24" fill="#0096c7" opacity="0.88"/><circle cx="284" cy="646.414020255208" r="33.6" fill="#f0fbff" opacity="0.72"/><rect x="245.6" y="682.414020255208" width="76.8" height="88" rx="24" fill="#0096c7" opacity="0.88"/><circle cx="400" cy="646.414020255208" r="33.6" fill="#f0fbff" opacity="0.72"/><rect x="361.6" y="682.414020255208" width="76.8" height="88" rx="24" fill="#0096c7" opacity="0.88"/><circle cx="516" cy="646.414020255208" r="33.6" fill="#f0fbff" opacity="0.72"/><rect x="477.6" y="682.414020255208" width="76.8" height="88" rx="24" fill="#0096c7" opacity="0.88"/><circle cx="632" cy="646.414020255208" r="33.6" fill="#f0fbff" opacity="0.72"/><rect x="593.6" y="682.414020255208" width="76.8" height="88" rx="24" fill="#0096c7" opacity="0.88"/><circle cx="192" cy="726.414020255208" r="35.199999999999996" fill="#f0fbff"/><rect x="152" y="764.814020255208" width="80" height="96" rx="24" fill="#f0fbff" opacity="0.94"/><polygon points="172,766.414020255208 212,766.414020255208 192,810.414020255208" fill="#90e0ef"/><circle cx="296" cy="726.414020255208" r="35.199999999999996" fill="#f0fbff"/><rect x="256" y="764.814020255208" width="80" height="96" rx="24" fill="#f0fbff" opacity="0.94"/><polygon points="276,766.414020255208 316,766.414020255208 296,810.414020255208" fill="#90e0ef"/><circle cx="400" cy="726.414020255208" r="35.199999999999996" fill="#f0fbff"/><rect x="360" y="764.814020255208" width="80" height="96" rx="24" fill="#f0fbff" opacity="0.94"/><polygon points="380,766.414020255208 420,766.414020255208 400,810.414020255208" fill="#90e0ef"/><circle cx="504" cy="726.414020255208" r="35.199999999999996" fill="#f0fbff"/><rect x="464" y="764.814020255208" width="80" height="96" rx="24" fill="#f0fbff" opacity="0.94"/><polygon points="484,766.414020255208 524,766.414020255208 504,810.414020255208" fill="#90e0ef"/><circle cx="608" cy="726.414020255208" r="35.199999999999996" fill="#f0fbff"/><rect x="568" y="764.814020255208" width="80" height="96" rx="24" fill="#f0fbff" opacity="0.94"/><polygon points="588,766.414020255208 628,766.414020255208 608,810.414020255208" fill="#90e0ef"/>
+<rect x="0" y="864" width="800" height="336" fill="url(#g60027b)"/>
+<text x="36" y="78" font-family="system-ui,-apple-system,sans-serif" font-size="20" font-weight="700" letter-spacing="2" fill="#072a40" opacity="0.62">DEMO ILLUSTRATION</text>
+<text x="36" y="1116" font-family="system-ui,-apple-system,sans-serif" font-size="30" font-weight="700" fill="#ffffff">Group Assembly</text>
+<text x="36" y="1141" font-family="system-ui,-apple-system,sans-serif" font-size="20" fill="rgba(255,255,255,0.82)">19 July 2022 · DPI Central Field</text>
+</svg>

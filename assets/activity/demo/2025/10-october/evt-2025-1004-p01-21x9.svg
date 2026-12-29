@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1680 720" width="1680" height="720" role="img" aria-label="Camp Preparation">
+<defs>
+<linearGradient id="g17178" x1="0" y1="0" x2="0.4" y2="1">
+<stop offset="0%" stop-color="#fde4cf"/>
+<stop offset="68%" stop-color="#f4a261"/>
+<stop offset="100%" stop-color="#6c3b2a"/>
+</linearGradient>
+<linearGradient id="g17178b" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0%" stop-color="rgba(0,0,0,0)"/>
+<stop offset="100%" stop-color="rgba(0,0,0,0.58)"/>
+</linearGradient>
+</defs>
+<rect width="1680" height="720" fill="url(#g17178)"/>
+<circle cx="1342.4" cy="204.4" r="72.0" fill="#fff8f0" opacity="0.65"/><circle cx="1342.4" cy="204.4" r="115.2" fill="#fff8f0" opacity="0.18"/><path d="M0 419.902135464549 Q420 218.302135464549 873.6 362.302135464549 T1680 304.70213546454903 V720 H0 Z" fill="#f4a261" opacity="0.55"/><path d="M0 463.102135464549 Q504 376.70213546454903 1092 455.902135464549 T1680 419.902135464549 V720 H0 Z" fill="#6c3b2a"/><polygon points="681.6,319.10213546454906 559.2,506.30213546454905 804,506.30213546454905" fill="#e9c46a"/><polygon points="681.6,319.10213546454906 645.6,506.30213546454905 717.6,506.30213546454905" fill="#6c3b2a" opacity="0.82"/><polygon points="1020,369.50213546454904 940.8,499.10213546454906 1099.2,499.10213546454906" fill="#fff8f0" opacity="0.85"/><circle cx="868.8" cy="527.902135464549" r="72" fill="#ff9f1c" opacity="0.25"/><path d="M868.8 470.30213546454905 C912 535.1021354645491 897.5999999999999 578.302135464549 868.8 578.302135464549 C840 578.302135464549 825.5999999999999 535.1021354645491 868.8 470.30213546454905 Z" fill="#ff7f2a"/><line x1="832.8" y1="585.502135464549" x2="904.8" y2="563.902135464549" stroke="#5c3a21" stroke-width="10.799999999999999" stroke-linecap="round"/><line x1="832.8" y1="563.902135464549" x2="904.8" y2="585.502135464549" stroke="#3d2616" stroke-width="10.799999999999999" stroke-linecap="round"/>
+<rect x="0" y="518" width="1680" height="202" fill="url(#g17178b)"/>
+<text x="76" y="51" font-family="system-ui,-apple-system,sans-serif" font-size="18" font-weight="700" letter-spacing="2" fill="#3d2118" opacity="0.62">DEMO ILLUSTRATION</text>
+<text x="76" y="664" font-family="system-ui,-apple-system,sans-serif" font-size="27" font-weight="700" fill="#ffffff">Camp Preparation</text>
+<text x="76" y="686" font-family="system-ui,-apple-system,sans-serif" font-size="18" fill="rgba(255,255,255,0.82)">23 October 2025 · DPI Rover Den</text>
+</svg>

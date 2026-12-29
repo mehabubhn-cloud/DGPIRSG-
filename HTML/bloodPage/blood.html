@@ -1,0 +1,189 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Blood Donors | DGPIRS Rover Hub</title>
+    <link rel="stylesheet" href="../../style/main.css" />
+    <link rel="stylesheet" href="../../style/CssComponent/header.css" />
+    <link rel="stylesheet" href="../../style/CssComponent/footer.css" />
+    <link rel="stylesheet" href="../../style/bloodPage/blood.css" />
+    <link rel="stylesheet" href="../../style/bloodPage/bloodTheme.css" />
+  </head>
+  <body data-page="blood">
+    <header id="mainHeader"></header>
+
+    <main id="bloodPage">
+      <section class="blHero" data-scene="hero">
+        <p class="blKicker">Blood Donors</p>
+        <h1>A little from you, <span>a lot for someone</span></h1>
+        <p class="blLead">
+          Find a donor among our members, send a request, or add your name to
+          help.
+        </p>
+
+        <div class="blBeat" aria-hidden="true">
+          <svg viewBox="0 0 600 80" preserveAspectRatio="none">
+            <path
+              pathLength="1"
+              d="M0 44 H150 L170 44 185 20 205 68 222 8 240 56 255 44 H390 L405 30 420 44 H600"
+            />
+          </svg>
+        </div>
+
+        <div class="blNeed">
+          <h2>Need blood now? Pick the patient's group</h2>
+          <div
+            class="blDrops"
+            id="blQuick"
+            role="group"
+            aria-label="Patient's blood group"
+          ></div>
+          <div class="blNeedRow">
+            <label class="blSr" for="blQuickArea">Area</label>
+            <select id="blQuickArea"></select>
+            <button type="button" class="blBtn" id="blQuickGo">
+              Show donors →
+            </button>
+          </div>
+        </div>
+        <p class="blUrgent">
+          In an emergency, get the patient to a hospital or call
+          <a href="tel:999">999</a>. This page helps you find donors. It does
+          not supply blood.
+        </p>
+      </section>
+
+      <div class="blDock">
+        <nav id="blNav" aria-label="Sections"></nav>
+        <button
+          type="button"
+          class="blSwitch"
+          id="blSwitch"
+          role="switch"
+          aria-checked="true"
+          aria-label="Theme"
+        >
+          <i></i>
+        </button>
+      </div>
+
+      <section class="blSection" id="s-find" data-scene="find">
+        <header class="blHead blReveal">
+          <p>Step 1</p>
+          <h2>Find a donor</h2>
+          <span
+            >Tap a blood bag to see that group. The fuller the bag, the more
+            donors are ready.</span
+          >
+        </header>
+        <div class="blShelf" id="blShelf"></div>
+        <div class="blFilters blReveal">
+          <label>Blood group<select id="blGroup"></select></label>
+          <label>Area<select id="blArea"></select></label>
+          <label class="blTick"
+            ><input type="checkbox" id="blReady" /> Ready now only</label
+          >
+          <label class="blTick"
+            ><input type="checkbox" id="blMatch" /> Include compatible
+            groups</label
+          >
+        </div>
+        <p class="blWho" id="blWho"></p>
+        <p class="blCount" id="blCount" role="status"></p>
+        <div class="blCards" id="blCards"></div>
+        <div class="blCentre">
+          <button type="button" class="blBtn ghost" id="blMore" hidden>
+            Show more
+          </button>
+        </div>
+        <p class="blDemo">
+          Demo: every donor and phone number on this page is made up.
+        </p>
+      </section>
+
+      <section class="blSection" id="s-match" data-scene="match">
+        <header class="blHead blReveal">
+          <p>Good to know</p>
+          <h2>Who can give to whom</h2>
+          <span
+            >This is for red cells. The hospital still cross matches every
+            bag.</span
+          >
+        </header>
+        <div class="blMatchBox blReveal">
+          <div
+            class="blDrops"
+            id="blPick"
+            role="group"
+            aria-label="Choose a blood group"
+          ></div>
+          <div
+            class="blSeg"
+            id="blWay"
+            role="group"
+            aria-label="Direction"
+          ></div>
+          <div id="blChart"></div>
+          <p class="blSay" id="blSay" role="status"></p>
+        </div>
+      </section>
+
+      <section class="blSection" id="s-request" data-scene="request">
+        <header class="blHead blReveal">
+          <p>For families and friends</p>
+          <h2>Ask for blood</h2>
+          <span
+            >Fill this in once and get a clear message to send. Nothing is sent
+            by this website.</span
+          >
+        </header>
+        <div class="blRequest">
+          <form class="blPanel blReveal" id="blReqForm" novalidate></form>
+          <div class="blReveal">
+            <div class="blTicket" id="blTicket" aria-live="polite"></div>
+            <div class="blRow blCentre" id="blShare"></div>
+          </div>
+        </div>
+        <ul class="blMine" id="blMine"></ul>
+      </section>
+
+      <section class="blSection" id="s-donate" data-scene="donate">
+        <header class="blHead blReveal">
+          <p>For members</p>
+          <h2>Become a donor</h2>
+          <span
+            >Any logged in member can join the list, pause, or leave at any
+            time.</span
+          >
+        </header>
+        <div class="blJoin" id="blJoin"></div>
+      </section>
+
+      <section class="blSection" id="s-learn" data-scene="learn">
+        <header class="blHead blReveal">
+          <p>Before you go</p>
+          <h2>Care, myths and safety</h2>
+          <span
+            >The blood centre decides whether you can donate on the day.</span
+          >
+        </header>
+        <div id="blLearn"></div>
+      </section>
+
+      <dialog id="blPop" tabindex="-1" aria-labelledby="blPopTitle">
+        <div class="blPopHead">
+          <span class="blDrop small" id="blPopDrop"></span>
+          <h2 id="blPopTitle"></h2>
+          <button type="button" id="blClose" aria-label="Close">✕</button>
+        </div>
+        <div class="blPopBody" id="blPopBody"></div>
+      </dialog>
+
+      <p class="blToast" id="blToast" role="status"></p>
+    </main>
+
+    <footer id="footer"></footer>
+    <script type="module" src="../../scripts/bloodPage/blood.js"></script>
+  </body>
+</html>

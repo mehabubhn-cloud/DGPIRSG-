@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1080" width="1080" height="1080" role="img" aria-label="Winter Plantation">
+<defs>
+<linearGradient id="g16171" x1="0" y1="0" x2="0.4" y2="1">
+<stop offset="0%" stop-color="#e9f0e1"/>
+<stop offset="68%" stop-color="#709775"/>
+<stop offset="100%" stop-color="#2b4230"/>
+</linearGradient>
+<linearGradient id="g16171b" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0%" stop-color="rgba(0,0,0,0)"/>
+<stop offset="100%" stop-color="rgba(0,0,0,0.58)"/>
+</linearGradient>
+</defs>
+<rect width="1080" height="1080" fill="url(#g16171)"/>
+<circle cx="526.7" cy="177.2" r="108.0" fill="#f8fbf4" opacity="0.65"/><circle cx="526.7" cy="177.2" r="172.8" fill="#f8fbf4" opacity="0.18"/><path d="M0 673.5448153160513 Q378 565.5448153160513 734.4000000000001 673.5448153160513 T1080 597.9448153160513 V1080 H0 Z" fill="#2b4230"/><ellipse cx="270" cy="684.3448153160513" rx="73.44" ry="22.95" fill="#d4a373" opacity="0.45"/><rect x="258.984" y="489.9448153160513" width="22.032" height="192.77999999999997" rx="8.64" fill="#6c4a32"/><circle cx="270" cy="462.4048153160513" r="87.21" fill="#709775"/><circle cx="228.69" cy="508.3048153160513" r="59.67" fill="#52b788" opacity="0.9"/><circle cx="314.064" cy="499.12481531605135" r="55.08" fill="#f8fbf4" opacity="0.3"/><ellipse cx="540" cy="684.3448153160513" rx="99.36" ry="31.049999999999997" fill="#d4a373" opacity="0.45"/><rect x="525.096" y="425.14481531605134" width="29.808" height="260.81999999999994" rx="8.64" fill="#6c4a32"/><circle cx="540" cy="387.88481531605134" r="117.98999999999998" fill="#709775"/><circle cx="484.11" cy="449.9848153160513" r="80.73" fill="#52b788" opacity="0.9"/><circle cx="599.616" cy="437.56481531605135" r="74.52" fill="#f8fbf4" opacity="0.3"/><ellipse cx="820.8" cy="684.3448153160513" rx="77.76" ry="24.3" fill="#d4a373" opacity="0.45"/><rect x="809.136" y="479.14481531605134" width="23.328000000000003" height="204.11999999999998" rx="8.64" fill="#6c4a32"/><circle cx="820.8" cy="449.9848153160513" r="92.34" fill="#709775"/><circle cx="777.06" cy="498.5848153160513" r="63.18000000000001" fill="#52b788" opacity="0.9"/><circle cx="867.4559999999999" cy="488.8648153160513" r="58.32" fill="#f8fbf4" opacity="0.3"/>
+<rect x="0" y="778" width="1080" height="302" fill="url(#g16171b)"/>
+<text x="49" y="75" font-family="system-ui,-apple-system,sans-serif" font-size="27" font-weight="700" letter-spacing="2" fill="#1f3023" opacity="0.62">DEMO ILLUSTRATION</text>
+<text x="49" y="997" font-family="system-ui,-apple-system,sans-serif" font-size="41" font-weight="700" fill="#ffffff">Winter Plantation</text>
+<text x="49" y="1030" font-family="system-ui,-apple-system,sans-serif" font-size="27" fill="rgba(255,255,255,0.82)">14 December 2026 · DPI Hostel Walkway &amp; Perimeter</text>
+</svg>

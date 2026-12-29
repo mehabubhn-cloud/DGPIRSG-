@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1680 720" width="1680" height="720" role="img" aria-label="Map &amp; Compass">
+<defs>
+<linearGradient id="g5600" x1="0" y1="0" x2="0.4" y2="1">
+<stop offset="0%" stop-color="#d8f3dc"/>
+<stop offset="68%" stop-color="#52b788"/>
+<stop offset="100%" stop-color="#1b4332"/>
+</linearGradient>
+<linearGradient id="g5600b" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0%" stop-color="rgba(0,0,0,0)"/>
+<stop offset="100%" stop-color="rgba(0,0,0,0.58)"/>
+</linearGradient>
+</defs>
+<rect width="1680" height="720" fill="url(#g5600)"/>
+<circle cx="1338.9" cy="189.9" r="72.0" fill="#fefae0" opacity="0.65"/><circle cx="1338.9" cy="189.9" r="115.2" fill="#fefae0" opacity="0.18"/><path d="M0 458.4013594999909 Q420 343.20135949999093 924.0000000000001 458.4013594999909 T1680 400.8013594999909 V720 H0 Z" fill="#1b4332" opacity="0.88"/><ellipse cx="840" cy="338.4" rx="172.79999999999998" ry="172.79999999999998" fill="none" stroke="#fefae0" stroke-width="5.76" opacity="0.45"/><ellipse cx="840" cy="338.4" rx="122.4" ry="122.4" fill="#fefae0" opacity="0.16"/><polygon points="840,208.8 872.4,338.4 840,468 807.6,338.4" fill="#fefae0" opacity="0.9"/><polygon points="840,208.8 872.4,338.4 807.6,338.4" fill="#e63946"/>
+<rect x="0" y="518" width="1680" height="202" fill="url(#g5600b)"/>
+<text x="76" y="51" font-family="system-ui,-apple-system,sans-serif" font-size="18" font-weight="700" letter-spacing="2" fill="#132a13" opacity="0.62">DEMO ILLUSTRATION</text>
+<text x="76" y="664" font-family="system-ui,-apple-system,sans-serif" font-size="27" font-weight="700" fill="#ffffff">Map &amp; Compass</text>
+<text x="76" y="686" font-family="system-ui,-apple-system,sans-serif" font-size="18" fill="rgba(255,255,255,0.82)">5 October 2022 · Ramna Park Perimeter</text>
+</svg>

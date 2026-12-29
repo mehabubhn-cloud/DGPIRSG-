@@ -1,0 +1,558 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Member Profile — DGPIRS Hub</title>
+    <link rel="stylesheet" href="../../style/CssComponent/header.css" />
+    <link rel="stylesheet" href="../../style/CssComponent/footer.css" />
+    <link rel="stylesheet" href="../../style/main.css" />
+    <link rel="stylesheet" href="../../style/publicProfile/publicProfile.css" />
+    <link
+      rel="stylesheet"
+      href="../../style/publicProfile/publicProfileLooks.css"
+    />
+  </head>
+  <body data-page="members">
+    <header id="mainHeader"></header>
+
+    <main class="public-profile-page" id="publicProfilePage">
+      <!-- ==========================================
+       SECTION 1: PROFILE NAVIGATION
+  =========================================== -->
+      <nav
+        class="profile-section-nav"
+        id="profileNav"
+        aria-label="Member profile navigation"
+      >
+        <div class="profile-nav-inner">
+          <a href="#memberIdentity" class="profile-nav-brand">
+            <span class="profile-nav-indicator"></span>
+            Member Portfolio
+          </a>
+
+          <div class="profile-nav-links" id="profileNavLinks">
+            <a href="#memberInformation">Identity</a>
+            <a href="#memberAchievements">Achievements</a>
+            <a href="#memberJourney">Journey</a>
+            <a href="#memberPrograms">Programs</a>
+            <a href="#memberGallery">Gallery</a>
+            <a href="#memberContact">Contact</a>
+            <span class="nav-pill" aria-hidden="true"></span>
+          </div>
+
+          <div class="look-controls" id="lookControls">
+            <button
+              type="button"
+              class="look-switch"
+              id="lookToggle"
+              role="switch"
+              aria-checked="false"
+              title="Extra effects"
+            >
+              <span class="look-track" aria-hidden="true"></span>
+              <span class="look-label">Effects</span>
+            </button>
+            <button
+              type="button"
+              class="look-shuffle"
+              id="lookShuffle"
+              aria-label="Shuffle the look"
+              title="Shuffle the look"
+              hidden
+            >
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path
+                  d="M3 7h3c4 0 5 10 9 10h6m0 0-3-3m3 3-3 3M3 17h3c1.5 0 2.6-1.2 3.6-2.8M21 7h-6c-1.5 0-2.6 1.2-3.6 2.8M21 7l-3-3m3 3-3 3"
+                />
+              </svg>
+            </button>
+          </div>
+        </div>
+      </nav>
+
+      <!-- ==========================================
+       SECTION 2: MEMBER IDENTITY SHOWCASE
+  =========================================== -->
+      <section class="member-identity-section" id="memberIdentity">
+        <div class="member-identity-banner">
+          <img id="profileBannerImage" src="" alt="Member profile banner" />
+
+          <div class="member-banner-overlay"></div>
+          <div class="banner-scene" aria-hidden="true">
+            <i class="bs-star" style="--x: 12%; --y: 18%; --d: 0s"></i>
+            <i class="bs-star" style="--x: 28%; --y: 34%; --d: 1.2s"></i>
+            <i class="bs-star" style="--x: 46%; --y: 14%; --d: 2.1s"></i>
+            <i class="bs-star" style="--x: 63%; --y: 30%; --d: 0.5s"></i>
+            <i class="bs-star" style="--x: 79%; --y: 12%; --d: 1.8s"></i>
+            <i class="bs-star" style="--x: 92%; --y: 38%; --d: 2.7s"></i>
+            <svg
+              class="bs-ridge bs-ridge-back"
+              viewBox="0 0 1200 120"
+              preserveAspectRatio="none"
+            >
+              <path
+                d="M0 120V70l110-38 90 30 130-52 120 56 110-34 140 48 120-62 130 50 110-30 140 44V120Z"
+              />
+            </svg>
+            <svg
+              class="bs-ridge bs-ridge-front"
+              viewBox="0 0 1200 120"
+              preserveAspectRatio="none"
+            >
+              <path
+                d="M0 120V92l140-26 110 28 150-40 120 34 150-44 130 38 140-30 120 26 140-28V120Z"
+              />
+            </svg>
+          </div>
+        </div>
+
+        <div class="member-identity-content">
+          <div class="member-identity-top">
+            <div class="member-profile-card" id="profileCard">
+              <div class="member-profile-image-wrap">
+                <img id="profileImage" src="" alt="Member profile picture" />
+                <span class="card-glare" aria-hidden="true"></span>
+              </div>
+              <svg
+                class="profile-ring"
+                viewBox="0 0 100 100"
+                aria-hidden="true"
+              >
+                <circle cx="50" cy="50" r="48" />
+              </svg>
+            </div>
+
+            <div class="member-identity-details">
+              <div class="member-identity-heading">
+                <div>
+                  <span id="profileRank" class="profile-rank-label"></span>
+                  <h1 id="profileName"></h1>
+                  <p id="profileNickname"></p>
+                </div>
+
+                <span id="profileStatus" class="profile-status"></span>
+              </div>
+
+              <p id="profileBio" class="profile-bio"></p>
+
+              <div class="profile-actions">
+                <button type="button" class="profile-btn" id="shareProfile">
+                  Copy profile link
+                </button>
+                <a class="profile-btn ghost" href="#memberContact"
+                  >Get in touch</a
+                >
+              </div>
+
+              <div class="profile-identity-tags">
+                <span id="profileSubunit"></span>
+                <span id="profilePosition"></span>
+                <span id="profileDepartment"></span>
+              </div>
+            </div>
+          </div>
+
+          <div class="member-quick-stats" id="memberQuickStats">
+            <div class="quick-stat">
+              <span class="quick-stat-value" id="totalAwards">0</span>
+              <span class="quick-stat-label">Awards</span>
+            </div>
+
+            <div class="quick-stat">
+              <span class="quick-stat-value" id="totalBadges">0</span>
+              <span class="quick-stat-label">Badges</span>
+            </div>
+
+            <div class="quick-stat">
+              <span class="quick-stat-value" id="totalPrograms">0</span>
+              <span class="quick-stat-label">Programs</span>
+            </div>
+
+            <div class="quick-stat">
+              <span class="quick-stat-value" id="totalMeetings">0</span>
+              <span class="quick-stat-label">Crew Meetings</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==========================================
+       SECTION 3: PERSONAL / ACADEMIC / ROVER INFO
+  =========================================== -->
+      <section class="member-information-section" id="memberInformation">
+        <div class="profile-section-heading">
+          <span class="section-eyebrow">Member Overview</span>
+          <h2>Identity & Information</h2>
+          <p>
+            A closer look at the member's personal, academic and Rover
+            background.
+          </p>
+        </div>
+
+        <div class="member-information-grid">
+          <!-- Personal Information -->
+          <article class="information-panel personal-information">
+            <div class="information-panel-heading">
+              <span class="information-icon">01</span>
+              <h3>Personal Information</h3>
+            </div>
+
+            <dl class="information-list">
+              <div>
+                <dt>Full Name</dt>
+                <dd id="personalFullName"></dd>
+              </div>
+
+              <div>
+                <dt>Nickname</dt>
+                <dd id="personalNickname"></dd>
+              </div>
+
+              <div>
+                <dt>Date of Birth</dt>
+                <dd id="personalDateOfBirth"></dd>
+              </div>
+
+              <div>
+                <dt>Gender</dt>
+                <dd id="personalGender"></dd>
+              </div>
+
+              <div>
+                <dt>Blood Group</dt>
+                <dd id="personalBloodGroup"></dd>
+              </div>
+            </dl>
+          </article>
+
+          <!-- Academic Information -->
+          <article class="information-panel academic-information">
+            <div class="information-panel-heading">
+              <span class="information-icon">02</span>
+              <h3>Academic Information</h3>
+            </div>
+
+            <dl class="information-list">
+              <div>
+                <dt>Institute</dt>
+                <dd id="academicInstitute"></dd>
+              </div>
+
+              <div>
+                <dt>Institute Roll</dt>
+                <dd id="academicRoll"></dd>
+              </div>
+
+              <div>
+                <dt>Department</dt>
+                <dd id="academicDepartment"></dd>
+              </div>
+
+              <div>
+                <dt>Semester</dt>
+                <dd id="academicSemester"></dd>
+              </div>
+
+              <div>
+                <dt>Shift</dt>
+                <dd id="academicShift"></dd>
+              </div>
+            </dl>
+          </article>
+
+          <!-- Rover Information -->
+          <article class="information-panel rover-information">
+            <div class="information-panel-heading">
+              <span class="information-icon">03</span>
+              <h3>Rover Information</h3>
+            </div>
+
+            <dl class="information-list">
+              <div>
+                <dt>Current Rank</dt>
+                <dd id="roverRank"></dd>
+              </div>
+
+              <div>
+                <dt>Subunit</dt>
+                <dd id="roverSubunit"></dd>
+              </div>
+
+              <div>
+                <dt>Group Position</dt>
+                <dd id="roverPosition"></dd>
+              </div>
+
+              <div>
+                <dt>Joining Date</dt>
+                <dd id="roverJoiningDate"></dd>
+              </div>
+
+              <div>
+                <dt>Membership Status</dt>
+                <dd id="roverMembershipStatus"></dd>
+              </div>
+            </dl>
+          </article>
+        </div>
+      </section>
+
+      <!-- ==========================================
+       SECTION 4: ACHIEVEMENT VAULT
+  =========================================== -->
+      <section class="member-achievements-section" id="memberAchievements">
+        <div class="profile-section-heading">
+          <span class="section-eyebrow">Recognition & Accomplishments</span>
+          <h2>Achievement Vault</h2>
+          <p>
+            Recognition, milestones and accomplishments earned throughout the
+            Rover journey.
+          </p>
+        </div>
+
+        <figure class="honour-map" id="honourMapWrap" hidden>
+          <figcaption>
+            Honour map
+            <span
+              >Every award, certificate and badge, plotted along the trail.
+              Hover or tap a star.</span
+            >
+          </figcaption>
+          <svg
+            id="honourMap"
+            viewBox="0 0 1000 260"
+            role="img"
+            aria-label="Map of achievements"
+          ></svg>
+          <div class="honour-tip" id="honourTip" hidden></div>
+          <ul class="honour-legend" aria-hidden="true">
+            <li class="k-award">Award</li>
+            <li class="k-cert">Certificate</li>
+            <li class="k-badge">Badge</li>
+          </ul>
+        </figure>
+
+        <!-- Awards -->
+        <div class="achievement-category" id="memberAwards">
+          <div class="achievement-category-heading">
+            <div>
+              <h3>Awards & Recognition</h3>
+              <p>Honors earned for contribution and performance.</p>
+            </div>
+
+            <span id="awardCategoryCount" class="achievement-count">0</span>
+          </div>
+
+          <div class="achievement-grid" id="awardCards">
+            <!-- Award cards generated by JavaScript -->
+          </div>
+        </div>
+
+        <!-- Certificates -->
+        <div class="achievement-category" id="memberCertificates">
+          <div class="achievement-category-heading">
+            <div>
+              <h3>Certificates</h3>
+              <p>Verified certificates and program accomplishments.</p>
+            </div>
+
+            <span id="certificateCategoryCount" class="achievement-count"
+              >0</span
+            >
+          </div>
+
+          <div class="achievement-grid" id="certificateCards">
+            <!-- Certificate cards generated by JavaScript -->
+          </div>
+        </div>
+
+        <!-- Badges -->
+        <div class="achievement-category" id="memberBadges">
+          <div class="achievement-category-heading">
+            <div>
+              <h3>Badges Collection</h3>
+              <p>
+                Skills, participation and achievements collected along the way.
+              </p>
+            </div>
+
+            <span id="badgeCategoryCount" class="achievement-count">0</span>
+          </div>
+
+          <div class="achievement-grid" id="badgeCards">
+            <!-- Badge cards generated by JavaScript -->
+          </div>
+        </div>
+      </section>
+
+      <!-- ==========================================
+       SECTION 5: ROVER JOURNEY
+  =========================================== -->
+      <section class="member-journey-section" id="memberJourney">
+        <div class="profile-section-heading">
+          <span class="section-eyebrow">The Journey So Far</span>
+          <h2>Rover Journey</h2>
+          <p>
+            Important milestones, contributions and memorable moments in the
+            member's journey.
+          </p>
+        </div>
+
+        <div class="member-journey-container">
+          <div class="journey-timeline" id="journeyTimeline">
+            <!-- Timeline milestones generated by JavaScript -->
+          </div>
+        </div>
+      </section>
+
+      <!-- ==========================================
+       SECTION 6: PROGRAMS & EVENTS
+  =========================================== -->
+      <section class="member-programs-section" id="memberPrograms">
+        <div class="profile-section-heading">
+          <span class="section-eyebrow">Participation Record</span>
+          <h2>Programs & Events</h2>
+          <p>
+            Programs the member has participated in, completed or applied to
+            attend.
+          </p>
+        </div>
+
+        <!-- Completed Events -->
+        <div class="member-program-category">
+          <div class="program-category-heading">
+            <div>
+              <h3>Completed Programs</h3>
+              <p>Activities and programs the member has completed.</p>
+            </div>
+
+            <span id="completedProgramCount" class="program-count">0</span>
+          </div>
+
+          <div class="member-program-grid" id="completedProgramCards">
+            <!-- Completed program cards generated by JavaScript -->
+          </div>
+        </div>
+
+        <!-- Upcoming / Applied Events -->
+        <div class="member-program-category">
+          <div class="program-category-heading">
+            <div>
+              <h3>Upcoming & Applied</h3>
+              <p>
+                Programs the member has applied for or is expected to attend.
+              </p>
+            </div>
+
+            <span id="upcomingProgramCount" class="program-count">0</span>
+          </div>
+
+          <div class="member-program-grid" id="upcomingProgramCards">
+            <!-- Upcoming program cards generated by JavaScript -->
+          </div>
+        </div>
+      </section>
+
+      <!-- ==========================================
+       SECTION 7: ACTIVITY GALLERY
+  =========================================== -->
+      <section class="member-gallery-section" id="memberGallery">
+        <div class="profile-section-heading">
+          <span class="section-eyebrow">Moments Worth Remembering</span>
+          <h2>Activity Gallery</h2>
+          <p>
+            A visual collection of the member's Rover activities, experiences
+            and memories.
+          </p>
+        </div>
+
+        <div class="member-gallery-container">
+          <div class="member-gallery-grid" id="memberActivityGallery">
+            <!-- Activity images generated by JavaScript -->
+          </div>
+
+          <div class="gallery-empty-state" id="memberGalleryEmptyState" hidden>
+            <p>No activity photos have been shared yet.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==========================================
+       SECTION 8: CONTACT & LOCATION
+  =========================================== -->
+      <section class="member-contact-section" id="memberContact">
+        <div class="profile-section-heading">
+          <span class="section-eyebrow">Connect & Locate</span>
+          <h2>Contact Information</h2>
+          <p>Contact details and location information shared by the member.</p>
+        </div>
+
+        <div class="member-contact-grid">
+          <article class="member-contact-panel">
+            <h3>Contact Details</h3>
+
+            <dl class="information-list">
+              <div>
+                <dt>Email</dt>
+                <dd id="memberEmail"></dd>
+              </div>
+
+              <div>
+                <dt>Phone</dt>
+                <dd id="memberPhone"></dd>
+              </div>
+            </dl>
+          </article>
+
+          <article class="member-contact-panel">
+            <h3>Location</h3>
+
+            <div class="member-location-content">
+              <span class="location-icon">⌖</span>
+              <p id="memberAddress"></p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- ==========================================
+       SECTION 9: PROFILE ENDING
+  =========================================== -->
+      <section class="member-profile-ending" id="memberProfileEnding">
+        <svg
+          class="ending-peaks"
+          viewBox="0 0 1200 160"
+          preserveAspectRatio="none"
+          aria-hidden="true"
+        >
+          <path
+            class="p1"
+            d="M0 160V100l130-52 110 46 140-70 130 78 120-50 150 64 120-58 140 60 160-40V160Z"
+          />
+          <path
+            class="p2"
+            d="M0 160V126l160-34 120 30 150-44 130 40 160-36 140 34 150-30 190 26V160Z"
+          />
+        </svg>
+        <div class="ending-sparks" aria-hidden="true">
+          <i></i><i></i><i></i><i></i><i></i><i></i>
+        </div>
+        <div class="profile-ending-content">
+          <span class="section-eyebrow">Once a Rover, Always a Rover</span>
+          <h2 id="profileEndingName"></h2>
+          <p>
+            Every journey is built through service, commitment and the moments
+            we share.
+          </p>
+        </div>
+      </section>
+    </main>
+
+    <footer id="mainFooter"></footer>
+    <script
+      type="module"
+      src="../../scripts/publicProfile/publicProfile.js"
+    ></script>
+  </body>
+</html>

@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Alumni Wall | DGPIRS Rover Hub</title>
+    <link rel="stylesheet" href="../../style/main.css" />
+    <link rel="stylesheet" href="../../style/CssComponent/header.css" />
+    <link rel="stylesheet" href="../../style/CssComponent/footer.css" />
+    <link rel="stylesheet" href="../../style/alumniPage/alumni.css" />
+    <link rel="stylesheet" href="../../style/alumniPage/alumniTheme.css" />
+  </head>
+  <body data-page="alumni">
+    <header id="mainHeader"></header>
+
+    <main id="alumniPage">
+      <section class="alHero">
+        <div class="alStars" aria-hidden="true"></div>
+        <p class="alKicker">Demo data · made-up people</p>
+        <h1>Alumni Wall</h1>
+        <p>
+          Once a rover, always part of the circle. Meet those who kept the fire
+          before us.
+        </p>
+        <dl class="alStats" id="alStats"></dl>
+        <svg class="alCamp" viewBox="0 0 600 120" aria-hidden="true">
+          <path class="ground" d="M0 120V96q150-24 300-8t300 0v32z" />
+          <g class="people">
+            <path d="M180 100q0-30 16-30t16 30z" />
+            <circle cx="196" cy="60" r="11" />
+            <path d="M228 104q0-34 17-34t17 34z" />
+            <circle cx="245" cy="58" r="12" />
+            <path d="M338 104q0-34 17-34t17 34z" />
+            <circle cx="355" cy="58" r="12" />
+            <path d="M388 100q0-30 16-30t16 30z" />
+            <circle cx="404" cy="60" r="11" />
+          </g>
+          <circle class="glow" cx="300" cy="88" r="42" />
+          <path
+            class="flame"
+            d="M300 52c14 15 18 23 18 31a18 18 0 01-36 0c0-8 4-13 9-16 0 6 4 9 7 9-4-9-3-16 2-24z"
+          />
+          <path class="logs" d="M276 102l48 9M276 111l48-9" />
+        </svg>
+      </section>
+
+      <section class="alBlock" aria-labelledby="srmTitle">
+        <h2 id="srmTitle">Past Senior Rover Mates</h2>
+        <div class="alSrms" id="alSrms"></div>
+      </section>
+
+      <section class="alBlock" aria-labelledby="wallTitle">
+        <h2 id="wallTitle">The wall</h2>
+        <div class="alTools">
+          <input
+            type="search"
+            id="alSearch"
+            placeholder="Search name, work or city"
+            aria-label="Search alumni"
+          />
+          <select id="alDept" aria-label="Department"></select>
+          <select id="alUnit" aria-label="Subunit"></select>
+          <select id="alRank" aria-label="Rank reached"></select>
+          <p id="alCount" role="status"></p>
+        </div>
+        <div class="alWall">
+          <nav class="alYears" id="alYears" aria-label="Year passed out"></nav>
+          <div id="alList"></div>
+        </div>
+      </section>
+
+      <section class="alBlock" aria-labelledby="wordsTitle">
+        <h2 id="wordsTitle">Words from seniors</h2>
+        <div class="alQuotes" id="alQuotes"></div>
+      </section>
+
+      <section class="alJoin" aria-labelledby="joinTitle">
+        <div>
+          <h2 id="joinTitle">Join the wall</h2>
+          <p>
+            Were you a rover here? Send us your details. This form is a demo, so
+            nothing is sent or stored.
+          </p>
+        </div>
+        <form id="alForm">
+          <input
+            name="name"
+            placeholder="Your full name"
+            aria-label="Your full name"
+            required
+          />
+          <input
+            name="batch"
+            type="number"
+            min="1980"
+            max="2026"
+            placeholder="Year you passed out"
+            aria-label="Year you passed out"
+            required
+          />
+          <input
+            name="department"
+            placeholder="Department"
+            aria-label="Department"
+            required
+          />
+          <input
+            name="work"
+            placeholder="What you do now"
+            aria-label="What you do now"
+          />
+          <textarea
+            name="memory"
+            rows="3"
+            maxlength="200"
+            placeholder="A favourite memory"
+            aria-label="A favourite memory"
+          ></textarea>
+          <label
+            ><input type="checkbox" required /> I agree to have these details
+            shown on the alumni wall.</label
+          >
+          <button class="alBtn primary">Send</button>
+          <p id="alSent" role="status"></p>
+        </form>
+      </section>
+
+      <dialog class="alDialog" id="alDialog" aria-labelledby="alName"></dialog>
+    </main>
+
+    <footer id="mainFooter"></footer>
+    <script type="module" src="../../scripts/alumniPage/alumni.js"></script>
+    <script
+      type="module"
+      src="../../scripts/alumniPage/alumniTheme.js"
+    ></script>
+  </body>
+</html>

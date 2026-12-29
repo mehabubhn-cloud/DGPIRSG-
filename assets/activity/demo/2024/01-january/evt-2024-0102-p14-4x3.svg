@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900" role="img" aria-label="Winter Camp">
+<defs>
+<linearGradient id="g88384" x1="0" y1="0" x2="0.4" y2="1">
+<stop offset="0%" stop-color="#d7e8fb"/>
+<stop offset="68%" stop-color="#4f86c6"/>
+<stop offset="100%" stop-color="#1d3557"/>
+</linearGradient>
+<linearGradient id="g88384b" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0%" stop-color="rgba(0,0,0,0)"/>
+<stop offset="100%" stop-color="rgba(0,0,0,0.58)"/>
+</linearGradient>
+</defs>
+<rect width="1200" height="900" fill="url(#g88384)"/>
+<circle cx="650.4" cy="194.5" r="90.0" fill="#f4f9ff" opacity="0.65"/><circle cx="650.4" cy="194.5" r="144.0" fill="#f4f9ff" opacity="0.18"/><rect x="0" y="549.7490564547479" width="1200" height="377.2509435452521" fill="#1d3557" opacity="0.9"/><line x1="474" y1="198" x2="330" y2="630.7490564547479" stroke="#8d6e63" stroke-width="21.6" stroke-linecap="round"/><line x1="474" y1="198" x2="618" y2="630.7490564547479" stroke="#a1887f" stroke-width="21.6" stroke-linecap="round"/><line x1="474" y1="198" x2="483" y2="657.7490564547479" stroke="#6d4c41" stroke-width="19.799999999999997" stroke-linecap="round"/><circle cx="474" cy="216" r="36" fill="none" stroke="#f4d35e" stroke-width="16.2"/><circle cx="739.5" cy="396" r="72" fill="none" stroke="#f4f9ff" stroke-width="19.799999999999997"/><circle cx="856.5" cy="396" r="72" fill="none" stroke="#f4d35e" stroke-width="19.799999999999997"/>
+<rect x="0" y="648" width="1200" height="252" fill="url(#g88384b)"/>
+<text x="54" y="64" font-family="system-ui,-apple-system,sans-serif" font-size="23" font-weight="700" letter-spacing="2" fill="#102542" opacity="0.62">DEMO ILLUSTRATION</text>
+<text x="54" y="829" font-family="system-ui,-apple-system,sans-serif" font-size="34" font-weight="700" fill="#ffffff">Winter Camp</text>
+<text x="54" y="858" font-family="system-ui,-apple-system,sans-serif" font-size="23" fill="rgba(255,255,255,0.82)">12 January 2024 · Bhawal Forest Camp Site (Demo)</text>
+</svg>

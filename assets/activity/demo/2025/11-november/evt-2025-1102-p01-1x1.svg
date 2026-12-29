@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1080" width="1080" height="1080" role="img" aria-label="Day Camp">
+<defs>
+<linearGradient id="g59721" x1="0" y1="0" x2="0.4" y2="1">
+<stop offset="0%" stop-color="#233245"/>
+<stop offset="68%" stop-color="#483d63"/>
+<stop offset="100%" stop-color="#111824"/>
+</linearGradient>
+<linearGradient id="g59721b" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0%" stop-color="rgba(0,0,0,0)"/>
+<stop offset="100%" stop-color="rgba(0,0,0,0.58)"/>
+</linearGradient>
+</defs>
+<rect width="1080" height="1080" fill="url(#g59721)"/>
+<circle cx="686.9" cy="138.0" r="2.2" fill="#ffe8cc" opacity="0.51"/><circle cx="120.4" cy="274.7" r="3.8" fill="#ffe8cc" opacity="0.45"/><circle cx="875.8" cy="437.4" r="3.6" fill="#ffe8cc" opacity="0.90"/><circle cx="719.6" cy="225.0" r="3.7" fill="#ffe8cc" opacity="0.50"/><circle cx="664.2" cy="221.2" r="3.2" fill="#ffe8cc" opacity="0.71"/><circle cx="337.0" cy="392.2" r="4.2" fill="#ffe8cc" opacity="0.55"/><circle cx="82.4" cy="340.0" r="3.8" fill="#ffe8cc" opacity="0.74"/><circle cx="747.7" cy="274.3" r="2.8" fill="#ffe8cc" opacity="0.48"/><circle cx="900.8" cy="249.0" r="2.8" fill="#ffe8cc" opacity="0.81"/><circle cx="554.6" cy="259.7" r="3.3" fill="#ffe8cc" opacity="0.38"/><circle cx="947.3" cy="235.6" r="3.2" fill="#ffe8cc" opacity="0.86"/><circle cx="273.2" cy="515.1" r="3.3" fill="#ffe8cc" opacity="0.80"/><circle cx="475.0" cy="221.6" r="3.8" fill="#ffe8cc" opacity="0.60"/><circle cx="545.4" cy="107.6" r="3.2" fill="#ffe8cc" opacity="0.79"/><circle cx="820.3" cy="348.3" r="75.6" fill="#ffe8cc" opacity="0.9"/><circle cx="847.3" cy="332.1" r="67.0" fill="#233245"/><path d="M0 712.7010418362916 Q270 410.3010418362915 561.6 626.3010418362916 T1080 539.9010418362916 V1080 H0 Z" fill="#483d63" opacity="0.55"/><path d="M0 777.5010418362915 Q324 647.9010418362916 702 766.7010418362916 T1080 712.7010418362916 V1080 H0 Z" fill="#111824"/><polygon points="302.4,561.5010418362915 118.79999999999995,842.3010418362916 486,842.3010418362916" fill="#ff7f2a"/><polygon points="302.4,561.5010418362915 248.39999999999998,842.3010418362916 356.4,842.3010418362916" fill="#111824" opacity="0.82"/><polygon points="810,637.1010418362915 691.2,831.5010418362915 928.8,831.5010418362915" fill="#ffe8cc" opacity="0.85"/><circle cx="583.2" cy="874.7010418362916" r="108" fill="#ff9f1c" opacity="0.25"/><path d="M583.2 788.3010418362916 C648 885.5010418362915 626.4000000000001 950.3010418362916 583.2 950.3010418362916 C540 950.3010418362916 518.4000000000001 885.5010418362915 583.2 788.3010418362916 Z" fill="#ff7f2a"/><line x1="529.2" y1="961.1010418362915" x2="637.2" y2="928.7010418362916" stroke="#5c3a21" stroke-width="16.2" stroke-linecap="round"/><line x1="529.2" y1="928.7010418362916" x2="637.2" y2="961.1010418362915" stroke="#3d2616" stroke-width="16.2" stroke-linecap="round"/>
+<rect x="0" y="778" width="1080" height="302" fill="url(#g59721b)"/>
+<text x="49" y="75" font-family="system-ui,-apple-system,sans-serif" font-size="27" font-weight="700" letter-spacing="2" fill="#ffffff" opacity="0.62">DEMO ILLUSTRATION</text>
+<text x="49" y="997" font-family="system-ui,-apple-system,sans-serif" font-size="41" font-weight="700" fill="#ffffff">Day Camp</text>
+<text x="49" y="1030" font-family="system-ui,-apple-system,sans-serif" font-size="27" fill="rgba(255,255,255,0.82)">8 November 2025 · Gazipur Scout Field (Demo Site)</text>
+</svg>

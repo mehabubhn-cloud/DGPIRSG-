@@ -1,0 +1,285 @@
+/* moodStage.css - the permanent per-page "mood" of the detail pages.
+   body gets --mh (hue) and --ms (saturation) from moodStage.js; everything
+   below derives colours from them.                                       */
+
+.mood-on {
+  --accent: hsl(var(--mh) calc(var(--ms) * 1.1) 30%);
+  --accent-strong: hsl(var(--mh) calc(var(--ms) * 1.15) 21%);
+  --accent-soft: hsl(var(--mh) 55% 36% / 0.14);
+  --gold: hsl(calc(var(--mh) + 24) 72% 38%);
+  --glow: hsl(var(--mh) 70% 45% / 0.35);
+  --text: hsl(var(--mh) 38% 10%);
+  --text-muted: hsl(var(--mh) 18% 29%);
+  --border: hsl(var(--mh) 40% 28% / 0.2);
+  --bg-alt: hsl(var(--mh) 34% 94% / 0.9);
+  --surface: hsl(var(--mh) 40% 99% / 0.8);
+  --surface-solid: hsl(var(--mh) 34% 99% / 0.94);
+  --surface-hover: hsl(var(--mh) 55% 36% / 0.1);
+  --emerald-500: hsl(var(--mh) 60% 33%);
+  --emerald-600: hsl(var(--mh) 62% 28%);
+  --forest-700: hsl(var(--mh) 52% 20%);
+  --shadow-sm:
+    0 1px 2px hsl(var(--mh) 50% 12% / 0.06),
+    0 4px 12px hsl(var(--mh) 50% 12% / 0.08);
+  --shadow-md: 0 8px 30px hsl(var(--mh) 50% 12% / 0.14);
+  --shadow-lg: 0 18px 50px hsl(var(--mh) 50% 12% / 0.22);
+  color: var(--text);
+}
+html[data-theme="dark"] .mood-on {
+  --accent: hsl(var(--mh) calc(var(--ms) * 1.1) 64%);
+  --accent-strong: hsl(var(--mh) calc(var(--ms) * 1.2) 78%);
+  --accent-soft: hsl(var(--mh) 60% 55% / 0.18);
+  --gold: hsl(calc(var(--mh) + 24) 78% 64%);
+  --glow: hsl(var(--mh) 70% 55% / 0.4);
+  --text: hsl(var(--mh) 30% 93%);
+  --text-muted: hsl(var(--mh) 16% 72%);
+  --border: hsl(var(--mh) 50% 75% / 0.18);
+  --bg-alt: hsl(var(--mh) 34% 9% / 0.9);
+  --surface: hsl(var(--mh) 32% 11% / 0.76);
+  --surface-solid: hsl(var(--mh) 32% 11% / 0.94);
+  --surface-hover: hsl(var(--mh) 60% 55% / 0.14);
+  --emerald-500: hsl(var(--mh) 55% 42%);
+  --emerald-600: hsl(var(--mh) 55% 36%);
+  --forest-700: hsl(var(--mh) 55% 26%);
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.4), 0 4px 12px rgba(0, 0, 0, 0.3);
+  --shadow-md: 0 10px 34px rgba(0, 0, 0, 0.5);
+  --shadow-lg: 0 20px 56px rgba(0, 0, 0, 0.6);
+}
+.mood-on [data-tilt-card],
+.mood-on .detail-card,
+.mood-on .sidebar-panel {
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+}
+
+/* ---------- stage ---------- */
+.moodStage {
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  overflow: hidden;
+  pointer-events: none;
+  --l1: 88%;
+  --l2: 81%;
+  --l3: 73%;
+  --sat: calc(var(--ms) * 0.9);
+}
+html[data-theme="dark"] .moodStage {
+  --l1: 20%;
+  --l2: 14%;
+  --l3: 9.5%;
+}
+.moodSky {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    180deg,
+    hsl(var(--mh) 55% 94%),
+    hsl(calc(var(--mh) + 26) 60% 90%) 62%,
+    hsl(var(--mh) 45% 86%)
+  );
+}
+html[data-theme="dark"] .moodSky {
+  background: linear-gradient(
+    180deg,
+    hsl(var(--mh) 45% 5%),
+    hsl(calc(var(--mh) + 26) 36% 11%) 62%,
+    hsl(var(--mh) 40% 7%)
+  );
+}
+.moodShade {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    180deg,
+    hsl(var(--mh) 40% 97% / 0.5),
+    transparent 45%
+  );
+}
+html[data-theme="dark"] .moodShade {
+  background: linear-gradient(
+    180deg,
+    hsl(var(--mh) 40% 4% / 0.45),
+    transparent 45%
+  );
+}
+.moodStage svg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+.moodStage .m1 {
+  fill: hsl(var(--mh) var(--sat) var(--l1));
+}
+.moodStage .m2 {
+  fill: hsl(var(--mh) var(--sat) var(--l2));
+}
+.moodStage .m3 {
+  fill: hsl(var(--mh) var(--sat) var(--l3));
+}
+.moodStage .ma {
+  fill: hsl(calc(var(--mh) + 24) 82% 56%);
+}
+.moodStage .mw {
+  fill: hsl(var(--mh) 40% 99% / 0.78);
+}
+html[data-theme="dark"] .moodStage .mw {
+  fill: hsl(var(--mh) 35% 70% / 0.14);
+}
+.moodStage .mray {
+  fill: hsl(calc(var(--mh) + 24) 90% 70% / 0.14);
+}
+.moodStage .star {
+  fill: #fff;
+  opacity: 0.2;
+  animation: mTwinkle 3s ease-in-out calc(var(--i) * -0.37s) infinite alternate;
+}
+html[data-theme="dark"] .moodStage .star {
+  opacity: 0.9;
+}
+.moodStage .win {
+  fill: hsl(46 95% 70%);
+  opacity: 0;
+}
+html[data-theme="dark"] .moodStage .win {
+  opacity: 0.85;
+  animation: mTwinkle 4s ease-in-out calc(var(--i) * -0.5s) infinite alternate;
+}
+.moodStage .ring {
+  fill: none;
+  stroke: hsl(var(--mh) 85% 55% / 0.6);
+  stroke-width: 4;
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: mRing 3.6s ease-out calc(var(--i) * 0.9s) infinite;
+}
+.moodStage .hazard {
+  fill: url(#none);
+  fill: hsl(var(--mh) 85% 52%);
+  opacity: 0.8;
+}
+.moodStage .cmp {
+  fill: none;
+  stroke: hsl(calc(var(--mh) + 20) 70% 55% / 0.6);
+  stroke-width: 6;
+}
+.moodStage .c0 {
+  fill: hsl(var(--mh) 85% 60%);
+}
+.moodStage .c1 {
+  fill: hsl(calc(var(--mh) + 90) 80% 60%);
+}
+.moodStage .c2 {
+  fill: hsl(calc(var(--mh) + 180) 80% 62%);
+}
+.moodStage .c3 {
+  fill: hsl(calc(var(--mh) + 270) 80% 62%);
+}
+
+.moodStage .rise {
+  transform: translate(var(--x), 960px);
+  animation: mRise var(--d) linear var(--dl) infinite;
+}
+.moodStage .fall {
+  transform: translate(var(--x), -40px) rotate(var(--r));
+  animation: mFall var(--d) linear var(--dl) infinite;
+}
+.moodStage .drift {
+  animation: mDrift var(--d) linear var(--dl) infinite;
+  transform: translate(-200px, var(--y));
+}
+.moodStage .spin {
+  animation: mSpin 120s linear infinite;
+}
+.moodStage .spin.slow {
+  animation-duration: 90s;
+}
+.moodStage .wave {
+  animation: mWave 9s ease-in-out calc(var(--i) * -2s) infinite alternate;
+}
+.moodStage .fly {
+  animation: mFly 26s linear infinite;
+}
+.moodStage .flag {
+  transform-box: fill-box;
+  transform-origin: left center;
+  animation: mFlag 2.4s ease-in-out infinite alternate;
+}
+.moodStage .hazard {
+  stroke: none;
+}
+@keyframes mTwinkle {
+  to {
+    opacity: 0.1;
+  }
+}
+@keyframes mRing {
+  from {
+    transform: scale(0.4);
+    opacity: 1;
+  }
+  to {
+    transform: scale(6.5);
+    opacity: 0;
+  }
+}
+@keyframes mRise {
+  from {
+    transform: translate(var(--x), 960px);
+    opacity: 0;
+  }
+  10% {
+    opacity: 1;
+  }
+  to {
+    transform: translate(calc(var(--x) + 60px), -60px);
+    opacity: 0;
+  }
+}
+@keyframes mFall {
+  from {
+    transform: translate(var(--x), -40px) rotate(var(--r));
+  }
+  to {
+    transform: translate(calc(var(--x) + 80px), 960px)
+      rotate(calc(var(--r) + 540deg));
+  }
+}
+@keyframes mDrift {
+  from {
+    transform: translate(-200px, var(--y));
+  }
+  to {
+    transform: translate(1800px, var(--y));
+  }
+}
+@keyframes mSpin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+@keyframes mWave {
+  to {
+    transform: translateX(-120px);
+  }
+}
+@keyframes mFly {
+  from {
+    transform: translate(-200px, 520px) rotate(-10deg);
+  }
+  to {
+    transform: translate(1800px, 120px) rotate(-10deg);
+  }
+}
+@keyframes mFlag {
+  to {
+    transform: skewY(8deg) scaleX(0.9);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .moodStage * {
+    animation: none !important;
+  }
+}

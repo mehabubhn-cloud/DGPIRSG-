@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1200" width="800" height="1200" role="img" aria-label="Blood Donation Drive">
+<defs>
+<linearGradient id="g38991" x1="0" y1="0" x2="0.4" y2="1">
+<stop offset="0%" stop-color="#d7e8fb"/>
+<stop offset="68%" stop-color="#4f86c6"/>
+<stop offset="100%" stop-color="#1d3557"/>
+</linearGradient>
+<linearGradient id="g38991b" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0%" stop-color="rgba(0,0,0,0)"/>
+<stop offset="100%" stop-color="rgba(0,0,0,0.58)"/>
+</linearGradient>
+</defs>
+<rect width="800" height="1200" fill="url(#g38991)"/>
+<circle cx="595.9" cy="243.1" r="80.0" fill="#f4f9ff" opacity="0.65"/><circle cx="595.9" cy="243.1" r="128.0" fill="#f4f9ff" opacity="0.18"/><rect x="0" y="822.1459878161548" width="800" height="409.85401218384516" fill="#1d3557" opacity="0.88"/><path d="M400 360 C560 568 552 712 400 712 C248 712 240 568 400 360 Z" fill="#e63946"/><path d="M356 592 Q344 648 392 656" fill="none" stroke="#ffffff" stroke-width="14.399999999999999" stroke-linecap="round" opacity="0.7"/><rect x="175.99999999999997" y="774.1459878161548" width="448.00000000000006" height="48" rx="8" fill="#f4f9ff" opacity="0.9"/>
+<rect x="0" y="864" width="800" height="336" fill="url(#g38991b)"/>
+<text x="36" y="78" font-family="system-ui,-apple-system,sans-serif" font-size="20" font-weight="700" letter-spacing="2" fill="#102542" opacity="0.62">DEMO ILLUSTRATION</text>
+<text x="36" y="1116" font-family="system-ui,-apple-system,sans-serif" font-size="30" font-weight="700" fill="#ffffff">Blood Donation Drive</text>
+<text x="36" y="1141" font-family="system-ui,-apple-system,sans-serif" font-size="20" fill="rgba(255,255,255,0.82)">14 October 2020 · DPI Student Common Area</text>
+</svg>

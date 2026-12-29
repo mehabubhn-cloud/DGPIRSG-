@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900" role="img" aria-label="Campfire Night">
+<defs>
+<linearGradient id="g33642" x1="0" y1="0" x2="0.4" y2="1">
+<stop offset="0%" stop-color="#fde4cf"/>
+<stop offset="68%" stop-color="#f4a261"/>
+<stop offset="100%" stop-color="#6c3b2a"/>
+</linearGradient>
+<linearGradient id="g33642b" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0%" stop-color="rgba(0,0,0,0)"/>
+<stop offset="100%" stop-color="rgba(0,0,0,0.58)"/>
+</linearGradient>
+</defs>
+<rect width="1200" height="900" fill="url(#g33642)"/>
+<circle cx="629.8" cy="182.7" r="90.0" fill="#fff8f0" opacity="0.65"/><circle cx="629.8" cy="182.7" r="144.0" fill="#fff8f0" opacity="0.18"/><path d="M0 610.91457830742 Q600 502.91457830742 1200 610.91457830742 V900 H0 Z" fill="#6c3b2a" opacity="0.9"/><circle cx="339" cy="475.91457830742" r="37.800000000000004" fill="#fff8f0" opacity="0.72"/><rect x="295.8" y="516.41457830742" width="86.4" height="99" rx="27" fill="#f4a261" opacity="0.88"/><circle cx="469.5" cy="475.91457830742" r="37.800000000000004" fill="#fff8f0" opacity="0.72"/><rect x="426.3" y="516.41457830742" width="86.4" height="99" rx="27" fill="#f4a261" opacity="0.88"/><circle cx="600" cy="475.91457830742" r="37.800000000000004" fill="#fff8f0" opacity="0.72"/><rect x="556.8" y="516.41457830742" width="86.4" height="99" rx="27" fill="#f4a261" opacity="0.88"/><circle cx="730.5" cy="475.91457830742" r="37.800000000000004" fill="#fff8f0" opacity="0.72"/><rect x="687.3" y="516.41457830742" width="86.4" height="99" rx="27" fill="#f4a261" opacity="0.88"/><circle cx="861" cy="475.91457830742" r="37.800000000000004" fill="#fff8f0" opacity="0.72"/><rect x="817.8" y="516.41457830742" width="86.4" height="99" rx="27" fill="#f4a261" opacity="0.88"/><circle cx="366" cy="565.91457830742" r="39.599999999999994" fill="#fff8f0"/><rect x="321" y="609.1145783074201" width="90" height="108" rx="27" fill="#fff8f0" opacity="0.94"/><polygon points="343.5,610.91457830742 388.5,610.91457830742 366,660.41457830742" fill="#e9c46a"/><circle cx="483" cy="565.91457830742" r="39.599999999999994" fill="#fff8f0"/><rect x="438" y="609.1145783074201" width="90" height="108" rx="27" fill="#fff8f0" opacity="0.94"/><polygon points="460.5,610.91457830742 505.5,610.91457830742 483,660.41457830742" fill="#e9c46a"/><circle cx="600" cy="565.91457830742" r="39.599999999999994" fill="#fff8f0"/><rect x="555" y="609.1145783074201" width="90" height="108" rx="27" fill="#fff8f0" opacity="0.94"/><polygon points="577.5,610.91457830742 622.5,610.91457830742 600,660.41457830742" fill="#e9c46a"/><circle cx="717" cy="565.91457830742" r="39.599999999999994" fill="#fff8f0"/><rect x="672" y="609.1145783074201" width="90" height="108" rx="27" fill="#fff8f0" opacity="0.94"/><polygon points="694.5,610.91457830742 739.5,610.91457830742 717,660.41457830742" fill="#e9c46a"/><circle cx="834" cy="565.91457830742" r="39.599999999999994" fill="#fff8f0"/><rect x="789" y="609.1145783074201" width="90" height="108" rx="27" fill="#fff8f0" opacity="0.94"/><polygon points="811.5,610.91457830742 856.5,610.91457830742 834,660.41457830742" fill="#e9c46a"/>
+<rect x="0" y="648" width="1200" height="252" fill="url(#g33642b)"/>
+<text x="54" y="64" font-family="system-ui,-apple-system,sans-serif" font-size="23" font-weight="700" letter-spacing="2" fill="#3d2118" opacity="0.62">DEMO ILLUSTRATION</text>
+<text x="54" y="829" font-family="system-ui,-apple-system,sans-serif" font-size="34" font-weight="700" fill="#ffffff">Campfire Night</text>
+<text x="54" y="858" font-family="system-ui,-apple-system,sans-serif" font-size="23" fill="rgba(255,255,255,0.82)">21 December 2025 · Mouchak Demo Camp Site</text>
+</svg>

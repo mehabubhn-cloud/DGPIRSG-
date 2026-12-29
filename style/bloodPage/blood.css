@@ -1,0 +1,1122 @@
+/* ==========================================================================
+   Blood Donors: layout and the plain standard look.
+   Scenery and 3D effects are in bloodTheme.css.
+   ========================================================================== */
+#mainHeader {
+  position: relative;
+  z-index: 50;
+}
+#mainHeader .site-header {
+  position: relative;
+}
+#footer {
+  position: relative;
+  z-index: 1;
+}
+body.bl-locked {
+  overflow: hidden;
+}
+
+#bloodPage {
+  --red: #c42638;
+  --red-dark: #8c1524;
+  --ok: #16784a;
+  position: relative;
+  z-index: 1;
+  padding: 0 var(--gutter) 3rem;
+  text-align: center;
+  color: var(--text);
+}
+html[data-theme="dark"] #bloodPage {
+  --ok: #6fe0a6;
+}
+#bloodPage h1,
+#bloodPage h2,
+#bloodPage h3 {
+  text-wrap: balance;
+}
+#bloodPage :focus-visible {
+  outline: 3px solid var(--gold);
+  outline-offset: 3px;
+}
+#bloodPage a:not(.blBtn) {
+  color: inherit;
+  font-weight: 800;
+}
+.blSr {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+#bloodPage input:not([type="checkbox"]),
+#bloodPage select {
+  width: 100%;
+  min-width: 0;
+  min-height: 46px;
+  padding: 0 0.8rem;
+  border-radius: 14px;
+  border: 2px solid var(--border);
+  background: var(--bg);
+  color: var(--text);
+  font: 500 1rem var(--font-sans);
+}
+#bloodPage input[type="checkbox"] {
+  flex: none;
+  width: 20px;
+  height: 20px;
+  accent-color: var(--red);
+}
+
+/* ---------- buttons and drops ---------- */
+#bloodPage .blBtn {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  gap: 0.35rem;
+  min-height: 46px;
+  padding: 0 1.2rem;
+  border: 0;
+  border-radius: var(--radius-pill);
+  background: var(--red);
+  box-shadow: 0 4px 0 var(--red-dark);
+  color: #fff;
+  font: 800 0.9rem var(--font-sans);
+  text-decoration: none;
+  cursor: pointer;
+  transition: translate 0.12s;
+}
+#bloodPage .blBtn:hover {
+  translate: 0 -2px;
+}
+#bloodPage .blBtn:active {
+  translate: 0 2px;
+  box-shadow: 0 2px 0 var(--red-dark);
+}
+#bloodPage .blBtn.ghost {
+  background: var(--surface-solid);
+  border: 2px solid var(--border);
+  box-shadow: none;
+  color: var(--text);
+}
+#bloodPage .blBtn.wa {
+  background: #17703f;
+  box-shadow: 0 4px 0 #0c4526;
+}
+#bloodPage .blBtn.small {
+  min-height: 36px;
+  padding: 0 0.8rem;
+  font-size: 0.76rem;
+}
+.blLink {
+  padding: 0;
+  border: 0;
+  background: none;
+  color: inherit;
+  font: inherit;
+  font-weight: 800;
+  text-decoration: underline;
+  cursor: pointer;
+}
+.blRow {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem;
+  margin-top: 0.8rem;
+}
+.blCentre {
+  justify-content: center;
+  text-align: center;
+}
+.blSmall {
+  font-size: 0.82rem;
+  line-height: 1.6;
+  color: var(--text-muted);
+}
+
+.blDrops {
+  padding-top: 6px;
+  display: grid;
+  grid-template-columns: repeat(8, minmax(0, 52px));
+  justify-content: center;
+  gap: 0.5rem;
+}
+/* the drop shape is drawn behind the letters, so the letters stay upright */
+.blDrop {
+  position: relative;
+  isolation: isolate;
+  display: inline-grid;
+  place-items: center;
+  width: 52px;
+  height: 52px;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: #fff;
+  font: 900 0.95rem var(--font-sans);
+}
+.blDrop::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  border-radius: 0 50% 50% 50%;
+  rotate: 45deg;
+  background-color: var(--red, #c42638);
+}
+button.blDrop {
+  cursor: pointer;
+  transition: scale 0.15s;
+}
+button.blDrop:hover {
+  scale: 1.1;
+}
+button.blDrop[aria-pressed="true"]::before {
+  background-color: #2b0a10;
+  box-shadow: 0 0 0 4px var(--gold);
+}
+html[data-theme="dark"] button.blDrop[aria-pressed="true"] {
+  color: var(--red-dark, #8c1524);
+}
+html[data-theme="dark"] button.blDrop[aria-pressed="true"]::before {
+  background-color: #fff;
+}
+.blDrop.small {
+  width: 38px;
+  height: 38px;
+  font-size: 0.78rem;
+  flex: none;
+}
+.blDrop.big {
+  width: 84px;
+  height: 84px;
+  font-size: 1.5rem;
+  margin: 0.8rem 0 1rem;
+}
+
+/* ---------- top ---------- */
+.blHero {
+  max-width: 760px;
+  margin: 0 auto;
+  padding: clamp(2rem, 6vw, 4rem) 0 2rem;
+}
+.blKicker {
+  display: inline-block;
+  margin: 0 0 0.8rem;
+  padding: 0.4rem 1rem;
+  border-radius: var(--radius-pill);
+  background: var(--surface-solid);
+  border: 1px solid var(--border);
+  font-size: 0.72rem;
+  font-weight: 800;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+.blHero h1 {
+  margin: 0;
+  font-size: clamp(2.2rem, 8vw, 4.2rem);
+  line-height: 1.1;
+}
+.blHero h1 span {
+  color: var(--red);
+}
+html[data-theme="dark"] .blHero h1 span {
+  color: #ff8b96;
+}
+.blLead {
+  max-width: 30rem;
+  margin: 0.9rem auto 0.5rem;
+  line-height: 1.7;
+}
+.blNeed {
+  margin-top: 1rem;
+  padding: 1.3rem 1rem;
+  border-radius: 26px;
+  background: var(--surface-solid);
+  border: 2px solid var(--border);
+  box-shadow: var(--shadow-sm);
+}
+.blNeed h2 {
+  margin: 0 0 1.2rem;
+  font-size: 1.1rem;
+}
+.blNeedRow {
+  display: flex;
+  justify-content: center;
+  gap: 0.6rem;
+  margin-top: 1.3rem;
+}
+#bloodPage .blNeedRow select {
+  max-width: 230px;
+}
+.blUrgent {
+  max-width: 34rem;
+  margin: 1rem auto 0;
+  padding: 0.7rem 1rem;
+  border-radius: 16px;
+  background: var(--surface-solid);
+  border: 2px dashed var(--red);
+  font-size: 0.86rem;
+  line-height: 1.6;
+}
+
+/* ---------- section buttons ---------- */
+.blDock {
+  position: sticky;
+  top: 8px;
+  z-index: 30;
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  width: fit-content;
+  max-width: 100%;
+  margin: 0 auto;
+  padding: 0.35rem 0.6rem 0.35rem 0.35rem;
+  border-radius: var(--radius-pill);
+  background: var(--surface-solid);
+  border: 1px solid var(--border);
+  box-shadow: 0 10px 28px rgba(0, 0, 0, 0.16);
+}
+#blNav {
+  display: flex;
+  gap: 0.2rem;
+  min-width: 0;
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+#blNav::-webkit-scrollbar {
+  display: none;
+}
+#bloodPage #blNav a {
+  flex: none;
+  padding: 0.55rem 0.85rem;
+  border-radius: var(--radius-pill);
+  color: var(--text);
+  font-size: 0.82rem;
+  text-decoration: none;
+  white-space: nowrap;
+}
+#blNav a:hover {
+  background: var(--surface-hover);
+}
+#bloodPage #blNav a.on {
+  background: var(--red);
+  color: #fff;
+}
+#bloodPage #blNav a:focus-visible {
+  outline-offset: -3px;
+}
+.blSwitch {
+  flex: none;
+  position: relative;
+  width: 44px;
+  height: 26px;
+  border: 0;
+  border-radius: 26px;
+  background: var(--border);
+  cursor: pointer;
+}
+.blSwitch i {
+  position: absolute;
+  top: 3px;
+  left: 3px;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background: #fff;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.4);
+  transition: translate 0.2s;
+}
+.blSwitch[aria-checked="true"] {
+  background: var(--red);
+}
+.blSwitch[aria-checked="true"] i {
+  translate: 18px 0;
+}
+
+/* ---------- sections ---------- */
+.blSection {
+  max-width: 1040px;
+  margin: 0 auto;
+  padding: 3.5rem 0 1rem;
+  scroll-margin-top: 70px;
+}
+.blHead {
+  max-width: 560px;
+  margin: 0 auto 1.6rem;
+  padding: 1.2rem;
+  border-radius: 22px;
+  background: var(--surface-solid);
+  border: 1px solid var(--border);
+}
+.blHead p {
+  margin: 0;
+  font-size: 0.7rem;
+  font-weight: 800;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+}
+.blHead h2 {
+  margin: 0.2rem 0 0.4rem;
+  font-size: clamp(1.6rem, 5vw, 2.4rem);
+  line-height: 1.2;
+}
+.blHead span {
+  display: block;
+  font-size: 0.92rem;
+  line-height: 1.6;
+  color: var(--text-muted);
+}
+.blSub {
+  display: table;
+  margin: 2.2rem auto 1rem;
+  padding: 0.45rem 1.2rem;
+  border-radius: var(--radius-pill);
+  background: var(--surface-solid);
+  border: 1px solid var(--border);
+  font-size: 1.05rem;
+}
+
+/* blood bag shelf */
+.blShelf {
+  display: grid;
+  grid-template-columns: repeat(8, 1fr);
+  gap: 0.5rem;
+  padding: 0 0.6rem 0.8rem;
+  border-radius: 20px;
+  background: var(--surface-solid);
+  border: 1px solid var(--border);
+  border-top: 8px solid #8b97a3;
+}
+.blBag {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-width: 0;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--text);
+  cursor: pointer;
+}
+.blHang {
+  width: 3px;
+  height: 18px;
+  background: #8b97a3;
+}
+.blSac {
+  position: relative;
+  overflow: hidden;
+  display: grid;
+  place-items: center;
+  width: min(100%, 72px);
+  height: 96px;
+  border-radius: 16px 16px 28px 28px;
+  border: 3px solid var(--border);
+  background: var(--bg);
+}
+.blSac i {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: calc(var(--fill) * 78%);
+  background: linear-gradient(#e2465a, var(--red-dark));
+  transition: height 0.8s var(--ease-out);
+}
+.blSac b {
+  position: relative;
+  z-index: 1;
+  padding: 0.1rem 0.35rem;
+  border-radius: 8px;
+  background: var(--surface-solid);
+  font-size: 0.95rem;
+}
+.blBag small {
+  margin-top: 0.35rem;
+  font-size: 0.72rem;
+  font-weight: 800;
+  color: var(--text-muted);
+  white-space: nowrap;
+}
+.blBag[aria-pressed="true"] .blSac {
+  border-color: var(--gold);
+  box-shadow: 0 0 0 3px var(--gold);
+}
+
+/* filters and donor cards */
+.blFilters {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: end;
+  gap: 0.8rem;
+  margin: 1.2rem 0 0.8rem;
+  padding: 1rem;
+  border-radius: 20px;
+  background: var(--surface-solid);
+  border: 1px solid var(--border);
+}
+.blFilters label {
+  flex: 1 1 150px;
+  max-width: 230px;
+  text-align: left;
+  font-size: 0.76rem;
+  font-weight: 800;
+}
+.blFilters label select {
+  margin-top: 0.25rem;
+}
+.blTick {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+.blFilters .blTick {
+  flex: 0 1 auto;
+  min-height: 46px;
+}
+.blWho,
+.blCount {
+  display: table;
+  margin: 0.5rem auto;
+  padding: 0.4rem 1rem;
+  border-radius: 16px;
+  background: var(--surface-solid);
+  font-size: 0.85rem;
+  line-height: 1.6;
+}
+.blCount {
+  font-weight: 800;
+}
+.blCards {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+  gap: 0.8rem;
+  margin-top: 0.8rem;
+}
+.blCard {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.3rem;
+  min-width: 0;
+  padding: 1rem;
+  border-radius: 20px;
+  border: 1px solid var(--border);
+  background: var(--surface-solid);
+  color: var(--text);
+  font-family: var(--font-sans);
+  text-align: left;
+  cursor: pointer;
+  box-shadow: var(--shadow-sm);
+}
+.blCard .blDrop {
+  margin: 0.2rem 0 0.7rem 0.4rem;
+}
+.blName {
+  font-size: 1.05rem;
+  font-weight: 800;
+}
+.blMeta {
+  font-size: 0.78rem;
+  line-height: 1.5;
+  color: var(--text-muted);
+}
+.blState {
+  display: inline-block;
+  padding: 0.2rem 0.75rem;
+  border-radius: var(--radius-pill);
+  font-size: 0.74rem;
+  font-weight: 800;
+  background: rgba(127, 127, 127, 0.18);
+}
+.blCard .blState {
+  margin-top: 0.4rem;
+}
+span.blState {
+  align-self: flex-start;
+}
+.blCard.ready .blState,
+p.blState.ready {
+  background: rgba(31, 157, 95, 0.18);
+  color: var(--ok);
+}
+.blCard.rest .blState,
+p.blState.rest {
+  background: rgba(232, 174, 44, 0.25);
+}
+.blPhone {
+  align-self: stretch;
+  margin-top: 0.4rem;
+  padding-top: 0.5rem;
+  border-top: 1px dashed var(--border);
+  font-size: 0.82rem;
+  font-weight: 800;
+}
+.blEmpty {
+  grid-column: 1 / -1;
+  padding: 1.5rem;
+  border-radius: 20px;
+  background: var(--surface-solid);
+}
+.blDemo {
+  display: table;
+  margin: 1rem auto 0;
+  padding: 0.3rem 0.8rem;
+  border-radius: 10px;
+  border: 1px dashed currentColor;
+  background: var(--surface-solid);
+  font-size: 0.76rem;
+  font-weight: 700;
+}
+
+/* matching chart */
+.blMatchBox {
+  max-width: 520px;
+  margin: 0 auto;
+  padding: 1.3rem 1rem;
+  border-radius: 26px;
+  background: var(--surface-solid);
+  border: 1px solid var(--border);
+}
+.blMatchBox .blDrops {
+  grid-template-columns: repeat(4, 52px);
+  row-gap: 1rem;
+  margin-bottom: 1.3rem;
+}
+.blSeg {
+  display: inline-flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.3rem;
+}
+.blSeg button {
+  min-height: 36px;
+  padding: 0 0.9rem;
+  border-radius: var(--radius-pill);
+  border: 2px solid var(--border);
+  background: var(--bg);
+  color: var(--text);
+  font: 800 0.8rem var(--font-sans);
+  cursor: pointer;
+}
+.blSeg [aria-pressed="true"] {
+  background: var(--red);
+  border-color: var(--red);
+  color: #fff;
+}
+.blChartSvg {
+  display: block;
+  width: 100%;
+  max-width: 380px;
+  height: auto;
+  margin: 1rem auto 0;
+}
+.blChartSvg path {
+  fill: none;
+  stroke: var(--red);
+  stroke-width: 2.5;
+  stroke-linecap: round;
+}
+.blChartSvg circle {
+  fill: var(--bg);
+  stroke: var(--border);
+  stroke-width: 2;
+}
+.blChartSvg text {
+  fill: var(--text);
+  font: 800 12px var(--font-sans);
+  text-anchor: middle;
+}
+.blChartSvg text.head {
+  fill: var(--text-muted);
+  font-size: 11px;
+}
+.blChartSvg .chosen circle {
+  fill: var(--red);
+  stroke: var(--gold);
+  stroke-width: 3;
+}
+.blChartSvg .chosen text {
+  fill: #fff;
+}
+.blChartSvg .hit circle {
+  fill: rgba(196, 38, 56, 0.2);
+  stroke: var(--red);
+}
+.blSay {
+  margin: 0.8rem 0 0;
+  line-height: 1.7;
+}
+
+/* forms, request ticket, joining */
+.blPanel {
+  min-width: 0;
+  padding: 1.3rem;
+  border-radius: 22px;
+  background: var(--surface-solid);
+  border: 1px solid var(--border);
+  box-shadow: var(--shadow-sm);
+  text-align: left;
+}
+.blPanel label {
+  display: block;
+  min-width: 0;
+  margin-bottom: 0.7rem;
+  font-size: 0.78rem;
+  font-weight: 800;
+}
+.blPanel label input,
+.blPanel label select {
+  display: block;
+  margin-top: 0.25rem;
+}
+.blPanel label.blTick {
+  display: flex;
+  align-items: flex-start;
+  font-weight: 600;
+  font-size: 0.86rem;
+  line-height: 1.5;
+}
+.blPanel label.blTick input {
+  margin: 0;
+}
+.blTwo {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0 0.7rem;
+  align-items: end;
+}
+.blErr {
+  min-height: 1.2em;
+  margin: 0 0 0.5rem;
+  font-size: 0.84rem;
+  font-weight: 700;
+  color: var(--red);
+}
+html[data-theme="dark"] .blErr {
+  color: #ff8b96;
+}
+.blRequest {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: start;
+  gap: 1rem;
+}
+.blTicket {
+  padding: 1.1rem;
+  border-radius: 18px;
+  background: var(--surface-solid);
+  border: 2px dashed var(--red);
+  text-align: left;
+}
+.blTicketTag {
+  margin: 0 0 0.6rem;
+  font-size: 0.68rem;
+  font-weight: 800;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+}
+.blTicket pre {
+  margin: 0 0 0.7rem;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  font: 600 0.95rem/1.9 var(--font-sans);
+}
+.blTicket .blLink {
+  font-size: 0.82rem;
+  text-align: left;
+}
+.blMine {
+  list-style: none;
+  max-width: 720px;
+  margin: 1rem auto 0;
+  padding: 0;
+  text-align: left;
+}
+.blMine li {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.9rem;
+  margin-bottom: 0.6rem;
+  padding: 0.9rem 1rem;
+  border-radius: 18px;
+  background: var(--surface-solid);
+  border: 1px solid var(--border);
+}
+.blMine li > div:not(.blRow) {
+  flex: 1 1 180px;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.blMine small {
+  display: block;
+  color: var(--text-muted);
+}
+.blMine .blRow {
+  margin: 0;
+}
+.blMine .done {
+  opacity: 0.7;
+}
+.blMine .blMineHead {
+  justify-content: center;
+  font-weight: 800;
+}
+
+.blJoin {
+  max-width: 560px;
+  margin: 0 auto;
+}
+.blJoin .blPanel h3 {
+  margin: 0 0 0.4rem;
+  text-align: center;
+}
+.blJoin .blSmall {
+  text-align: center;
+}
+.blLock,
+.blMe {
+  text-align: center !important;
+}
+.blLock > span {
+  display: block;
+  font-size: 3rem;
+}
+.blMeter {
+  height: 8px;
+  border-radius: 8px;
+  background: var(--border);
+  overflow: hidden;
+}
+.blMeter i {
+  display: block;
+  height: 100%;
+  background: var(--red);
+  transition: width 0.3s;
+}
+.blChecks {
+  list-style: none;
+  margin: 0.8rem 0 0;
+  padding: 0;
+}
+.blChecks li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.7rem;
+  padding: 0.7rem 0;
+  border-bottom: 1px solid var(--border);
+  font-size: 0.9rem;
+  line-height: 1.5;
+}
+.blChecks .blSeg {
+  flex: none;
+  flex-wrap: nowrap;
+}
+.blVerdict {
+  margin-top: 0.9rem;
+  text-align: center;
+}
+.blVerdict:not(:empty) {
+  padding: 0.9rem;
+  border-radius: 16px;
+  border: 2px solid var(--border);
+}
+.blVerdict.ok {
+  border-color: #1f9d5f !important;
+  background: rgba(31, 157, 95, 0.12);
+}
+.blVerdict.wait {
+  border-color: var(--gold) !important;
+  background: rgba(232, 174, 44, 0.14);
+}
+.blVerdict.stop {
+  border-color: var(--red) !important;
+  background: rgba(196, 38, 56, 0.1);
+}
+.blVerdict p {
+  margin: 0.3rem 0 0.6rem;
+  font-size: 0.86rem;
+  line-height: 1.6;
+}
+
+/* learn */
+.blCareRow {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+}
+.blCare {
+  padding: 1.2rem;
+  border-radius: 22px;
+  background: var(--surface-solid);
+  border: 1px solid var(--border);
+  text-align: left;
+}
+.blCare h3 {
+  margin: 0 0 0.6rem;
+}
+.blCare ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.blCare li {
+  display: flex;
+  gap: 0.8rem;
+  padding: 0.55rem 0;
+}
+.blCare li > span {
+  flex: none;
+  font-size: 1.6rem;
+}
+.blCare p {
+  margin: 0.1rem 0 0;
+  font-size: 0.84rem;
+  line-height: 1.6;
+  color: var(--text-muted);
+}
+.blMyths {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 0.8rem;
+}
+.blFlip {
+  min-width: 0;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--text);
+  font: 700 0.92rem/1.55 var(--font-sans);
+  cursor: pointer;
+}
+.blFlip .in {
+  display: grid;
+  height: 100%;
+}
+.blFlip .front,
+.blFlip .rear {
+  grid-area: 1 / 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 170px;
+  padding: 1rem;
+  border-radius: 20px;
+}
+.blFlip .front {
+  background: var(--red);
+  color: #fff;
+}
+.blFlip .rear {
+  background: var(--surface-solid);
+  border: 2px solid var(--red);
+  font-weight: 500;
+  font-size: 0.86rem;
+}
+.blFlip[aria-pressed="false"] .rear {
+  visibility: hidden;
+}
+.blFlip[aria-pressed="true"] .front {
+  visibility: hidden;
+}
+.blSafety {
+  list-style: none;
+  max-width: 640px;
+  margin: 0 auto 1.2rem;
+  padding: 0;
+  text-align: left;
+}
+.blSafety li {
+  position: relative;
+  margin-bottom: 0.5rem;
+  padding: 0.8rem 1rem 0.8rem 2.8rem;
+  border-radius: 16px;
+  background: var(--surface-solid);
+  border: 1px solid var(--border);
+  line-height: 1.6;
+  font-size: 0.9rem;
+}
+.blSafety li::before {
+  content: "✓";
+  position: absolute;
+  left: 1rem;
+  top: 0.8rem;
+  font-weight: 900;
+  color: var(--ok);
+}
+
+/* ---------- pop-up ---------- */
+#blPop {
+  --red: #c42638;
+  width: min(460px, calc(100vw - 24px));
+  max-height: min(86vh, 700px);
+  padding: 0;
+  border: 2px solid var(--red);
+  border-radius: 26px;
+  background: var(--bg);
+  color: var(--text);
+  overflow: auto;
+  text-align: center;
+}
+#blPop:focus {
+  outline: none;
+}
+#blPop::backdrop {
+  background: rgba(20, 6, 10, 0.64);
+  -webkit-backdrop-filter: blur(4px);
+  backdrop-filter: blur(4px);
+}
+.blPopHead {
+  position: sticky;
+  top: 0;
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 0.9rem 1.1rem;
+  background: var(--surface-solid);
+  border-bottom: 1px solid var(--border);
+}
+.blPopHead h2 {
+  flex: 1;
+  margin: 0;
+  font-size: 1.1rem;
+  text-align: left;
+}
+#blClose {
+  flex: none;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  border: 1px solid var(--border);
+  background: var(--bg);
+  color: var(--text);
+  font-weight: 900;
+  cursor: pointer;
+}
+.blPopBody {
+  padding: 1.2rem;
+  line-height: 1.7;
+}
+.blPopBody p {
+  margin: 0 0 0.8rem;
+}
+.blFacts {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.6rem;
+  margin: 0.6rem 0 1rem;
+  text-align: left;
+}
+.blFacts div {
+  padding: 0.6rem 0.8rem;
+  border-radius: 14px;
+  background: var(--surface-solid);
+  border: 1px solid var(--border);
+}
+.blFacts dt {
+  font-size: 0.64rem;
+  font-weight: 800;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+}
+.blFacts dd {
+  margin: 0;
+  font-size: 0.86rem;
+  font-weight: 700;
+  overflow-wrap: anywhere;
+}
+.blNumber {
+  font-size: 1.6rem;
+  font-weight: 900;
+  letter-spacing: 0.04em;
+}
+.blLocked {
+  padding: 0.8rem;
+  border-radius: 16px;
+  border: 2px dashed var(--border);
+}
+
+.blToast {
+  position: fixed;
+  left: 50%;
+  bottom: 20px;
+  z-index: 80;
+  width: max-content;
+  max-width: calc(100vw - 32px);
+  margin: 0;
+  padding: 0.7rem 1.1rem;
+  border-radius: 16px;
+  background: #2b0a10;
+  border: 2px solid var(--gold);
+  color: #fff;
+  font-size: 0.86rem;
+  font-weight: 700;
+  translate: -50% 200%;
+  opacity: 0;
+  visibility: hidden;
+  transition:
+    translate 0.3s,
+    opacity 0.3s,
+    visibility 0.3s;
+}
+.blToast.show {
+  translate: -50% 0;
+  opacity: 1;
+  visibility: visible;
+}
+
+@media (max-width: 800px) {
+  .blShelf {
+    grid-template-columns: repeat(4, 1fr);
+  }
+  .blMyths {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .blRequest,
+  .blCareRow {
+    grid-template-columns: 1fr;
+  }
+}
+@media (max-width: 520px) {
+  .blDrops {
+    grid-template-columns: repeat(4, 52px);
+    row-gap: 1.1rem;
+    column-gap: 1rem;
+  }
+  .blNeedRow {
+    flex-direction: column;
+    align-items: center;
+  }
+  .blFilters label:not(.blTick) {
+    flex-basis: 100%;
+    max-width: none;
+  }
+  .blTwo,
+  .blFacts {
+    grid-template-columns: 1fr;
+  }
+  .blChecks li {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.4rem;
+  }
+  .blMyths {
+    grid-template-columns: 1fr;
+  }
+  .blFlip .front,
+  .blFlip .rear {
+    min-height: 116px;
+  }
+}

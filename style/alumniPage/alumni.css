@@ -1,0 +1,709 @@
+/* Alumni wall. Shared tokens from main.css, so light and dark both work. */
+#alumniPage {
+  box-sizing: border-box;
+  width: 100%;
+  min-width: 0;
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 1.5rem var(--gutter) 4rem;
+  color: var(--text);
+}
+#alumniPage :is(button, a, input, select, textarea, [tabindex]):focus-visible {
+  outline: 3px solid var(--gold);
+  outline-offset: 2px;
+}
+#alumniPage button {
+  font: inherit;
+  color: inherit;
+  cursor: pointer;
+}
+#alumniPage h2 {
+  margin: 0 0 1rem;
+  font-size: 1.5rem;
+}
+.alBlock {
+  margin-top: 3rem;
+}
+
+/* campfire opening */
+.alHero {
+  position: relative;
+  overflow: hidden;
+  padding: 2.6rem 1rem 0;
+  border-radius: var(--radius-lg);
+  background: linear-gradient(#0a1230, #1c2b52 65%, #3a3150);
+  color: #fff;
+  text-align: center;
+}
+.alStars i {
+  position: absolute;
+  width: 3px;
+  height: 3px;
+  border-radius: 50%;
+  background: #fff;
+  animation: alTwinkle 4s var(--d) infinite;
+}
+@keyframes alTwinkle {
+  50% {
+    opacity: 0.15;
+  }
+}
+.alHero > :not(.alStars) {
+  position: relative;
+}
+.alKicker {
+  margin: 0;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: #e8c577;
+}
+.alHero h1 {
+  margin: 0.3rem 0;
+  font-size: clamp(2rem, 6vw, 3.4rem);
+}
+.alHero > p {
+  max-width: 34rem;
+  margin: 0 auto;
+  color: #cbd5ec;
+}
+.alStats {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.7rem 2.4rem;
+  margin: 1.6rem 0 0;
+}
+.alStats div {
+  display: flex;
+  flex-direction: column-reverse;
+}
+.alStats dd {
+  margin: 0;
+  font-size: 1.8rem;
+  font-weight: 800;
+  color: #f6dc9a;
+}
+.alStats dt {
+  font-size: 0.78rem;
+  color: #cbd5ec;
+}
+.alCamp {
+  display: block;
+  width: 100%;
+  max-width: 600px;
+  height: auto;
+  margin: 0.6rem auto 0;
+}
+.alCamp .ground {
+  fill: #0d1a1c;
+}
+.alCamp .people {
+  fill: #060c14;
+}
+.alCamp .glow {
+  fill: #ffb347;
+  opacity: 0.22;
+  animation: alGlow 1.6s ease-in-out infinite alternate;
+  transform-origin: 300px 88px;
+}
+.alCamp .flame {
+  fill: #ff9d3b;
+  animation: alFlame 0.8s ease-in-out infinite alternate;
+  transform-origin: 300px 100px;
+}
+.alCamp .logs {
+  stroke: #7a4f31;
+  stroke-width: 7;
+  stroke-linecap: round;
+}
+@keyframes alGlow {
+  to {
+    opacity: 0.34;
+    transform: scale(1.15);
+  }
+}
+@keyframes alFlame {
+  to {
+    transform: scale(0.94, 1.1) skewX(3deg);
+  }
+}
+
+.alFace {
+  display: grid;
+  flex: none;
+  place-items: center;
+  width: 72px;
+  height: 72px;
+  overflow: hidden;
+  border-radius: 50%;
+  background: hsl(var(--h) 48% 34%);
+  color: #fff;
+  font-weight: 800;
+  font-size: 1.3rem;
+  box-shadow:
+    0 0 0 3px var(--surface-solid),
+    0 0 0 5px var(--gold);
+}
+.alFace img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.alFace.big {
+  width: 88px;
+  height: 88px;
+  font-size: 1.7rem;
+}
+.alFace.small {
+  width: 40px;
+  height: 40px;
+  font-size: 0.85rem;
+}
+
+/* past SRMs */
+.alSrms {
+  display: flex;
+  gap: 0.9rem;
+  overflow-x: auto;
+  padding: 0.3rem 0.2rem 0.9rem;
+  scroll-snap-type: x proximity;
+}
+#alumniPage .alSrm {
+  display: flex;
+  flex: 0 0 170px;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.9rem 0.6rem;
+  border: 1px solid var(--gold);
+  border-radius: 90px 90px var(--radius-md) var(--radius-md);
+  background: linear-gradient(
+    color-mix(in srgb, var(--gold) 16%, var(--surface-solid)),
+    var(--surface-solid)
+  );
+  scroll-snap-align: start;
+  text-align: center;
+  transition: transform var(--dur-fast);
+}
+#alumniPage .alSrm:hover {
+  transform: translateY(-4px);
+}
+.alSrm > span:first-child {
+  font-size: 0.75rem;
+  font-weight: 800;
+  color: var(--accent);
+}
+.alSrm small,
+.alCard small {
+  font-size: 0.75rem;
+  color: var(--text-muted);
+}
+
+/* wall */
+.alTools {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.6rem;
+  margin-bottom: 1.2rem;
+}
+.alTools :is(input, select),
+.alJoin :is(input:not([type="checkbox"]), textarea) {
+  box-sizing: border-box;
+  min-height: 40px;
+  padding: 0.4rem 0.85rem;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  background: var(--surface-solid);
+  color: var(--text);
+  font: inherit;
+  font-size: 0.9rem;
+}
+.alTools input {
+  flex: 1 1 220px;
+}
+.alTools p {
+  margin: 0 0 0 auto;
+  font-size: 0.85rem;
+  color: var(--text-muted);
+}
+.alWall {
+  display: grid;
+  grid-template-columns: 130px minmax(0, 1fr);
+  gap: 1.4rem;
+  align-items: start;
+}
+.alYears {
+  position: sticky;
+  top: calc(var(--header-h) + 0.5rem);
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  max-height: calc(100vh - var(--header-h) - 1rem);
+  overflow-y: auto;
+}
+#alumniPage .alYears button {
+  display: flex;
+  flex: none;
+  justify-content: space-between;
+  gap: 0.6rem;
+  padding: 0.45rem 0.8rem;
+  border: 0;
+  border-radius: var(--radius-pill);
+  background: none;
+  font-weight: 700;
+  font-size: 0.88rem;
+  white-space: nowrap;
+}
+#alumniPage .alYears button:hover {
+  background: var(--surface-hover);
+}
+#alumniPage .alYears [aria-pressed="true"] {
+  background: var(--accent-soft);
+  color: var(--accent-strong);
+}
+.alYears small {
+  opacity: 0.6;
+}
+#alList h3 {
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+  margin: 0 0 0.9rem;
+  font-size: 1rem;
+}
+#alList h3::after {
+  content: "";
+  flex: 1;
+  height: 1px;
+  background: var(--border);
+}
+.alGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 190px), 1fr));
+  gap: 0.9rem;
+  margin-bottom: 1.8rem;
+}
+#alumniPage .alCard {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.3rem;
+  min-width: 0;
+  padding: 1.4rem 0.7rem 1rem;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  background: var(--surface-solid);
+  text-align: center;
+  transition:
+    transform var(--dur-fast),
+    box-shadow var(--dur-fast);
+}
+#alumniPage .alCard:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-md);
+}
+.alCard b {
+  margin-top: 0.5rem;
+}
+.alCard em {
+  font-style: normal;
+  font-size: 0.8rem;
+  color: var(--accent);
+}
+.alRank {
+  position: absolute;
+  top: 0.6rem;
+  right: 0.6rem;
+  padding: 0 0.55rem;
+  border-radius: var(--radius-pill);
+  background: var(--accent-soft);
+  color: var(--accent-strong);
+  font-size: 0.7rem;
+  font-weight: 800;
+}
+.alEmpty {
+  padding: 3rem 1rem;
+  text-align: center;
+  color: var(--text-muted);
+}
+
+/* quotes and form */
+.alQuotes {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr));
+  gap: 0.9rem;
+}
+.alQuotes figure {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  margin: 0;
+  padding: 1.2rem;
+  border: 1px solid var(--border);
+  border-left: 4px solid var(--gold);
+  border-radius: var(--radius-md);
+  background: var(--surface-solid);
+}
+.alQuotes blockquote {
+  flex: 1;
+  margin: 0;
+  line-height: 1.6;
+}
+#alumniPage .alQuotes button {
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+  padding: 0;
+  border: 0;
+  background: none;
+  text-align: left;
+}
+.alQuotes button > span:last-child {
+  display: flex;
+  flex-direction: column;
+  font-size: 0.78rem;
+  color: var(--text-muted);
+}
+.alQuotes button b {
+  font-size: 0.9rem;
+  color: var(--text);
+}
+.alJoin {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.3fr);
+  gap: 1.5rem;
+  margin-top: 3rem;
+  padding: clamp(1.1rem, 4vw, 2rem);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  background: var(--bg-alt);
+}
+.alJoin form {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.6rem;
+}
+.alJoin :is(input:not([type="checkbox"]), textarea) {
+  width: 100%;
+  min-width: 0;
+}
+.alJoin :is(textarea, label, .alBtn, #alSent) {
+  grid-column: 1 / -1;
+}
+.alJoin label {
+  font-size: 0.85rem;
+}
+#alSent {
+  margin: 0;
+  font-size: 0.85rem;
+  color: var(--accent);
+}
+
+#alumniPage .alBtn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 40px;
+  padding: 0 1rem;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-pill);
+  background: var(--surface-solid);
+  color: var(--text);
+  font-size: 0.86rem;
+  font-weight: 700;
+  text-decoration: none;
+}
+#alumniPage .alBtn.primary {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: #fff;
+}
+:root[data-theme="dark"] #alumniPage .alBtn.primary {
+  color: #06150f;
+}
+
+/* profile */
+.alDialog {
+  box-sizing: border-box;
+  flex-direction: column;
+  width: min(620px, calc(100% - 1rem));
+  height: min(680px, 92vh);
+  height: min(680px, 92dvh);
+  max-height: none;
+  padding: 0;
+  overflow: hidden;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  background: var(--surface-solid);
+  color: var(--text);
+  box-shadow: var(--shadow-lg);
+}
+.alDialog[open] {
+  display: flex;
+  animation: alIn 0.3s var(--ease-out);
+}
+@keyframes alIn {
+  from {
+    opacity: 0;
+    transform: translateY(18px) scale(0.97);
+  }
+}
+.alDialog::backdrop {
+  background: rgba(5, 10, 24, 0.65);
+  backdrop-filter: blur(3px);
+}
+.alDialog > header {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 1.1rem;
+  padding: 1.2rem 3rem 1.2rem 1.4rem;
+  background: linear-gradient(120deg, #0a1230, #2b3763);
+  color: #fff;
+}
+.alDialog header h2 {
+  margin: 0 !important;
+  font-size: 1.35rem !important;
+}
+.alDialog header p {
+  margin: 0.2rem 0 0;
+  color: #cbd5ec;
+  font-size: 0.86rem;
+}
+#alumniPage .alClose {
+  position: absolute;
+  top: 0.7rem;
+  right: 0.8rem;
+  width: 34px;
+  height: 34px;
+  border: 0;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.15);
+  color: #fff;
+  font-size: 1.4rem;
+  line-height: 1;
+}
+.alTabs {
+  display: flex;
+  border-bottom: 1px solid var(--border);
+}
+#alumniPage .alTabs button {
+  flex: 1;
+  padding: 0.75rem 0.3rem;
+  border: 0;
+  border-bottom: 3px solid transparent;
+  background: none;
+  font-weight: 700;
+  font-size: 0.86rem;
+  color: var(--text-muted);
+}
+#alumniPage .alTabs [aria-selected="true"] {
+  border-bottom-color: var(--accent);
+  color: var(--text);
+}
+.alPanel {
+  flex: 1;
+  min-height: 0;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  padding: 1.1rem 1.4rem;
+}
+.alPanel h4 {
+  margin: 1.1rem 0 0.4rem;
+  font-size: 0.92rem;
+}
+.alPanel h4:first-child {
+  margin-top: 0;
+}
+.alPanel h4 span {
+  color: var(--text-muted);
+  font-weight: 500;
+}
+.alPanel p {
+  margin: 0;
+  line-height: 1.6;
+}
+.alPanel a {
+  color: var(--accent);
+}
+.alDialog > footer {
+  display: flex;
+  justify-content: space-between;
+  gap: 0.5rem;
+  padding: 0.7rem 1rem;
+  border-top: 1px solid var(--border);
+}
+.alFacts {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.7rem;
+  margin: 0;
+}
+.alFacts dt,
+.alNumbers dt {
+  font-size: 0.72rem;
+  color: var(--text-muted);
+}
+.alFacts dd {
+  margin: 0;
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+.alNumbers {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.5rem;
+  margin: 1rem 0;
+  text-align: center;
+}
+.alNumbers div {
+  display: flex;
+  flex-direction: column-reverse;
+  padding: 0.6rem 0.3rem;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+}
+.alNumbers dd {
+  margin: 0;
+  font-size: 1.35rem;
+  font-weight: 800;
+}
+.alBest {
+  margin-bottom: 1rem !important;
+  padding: 0.6rem 0.8rem;
+  border-radius: var(--radius-sm);
+  background: color-mix(in srgb, var(--gold) 18%, transparent);
+  font-size: 0.85rem;
+  font-weight: 700;
+}
+.alTimeline {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.alTimeline li {
+  position: relative;
+  display: grid;
+  grid-template-columns: 5rem minmax(0, 1fr);
+  column-gap: 1.6rem;
+  padding-bottom: 0.9rem;
+}
+.alTimeline li::before {
+  content: "";
+  position: absolute;
+  left: calc(5rem + 0.75rem);
+  top: 0;
+  bottom: 0;
+  width: 2px;
+  background: var(--border);
+}
+.alTimeline li::after {
+  content: "";
+  position: absolute;
+  left: calc(5rem + 0.75rem - 4px);
+  top: 0.3rem;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: var(--c);
+}
+.alTimeline time {
+  grid-row: span 2;
+  font-size: 0.75rem;
+  color: var(--text-muted);
+  text-align: right;
+}
+.alTimeline b {
+  font-size: 0.9rem;
+}
+.alTimeline small {
+  color: var(--text-muted);
+  font-size: 0.74rem;
+}
+.alTimeline li.rank::after {
+  left: calc(5rem + 0.75rem - 7px);
+  width: 16px;
+  height: 16px;
+  box-shadow: 0 0 0 4px color-mix(in srgb, var(--gold) 30%, transparent);
+}
+.alTimeline li.rank b {
+  font-size: 1rem;
+  color: var(--accent-strong);
+}
+.alAwards {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 230px), 1fr));
+  gap: 0.6rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.alAwards li {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  min-width: 0;
+}
+.alAwards svg {
+  width: 40px;
+  height: 40px;
+  flex: none;
+}
+.alAwards span {
+  display: flex;
+  flex-direction: column;
+  font-size: 0.84rem;
+  line-height: 1.3;
+}
+.alAwards small {
+  color: var(--text-muted);
+  font-size: 0.72rem;
+}
+
+@media (max-width: 720px) {
+  .alWall {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 0.9rem;
+  }
+  .alYears {
+    position: static;
+    flex-direction: row;
+    max-height: none;
+    overflow-x: auto;
+  }
+  #alumniPage .alYears button {
+    border: 1px solid var(--border);
+  }
+  .alJoin {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .alGrid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .alTools select {
+    flex: 1 1 130px;
+  }
+}
+@media (max-width: 420px) {
+  .alJoin form {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .alPanel {
+    padding: 1rem;
+  }
+  #alumniPage .alDialog > footer .alBtn {
+    padding: 0 0.7rem;
+    font-size: 0.78rem;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  #alumniPage *,
+  .alDialog[open] {
+    animation: none !important;
+    transition: none !important;
+  }
+}

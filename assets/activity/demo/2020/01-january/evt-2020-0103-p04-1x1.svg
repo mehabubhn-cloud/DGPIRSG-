@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1080" width="1080" height="1080" role="img" aria-label="Clothing Drive">
+<defs>
+<linearGradient id="g8505" x1="0" y1="0" x2="0.4" y2="1">
+<stop offset="0%" stop-color="#d7e8fb"/>
+<stop offset="68%" stop-color="#4f86c6"/>
+<stop offset="100%" stop-color="#1d3557"/>
+</linearGradient>
+<linearGradient id="g8505b" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0%" stop-color="rgba(0,0,0,0)"/>
+<stop offset="100%" stop-color="rgba(0,0,0,0.58)"/>
+</linearGradient>
+</defs>
+<rect width="1080" height="1080" fill="url(#g8505)"/>
+<circle cx="558.9" cy="382.4" r="108.0" fill="#f4f9ff" opacity="0.65"/><circle cx="558.9" cy="382.4" r="172.8" fill="#f4f9ff" opacity="0.18"/><path d="M0 708.527350191772 Q540 578.927350191772 1080 708.527350191772 V1080 H0 Z" fill="#1d3557" opacity="0.9"/><circle cx="226.8" cy="546.527350191772" r="45.36" fill="#f4f9ff" opacity="0.72"/><rect x="174.96" y="595.1273501917719" width="103.68" height="118.8" rx="32.4" fill="#4f86c6" opacity="0.88"/><circle cx="383.4" cy="546.527350191772" r="45.36" fill="#f4f9ff" opacity="0.72"/><rect x="331.55999999999995" y="595.1273501917719" width="103.68" height="118.8" rx="32.4" fill="#4f86c6" opacity="0.88"/><circle cx="540" cy="546.527350191772" r="45.36" fill="#f4f9ff" opacity="0.72"/><rect x="488.15999999999997" y="595.1273501917719" width="103.68" height="118.8" rx="32.4" fill="#4f86c6" opacity="0.88"/><circle cx="696.6" cy="546.527350191772" r="45.36" fill="#f4f9ff" opacity="0.72"/><rect x="644.76" y="595.1273501917719" width="103.68" height="118.8" rx="32.4" fill="#4f86c6" opacity="0.88"/><circle cx="853.2" cy="546.527350191772" r="45.36" fill="#f4f9ff" opacity="0.72"/><rect x="801.36" y="595.1273501917719" width="103.68" height="118.8" rx="32.4" fill="#4f86c6" opacity="0.88"/><circle cx="259.2" cy="654.527350191772" r="47.519999999999996" fill="#f4f9ff"/><rect x="205.2" y="706.367350191772" width="108" height="129.6" rx="32.4" fill="#f4f9ff" opacity="0.94"/><polygon points="232.2,708.527350191772 286.2,708.527350191772 259.2,767.927350191772" fill="#f4d35e"/><circle cx="399.6" cy="654.527350191772" r="47.519999999999996" fill="#f4f9ff"/><rect x="345.6" y="706.367350191772" width="108" height="129.6" rx="32.4" fill="#f4f9ff" opacity="0.94"/><polygon points="372.6,708.527350191772 426.6,708.527350191772 399.6,767.927350191772" fill="#f4d35e"/><circle cx="540" cy="654.527350191772" r="47.519999999999996" fill="#f4f9ff"/><rect x="486" y="706.367350191772" width="108" height="129.6" rx="32.4" fill="#f4f9ff" opacity="0.94"/><polygon points="513,708.527350191772 567,708.527350191772 540,767.927350191772" fill="#f4d35e"/><circle cx="680.4" cy="654.527350191772" r="47.519999999999996" fill="#f4f9ff"/><rect x="626.4" y="706.367350191772" width="108" height="129.6" rx="32.4" fill="#f4f9ff" opacity="0.94"/><polygon points="653.4,708.527350191772 707.4,708.527350191772 680.4,767.927350191772" fill="#f4d35e"/><circle cx="820.8" cy="654.527350191772" r="47.519999999999996" fill="#f4f9ff"/><rect x="766.8" y="706.367350191772" width="108" height="129.6" rx="32.4" fill="#f4f9ff" opacity="0.94"/><polygon points="793.8,708.527350191772 847.8,708.527350191772 820.8,767.927350191772" fill="#f4d35e"/>
+<rect x="0" y="778" width="1080" height="302" fill="url(#g8505b)"/>
+<text x="49" y="75" font-family="system-ui,-apple-system,sans-serif" font-size="27" font-weight="700" letter-spacing="2" fill="#102542" opacity="0.62">DEMO ILLUSTRATION</text>
+<text x="49" y="997" font-family="system-ui,-apple-system,sans-serif" font-size="41" font-weight="700" fill="#ffffff">Clothing Drive</text>
+<text x="49" y="1030" font-family="system-ui,-apple-system,sans-serif" font-size="27" fill="rgba(255,255,255,0.82)">23 January 2020 · DPI Rover Den Sorting Desk</text>
+</svg>

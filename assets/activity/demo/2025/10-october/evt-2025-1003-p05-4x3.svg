@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900" role="img" aria-label="Training Visit">
+<defs>
+<linearGradient id="g70187" x1="0" y1="0" x2="0.4" y2="1">
+<stop offset="0%" stop-color="#fde4cf"/>
+<stop offset="68%" stop-color="#f4a261"/>
+<stop offset="100%" stop-color="#6c3b2a"/>
+</linearGradient>
+<linearGradient id="g70187b" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0%" stop-color="rgba(0,0,0,0)"/>
+<stop offset="100%" stop-color="rgba(0,0,0,0.58)"/>
+</linearGradient>
+</defs>
+<rect width="1200" height="900" fill="url(#g70187)"/>
+<circle cx="267.4" cy="261.8" r="90.0" fill="#fff8f0" opacity="0.65"/><circle cx="267.4" cy="261.8" r="144.0" fill="#fff8f0" opacity="0.18"/><path d="M0 500.42074265889823 L264 302.42074265889823 L576 464.42074265889823 L864 266.42074265889823 L1200 446.42074265889823 V900 H0 Z" fill="#f4a261" opacity="0.65"/><path d="M0 581.4207426588982 Q480 464.42074265889823 1200 590.4207426588982 V900 H0 Z" fill="#6c3b2a"/><path d="M528 536.4207426588982 Q744 644.4207426588982 432 770.4207426588982 T672.0000000000001 900" fill="none" stroke="#e9c46a" stroke-width="40.5" stroke-linecap="round" opacity="0.78"/><circle cx="546" cy="482.42074265889823" r="23.4" fill="#fff8f0"/><rect x="526.2" y="509.42074265889823" width="39.599999999999994" height="76.5" rx="13.5" fill="#fff8f0"/><line x1="577.5" y1="500.42074265889823" x2="595.5" y2="608.4207426588982" stroke="#fff8f0" stroke-width="7.2"/><circle cx="645" cy="482.42074265889823" r="23.4" fill="#fff8f0"/><rect x="625.2" y="509.42074265889823" width="39.599999999999994" height="76.5" rx="13.5" fill="#fff8f0"/><line x1="676.5" y1="500.42074265889823" x2="694.5" y2="608.4207426588982" stroke="#fff8f0" stroke-width="7.2"/>
+<rect x="0" y="648" width="1200" height="252" fill="url(#g70187b)"/>
+<text x="54" y="64" font-family="system-ui,-apple-system,sans-serif" font-size="23" font-weight="700" letter-spacing="2" fill="#3d2118" opacity="0.62">DEMO ILLUSTRATION</text>
+<text x="54" y="829" font-family="system-ui,-apple-system,sans-serif" font-size="34" font-weight="700" fill="#ffffff">Training Visit</text>
+<text x="54" y="858" font-family="system-ui,-apple-system,sans-serif" font-size="23" fill="rgba(255,255,255,0.82)">17 October 2025 · Mouchak Training Centre (Demo Tour)</text>
+</svg>

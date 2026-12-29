@@ -1,0 +1,696 @@
+/* Rover progress trail. Shared tokens come from main.css. */
+.progressBody {
+  background: var(--bg);
+}
+#progressPage {
+  position: relative;
+  z-index: 1;
+  box-sizing: border-box;
+  width: 100%;
+  min-width: 0;
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 1.75rem var(--gutter) 5rem;
+  color: var(--text);
+}
+#progressPage [hidden] {
+  display: none;
+}
+
+/* sky: dawn → morning → day → sunset → night */
+.pgSky {
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  overflow: hidden;
+  pointer-events: none;
+}
+.pgSky i {
+  position: absolute;
+  inset: 0;
+}
+.pgSky .s0 {
+  background: linear-gradient(#f9d9c3, #fbeede 55%, #eef3e4);
+}
+.pgSky .s1 {
+  background: linear-gradient(#cfe9f3, #eef7f1);
+  opacity: 0;
+}
+.pgSky .s2 {
+  background: linear-gradient(#a9d8f5, #e3f4fb);
+  opacity: 0;
+}
+.pgSky .s3 {
+  background: linear-gradient(#8e7cb8, #f2a27a 55%, #f9cf8e);
+  opacity: 0;
+}
+.pgSky .s4 {
+  background: linear-gradient(#07102b, #16254a 60%, #2b3763);
+  opacity: 0;
+}
+:root[data-theme="dark"] .pgSky .s0 {
+  background: linear-gradient(#35222c, #24201f 60%, #0d1712);
+}
+:root[data-theme="dark"] .pgSky .s1 {
+  background: linear-gradient(#12303a, #0b1a17);
+}
+:root[data-theme="dark"] .pgSky .s2 {
+  background: linear-gradient(#143a55, #0c1d24);
+}
+:root[data-theme="dark"] .pgSky .s3 {
+  background: linear-gradient(#2a1f46, #6b3a35 60%, #2a1b17);
+}
+:root[data-theme="dark"] .pgSky .s4 {
+  background: linear-gradient(#030716, #0b1330 60%, #131a33);
+}
+.pgSun {
+  position: absolute;
+  width: 90px;
+  height: 90px;
+  border-radius: 50%;
+  right: 7%;
+  top: calc(14% + var(--p, 0) * 62%);
+  background: #ffd978;
+  box-shadow: 0 0 60px 20px rgba(255, 210, 120, 0.45);
+}
+.night .pgSun {
+  background: #e9eefb;
+  box-shadow: 0 0 40px 10px rgba(200, 215, 255, 0.3);
+  top: 14%;
+}
+.pgStars {
+  opacity: clamp(0, (var(--p, 0) - 0.72) * 5, 1);
+}
+.pgStars b {
+  position: absolute;
+  width: 3px;
+  height: 3px;
+  border-radius: 50%;
+  background: #fff;
+  animation: pgTwinkle 4s var(--d) infinite;
+}
+@keyframes pgTwinkle {
+  50% {
+    opacity: 0.2;
+  }
+}
+.pgSky svg {
+  position: absolute;
+  bottom: 0;
+  width: 100%;
+  height: 38vh;
+}
+.pgSky .h1 {
+  fill: #2f7a5c;
+  opacity: 0.2;
+}
+.pgSky .h2 {
+  fill: #1d5c43;
+  opacity: 0.28;
+}
+.pgFire {
+  opacity: clamp(0, (var(--p, 0) - 0.75) * 6, 1);
+}
+
+/* hero */
+.pgHero,
+.pgPanel,
+.pgHead {
+  background: color-mix(in srgb, var(--surface-solid) 90%, transparent);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-md);
+}
+.pgHero {
+  padding: clamp(1.1rem, 3vw, 2rem);
+}
+.pgWho {
+  display: flex;
+  align-items: center;
+  gap: 1.2rem;
+}
+.pgWho h1 {
+  margin: 0.1rem 0;
+  font-size: clamp(1.6rem, 4vw, 2.4rem);
+  line-height: 1.15;
+}
+.pgWho p {
+  margin: 0;
+  color: var(--text-muted);
+}
+.pgAvatar {
+  flex: none;
+  display: grid;
+  place-items: center;
+  width: clamp(64px, 10vw, 96px);
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: var(--accent);
+  color: #fff;
+  font-weight: 800;
+  font-size: 1.6rem;
+  box-shadow:
+    0 0 0 4px var(--surface-solid),
+    0 0 0 6px var(--gold);
+}
+.pgKicker {
+  margin: 0;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--accent) !important;
+}
+.pgStats {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.7rem;
+  margin: 1.3rem 0 0;
+}
+.pgStats div {
+  flex: 1 1 110px;
+  display: flex;
+  flex-direction: column-reverse;
+  padding: 0.7rem 0.9rem;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+}
+.pgStats dd {
+  margin: 0;
+  font-size: 1.6rem;
+  font-weight: 800;
+}
+.pgStats dt {
+  font-size: 0.8rem;
+  color: var(--text-muted);
+}
+.pgDemo {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-top: 1rem;
+}
+.pgDemo a {
+  padding: 0.35rem 0.9rem;
+  border: 1px dashed var(--border);
+  border-radius: var(--radius-pill);
+  color: var(--text-muted);
+  font-size: 0.85rem;
+  text-decoration: none;
+}
+.pgDemo a[aria-current] {
+  border-style: solid;
+  background: var(--accent-soft);
+  color: var(--accent-strong);
+  font-weight: 700;
+}
+
+/* tree section */
+.pgTreeSection {
+  margin-top: 1.5rem;
+  min-width: 0;
+}
+.pgHead {
+  padding: 1rem 1.4rem;
+  text-align: center;
+}
+.pgHead h2,
+.pgPanel h2 {
+  margin: 0;
+  font-size: 1.4rem;
+}
+.pgHead p {
+  margin: 0.3rem 0 0;
+  color: var(--text-muted);
+}
+.pgFilters {
+  position: sticky;
+  top: calc(var(--header-h) - 6px);
+  z-index: 5;
+  display: flex;
+  justify-content: safe center;
+  gap: 0.45rem;
+  overflow-x: auto;
+  scrollbar-width: none;
+  width: fit-content;
+  max-width: 100%;
+  box-sizing: border-box;
+  margin: 0.6rem auto 0;
+  padding: 0.45rem;
+  border-radius: var(--radius-pill);
+  background: color-mix(in srgb, var(--surface-solid) 92%, transparent);
+}
+.pgFilters button,
+.pgBtn {
+  flex: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.42rem 0.95rem;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-pill);
+  background: var(--surface-solid);
+  color: var(--text);
+  font: inherit;
+  font-size: 0.85rem;
+  font-weight: 600;
+  text-decoration: none;
+  cursor: pointer;
+  box-shadow: var(--shadow-sm);
+}
+.pgFilters i {
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: var(--c);
+}
+.pgFilters [aria-pressed="true"] {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: #fff;
+}
+.pgFilters [aria-pressed="true"] i {
+  background: #fff;
+}
+
+.pgTree {
+  position: relative;
+}
+.pgLines {
+  position: absolute;
+  inset: 0;
+  overflow: visible;
+  fill: none;
+  stroke-linecap: round;
+}
+.pgTrunkGhost {
+  stroke: color-mix(in srgb, var(--text) 35%, transparent);
+  stroke-width: 5;
+  stroke-dasharray: 2 12;
+}
+.pgTrunk {
+  stroke: #7a5536;
+  stroke-width: 9;
+}
+.pgTrunkGlow {
+  stroke: var(--gold);
+  stroke-width: 18;
+  opacity: 0.35;
+}
+.pgBranch {
+  stroke: var(--c);
+  stroke-width: 4;
+  stroke-dasharray: 1;
+  stroke-dashoffset: 1;
+  opacity: 0;
+  transition:
+    stroke-dashoffset 0.8s var(--ease-out),
+    opacity 0.2s;
+}
+.pgBranch.grown {
+  stroke-dashoffset: 0;
+  opacity: 0.85;
+}
+.pgBranch.grown.dim {
+  opacity: 0.12;
+}
+
+.pgCamp {
+  position: absolute;
+  width: 0;
+  height: 0;
+  z-index: 2;
+}
+.pgMedal {
+  position: absolute;
+  left: -34px;
+  top: -34px;
+  display: grid;
+  place-items: center;
+  width: 68px;
+  height: 68px;
+  border-radius: 50%;
+  border: 4px solid var(--gold);
+  background: var(--forest-800, #0f3324);
+  color: #fff;
+  font-weight: 800;
+  font-size: 1rem;
+  box-shadow: var(--shadow-md);
+  transform: scale(0.6);
+  opacity: 0.4;
+  transition:
+    transform 0.5s var(--ease-out),
+    opacity 0.5s;
+}
+.pgMedal svg {
+  width: 36px;
+  height: 36px;
+  color: #c99a6b;
+}
+.pgCamp.grown .pgMedal {
+  transform: none;
+  opacity: 1;
+}
+.pgCampCard {
+  position: absolute;
+  top: 40px;
+  left: 0;
+  translate: -50% 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: max-content;
+  max-width: 260px;
+  padding: 0.35rem 0.9rem;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  background: var(--surface-solid);
+  text-align: center;
+  box-shadow: var(--shadow-sm);
+}
+.pgCampCard small {
+  font-size: 0.75rem;
+  color: var(--text-muted);
+}
+.pgCampCard em {
+  font-style: normal;
+  font-size: 0.72rem;
+  font-weight: 700;
+  color: var(--accent);
+}
+.pgCamp.now .pgMedal::after {
+  content: "";
+  position: absolute;
+  inset: -12px;
+  border-radius: 50%;
+  border: 2px solid var(--gold);
+  animation: pgPulse 1.8s ease-out infinite;
+}
+@keyframes pgPulse {
+  from {
+    transform: scale(0.85);
+    opacity: 1;
+  }
+  to {
+    transform: scale(1.35);
+    opacity: 0;
+  }
+}
+.pgCamp.ahead .pgMedal {
+  background: #7d8883;
+  border-color: #b9c0bc;
+  opacity: 0.55;
+  filter: grayscale(1);
+}
+.pgCamp.ahead .pgCampCard {
+  opacity: 0.75;
+  border-style: dashed;
+}
+
+.pgNode {
+  position: absolute;
+  z-index: 3;
+  width: 56px;
+  height: 56px;
+  margin: -28px 0 0 -28px;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: none;
+  color: var(--text);
+  font: inherit;
+  cursor: pointer;
+  transform: scale(0);
+  transition:
+    transform 0.45s cubic-bezier(0.3, 1.5, 0.5, 1) 0.35s,
+    opacity 0.25s;
+}
+.pgNode.grown {
+  transform: none;
+}
+.pgNode.dim {
+  opacity: 0.18;
+}
+.pgArt {
+  display: grid;
+  place-items: center;
+  width: 56px;
+  height: 56px;
+}
+.pgArt svg,
+.pgArt img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  filter: drop-shadow(0 3px 5px rgba(0, 0, 0, 0.3));
+}
+.pgNode .pgArt {
+  transition: transform var(--dur-fast);
+}
+.pgNode:hover .pgArt,
+.pgNode:focus-visible .pgArt {
+  transform: scale(1.15) rotate(-4deg);
+}
+.pgLabel {
+  position: absolute;
+  top: 50%;
+  translate: 0 -50%;
+  display: flex;
+  flex-direction: column;
+  width: max-content;
+  max-width: var(--room);
+  padding: 0.3rem 0.65rem;
+  border: 1px solid var(--border);
+  border-left: 3px solid var(--c);
+  border-radius: var(--radius-sm);
+  background: var(--surface-solid);
+  box-shadow: var(--shadow-sm);
+  line-height: 1.3;
+}
+.pgLabel b {
+  font-size: 0.82rem;
+}
+.pgLabel small {
+  font-size: 0.72rem;
+  color: var(--text-muted);
+}
+.pgNode.right .pgLabel {
+  left: 60px;
+  text-align: left;
+}
+.pgNode.left .pgLabel {
+  right: 60px;
+  text-align: right;
+  border-left-width: 1px;
+  border-right: 3px solid var(--c);
+}
+.pgTree.reset * {
+  transition: none !important;
+}
+.pgTree.phone .pgMedal {
+  left: -28px;
+  top: -28px;
+  width: 56px;
+  height: 56px;
+  font-size: 0.85rem;
+}
+.pgTree.phone .pgCampCard {
+  left: 40px;
+  top: -28px;
+  translate: none;
+  align-items: flex-start;
+  text-align: left;
+  max-width: 210px;
+}
+.pgTree.phone .pgNode {
+  width: 48px;
+  height: 48px;
+  margin: -24px 0 0 -24px;
+}
+.pgTree.phone .pgNode .pgArt {
+  width: 48px;
+  height: 48px;
+}
+.pgTree.phone .pgLabel {
+  left: 52px;
+}
+
+/* shelf and points */
+.pgPanel {
+  margin-top: 1.5rem;
+  padding: clamp(1rem, 3vw, 1.8rem);
+}
+.pgShelf {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
+  gap: 0.8rem;
+  margin-top: 1rem;
+}
+.pgTrophy {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.3rem;
+  padding: 1rem 0.6rem;
+  border: 1px solid var(--border);
+  border-bottom: 4px solid var(--c);
+  border-radius: var(--radius-md);
+  background: var(--surface-solid);
+  color: var(--text);
+  font: inherit;
+  text-align: center;
+  cursor: pointer;
+  transition:
+    transform var(--dur-fast),
+    box-shadow var(--dur-fast);
+}
+.pgTrophy:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-md);
+}
+.pgTrophy b {
+  font-size: 0.85rem;
+  line-height: 1.3;
+}
+.pgTrophy small {
+  font-size: 0.72rem;
+  color: var(--text-muted);
+}
+.pgTrophy.award {
+  background:
+    linear-gradient(rgba(224, 189, 108, 0.25), transparent),
+    var(--surface-solid);
+}
+.pgPoints {
+  display: grid;
+  grid-template-columns: minmax(0, 3fr) minmax(0, 2fr);
+  gap: 2rem;
+  margin-top: 1rem;
+  align-items: center;
+}
+.pgPoints figure {
+  margin: 0;
+}
+.pgPoints svg {
+  width: 100%;
+  overflow: visible;
+}
+.pgArea {
+  fill: var(--accent-soft);
+}
+.pgLine {
+  fill: none;
+  stroke: var(--accent);
+  stroke-width: 3;
+  stroke-linejoin: round;
+}
+.pgPoints circle {
+  fill: var(--accent);
+}
+.pgAxis {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.75rem;
+  color: var(--text-muted);
+}
+.pgPoints ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.pgPoints li {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  font-size: 0.88rem;
+  margin-bottom: 0.7rem;
+}
+.pgPoints li i {
+  grid-column: 1 / -1;
+  height: 8px;
+  width: var(--w);
+  border-radius: 8px;
+  background: var(--c);
+}
+
+/* details */
+.pgDialog {
+  width: min(380px, calc(100% - 2rem));
+  padding: 1.6rem 1.4rem 1.2rem;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  background: var(--surface-solid);
+  color: var(--text);
+  text-align: center;
+  box-shadow: var(--shadow-lg);
+}
+.pgDialog::backdrop {
+  background: rgba(5, 12, 20, 0.6);
+  backdrop-filter: blur(3px);
+}
+.pgDialog[open] {
+  animation: pgIn 0.3s var(--ease-out);
+}
+@keyframes pgIn {
+  from {
+    opacity: 0;
+    transform: translateY(16px) scale(0.96);
+  }
+}
+.pgArt.big {
+  width: 110px;
+  height: 110px;
+  margin: 0 auto 0.8rem;
+}
+.pgDialog h3 {
+  margin: 0.2rem 0 0.4rem;
+  font-size: 1.3rem;
+}
+.pgDialog p {
+  margin: 0;
+}
+.pgDialog dl {
+  display: flex;
+  justify-content: center;
+  gap: 1.4rem;
+  margin: 1rem 0;
+}
+.pgDialog dt {
+  font-size: 0.72rem;
+  color: var(--text-muted);
+}
+.pgDialog dd {
+  margin: 0;
+  font-weight: 700;
+  font-size: 0.9rem;
+}
+.pgStep {
+  display: flex;
+  justify-content: space-between;
+}
+.pgClose {
+  position: absolute;
+  top: 0.6rem;
+  right: 0.8rem;
+  border: 0;
+  background: none;
+  color: var(--text-muted);
+  font-size: 1.6rem;
+  cursor: pointer;
+}
+
+@media (max-width: 720px) {
+  .pgPoints {
+    grid-template-columns: 1fr;
+  }
+  .pgSun {
+    width: 56px;
+    height: 56px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  #progressPage *,
+  .pgSky * {
+    animation: none !important;
+    transition: none !important;
+  }
+}

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1680 720" width="1680" height="720" role="img" aria-label="Winter Overnight Camp">
+<defs>
+<linearGradient id="g96713" x1="0" y1="0" x2="0.4" y2="1">
+<stop offset="0%" stop-color="#cfe1e5"/>
+<stop offset="68%" stop-color="#5c7d85"/>
+<stop offset="100%" stop-color="#253a40"/>
+</linearGradient>
+<linearGradient id="g96713b" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0%" stop-color="rgba(0,0,0,0)"/>
+<stop offset="100%" stop-color="rgba(0,0,0,0.58)"/>
+</linearGradient>
+</defs>
+<rect width="1680" height="720" fill="url(#g96713)"/>
+<circle cx="1116.0" cy="184.2" r="72.0" fill="#eef6f7" opacity="0.65"/><circle cx="1116.0" cy="184.2" r="115.2" fill="#eef6f7" opacity="0.18"/><path d="M0 425.7343343272805 L369.6 267.33433432728054 L806.4 396.9343343272805 L1209.6 238.53433432728053 L1680 382.53433432728053 V720 H0 Z" fill="#5c7d85" opacity="0.65"/><path d="M0 490.53433432728053 Q672 396.9343343272805 1680 497.7343343272805 V720 H0 Z" fill="#253a40"/><path d="M739.2 454.53433432728053 Q1041.6 540.9343343272806 604.8 641.7343343272805 T940.8000000000001 720" fill="none" stroke="#84d2c5" stroke-width="32.4" stroke-linecap="round" opacity="0.78"/><circle cx="796.8" cy="411.3343343272805" r="18.72" fill="#eef6f7"/><rect x="780.9599999999999" y="432.9343343272805" width="31.68" height="61.2" rx="10.799999999999999" fill="#eef6f7"/><line x1="822" y1="425.7343343272805" x2="836.4" y2="512.1343343272805" stroke="#eef6f7" stroke-width="5.76"/><circle cx="876" cy="411.3343343272805" r="18.72" fill="#eef6f7"/><rect x="860.16" y="432.9343343272805" width="31.68" height="61.2" rx="10.799999999999999" fill="#eef6f7"/><line x1="901.2" y1="425.7343343272805" x2="915.6" y2="512.1343343272805" stroke="#eef6f7" stroke-width="5.76"/>
+<rect x="0" y="518" width="1680" height="202" fill="url(#g96713b)"/>
+<text x="76" y="51" font-family="system-ui,-apple-system,sans-serif" font-size="18" font-weight="700" letter-spacing="2" fill="#172529" opacity="0.62">DEMO ILLUSTRATION</text>
+<text x="76" y="664" font-family="system-ui,-apple-system,sans-serif" font-size="27" font-weight="700" fill="#ffffff">Winter Overnight Camp</text>
+<text x="76" y="686" font-family="system-ui,-apple-system,sans-serif" font-size="18" fill="rgba(255,255,255,0.82)">18 December 2026 · National Scout Training Centre, Mouchak</text>
+</svg>

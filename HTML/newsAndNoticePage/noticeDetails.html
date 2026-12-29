@@ -1,0 +1,618 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>DGPIRS | Notice Details</title>
+    <link rel="stylesheet" href="../../style/CssComponent/header.css" />
+    <link rel="stylesheet" href="../../style/CssComponent/footer.css" />
+    <link rel="stylesheet" href="../../style/main.css" />
+    <link
+      rel="stylesheet"
+      href="../../style/newsAndNortics/noticeDetails/noticeDetails.css"
+    />
+    <link rel="stylesheet" href="../../style/newsAndNortics/moodStage.css" />
+    <link rel="stylesheet" href="../../style/newsAndNortics/pageFX.css" />
+  </head>
+  <body data-page="notices">
+    <header id="mainHeader"></header>
+
+    <main class="notice-details-page" id="noticeDetailsPage" data-mood-page>
+      <!-- =========================================
+           01. NOT FOUND FALLBACK
+      ========================================== -->
+      <section
+        class="notice-not-found"
+        id="noticeNotFoundSection"
+        aria-live="polite"
+        hidden
+      >
+        <div class="not-found-icon" aria-hidden="true">!</div>
+        <span class="section-eyebrow">Notice Center</span>
+        <h1>Notice Not Found</h1>
+        <p id="noticeNotFoundMessage">
+          The requested notice could not be found or may have been removed.
+        </p>
+        <a href="notice.html" class="btn-primary">
+          &larr; Return to Notice &amp; News
+        </a>
+      </section>
+
+      <!-- =========================================
+           02. NOTICE DETAILS WRAPPER
+      ========================================== -->
+      <div class="notice-details-shell" id="noticeDetailsContent">
+        <!-- Top Action Bar -->
+        <nav class="notice-topbar" aria-label="Notice navigation">
+          <a href="notice.html" class="back-link" id="backToNoticesLink">
+            &larr; Back to Notice Board
+          </a>
+
+          <div class="notice-topbar-actions">
+            <button
+              type="button"
+              class="topbar-action-btn"
+              id="copyNoticeLinkBtn"
+            >
+              Copy Link
+            </button>
+
+            <button type="button" class="topbar-action-btn" id="printNoticeBtn">
+              Print Notice
+            </button>
+          </div>
+        </nav>
+
+        <!-- =========================================
+             03. HERO SUMMARY CARD
+        ========================================== -->
+        <header class="notice-hero-card" id="noticeHeroCard">
+          <div class="notice-cover-wrap" id="noticeCoverWrap" hidden>
+            <img id="noticeCoverImage" src="" alt="Notice cover image" />
+          </div>
+
+          <div
+            class="notice-stamp"
+            id="noticeStamp"
+            aria-hidden="true"
+            hidden
+          ></div>
+          <div class="notice-hero-body">
+            <div class="notice-hero-top">
+              <div class="notice-hero-badges" id="noticeHeroBadges">
+                <!-- Category, Type, Priority & Status badges injected by JS -->
+              </div>
+
+              <span class="notice-id-tag" id="noticeIdBadge">NOTICE-000</span>
+            </div>
+
+            <div class="notice-countdown" id="noticeCountdown" hidden></div>
+            <h1 id="noticeTitle">Loading notice...</h1>
+            <p class="notice-hero-summary" id="noticeSummary"></p>
+
+            <div class="notice-hero-meta" id="noticeHeroMeta">
+              <!-- Published, Updated & Expiration dates injected by JS -->
+            </div>
+          </div>
+        </header>
+
+        <!-- =========================================
+             04. MAIN TWO-COLUMN CONTENT
+        ========================================== -->
+        <div class="notice-details-layout">
+          <!-- Primary Content Column -->
+          <div class="notice-primary-column">
+            <!-- Full Description -->
+            <section
+              class="detail-card"
+              id="noticeDescriptionSection"
+              aria-labelledby="descriptionHeading"
+            >
+              <div class="detail-card-heading">
+                <span class="section-eyebrow">Official Announcement</span>
+                <h2 id="descriptionHeading">Notice Details</h2>
+              </div>
+
+              <div class="notice-description-body" id="noticeDescription"></div>
+
+              <div class="notice-tags-wrap" id="noticeTagsSection" hidden>
+                <span class="tags-label">Tags</span>
+                <div class="notice-tags-list" id="noticeTags"></div>
+              </div>
+            </section>
+
+            <!-- Event & Schedule Details (Shown only when isEvent = true) -->
+            <section
+              class="detail-card"
+              id="noticeEventSection"
+              aria-labelledby="eventHeading"
+              hidden
+            >
+              <div class="detail-card-heading detail-card-heading-split">
+                <div>
+                  <span class="section-eyebrow">Program Schedule</span>
+                  <h2 id="eventHeading">Event &amp; Venue Information</h2>
+                </div>
+
+                <span class="status-pill" id="noticeEventStatus"></span>
+              </div>
+
+              <dl class="detail-info-grid">
+                <div class="detail-info-item">
+                  <dt>Event Date</dt>
+                  <dd id="eventDateValue">—</dd>
+                </div>
+
+                <div class="detail-info-item">
+                  <dt>Time Window</dt>
+                  <dd id="eventTimeValue">—</dd>
+                </div>
+
+                <div class="detail-info-item">
+                  <dt>Venue</dt>
+                  <dd id="eventVenueValue">—</dd>
+                </div>
+
+                <div class="detail-info-item" id="eventParticipantsWrap">
+                  <dt>Required Participants</dt>
+                  <dd id="eventParticipantsValue">—</dd>
+                </div>
+
+                <div
+                  class="detail-info-item detail-info-item-wide"
+                  id="eventVenueDetailsWrap"
+                >
+                  <dt>Venue Instructions</dt>
+                  <dd id="eventVenueDetailsValue">—</dd>
+                </div>
+              </dl>
+            </section>
+
+            <!-- Registration Details (Shown only when registration.required = true) -->
+            <section
+              class="detail-card registration-card"
+              id="noticeRegistrationSection"
+              aria-labelledby="registrationHeading"
+              hidden
+            >
+              <div class="detail-card-heading detail-card-heading-split">
+                <div>
+                  <span class="section-eyebrow">Participation</span>
+                  <h2 id="registrationHeading">Registration Information</h2>
+                </div>
+
+                <span class="status-pill" id="registrationStatusBadge"></span>
+              </div>
+
+              <dl class="detail-info-grid detail-info-grid-3">
+                <div class="detail-info-item">
+                  <dt>Opens</dt>
+                  <dd id="registrationOpensValue">—</dd>
+                </div>
+
+                <div class="detail-info-item">
+                  <dt>Closes</dt>
+                  <dd id="registrationClosesValue">—</dd>
+                </div>
+
+                <div class="detail-info-item">
+                  <dt>Participant Capacity</dt>
+                  <dd id="registrationCapacityValue">—</dd>
+                </div>
+              </dl>
+            </section>
+            <!-- Event Application & Requirement Upload -->
+            <section
+              class="detail-card application-card"
+              id="noticeApplicationSection"
+              aria-labelledby="applicationHeading"
+              hidden
+            >
+              <div class="detail-card-heading detail-card-heading-split">
+                <div>
+                  <span class="section-eyebrow">Participation</span>
+                  <h2 id="applicationHeading">Event Application</h2>
+                </div>
+
+                <span class="status-pill" id="applicationAvailabilityBadge">
+                  Open
+                </span>
+              </div>
+
+              <!-- Applied Counter & Progress -->
+              <div class="application-stats-box">
+                <div class="application-stats-top">
+                  <div class="application-count-block">
+                    <strong id="appliedCountNumber">0</strong>
+                    <span>Applied for this notice</span>
+                  </div>
+
+                  <span
+                    class="application-capacity-text"
+                    id="appliedCapacityText"
+                  >
+                    Open spots
+                  </span>
+                </div>
+
+                <div
+                  class="application-progress-track"
+                  id="applicationProgressWrap"
+                  hidden
+                >
+                  <div
+                    class="application-progress-fill"
+                    id="applicationProgressFill"
+                    role="progressbar"
+                    aria-valuemin="0"
+                    aria-valuemax="100"
+                    aria-valuenow="0"
+                  ></div>
+                </div>
+              </div>
+
+              <!-- Action Buttons -->
+              <div class="application-actions-row">
+                <button
+                  type="button"
+                  class="btn-primary application-apply-btn"
+                  id="applyToEventBtn"
+                >
+                  Apply to Event
+                </button>
+
+                <button
+                  type="button"
+                  class="application-require-btn"
+                  id="toggleRequirementBtn"
+                  aria-expanded="false"
+                  aria-controls="applicationRequirementBox"
+                >
+                  <span>Require Photo / File</span>
+                  <span class="require-tag" id="requirementBtnBadge">
+                    Optional
+                  </span>
+                </button>
+              </div>
+
+              <!-- Application Form + Photo / File Requirement Box -->
+              <form
+                class="application-form"
+                id="applicationForm"
+                novalidate
+                hidden
+              >
+                <div class="application-form-grid">
+                  <div class="application-field">
+                    <label for="applicantMemberId">Rover ID</label>
+                    <input
+                      type="text"
+                      id="applicantMemberId"
+                      placeholder="e.g. DPI-R-0007"
+                      required
+                    />
+                  </div>
+
+                  <div class="application-field">
+                    <label for="applicantFullName">Full Name</label>
+                    <input
+                      type="text"
+                      id="applicantFullName"
+                      placeholder="Enter your full name"
+                      required
+                    />
+                  </div>
+                </div>
+
+                <!-- Photo / File Upload Area -->
+                <div
+                  class="application-requirement-box"
+                  id="applicationRequirementBox"
+                  hidden
+                >
+                  <div class="requirement-box-header">
+                    <strong>Required Photo or Document</strong>
+                    <p id="requirementPromptText">
+                      Attach a photo or file (JPG, PNG, WEBP, PDF, DOC) if
+                      requested for this event.
+                    </p>
+                  </div>
+
+                  <label for="applicationFileInput" class="upload-dropzone">
+                    <span class="upload-dropzone-icon" aria-hidden="true">
+                      +
+                    </span>
+                    <span class="upload-dropzone-text">
+                      Choose a photo or file to upload
+                    </span>
+                    <span class="upload-dropzone-hint">
+                      Max size 5 MB • Images, PDF or Word documents
+                    </span>
+                    <input
+                      type="file"
+                      id="applicationFileInput"
+                      accept="image/*,.pdf,.doc,.docx"
+                      hidden
+                    />
+                  </label>
+
+                  <div
+                    class="uploaded-file-preview"
+                    id="uploadedFilePreview"
+                    hidden
+                  >
+                    <img
+                      id="uploadedPhotoPreview"
+                      src=""
+                      alt="Uploaded photo preview"
+                      hidden
+                    />
+
+                    <div class="uploaded-file-meta">
+                      <strong id="uploadedFileName">file.pdf</strong>
+                      <span id="uploadedFileSize">0 KB</span>
+                    </div>
+
+                    <button
+                      type="button"
+                      class="remove-file-btn"
+                      id="removeUploadedFileBtn"
+                    >
+                      Remove
+                    </button>
+                  </div>
+                </div>
+
+                <p
+                  class="application-form-error"
+                  id="applicationFormError"
+                  role="alert"
+                  hidden
+                ></p>
+
+                <div class="application-form-footer">
+                  <button
+                    type="submit"
+                    class="btn-primary"
+                    id="submitApplicationBtn"
+                  >
+                    Submit Application
+                  </button>
+
+                  <button
+                    type="button"
+                    class="application-cancel-btn"
+                    id="cancelApplicationBtn"
+                  >
+                    Cancel
+                  </button>
+                </div>
+              </form>
+
+              <!-- Submitted Confirmation -->
+              <div
+                class="application-submitted-banner"
+                id="applicationSubmittedBanner"
+                hidden
+              >
+                <div class="submitted-banner-info">
+                  <strong>Application Submitted</strong>
+                  <p id="submittedApplicationMeta"></p>
+                </div>
+
+                <button
+                  type="button"
+                  class="withdraw-application-btn"
+                  id="withdrawApplicationBtn"
+                >
+                  Withdraw
+                </button>
+              </div>
+            </section>
+
+            <!-- Media Gallery (Shown only when media.gallery has items) -->
+            <section
+              class="detail-card"
+              id="noticeMediaSection"
+              aria-labelledby="mediaHeading"
+              hidden
+            >
+              <div class="detail-card-heading">
+                <span class="section-eyebrow">Visuals</span>
+                <h2 id="mediaHeading">Notice Gallery</h2>
+              </div>
+
+              <div class="notice-gallery-grid" id="noticeGalleryGrid"></div>
+            </section>
+
+            <!-- Attachments & Related Links (Shown only if either is non-empty) -->
+            <section
+              class="detail-card"
+              id="noticeResourcesSection"
+              aria-labelledby="resourcesHeading"
+              hidden
+            >
+              <div class="detail-card-heading">
+                <span class="section-eyebrow">Documents &amp; References</span>
+                <h2 id="resourcesHeading">Attachments &amp; Links</h2>
+              </div>
+
+              <div class="resources-stack">
+                <div id="noticeAttachmentsBlock" hidden>
+                  <h3>Attachments</h3>
+                  <ul class="resource-list" id="noticeAttachmentsList"></ul>
+                </div>
+
+                <div id="noticeLinksBlock" hidden>
+                  <h3>Related Links</h3>
+                  <ul class="resource-list" id="noticeLinksList"></ul>
+                </div>
+              </div>
+            </section>
+          </div>
+
+          <!-- Sidebar Column -->
+          <aside class="notice-sidebar-column" aria-label="Notice metadata">
+            <!-- Audience Targeting -->
+            <section class="sidebar-panel" id="noticeAudiencePanel">
+              <div class="sidebar-panel-heading">
+                <span class="section-eyebrow">Eligibility</span>
+                <h2>Target Audience</h2>
+              </div>
+
+              <dl class="sidebar-dl">
+                <div>
+                  <dt>Visibility</dt>
+                  <dd id="audienceVisibilityValue">Public</dd>
+                </div>
+
+                <div>
+                  <dt>Ranks</dt>
+                  <dd id="audienceRanksValue"></dd>
+                </div>
+
+                <div>
+                  <dt>Subunits</dt>
+                  <dd id="audienceSubunitsValue"></dd>
+                </div>
+
+                <div>
+                  <dt>Departments</dt>
+                  <dd id="audienceDepartmentsValue"></dd>
+                </div>
+
+                <div>
+                  <dt>Semesters</dt>
+                  <dd id="audienceSemestersValue"></dd>
+                </div>
+
+                <div>
+                  <dt>Shifts</dt>
+                  <dd id="audienceShiftsValue"></dd>
+                </div>
+              </dl>
+            </section>
+
+            <!-- Organizer -->
+            <section class="sidebar-panel" id="noticeOrganizerPanel">
+              <div class="sidebar-panel-heading">
+                <span class="section-eyebrow">Issued By</span>
+                <h2>Organizer</h2>
+              </div>
+
+              <dl class="sidebar-dl">
+                <div>
+                  <dt>Organization / Unit</dt>
+                  <dd id="organizerNameValue">—</dd>
+                </div>
+
+                <div>
+                  <dt>Subunit Scope</dt>
+                  <dd id="organizerSubunitValue">—</dd>
+                </div>
+
+                <div id="organizerContactPersonRow" hidden>
+                  <dt>Contact Person</dt>
+                  <dd id="organizerContactPersonValue"></dd>
+                </div>
+
+                <div id="organizerContactPhoneRow" hidden>
+                  <dt>Contact Phone</dt>
+                  <dd id="organizerContactPhoneValue"></dd>
+                </div>
+              </dl>
+            </section>
+
+            <!-- Record Metadata -->
+            <section class="sidebar-panel" id="noticeMetadataPanel">
+              <div class="sidebar-panel-heading">
+                <span class="section-eyebrow">Archive Record</span>
+                <h2>Notice Metadata</h2>
+              </div>
+
+              <dl class="sidebar-dl">
+                <div>
+                  <dt>Reference ID</dt>
+                  <dd id="metaIdValue">—</dd>
+                </div>
+
+                <div>
+                  <dt>Created By</dt>
+                  <dd id="metaCreatedByValue">—</dd>
+                </div>
+
+                <div>
+                  <dt>Created On</dt>
+                  <dd id="metaCreatedAtValue">—</dd>
+                </div>
+
+                <div>
+                  <dt>Last Updated By</dt>
+                  <dd id="metaUpdatedByValue">—</dd>
+                </div>
+
+                <div>
+                  <dt>Last Updated</dt>
+                  <dd id="metaUpdatedAtValue">—</dd>
+                </div>
+
+                <div id="metaExpiresRow" hidden>
+                  <dt>Valid Until</dt>
+                  <dd id="metaExpiresAtValue"></dd>
+                </div>
+              </dl>
+            </section>
+          </aside>
+        </div>
+
+        <!-- RELATED NEWS -->
+        <section
+          class="related-notices-section related-news-section"
+          id="relatedNewsSection"
+          aria-labelledby="relatedNewsHeading"
+          hidden
+        >
+          <div class="related-notices-heading">
+            <div>
+              <span class="section-eyebrow">From the news desk</span>
+              <h2 id="relatedNewsHeading">Related News</h2>
+            </div>
+            <a href="notice.html" class="related-all-link">All news &rarr;</a>
+          </div>
+          <div class="related-notices-grid" id="relatedNewsGrid"></div>
+        </section>
+
+        <!-- =========================================
+             05. RELATED NOTICES
+        ========================================== -->
+        <section
+          class="related-notices-section"
+          id="relatedNoticesSection"
+          aria-labelledby="relatedNoticesHeading"
+          hidden
+        >
+          <div class="related-notices-heading">
+            <div>
+              <span class="section-eyebrow">Continue Reading</span>
+              <h2 id="relatedNoticesHeading">Related Notices</h2>
+            </div>
+
+            <a href="notice.html" class="related-all-link">
+              View All Notices &rarr;
+            </a>
+          </div>
+
+          <div class="related-notices-grid" id="relatedNoticesGrid">
+            <!-- Related notice cards injected by JS -->
+          </div>
+        </section>
+      </div>
+    </main>
+
+    <footer id="mainFooter"></footer>
+    <script
+      type="module"
+      src="../../scripts/newsAndNotice/noticeDetailsPage/noticeDetail.js"
+    ></script>
+  </body>
+</html>

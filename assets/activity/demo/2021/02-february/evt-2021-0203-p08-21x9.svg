@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1680 720" width="1680" height="720" role="img" aria-label="Day Hike">
+<defs>
+<linearGradient id="g81662" x1="0" y1="0" x2="0.4" y2="1">
+<stop offset="0%" stop-color="#caf0f8"/>
+<stop offset="68%" stop-color="#0096c7"/>
+<stop offset="100%" stop-color="#023e8a"/>
+</linearGradient>
+<linearGradient id="g81662b" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0%" stop-color="rgba(0,0,0,0)"/>
+<stop offset="100%" stop-color="rgba(0,0,0,0.58)"/>
+</linearGradient>
+</defs>
+<rect width="1680" height="720" fill="url(#g81662)"/>
+<circle cx="673.3" cy="182.3" r="72.0" fill="#f0fbff" opacity="0.65"/><circle cx="673.3" cy="182.3" r="115.2" fill="#f0fbff" opacity="0.18"/><path d="M0 466.2819915086031 Q420 351.0819915086031 924.0000000000001 466.2819915086031 T1680 408.68199150860306 V720 H0 Z" fill="#023e8a" opacity="0.88"/><ellipse cx="840" cy="338.4" rx="172.79999999999998" ry="172.79999999999998" fill="none" stroke="#f0fbff" stroke-width="5.76" opacity="0.45"/><ellipse cx="840" cy="338.4" rx="122.4" ry="122.4" fill="#f0fbff" opacity="0.16"/><polygon points="840,208.8 872.4,338.4 840,468 807.6,338.4" fill="#f0fbff" opacity="0.9"/><polygon points="840,208.8 872.4,338.4 807.6,338.4" fill="#e63946"/>
+<rect x="0" y="518" width="1680" height="202" fill="url(#g81662b)"/>
+<text x="76" y="51" font-family="system-ui,-apple-system,sans-serif" font-size="18" font-weight="700" letter-spacing="2" fill="#072a40" opacity="0.62">DEMO ILLUSTRATION</text>
+<text x="76" y="664" font-family="system-ui,-apple-system,sans-serif" font-size="27" font-weight="700" fill="#ffffff">Day Hike</text>
+<text x="76" y="686" font-family="system-ui,-apple-system,sans-serif" font-size="18" fill="rgba(255,255,255,0.82)">19 February 2021 · Turag Riverbank Trail (Demo)</text>
+</svg>

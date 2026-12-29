@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900" role="img" aria-label="Award Ceremony">
+<defs>
+<linearGradient id="g21404" x1="0" y1="0" x2="0.4" y2="1">
+<stop offset="0%" stop-color="#f9edc8"/>
+<stop offset="68%" stop-color="#c9973e"/>
+<stop offset="100%" stop-color="#4f3613"/>
+</linearGradient>
+<linearGradient id="g21404b" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0%" stop-color="rgba(0,0,0,0)"/>
+<stop offset="100%" stop-color="rgba(0,0,0,0.58)"/>
+</linearGradient>
+</defs>
+<rect width="1200" height="900" fill="url(#g21404)"/>
+<circle cx="889.8" cy="218.0" r="90.0" fill="#fffbef" opacity="0.65"/><circle cx="889.8" cy="218.0" r="144.0" fill="#fffbef" opacity="0.18"/><rect x="0" y="590.4785873964429" width="1200" height="345.5214126035571" fill="#4f3613"/><path d="M312 590.4785873964429 V306 H564 V590.4785873964429" fill="none" stroke="#fffbef" stroke-width="21.6" opacity="0.85"/><circle cx="438" cy="396" r="85.5" fill="#e63946" opacity="0.85"/><rect x="726" y="162" width="14.4" height="428.4785873964429" fill="#fffbef"/><rect x="740.4" y="180" width="225" height="135" rx="7.2" fill="#006a4e"/><circle cx="838.5" cy="247.5" r="41.4" fill="#f42a41"/><circle cx="343.5" cy="563.4785873964429" r="19.799999999999997" fill="#fffbef" opacity="0.82"/><rect x="321" y="583.2785873964428" width="45" height="81" rx="13.5" fill="#fffbef" opacity="0.82"/><circle cx="429" cy="563.4785873964429" r="19.799999999999997" fill="#fffbef" opacity="0.82"/><rect x="406.5" y="583.2785873964428" width="45" height="81" rx="13.5" fill="#fffbef" opacity="0.82"/><circle cx="514.5" cy="563.4785873964429" r="19.799999999999997" fill="#fffbef" opacity="0.82"/><rect x="492" y="583.2785873964428" width="45" height="81" rx="13.5" fill="#fffbef" opacity="0.82"/><circle cx="600" cy="563.4785873964429" r="19.799999999999997" fill="#fffbef" opacity="0.82"/><rect x="577.5" y="583.2785873964428" width="45" height="81" rx="13.5" fill="#fffbef" opacity="0.82"/><circle cx="685.5" cy="563.4785873964429" r="19.799999999999997" fill="#fffbef" opacity="0.82"/><rect x="663" y="583.2785873964428" width="45" height="81" rx="13.5" fill="#fffbef" opacity="0.82"/><circle cx="771" cy="563.4785873964429" r="19.799999999999997" fill="#fffbef" opacity="0.82"/><rect x="748.5" y="583.2785873964428" width="45" height="81" rx="13.5" fill="#fffbef" opacity="0.82"/><circle cx="856.5" cy="563.4785873964429" r="19.799999999999997" fill="#fffbef" opacity="0.82"/><rect x="834" y="583.2785873964428" width="45" height="81" rx="13.5" fill="#fffbef" opacity="0.82"/>
+<rect x="0" y="648" width="1200" height="252" fill="url(#g21404b)"/>
+<text x="54" y="64" font-family="system-ui,-apple-system,sans-serif" font-size="23" font-weight="700" letter-spacing="2" fill="#38260c" opacity="0.62">DEMO ILLUSTRATION</text>
+<text x="54" y="829" font-family="system-ui,-apple-system,sans-serif" font-size="34" font-weight="700" fill="#ffffff">Award Ceremony</text>
+<text x="54" y="858" font-family="system-ui,-apple-system,sans-serif" font-size="23" fill="rgba(255,255,255,0.82)">24 December 2022 · DPI Central Auditorium</text>
+</svg>

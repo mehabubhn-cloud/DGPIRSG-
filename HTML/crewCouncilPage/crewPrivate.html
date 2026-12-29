@@ -1,0 +1,235 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Council Room | DGPIRS Rover Hub</title>
+    <link rel="stylesheet" href="../../style/main.css" />
+    <link rel="stylesheet" href="../../style/CssComponent/header.css" />
+    <link rel="stylesheet" href="../../style/CssComponent/footer.css" />
+    <link
+      rel="stylesheet"
+      href="../../style/crewCouncilPage/crewRoomPage/crewRoom.css"
+    />
+  </head>
+  <body data-page="crew">
+    <header id="mainHeader"></header>
+
+    <main id="roomPage">
+      <section class="rmGate" id="rmGate" hidden>
+        <p class="rmBig">🔒</p>
+        <h1>Council room</h1>
+        <p id="rmWhy">
+          This room is only for council members and their assistants.
+        </p>
+        <p>
+          <a
+            class="rmBtn"
+            id="rmLogin"
+            href="../../HTML/authPage/auth.html#login"
+            >Log in</a
+          >
+          <a class="rmBtn ghost" href="crewCouncil.html"
+            >Back to Crew Council</a
+          >
+        </p>
+      </section>
+
+      <div id="rmInside" hidden>
+        <section class="rmHero">
+          <p class="rmKicker">Demo room · sample content</p>
+          <p id="rmHello"></p>
+          <h1 id="rmName"></h1>
+          <ul class="rmPosts" id="rmPosts"></ul>
+          <label class="rmViewAs"
+            >Demo: view as
+            <select id="rmViewAs"></select
+          ></label>
+          <div
+            class="rmRoles"
+            id="rmRoles"
+            tabindex="0"
+            aria-label="Your work in each team"
+          ></div>
+          <div class="rmPager" id="rmPager">
+            <button type="button" data-step="-1" aria-label="Previous team">
+              ‹
+            </button>
+            <span id="rmAt"></span>
+            <button type="button" data-step="1" aria-label="Next team">
+              ›
+            </button>
+          </div>
+        </section>
+
+        <div class="rmDock">
+          <div class="rmTabs" role="tablist" aria-label="Room">
+            <button
+              type="button"
+              role="tab"
+              id="tab-mine"
+              data-tab="mine"
+              aria-controls="panel-mine"
+            >
+              Your task
+            </button>
+            <button
+              type="button"
+              role="tab"
+              id="tab-notices"
+              data-tab="notices"
+              aria-controls="panel-notices"
+            >
+              Notices
+            </button>
+            <button
+              type="button"
+              role="tab"
+              id="tab-talk"
+              data-tab="talk"
+              aria-controls="panel-talk"
+            >
+              Talk
+            </button>
+            <button
+              type="button"
+              role="tab"
+              id="tab-meet"
+              data-tab="meet"
+              aria-controls="panel-meet"
+            >
+              Meetings
+            </button>
+            <button
+              type="button"
+              role="tab"
+              id="tab-tasks"
+              data-tab="tasks"
+              aria-controls="panel-tasks"
+            >
+              Board
+            </button>
+          </div>
+          <button
+            type="button"
+            class="rmSwitch"
+            id="rmSwitch"
+            role="switch"
+            aria-checked="true"
+            aria-label="Theme"
+          >
+            <i></i>
+          </button>
+        </div>
+
+        <section
+          class="rmPanel"
+          id="panel-mine"
+          role="tabpanel"
+          aria-labelledby="tab-mine"
+        >
+          <div class="rmCard rmProg" id="rmProg"></div>
+          <h2 class="rmHead">Your assignment</h2>
+          <ul class="rmList" id="rmMine"></ul>
+          <h2 class="rmHead">Everyone's assignments</h2>
+          <select id="rmTeam" aria-label="Show one team"></select>
+          <div class="rmList" id="rmAll"></div>
+        </section>
+
+        <section
+          class="rmPanel"
+          id="panel-notices"
+          role="tabpanel"
+          aria-labelledby="tab-notices"
+        >
+          <form class="rmCard" id="rmNoticeForm">
+            <input
+              name="title"
+              maxlength="80"
+              placeholder="Notice title"
+              aria-label="Notice title"
+              required
+            />
+            <textarea
+              name="text"
+              rows="2"
+              maxlength="500"
+              placeholder="What should the council know?"
+              aria-label="Notice"
+              required
+            ></textarea>
+            <label
+              ><input type="checkbox" name="pinned" /> Pin as important</label
+            >
+            <button class="rmBtn">Post notice</button>
+          </form>
+          <ul class="rmList" id="rmNotices"></ul>
+        </section>
+
+        <section
+          class="rmPanel"
+          id="panel-talk"
+          role="tabpanel"
+          aria-labelledby="tab-talk"
+        >
+          <div class="rmCard">
+            <ul class="rmChat" id="rmChat" aria-live="polite"></ul>
+            <form class="rmLine" id="rmTalkForm">
+              <input
+                name="text"
+                maxlength="300"
+                placeholder="Say something"
+                aria-label="Message"
+                autocomplete="off"
+                required
+              />
+              <button class="rmBtn">Send</button>
+            </form>
+          </div>
+        </section>
+
+        <section
+          class="rmPanel"
+          id="panel-meet"
+          role="tabpanel"
+          aria-labelledby="tab-meet"
+        >
+          <div class="rmCard" id="rmMeeting"></div>
+          <div class="rmCard">
+            <h2>Past decisions</h2>
+            <ul class="rmDecisions" id="rmDecisions"></ul>
+          </div>
+        </section>
+
+        <section
+          class="rmPanel"
+          id="panel-tasks"
+          role="tabpanel"
+          aria-labelledby="tab-tasks"
+        >
+          <form class="rmCard" id="rmTaskForm">
+            <input
+              name="text"
+              maxlength="100"
+              placeholder="New task"
+              aria-label="Task"
+              required
+            />
+            <div class="rmLine">
+              <select name="team" aria-label="Team"></select>
+              <input type="date" name="due" aria-label="Due date" required />
+            </div>
+            <button class="rmBtn">Add task</button>
+          </form>
+          <div class="rmBoard" id="rmBoard"></div>
+        </section>
+      </div>
+    </main>
+
+    <footer id="footer"></footer>
+    <script
+      type="module"
+      src="../../scripts/crewCouncilPage/crewRoom/crewRoom.js"
+    ></script>
+  </body>
+</html>

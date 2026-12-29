@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1200" width="800" height="1200" role="img" aria-label="Independence Day">
+<defs>
+<linearGradient id="g54959" x1="0" y1="0" x2="0.4" y2="1">
+<stop offset="0%" stop-color="#fde4cf"/>
+<stop offset="68%" stop-color="#f4a261"/>
+<stop offset="100%" stop-color="#6c3b2a"/>
+</linearGradient>
+<linearGradient id="g54959b" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0%" stop-color="rgba(0,0,0,0)"/>
+<stop offset="100%" stop-color="rgba(0,0,0,0.58)"/>
+</linearGradient>
+</defs>
+<rect width="800" height="1200" fill="url(#g54959)"/>
+<circle cx="315.1" cy="267.4" r="80.0" fill="#fff8f0" opacity="0.65"/><circle cx="315.1" cy="267.4" r="128.0" fill="#fff8f0" opacity="0.18"/><path d="M0 808.3022115677595 Q400 712.3022115677595 800 808.3022115677595 V1200 H0 Z" fill="#6c3b2a" opacity="0.9"/><circle cx="168.00000000000003" cy="688.3022115677595" r="33.6" fill="#fff8f0" opacity="0.72"/><rect x="129.60000000000002" y="724.3022115677595" width="76.8" height="88" rx="24" fill="#f4a261" opacity="0.88"/><circle cx="284" cy="688.3022115677595" r="33.6" fill="#fff8f0" opacity="0.72"/><rect x="245.6" y="724.3022115677595" width="76.8" height="88" rx="24" fill="#f4a261" opacity="0.88"/><circle cx="400" cy="688.3022115677595" r="33.6" fill="#fff8f0" opacity="0.72"/><rect x="361.6" y="724.3022115677595" width="76.8" height="88" rx="24" fill="#f4a261" opacity="0.88"/><circle cx="516" cy="688.3022115677595" r="33.6" fill="#fff8f0" opacity="0.72"/><rect x="477.6" y="724.3022115677595" width="76.8" height="88" rx="24" fill="#f4a261" opacity="0.88"/><circle cx="632" cy="688.3022115677595" r="33.6" fill="#fff8f0" opacity="0.72"/><rect x="593.6" y="724.3022115677595" width="76.8" height="88" rx="24" fill="#f4a261" opacity="0.88"/><circle cx="192" cy="768.3022115677595" r="35.199999999999996" fill="#fff8f0"/><rect x="152" y="806.7022115677595" width="80" height="96" rx="24" fill="#fff8f0" opacity="0.94"/><polygon points="172,808.3022115677595 212,808.3022115677595 192,852.3022115677595" fill="#e9c46a"/><circle cx="296" cy="768.3022115677595" r="35.199999999999996" fill="#fff8f0"/><rect x="256" y="806.7022115677595" width="80" height="96" rx="24" fill="#fff8f0" opacity="0.94"/><polygon points="276,808.3022115677595 316,808.3022115677595 296,852.3022115677595" fill="#e9c46a"/><circle cx="400" cy="768.3022115677595" r="35.199999999999996" fill="#fff8f0"/><rect x="360" y="806.7022115677595" width="80" height="96" rx="24" fill="#fff8f0" opacity="0.94"/><polygon points="380,808.3022115677595 420,808.3022115677595 400,852.3022115677595" fill="#e9c46a"/><circle cx="504" cy="768.3022115677595" r="35.199999999999996" fill="#fff8f0"/><rect x="464" y="806.7022115677595" width="80" height="96" rx="24" fill="#fff8f0" opacity="0.94"/><polygon points="484,808.3022115677595 524,808.3022115677595 504,852.3022115677595" fill="#e9c46a"/><circle cx="608" cy="768.3022115677595" r="35.199999999999996" fill="#fff8f0"/><rect x="568" y="806.7022115677595" width="80" height="96" rx="24" fill="#fff8f0" opacity="0.94"/><polygon points="588,808.3022115677595 628,808.3022115677595 608,852.3022115677595" fill="#e9c46a"/>
+<rect x="0" y="864" width="800" height="336" fill="url(#g54959b)"/>
+<text x="36" y="78" font-family="system-ui,-apple-system,sans-serif" font-size="20" font-weight="700" letter-spacing="2" fill="#3d2118" opacity="0.62">DEMO ILLUSTRATION</text>
+<text x="36" y="1116" font-family="system-ui,-apple-system,sans-serif" font-size="30" font-weight="700" fill="#ffffff">Independence Day</text>
+<text x="36" y="1141" font-family="system-ui,-apple-system,sans-serif" font-size="20" fill="rgba(255,255,255,0.82)">26 March 2022 · DPI Shahid Minar &amp; Flag Square</text>
+</svg>

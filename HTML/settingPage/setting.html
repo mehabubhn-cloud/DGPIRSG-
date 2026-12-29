@@ -1,0 +1,2139 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Settings | DGPIRS Rover Hub</title>
+    <link rel="stylesheet" href="../../style/main.css" />
+    <link rel="stylesheet" href="../../style/CssComponent/header.css" />
+    <link rel="stylesheet" href="../../style/CssComponent/footer.css" />
+    <link rel="stylesheet" href="../../style/settingPage/setting.css" />
+  </head>
+  <body>
+    <header id="mainHeader"></header>
+
+    <main id="settingsPage">
+      <div class="setShell">
+        <aside class="setSide">
+          <p class="setTitle">Settings</p>
+          <div class="setSearch">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <circle cx="11" cy="11" r="7" />
+              <path d="M20 20l-4-4" />
+            </svg>
+            <input
+              type="search"
+              id="setSearch"
+              placeholder="Search settings"
+              aria-label="Search settings"
+              autocomplete="off"
+            />
+            <kbd>/</kbd>
+          </div>
+          <nav class="setNav" aria-label="Settings sections">
+            <a href="#account" data-sec="account"
+              ><svg viewBox="0 0 24 24" aria-hidden="true">
+                <circle cx="12" cy="8" r="4" />
+                <path d="M4 21c0-4 4-6 8-6s8 2 8 6" /></svg
+              ><span>Account</span><em></em></a
+            ><a href="#personal" data-sec="personal"
+              ><svg viewBox="0 0 24 24" aria-hidden="true">
+                <rect x="3" y="5" width="18" height="14" rx="3" />
+                <circle cx="9" cy="11" r="2" />
+                <path d="M14 10h4M14 14h4M6 16c1-2 5-2 6 0" /></svg
+              ><span>Personal information</span><em></em></a
+            ><a href="#rover" data-sec="rover"
+              ><svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M12 3l9 16H3z" />
+                <path d="M12 11l3 8H9z" /></svg
+              ><span>Rover and subunit</span><em></em></a
+            ><a href="#appearance" data-sec="appearance"
+              ><svg viewBox="0 0 24 24" aria-hidden="true">
+                <circle cx="12" cy="12" r="9" />
+                <path d="M12 3v18a9 9 0 000-18z" /></svg
+              ><span>Appearance</span><em></em></a
+            ><a href="#notifications" data-sec="notifications"
+              ><svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M6 16V11a6 6 0 0112 0v5l2 2H4z" />
+                <path d="M10 21h4" /></svg
+              ><span>Notifications</span><em></em></a
+            ><a href="#privacy" data-sec="privacy"
+              ><svg viewBox="0 0 24 24" aria-hidden="true">
+                <rect x="5" y="11" width="14" height="10" rx="2" />
+                <path d="M8 11V8a4 4 0 018 0v3" /></svg
+              ><span>Privacy</span><em></em></a
+            ><a href="#language" data-sec="language"
+              ><svg viewBox="0 0 24 24" aria-hidden="true">
+                <circle cx="12" cy="12" r="9" />
+                <path
+                  d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"
+                /></svg
+              ><span>Language and region</span><em></em></a
+            ><a href="#access" data-sec="access"
+              ><svg viewBox="0 0 24 24" aria-hidden="true">
+                <circle cx="12" cy="4.5" r="1.8" />
+                <path d="M4 8l8 1.5L20 8M12 9.5V14l-4 7M12 14l4 7" /></svg
+              ><span>Accessibility</span><em></em></a
+            ><a href="#data" data-sec="data"
+              ><svg viewBox="0 0 24 24" aria-hidden="true">
+                <ellipse cx="12" cy="5" rx="8" ry="3" />
+                <path
+                  d="M4 5v14c0 2 4 3 8 3s8-1 8-3V5M4 12c0 2 4 3 8 3s8-1 8-3"
+                /></svg
+              ><span>Data and account</span><em></em></a
+            ><a href="#help" data-sec="help"
+              ><svg viewBox="0 0 24 24" aria-hidden="true">
+                <circle cx="12" cy="12" r="9" />
+                <path
+                  d="M9.5 9a2.5 2.5 0 015 0c0 2-2.5 2-2.5 4M12 17h.01"
+                /></svg
+              ><span>Help and about</span><em></em
+            ></a>
+          </nav>
+        </aside>
+        <div class="setMain">
+          <p class="setResult" id="setResult" role="status"></p>
+          <form id="setForm" novalidate>
+            <section
+              class="setSection"
+              id="sec-account"
+              data-sec="account"
+              aria-labelledby="h-account"
+            >
+              <header class="setSectionHead">
+                <h1 id="h-account" tabindex="-1">Account</h1>
+                <p>Your sign-in details and security.</p>
+              </header>
+              <div class="setCard">
+                <h2>Sign-in details</h2>
+                <div class="setRow" data-keys="">
+                  <div class="setText">
+                    <h3 class="setLabel">Email address</h3>
+                    <p class="setDesc">
+                      Used to sign in and to receive updates.
+                    </p>
+                  </div>
+                  <div class="setCtl">
+                    <input
+                      class="setInput"
+                      type="email"
+                      name="email"
+                      aria-label="Email address"
+                      placeholder="you@example.com"
+                      autocomplete="off"
+                    />
+                  </div>
+                </div>
+                <div class="setRow" data-keys="mobile">
+                  <div class="setText">
+                    <h3 class="setLabel">Phone number</h3>
+                  </div>
+                  <div class="setCtl">
+                    <input
+                      class="setInput"
+                      type="tel"
+                      name="phone"
+                      aria-label="Phone number"
+                      placeholder="01XXXXXXXXX"
+                      autocomplete="off"
+                    />
+                  </div>
+                </div>
+                <div class="setRow" data-keys="">
+                  <div class="setText"><h3 class="setLabel">Username</h3></div>
+                  <div class="setCtl">
+                    <input
+                      class="setInput"
+                      type="text"
+                      name="username"
+                      aria-label="Username"
+                      placeholder="Choose a username"
+                      autocomplete="off"
+                    />
+                  </div>
+                </div>
+                <div class="setRow" data-keys="">
+                  <div class="setText">
+                    <h3 class="setLabel">Rover ID</h3>
+                    <p class="setDesc">Cannot be changed.</p>
+                  </div>
+                  <div class="setCtl">
+                    <input
+                      class="setInput"
+                      type="text"
+                      name="roverId"
+                      aria-label="Rover ID"
+                      placeholder="Given by admin"
+                      readonly
+                      autocomplete="off"
+                    />
+                  </div>
+                </div>
+              </div>
+              <div class="setCard">
+                <h2>Password</h2>
+                <div class="setRow" data-keys="">
+                  <div class="setText">
+                    <h3 class="setLabel">Current password</h3>
+                  </div>
+                  <div class="setCtl">
+                    <div class="setPw">
+                      <input
+                        class="setInput"
+                        type="password"
+                        name="pwOld"
+                        aria-label="Current password"
+                        autocomplete="new-password"
+                      /><button
+                        type="button"
+                        data-act="reveal"
+                        aria-label="Show password"
+                        aria-pressed="false"
+                      >
+                        Show
+                      </button>
+                    </div>
+                  </div>
+                </div>
+                <div class="setRow" data-keys="">
+                  <div class="setText">
+                    <h3 class="setLabel">New password</h3>
+                    <p class="setDesc">At least 8 characters.</p>
+                  </div>
+                  <div class="setCtl">
+                    <div class="setPw">
+                      <input
+                        class="setInput"
+                        type="password"
+                        name="pwNew"
+                        aria-label="New password"
+                        autocomplete="new-password"
+                      /><button
+                        type="button"
+                        data-act="reveal"
+                        aria-label="Show password"
+                        aria-pressed="false"
+                      >
+                        Show
+                      </button>
+                    </div>
+                    <div class="setMeter" aria-hidden="true"><i></i></div>
+                    <small class="setHint" id="pwHint"></small>
+                  </div>
+                </div>
+                <div class="setRow" data-keys="">
+                  <div class="setText">
+                    <h3 class="setLabel">Confirm new password</h3>
+                  </div>
+                  <div class="setCtl">
+                    <div class="setPw">
+                      <input
+                        class="setInput"
+                        type="password"
+                        name="pwAgain"
+                        aria-label="Confirm new password"
+                        autocomplete="new-password"
+                      /><button
+                        type="button"
+                        data-act="reveal"
+                        aria-label="Show password"
+                        aria-pressed="false"
+                      >
+                        Show
+                      </button>
+                    </div>
+                    <small class="setHint" id="pwMatch"></small>
+                  </div>
+                </div>
+              </div>
+              <div class="setCard">
+                <h2>Security</h2>
+                <div class="setRow" data-keys="2fa otp security">
+                  <div class="setText">
+                    <h3 class="setLabel">Two-step verification</h3>
+                    <p class="setDesc">
+                      Ask for a code when signing in on a new device.
+                    </p>
+                  </div>
+                  <div class="setCtl">
+                    <label class="setSwitch"
+                      ><input
+                        type="checkbox"
+                        name="twoStep"
+                        aria-label="Two-step verification" /><span></span
+                    ></label>
+                  </div>
+                </div>
+                <div class="setRow" data-keys="">
+                  <div class="setText">
+                    <h3 class="setLabel">Sign-in alerts</h3>
+                    <p class="setDesc">
+                      Tell me when my account is used on a new device.
+                    </p>
+                  </div>
+                  <div class="setCtl">
+                    <label class="setSwitch"
+                      ><input
+                        type="checkbox"
+                        name="loginAlert"
+                        aria-label="Sign-in alerts"
+                        checked /><span></span
+                    ></label>
+                  </div>
+                </div>
+                <div class="setRow" data-keys="session devices">
+                  <div class="setText">
+                    <h3 class="setLabel">This device</h3>
+                    <p class="setDesc">Current session.</p>
+                  </div>
+                  <div class="setCtl">
+                    <span class="setBadge">Active now</span>
+                  </div>
+                </div>
+                <div class="setRow" data-keys="session logout">
+                  <div class="setText">
+                    <h3 class="setLabel">Other devices</h3>
+                    <p class="setDesc">Sign out everywhere except here.</p>
+                  </div>
+                  <div class="setCtl">
+                    <button
+                      type="button"
+                      class="setBtn"
+                      data-act="demo"
+                      data-msg="Other devices would be signed out."
+                    >
+                      Sign out others
+                    </button>
+                  </div>
+                </div>
+                <div class="setRow" data-keys="connected link social login">
+                  <div class="setText">
+                    <h3 class="setLabel">Google account</h3>
+                    <p class="setDesc">Sign in with Google.</p>
+                  </div>
+                  <div class="setCtl">
+                    <button
+                      type="button"
+                      class="setBtn"
+                      data-act="demo"
+                      data-msg="Google sign-in would start here."
+                    >
+                      Connect
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </section>
+            <section
+              class="setSection"
+              id="sec-personal"
+              data-sec="personal"
+              aria-labelledby="h-personal"
+            >
+              <header class="setSectionHead">
+                <h1 id="h-personal" tabindex="-1">Personal information</h1>
+                <p>Details about you as a member.</p>
+              </header>
+              <div class="setCard">
+                <h2>Profile photo</h2>
+                <div class="setRow" data-keys="picture avatar image">
+                  <div class="setText">
+                    <h3 class="setLabel">Photo</h3>
+                    <p class="setDesc">JPG or PNG, up to 2 MB.</p>
+                  </div>
+                  <div class="setCtl">
+                    <div class="setPhoto">
+                      <span class="setAvatar" id="avatar"
+                        ><svg viewBox="0 0 24 24" aria-hidden="true">
+                          <circle cx="12" cy="8" r="4" />
+                          <path d="M4 21c0-4 4-6 8-6s8 2 8 6" /></svg></span
+                      ><label class="setBtn"
+                        >Upload<input
+                          type="file"
+                          id="photoInput"
+                          accept="image/png,image/jpeg"
+                          hidden /></label
+                      ><button
+                        type="button"
+                        class="setBtn ghost"
+                        data-act="removePhoto"
+                      >
+                        Remove
+                      </button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="setCard">
+                <h2>Basic details</h2>
+                <div class="setRow" data-keys="">
+                  <div class="setText"><h3 class="setLabel">Full name</h3></div>
+                  <div class="setCtl">
+                    <input
+                      class="setInput"
+                      type="text"
+                      name="name"
+                      aria-label="Full name"
+                      placeholder="Your full name"
+                      autocomplete="off"
+                    />
+                  </div>
+                </div>
+                <div class="setRow" data-keys="">
+                  <div class="setText">
+                    <h3 class="setLabel">Name in Bangla</h3>
+                  </div>
+                  <div class="setCtl">
+                    <input
+                      class="setInput"
+                      type="text"
+                      name="nameBn"
+                      aria-label="Name in Bangla"
+                      placeholder="বাংলায় আপনার নাম"
+                      autocomplete="off"
+                    />
+                  </div>
+                </div>
+                <div class="setRow" data-keys="birthday">
+                  <div class="setText">
+                    <h3 class="setLabel">Date of birth</h3>
+                  </div>
+                  <div class="setCtl">
+                    <input
+                      class="setInput"
+                      type="date"
+                      name="dob"
+                      aria-label="Date of birth"
+                      placeholder=""
+                      autocomplete="off"
+                    />
+                  </div>
+                </div>
+                <div class="setRow" data-keys="">
+                  <div class="setText"><h3 class="setLabel">Gender</h3></div>
+                  <div class="setCtl">
+                    <select class="setInput" name="gender" aria-label="Gender">
+                      <option>Select</option>
+                      <option>Male</option>
+                      <option>Female</option>
+                      <option>Prefer not to say</option>
+                    </select>
+                  </div>
+                </div>
+                <div class="setRow" data-keys="donor">
+                  <div class="setText">
+                    <h3 class="setLabel">Blood group</h3>
+                  </div>
+                  <div class="setCtl">
+                    <select
+                      class="setInput"
+                      name="blood"
+                      aria-label="Blood group"
+                    >
+                      <option>Select</option>
+                      <option>A+</option>
+                      <option>A−</option>
+                      <option>B+</option>
+                      <option>B−</option>
+                      <option>AB+</option>
+                      <option>AB−</option>
+                      <option>O+</option>
+                      <option>O−</option>
+                    </select>
+                  </div>
+                </div>
+                <div class="setRow setRow--wide" data-keys="bio">
+                  <div class="setText">
+                    <h3 class="setLabel">About me</h3>
+                    <p class="setDesc">Shown on your public profile.</p>
+                  </div>
+                  <div class="setCtl">
+                    <textarea
+                      class="setInput"
+                      name="bio"
+                      rows="3"
+                      maxlength="200"
+                      aria-label="About me"
+                      placeholder="Write a short introduction"
+                      data-count
+                    ></textarea
+                    ><small class="setCount">0 / 200</small>
+                  </div>
+                </div>
+              </div>
+              <div class="setCard">
+                <h2>Institute</h2>
+                <div class="setRow" data-keys="">
+                  <div class="setText">
+                    <h3 class="setLabel">Department</h3>
+                  </div>
+                  <div class="setCtl">
+                    <input
+                      class="setInput"
+                      type="text"
+                      name="dept"
+                      aria-label="Department"
+                      placeholder="e.g. Computer Technology"
+                      autocomplete="off"
+                    />
+                  </div>
+                </div>
+                <div class="setRow" data-keys="">
+                  <div class="setText"><h3 class="setLabel">Semester</h3></div>
+                  <div class="setCtl">
+                    <select
+                      class="setInput"
+                      name="semester"
+                      aria-label="Semester"
+                    >
+                      <option>Select</option>
+                      <option>1st</option>
+                      <option>2nd</option>
+                      <option>3rd</option>
+                      <option>4th</option>
+                      <option>5th</option>
+                      <option>6th</option>
+                      <option>7th</option>
+                      <option>8th</option>
+                      <option>Passed out</option>
+                    </select>
+                  </div>
+                </div>
+                <div class="setRow" data-keys="">
+                  <div class="setText">
+                    <h3 class="setLabel">Academic session</h3>
+                  </div>
+                  <div class="setCtl">
+                    <input
+                      class="setInput"
+                      type="text"
+                      name="session"
+                      aria-label="Academic session"
+                      placeholder="e.g. 2023–24"
+                      autocomplete="off"
+                    />
+                  </div>
+                </div>
+                <div class="setRow" data-keys="">
+                  <div class="setText">
+                    <h3 class="setLabel">Board roll</h3>
+                  </div>
+                  <div class="setCtl">
+                    <input
+                      class="setInput"
+                      type="text"
+                      name="roll"
+                      aria-label="Board roll"
+                      placeholder="Your roll number"
+                      autocomplete="off"
+                    />
+                  </div>
+                </div>
+              </div>
+              <div class="setCard">
+                <h2>Contact and emergency</h2>
+                <div class="setRow" data-keys="">
+                  <div class="setText">
+                    <h3 class="setLabel">Present address</h3>
+                  </div>
+                  <div class="setCtl">
+                    <input
+                      class="setInput"
+                      type="text"
+                      name="address"
+                      aria-label="Present address"
+                      placeholder="Area, city"
+                      autocomplete="off"
+                    />
+                  </div>
+                </div>
+                <div class="setRow" data-keys="">
+                  <div class="setText">
+                    <h3 class="setLabel">Home district</h3>
+                  </div>
+                  <div class="setCtl">
+                    <input
+                      class="setInput"
+                      type="text"
+                      name="district"
+                      aria-label="Home district"
+                      placeholder="District"
+                      autocomplete="off"
+                    />
+                  </div>
+                </div>
+                <div class="setRow" data-keys="">
+                  <div class="setText">
+                    <h3 class="setLabel">Emergency contact name</h3>
+                  </div>
+                  <div class="setCtl">
+                    <input
+                      class="setInput"
+                      type="text"
+                      name="ecName"
+                      aria-label="Emergency contact name"
+                      placeholder="Parent or guardian"
+                      autocomplete="off"
+                    />
+                  </div>
+                </div>
+                <div class="setRow" data-keys="">
+                  <div class="setText">
+                    <h3 class="setLabel">Emergency contact number</h3>
+                  </div>
+                  <div class="setCtl">
+                    <input
+                      class="setInput"
+                      type="tel"
+                      name="ecPhone"
+                      aria-label="Emergency contact number"
+                      placeholder="01XXXXXXXXX"
+                      autocomplete="off"
+                    />
+                  </div>
+                </div>
+              </div>
+              <div class="setCard">
+                <h2>Skills and links</h2>
+                <div class="setRow" data-keys="">
+                  <div class="setText"><h3 class="setLabel">Skills</h3></div>
+                  <div class="setCtl">
+                    <input
+                      class="setInput"
+                      type="text"
+                      name="skills"
+                      aria-label="Skills"
+                      placeholder="First aid, cooking, photography"
+                      autocomplete="off"
+                    />
+                  </div>
+                </div>
+                <div class="setRow" data-keys="social">
+                  <div class="setText"><h3 class="setLabel">Facebook</h3></div>
+                  <div class="setCtl">
+                    <input
+                      class="setInput"
+                      type="url"
+                      name="facebook"
+                      aria-label="Facebook"
+                      placeholder="Profile link"
+                      autocomplete="off"
+                    />
+                  </div>
+                </div>
+                <div class="setRow" data-keys="social">
+                  <div class="setText"><h3 class="setLabel">LinkedIn</h3></div>
+                  <div class="setCtl">
+                    <input
+                      class="setInput"
+                      type="url"
+                      name="linkedin"
+                      aria-label="LinkedIn"
+                      placeholder="Profile link"
+                      autocomplete="off"
+                    />
+                  </div>
+                </div>
+                <div class="setRow" data-keys="portfolio">
+                  <div class="setText"><h3 class="setLabel">Website</h3></div>
+                  <div class="setCtl">
+                    <input
+                      class="setInput"
+                      type="url"
+                      name="website"
+                      aria-label="Website"
+                      placeholder="https://"
+                      autocomplete="off"
+                    />
+                  </div>
+                </div>
+              </div>
+            </section>
+            <section
+              class="setSection"
+              id="sec-rover"
+              data-sec="rover"
+              aria-labelledby="h-rover"
+            >
+              <header class="setSectionHead">
+                <h1 id="h-rover" tabindex="-1">Rover and subunit</h1>
+                <p>Your scouting record and participation.</p>
+              </header>
+              <div class="setCard">
+                <h2>Membership</h2>
+                <p class="setCardNote">
+                  Some fields can only be changed by an admin.
+                </p>
+                <div class="setRow" data-keys="">
+                  <div class="setText"><h3 class="setLabel">Subunit</h3></div>
+                  <div class="setCtl">
+                    <input
+                      class="setInput"
+                      type="text"
+                      name="subunit"
+                      aria-label="Subunit"
+                      placeholder="Assigned by admin"
+                      readonly
+                      autocomplete="off"
+                    />
+                  </div>
+                </div>
+                <div class="setRow" data-keys="srm rm arm sohochar">
+                  <div class="setText"><h3 class="setLabel">Rank</h3></div>
+                  <div class="setCtl">
+                    <input
+                      class="setInput"
+                      type="text"
+                      name="rank"
+                      aria-label="Rank"
+                      placeholder="Assigned by admin"
+                      readonly
+                      autocomplete="off"
+                    />
+                  </div>
+                </div>
+                <div class="setRow" data-keys="">
+                  <div class="setText"><h3 class="setLabel">Joined on</h3></div>
+                  <div class="setCtl">
+                    <input
+                      class="setInput"
+                      type="text"
+                      name="joined"
+                      aria-label="Joined on"
+                      placeholder="Set by admin"
+                      readonly
+                      autocomplete="off"
+                    />
+                  </div>
+                </div>
+                <div class="setRow" data-keys="transfer">
+                  <div class="setText">
+                    <h3 class="setLabel">Request a subunit change</h3>
+                    <p class="setDesc">Sends a request to the admin.</p>
+                  </div>
+                  <div class="setCtl">
+                    <button
+                      type="button"
+                      class="setBtn"
+                      data-act="demo"
+                      data-msg="A change request would be sent to the admin."
+                    >
+                      Request
+                    </button>
+                  </div>
+                </div>
+              </div>
+              <div class="setCard">
+                <h2>Participation</h2>
+                <div class="setRow" data-keys="">
+                  <div class="setText">
+                    <h3 class="setLabel">Availability</h3>
+                  </div>
+                  <div class="setCtl">
+                    <select
+                      class="setInput"
+                      name="avail"
+                      aria-label="Availability"
+                    >
+                      <option>Weekends</option>
+                      <option>Weekdays after class</option>
+                      <option>Any time</option>
+                      <option>Not available now</option>
+                    </select>
+                  </div>
+                </div>
+                <div class="setRow" data-keys="service disaster">
+                  <div class="setText">
+                    <h3 class="setLabel">Open to volunteer calls</h3>
+                    <p class="setDesc">Contact me for urgent service work.</p>
+                  </div>
+                  <div class="setCtl">
+                    <label class="setSwitch"
+                      ><input
+                        type="checkbox"
+                        name="volunteer"
+                        aria-label="Open to volunteer calls"
+                        checked /><span></span
+                    ></label>
+                  </div>
+                </div>
+                <div class="setRow" data-keys="blood donate">
+                  <div class="setText">
+                    <h3 class="setLabel">Available as a blood donor</h3>
+                    <p class="setDesc">Members can find you by blood group.</p>
+                  </div>
+                  <div class="setCtl">
+                    <label class="setSwitch"
+                      ><input
+                        type="checkbox"
+                        name="donor"
+                        aria-label="Available as a blood donor" /><span></span
+                    ></label>
+                  </div>
+                </div>
+                <div class="setRow" data-keys="">
+                  <div class="setText">
+                    <h3 class="setLabel">Last blood donation</h3>
+                  </div>
+                  <div class="setCtl">
+                    <input
+                      class="setInput"
+                      type="date"
+                      name="lastDonation"
+                      aria-label="Last blood donation"
+                      placeholder=""
+                      autocomplete="off"
+                    />
+                  </div>
+                </div>
+              </div>
+              <div class="setCard">
+                <h2>Points and progress</h2>
+                <div class="setRow" data-keys="score">
+                  <div class="setText">
+                    <h3 class="setLabel">Show my points</h3>
+                    <p class="setDesc">Display your points on your profile.</p>
+                  </div>
+                  <div class="setCtl">
+                    <label class="setSwitch"
+                      ><input
+                        type="checkbox"
+                        name="showPoints"
+                        aria-label="Show my points"
+                        checked /><span></span
+                    ></label>
+                  </div>
+                </div>
+                <div class="setRow" data-keys="rank points">
+                  <div class="setText">
+                    <h3 class="setLabel">Appear on the leaderboard</h3>
+                    <p class="setDesc">Include me in the member ranking.</p>
+                  </div>
+                  <div class="setCtl">
+                    <label class="setSwitch"
+                      ><input
+                        type="checkbox"
+                        name="leaderboard"
+                        aria-label="Appear on the leaderboard"
+                        checked /><span></span
+                    ></label>
+                  </div>
+                </div>
+                <div class="setRow" data-keys="events badges">
+                  <div class="setText">
+                    <h3 class="setLabel">Point history</h3>
+                    <p class="setDesc">See where your points came from.</p>
+                  </div>
+                  <div class="setCtl">
+                    <button
+                      type="button"
+                      class="setBtn"
+                      data-act="demo"
+                      data-msg="Your progress page will open from here."
+                    >
+                      View
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </section>
+            <section
+              class="setSection"
+              id="sec-appearance"
+              data-sec="appearance"
+              aria-labelledby="h-appearance"
+            >
+              <header class="setSectionHead">
+                <h1 id="h-appearance" tabindex="-1">Appearance</h1>
+                <p>How the site looks for you.</p>
+              </header>
+              <div class="setCard">
+                <h2>Theme</h2>
+                <div class="setRow" data-keys="dark light theme">
+                  <div class="setText">
+                    <h3 class="setLabel">Colour mode</h3>
+                    <p class="setDesc">
+                      Preview only for now. Use the header button to switch.
+                    </p>
+                  </div>
+                  <div class="setCtl">
+                    <div
+                      class="setSeg"
+                      role="radiogroup"
+                      aria-label="Colour mode"
+                    >
+                      <label
+                        ><input type="radio" name="mode" value="Light" /><span
+                          >Light</span
+                        ></label
+                      ><label
+                        ><input type="radio" name="mode" value="Dark" /><span
+                          >Dark</span
+                        ></label
+                      ><label
+                        ><input
+                          type="radio"
+                          name="mode"
+                          value="System"
+                          checked
+                        /><span>System</span></label
+                      >
+                    </div>
+                  </div>
+                </div>
+                <div class="setRow" data-keys="color">
+                  <div class="setText">
+                    <h3 class="setLabel">Accent colour</h3>
+                  </div>
+                  <div class="setCtl">
+                    <div
+                      class="setSwatches"
+                      role="radiogroup"
+                      aria-label="Accent colour"
+                    >
+                      <label title="Forest"
+                        ><input
+                          type="radio"
+                          name="accent"
+                          value="Forest"
+                          aria-label="Forest"
+                          checked /><span style="--sw: #0f7a53"></span></label
+                      ><label title="River"
+                        ><input
+                          type="radio"
+                          name="accent"
+                          value="River"
+                          aria-label="River" /><span
+                          style="--sw: #1f6fb2"
+                        ></span></label
+                      ><label title="Dusk"
+                        ><input
+                          type="radio"
+                          name="accent"
+                          value="Dusk"
+                          aria-label="Dusk" /><span
+                          style="--sw: #7b3fa8"
+                        ></span></label
+                      ><label title="Ember"
+                        ><input
+                          type="radio"
+                          name="accent"
+                          value="Ember"
+                          aria-label="Ember" /><span
+                          style="--sw: #b0462f"
+                        ></span></label
+                      ><label title="Gold"
+                        ><input
+                          type="radio"
+                          name="accent"
+                          value="Gold"
+                          aria-label="Gold" /><span style="--sw: #a67c1f"></span
+                      ></label>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="setCard">
+                <h2>Page themes</h2>
+                <p class="setCardNote">
+                  Choose which pages show their special theme.
+                </p>
+                <div
+                  class="setRow"
+                  data-keys="theme effects background animation page"
+                >
+                  <div class="setText">
+                    <h3 class="setLabel">Home</h3>
+                    <p class="setDesc">
+                      Animated background and scroll effects.
+                    </p>
+                  </div>
+                  <div class="setCtl">
+                    <label class="setSwitch"
+                      ><input
+                        type="checkbox"
+                        name="fx_home"
+                        aria-label="Home"
+                        checked /><span></span
+                    ></label>
+                  </div>
+                </div>
+                <div
+                  class="setRow"
+                  data-keys="theme effects background animation page"
+                >
+                  <div class="setText">
+                    <h3 class="setLabel">Notice and News</h3>
+                    <p class="setDesc">
+                      Animated background and scroll effects.
+                    </p>
+                  </div>
+                  <div class="setCtl">
+                    <label class="setSwitch"
+                      ><input
+                        type="checkbox"
+                        name="fx_notice"
+                        aria-label="Notice and News"
+                        checked /><span></span
+                    ></label>
+                  </div>
+                </div>
+                <div
+                  class="setRow"
+                  data-keys="theme effects background animation page"
+                >
+                  <div class="setText">
+                    <h3 class="setLabel">Activity and Gallery</h3>
+                    <p class="setDesc">
+                      Animated background and scroll effects.
+                    </p>
+                  </div>
+                  <div class="setCtl">
+                    <label class="setSwitch"
+                      ><input
+                        type="checkbox"
+                        name="fx_activity"
+                        aria-label="Activity and Gallery"
+                        checked /><span></span
+                    ></label>
+                  </div>
+                </div>
+                <div
+                  class="setRow"
+                  data-keys="theme effects background animation page"
+                >
+                  <div class="setText">
+                    <h3 class="setLabel">About</h3>
+                    <p class="setDesc">
+                      Animated background and scroll effects.
+                    </p>
+                  </div>
+                  <div class="setCtl">
+                    <label class="setSwitch"
+                      ><input
+                        type="checkbox"
+                        name="fx_about"
+                        aria-label="About"
+                        checked /><span></span
+                    ></label>
+                  </div>
+                </div>
+                <div
+                  class="setRow"
+                  data-keys="theme effects background animation page"
+                >
+                  <div class="setText">
+                    <h3 class="setLabel">Subunits</h3>
+                    <p class="setDesc">
+                      Animated background and scroll effects.
+                    </p>
+                  </div>
+                  <div class="setCtl">
+                    <label class="setSwitch"
+                      ><input
+                        type="checkbox"
+                        name="fx_subunits"
+                        aria-label="Subunits"
+                        checked /><span></span
+                    ></label>
+                  </div>
+                </div>
+                <div
+                  class="setRow"
+                  data-keys="theme effects background animation page"
+                >
+                  <div class="setText">
+                    <h3 class="setLabel">My Subunit</h3>
+                    <p class="setDesc">
+                      Animated background and scroll effects.
+                    </p>
+                  </div>
+                  <div class="setCtl">
+                    <label class="setSwitch"
+                      ><input
+                        type="checkbox"
+                        name="fx_mySubunit"
+                        aria-label="My Subunit"
+                        checked /><span></span
+                    ></label>
+                  </div>
+                </div>
+                <div
+                  class="setRow"
+                  data-keys="theme effects background animation page"
+                >
+                  <div class="setText">
+                    <h3 class="setLabel">Public profile</h3>
+                    <p class="setDesc">
+                      Animated background and scroll effects.
+                    </p>
+                  </div>
+                  <div class="setCtl">
+                    <label class="setSwitch"
+                      ><input
+                        type="checkbox"
+                        name="fx_publicProfile"
+                        aria-label="Public profile"
+                        checked /><span></span
+                    ></label>
+                  </div>
+                </div>
+                <div
+                  class="setRow"
+                  data-keys="theme effects background animation page"
+                >
+                  <div class="setText">
+                    <h3 class="setLabel">Private profile</h3>
+                    <p class="setDesc">
+                      Animated background and scroll effects.
+                    </p>
+                  </div>
+                  <div class="setCtl">
+                    <label class="setSwitch"
+                      ><input
+                        type="checkbox"
+                        name="fx_privateProfile"
+                        aria-label="Private profile"
+                        checked /><span></span
+                    ></label>
+                  </div>
+                </div>
+              </div>
+              <div class="setCard">
+                <h2>Layout</h2>
+                <div class="setRow" data-keys="font">
+                  <div class="setText"><h3 class="setLabel">Text size</h3></div>
+                  <div class="setCtl">
+                    <div
+                      class="setSeg"
+                      role="radiogroup"
+                      aria-label="Text size"
+                    >
+                      <label
+                        ><input
+                          type="radio"
+                          name="textSize"
+                          value="Small"
+                        /><span>Small</span></label
+                      ><label
+                        ><input
+                          type="radio"
+                          name="textSize"
+                          value="Default"
+                          checked
+                        /><span>Default</span></label
+                      ><label
+                        ><input
+                          type="radio"
+                          name="textSize"
+                          value="Large"
+                        /><span>Large</span></label
+                      >
+                    </div>
+                  </div>
+                </div>
+                <div class="setRow" data-keys="spacing">
+                  <div class="setText">
+                    <h3 class="setLabel">Density</h3>
+                    <p class="setDesc">Spacing between items.</p>
+                  </div>
+                  <div class="setCtl">
+                    <div class="setSeg" role="radiogroup" aria-label="Density">
+                      <label
+                        ><input
+                          type="radio"
+                          name="density"
+                          value="Comfortable"
+                          checked
+                        /><span>Comfortable</span></label
+                      ><label
+                        ><input
+                          type="radio"
+                          name="density"
+                          value="Compact"
+                        /><span>Compact</span></label
+                      >
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </section>
+            <section
+              class="setSection"
+              id="sec-notifications"
+              data-sec="notifications"
+              aria-labelledby="h-notifications"
+            >
+              <header class="setSectionHead">
+                <h1 id="h-notifications" tabindex="-1">Notifications</h1>
+                <p>Choose what reaches you and where.</p>
+              </header>
+              <div class="setCard">
+                <h2>What to send me</h2>
+                <div class="setMatrixHead" aria-hidden="true">
+                  <span></span><b>Site</b><b>Email</b><b>SMS</b>
+                </div>
+                <div
+                  class="setRow setRow--matrix"
+                  data-keys="notification alert email sms"
+                >
+                  <div class="setText">
+                    <h3 class="setLabel">Notices</h3>
+                    <p class="setDesc">New notices from the group</p>
+                  </div>
+                  <div data-ch="Site">
+                    <label class="setSwitch"
+                      ><input
+                        type="checkbox"
+                        name="n_notices_Site"
+                        aria-label="Notices: Site"
+                        checked /><span></span
+                    ></label>
+                  </div>
+                  <div data-ch="Email">
+                    <label class="setSwitch"
+                      ><input
+                        type="checkbox"
+                        name="n_notices_Email"
+                        aria-label="Notices: Email"
+                        checked /><span></span
+                    ></label>
+                  </div>
+                  <div data-ch="SMS">
+                    <label class="setSwitch"
+                      ><input
+                        type="checkbox"
+                        name="n_notices_SMS"
+                        aria-label="Notices: SMS" /><span></span
+                    ></label>
+                  </div>
+                </div>
+                <div
+                  class="setRow setRow--matrix"
+                  data-keys="notification alert email sms"
+                >
+                  <div class="setText">
+                    <h3 class="setLabel">Urgent notices</h3>
+                    <p class="setDesc">Cancellations and time changes</p>
+                  </div>
+                  <div data-ch="Site">
+                    <label class="setSwitch"
+                      ><input
+                        type="checkbox"
+                        name="n_urgent_notices_Site"
+                        aria-label="Urgent notices: Site"
+                        checked /><span></span
+                    ></label>
+                  </div>
+                  <div data-ch="Email">
+                    <label class="setSwitch"
+                      ><input
+                        type="checkbox"
+                        name="n_urgent_notices_Email"
+                        aria-label="Urgent notices: Email"
+                        checked /><span></span
+                    ></label>
+                  </div>
+                  <div data-ch="SMS">
+                    <label class="setSwitch"
+                      ><input
+                        type="checkbox"
+                        name="n_urgent_notices_SMS"
+                        aria-label="Urgent notices: SMS"
+                        checked /><span></span
+                    ></label>
+                  </div>
+                </div>
+                <div
+                  class="setRow setRow--matrix"
+                  data-keys="notification alert email sms"
+                >
+                  <div class="setText">
+                    <h3 class="setLabel">Events and programmes</h3>
+                    <p class="setDesc">New events you can join</p>
+                  </div>
+                  <div data-ch="Site">
+                    <label class="setSwitch"
+                      ><input
+                        type="checkbox"
+                        name="n_events_and_programmes_Site"
+                        aria-label="Events and programmes: Site"
+                        checked /><span></span
+                    ></label>
+                  </div>
+                  <div data-ch="Email">
+                    <label class="setSwitch"
+                      ><input
+                        type="checkbox"
+                        name="n_events_and_programmes_Email"
+                        aria-label="Events and programmes: Email" /><span></span
+                    ></label>
+                  </div>
+                  <div data-ch="SMS">
+                    <label class="setSwitch"
+                      ><input
+                        type="checkbox"
+                        name="n_events_and_programmes_SMS"
+                        aria-label="Events and programmes: SMS" /><span></span
+                    ></label>
+                  </div>
+                </div>
+                <div
+                  class="setRow setRow--matrix"
+                  data-keys="notification alert email sms"
+                >
+                  <div class="setText">
+                    <h3 class="setLabel">My applications</h3>
+                    <p class="setDesc">Approval or rejection</p>
+                  </div>
+                  <div data-ch="Site">
+                    <label class="setSwitch"
+                      ><input
+                        type="checkbox"
+                        name="n_my_applications_Site"
+                        aria-label="My applications: Site"
+                        checked /><span></span
+                    ></label>
+                  </div>
+                  <div data-ch="Email">
+                    <label class="setSwitch"
+                      ><input
+                        type="checkbox"
+                        name="n_my_applications_Email"
+                        aria-label="My applications: Email"
+                        checked /><span></span
+                    ></label>
+                  </div>
+                  <div data-ch="SMS">
+                    <label class="setSwitch"
+                      ><input
+                        type="checkbox"
+                        name="n_my_applications_SMS"
+                        aria-label="My applications: SMS" /><span></span
+                    ></label>
+                  </div>
+                </div>
+                <div
+                  class="setRow setRow--matrix"
+                  data-keys="notification alert email sms"
+                >
+                  <div class="setText">
+                    <h3 class="setLabel">Points and badges</h3>
+                    <p class="setDesc">When you earn something</p>
+                  </div>
+                  <div data-ch="Site">
+                    <label class="setSwitch"
+                      ><input
+                        type="checkbox"
+                        name="n_points_and_badges_Site"
+                        aria-label="Points and badges: Site"
+                        checked /><span></span
+                    ></label>
+                  </div>
+                  <div data-ch="Email">
+                    <label class="setSwitch"
+                      ><input
+                        type="checkbox"
+                        name="n_points_and_badges_Email"
+                        aria-label="Points and badges: Email" /><span></span
+                    ></label>
+                  </div>
+                  <div data-ch="SMS">
+                    <label class="setSwitch"
+                      ><input
+                        type="checkbox"
+                        name="n_points_and_badges_SMS"
+                        aria-label="Points and badges: SMS" /><span></span
+                    ></label>
+                  </div>
+                </div>
+                <div
+                  class="setRow setRow--matrix"
+                  data-keys="notification alert email sms"
+                >
+                  <div class="setText">
+                    <h3 class="setLabel">Subunit updates</h3>
+                    <p class="setDesc">News from your subunit</p>
+                  </div>
+                  <div data-ch="Site">
+                    <label class="setSwitch"
+                      ><input
+                        type="checkbox"
+                        name="n_subunit_updates_Site"
+                        aria-label="Subunit updates: Site"
+                        checked /><span></span
+                    ></label>
+                  </div>
+                  <div data-ch="Email">
+                    <label class="setSwitch"
+                      ><input
+                        type="checkbox"
+                        name="n_subunit_updates_Email"
+                        aria-label="Subunit updates: Email" /><span></span
+                    ></label>
+                  </div>
+                  <div data-ch="SMS">
+                    <label class="setSwitch"
+                      ><input
+                        type="checkbox"
+                        name="n_subunit_updates_SMS"
+                        aria-label="Subunit updates: SMS" /><span></span
+                    ></label>
+                  </div>
+                </div>
+                <div
+                  class="setRow setRow--matrix"
+                  data-keys="notification alert email sms"
+                >
+                  <div class="setText">
+                    <h3 class="setLabel">Polls</h3>
+                    <p class="setDesc">New votes and results</p>
+                  </div>
+                  <div data-ch="Site">
+                    <label class="setSwitch"
+                      ><input
+                        type="checkbox"
+                        name="n_polls_Site"
+                        aria-label="Polls: Site"
+                        checked /><span></span
+                    ></label>
+                  </div>
+                  <div data-ch="Email">
+                    <label class="setSwitch"
+                      ><input
+                        type="checkbox"
+                        name="n_polls_Email"
+                        aria-label="Polls: Email" /><span></span
+                    ></label>
+                  </div>
+                  <div data-ch="SMS">
+                    <label class="setSwitch"
+                      ><input
+                        type="checkbox"
+                        name="n_polls_SMS"
+                        aria-label="Polls: SMS" /><span></span
+                    ></label>
+                  </div>
+                </div>
+                <div
+                  class="setRow setRow--matrix"
+                  data-keys="notification alert email sms"
+                >
+                  <div class="setText">
+                    <h3 class="setLabel">News and gallery</h3>
+                    <p class="setDesc">Stories and new photos</p>
+                  </div>
+                  <div data-ch="Site">
+                    <label class="setSwitch"
+                      ><input
+                        type="checkbox"
+                        name="n_news_and_gallery_Site"
+                        aria-label="News and gallery: Site" /><span></span
+                    ></label>
+                  </div>
+                  <div data-ch="Email">
+                    <label class="setSwitch"
+                      ><input
+                        type="checkbox"
+                        name="n_news_and_gallery_Email"
+                        aria-label="News and gallery: Email" /><span></span
+                    ></label>
+                  </div>
+                  <div data-ch="SMS">
+                    <label class="setSwitch"
+                      ><input
+                        type="checkbox"
+                        name="n_news_and_gallery_SMS"
+                        aria-label="News and gallery: SMS" /><span></span
+                    ></label>
+                  </div>
+                </div>
+                <div
+                  class="setRow setRow--matrix"
+                  data-keys="notification alert email sms"
+                >
+                  <div class="setText">
+                    <h3 class="setLabel">Crew council</h3>
+                    <p class="setDesc">Only for council members</p>
+                  </div>
+                  <div data-ch="Site">
+                    <label class="setSwitch"
+                      ><input
+                        type="checkbox"
+                        name="n_crew_council_Site"
+                        aria-label="Crew council: Site"
+                        checked /><span></span
+                    ></label>
+                  </div>
+                  <div data-ch="Email">
+                    <label class="setSwitch"
+                      ><input
+                        type="checkbox"
+                        name="n_crew_council_Email"
+                        aria-label="Crew council: Email"
+                        checked /><span></span
+                    ></label>
+                  </div>
+                  <div data-ch="SMS">
+                    <label class="setSwitch"
+                      ><input
+                        type="checkbox"
+                        name="n_crew_council_SMS"
+                        aria-label="Crew council: SMS" /><span></span
+                    ></label>
+                  </div>
+                </div>
+              </div>
+              <div class="setCard">
+                <h2>Timing</h2>
+                <div class="setRow" data-keys="">
+                  <div class="setText">
+                    <h3 class="setLabel">Event reminder</h3>
+                  </div>
+                  <div class="setCtl">
+                    <select
+                      class="setInput"
+                      name="remind"
+                      aria-label="Event reminder"
+                    >
+                      <option>1 day before</option>
+                      <option>3 days before</option>
+                      <option>1 week before</option>
+                      <option>No reminder</option>
+                    </select>
+                  </div>
+                </div>
+                <div class="setRow" data-keys="digest">
+                  <div class="setText">
+                    <h3 class="setLabel">Email summary</h3>
+                  </div>
+                  <div class="setCtl">
+                    <select
+                      class="setInput"
+                      name="digest"
+                      aria-label="Email summary"
+                    >
+                      <option>Send as it happens</option>
+                      <option>Once a day</option>
+                      <option>Once a week</option>
+                    </select>
+                  </div>
+                </div>
+                <div class="setRow" data-keys="do not disturb">
+                  <div class="setText">
+                    <h3 class="setLabel">Quiet hours</h3>
+                    <p class="setDesc">
+                      No alerts between these times. Urgent notices still
+                      arrive.
+                    </p>
+                  </div>
+                  <div class="setCtl">
+                    <label class="setSwitch"
+                      ><input
+                        type="checkbox"
+                        name="quiet"
+                        aria-label="Quiet hours" /><span></span
+                    ></label>
+                  </div>
+                </div>
+                <div class="setRow" data-keys="">
+                  <div class="setText">
+                    <h3 class="setLabel">Quiet from</h3>
+                  </div>
+                  <div class="setCtl">
+                    <input
+                      class="setInput"
+                      type="time"
+                      name="quietFrom"
+                      aria-label="Quiet from"
+                      placeholder=""
+                      autocomplete="off"
+                    />
+                  </div>
+                </div>
+                <div class="setRow" data-keys="">
+                  <div class="setText">
+                    <h3 class="setLabel">Quiet until</h3>
+                  </div>
+                  <div class="setCtl">
+                    <input
+                      class="setInput"
+                      type="time"
+                      name="quietTo"
+                      aria-label="Quiet until"
+                      placeholder=""
+                      autocomplete="off"
+                    />
+                  </div>
+                </div>
+              </div>
+            </section>
+            <section
+              class="setSection"
+              id="sec-privacy"
+              data-sec="privacy"
+              aria-labelledby="h-privacy"
+            >
+              <header class="setSectionHead">
+                <h1 id="h-privacy" tabindex="-1">Privacy</h1>
+                <p>Control what others can see.</p>
+              </header>
+              <div class="setCard">
+                <h2>Profile visibility</h2>
+                <div class="setRow" data-keys="public private">
+                  <div class="setText">
+                    <h3 class="setLabel">Who can see my profile</h3>
+                  </div>
+                  <div class="setCtl">
+                    <select
+                      class="setInput"
+                      name="visibility"
+                      aria-label="Who can see my profile"
+                    >
+                      <option>Everyone</option>
+                      <option>Members only</option>
+                      <option>Only me</option>
+                    </select>
+                  </div>
+                </div>
+                <div class="setRow" data-keys="">
+                  <div class="setText">
+                    <h3 class="setLabel">Show in member search</h3>
+                    <p class="setDesc">Let others find you by name.</p>
+                  </div>
+                  <div class="setCtl">
+                    <label class="setSwitch"
+                      ><input
+                        type="checkbox"
+                        name="searchable"
+                        aria-label="Show in member search"
+                        checked /><span></span
+                    ></label>
+                  </div>
+                </div>
+              </div>
+              <div class="setCard">
+                <h2>Shown on my public profile</h2>
+                <div class="setRow" data-keys="">
+                  <div class="setText">
+                    <h3 class="setLabel">Phone number</h3>
+                  </div>
+                  <div class="setCtl">
+                    <label class="setSwitch"
+                      ><input
+                        type="checkbox"
+                        name="showPhone"
+                        aria-label="Phone number" /><span></span
+                    ></label>
+                  </div>
+                </div>
+                <div class="setRow" data-keys="">
+                  <div class="setText">
+                    <h3 class="setLabel">Email address</h3>
+                  </div>
+                  <div class="setCtl">
+                    <label class="setSwitch"
+                      ><input
+                        type="checkbox"
+                        name="showEmail"
+                        aria-label="Email address" /><span></span
+                    ></label>
+                  </div>
+                </div>
+                <div class="setRow" data-keys="">
+                  <div class="setText">
+                    <h3 class="setLabel">Blood group</h3>
+                  </div>
+                  <div class="setCtl">
+                    <label class="setSwitch"
+                      ><input
+                        type="checkbox"
+                        name="showBlood"
+                        aria-label="Blood group" /><span></span
+                    ></label>
+                  </div>
+                </div>
+                <div class="setRow" data-keys="">
+                  <div class="setText">
+                    <h3 class="setLabel">Date of birth</h3>
+                  </div>
+                  <div class="setCtl">
+                    <label class="setSwitch"
+                      ><input
+                        type="checkbox"
+                        name="showDob"
+                        aria-label="Date of birth" /><span></span
+                    ></label>
+                  </div>
+                </div>
+                <div class="setRow" data-keys="">
+                  <div class="setText"><h3 class="setLabel">Address</h3></div>
+                  <div class="setCtl">
+                    <label class="setSwitch"
+                      ><input
+                        type="checkbox"
+                        name="showAddress"
+                        aria-label="Address" /><span></span
+                    ></label>
+                  </div>
+                </div>
+                <div class="setRow" data-keys="">
+                  <div class="setText">
+                    <h3 class="setLabel">Achievements</h3>
+                  </div>
+                  <div class="setCtl">
+                    <label class="setSwitch"
+                      ><input
+                        type="checkbox"
+                        name="showAch"
+                        aria-label="Achievements"
+                        checked /><span></span
+                    ></label>
+                  </div>
+                </div>
+                <div class="setRow" data-keys="">
+                  <div class="setText">
+                    <h3 class="setLabel">Social links</h3>
+                  </div>
+                  <div class="setCtl">
+                    <label class="setSwitch"
+                      ><input
+                        type="checkbox"
+                        name="showSocial"
+                        aria-label="Social links"
+                        checked /><span></span
+                    ></label>
+                  </div>
+                </div>
+              </div>
+              <div class="setCard">
+                <h2>Photos</h2>
+                <div class="setRow" data-keys="image consent">
+                  <div class="setText">
+                    <h3 class="setLabel">Show me in the gallery</h3>
+                    <p class="setDesc">
+                      Allow my photos on public activity pages.
+                    </p>
+                  </div>
+                  <div class="setCtl">
+                    <label class="setSwitch"
+                      ><input
+                        type="checkbox"
+                        name="galleryOk"
+                        aria-label="Show me in the gallery"
+                        checked /><span></span
+                    ></label>
+                  </div>
+                </div>
+                <div class="setRow" data-keys="memory image">
+                  <div class="setText">
+                    <h3 class="setLabel">Show me in On this day</h3>
+                    <p class="setDesc">Allow my old photos to appear again.</p>
+                  </div>
+                  <div class="setCtl">
+                    <label class="setSwitch"
+                      ><input
+                        type="checkbox"
+                        name="memoryOk"
+                        aria-label="Show me in On this day"
+                        checked /><span></span
+                    ></label>
+                  </div>
+                </div>
+              </div>
+            </section>
+            <section
+              class="setSection"
+              id="sec-language"
+              data-sec="language"
+              aria-labelledby="h-language"
+            >
+              <header class="setSectionHead">
+                <h1 id="h-language" tabindex="-1">Language and region</h1>
+                <p>Language, dates and time.</p>
+              </header>
+              <div class="setCard">
+                <h2>Preferences</h2>
+                <div class="setRow" data-keys="bangla">
+                  <div class="setText"><h3 class="setLabel">Language</h3></div>
+                  <div class="setCtl">
+                    <select class="setInput" name="lang" aria-label="Language">
+                      <option>English</option>
+                      <option>বাংলা</option>
+                    </select>
+                  </div>
+                </div>
+                <div class="setRow" data-keys="">
+                  <div class="setText">
+                    <h3 class="setLabel">Date format</h3>
+                  </div>
+                  <div class="setCtl">
+                    <select
+                      class="setInput"
+                      name="dateFmt"
+                      aria-label="Date format"
+                    >
+                      <option>24 Dec 2026</option>
+                      <option>24/12/2026</option>
+                      <option>2026-12-24</option>
+                    </select>
+                  </div>
+                </div>
+                <div class="setRow" data-keys="clock">
+                  <div class="setText">
+                    <h3 class="setLabel">Time format</h3>
+                  </div>
+                  <div class="setCtl">
+                    <div
+                      class="setSeg"
+                      role="radiogroup"
+                      aria-label="Time format"
+                    >
+                      <label
+                        ><input
+                          type="radio"
+                          name="timeFmt"
+                          value="12-hour"
+                          checked
+                        /><span>12-hour</span></label
+                      ><label
+                        ><input
+                          type="radio"
+                          name="timeFmt"
+                          value="24-hour"
+                        /><span>24-hour</span></label
+                      >
+                    </div>
+                  </div>
+                </div>
+                <div class="setRow" data-keys="calendar">
+                  <div class="setText">
+                    <h3 class="setLabel">Week starts on</h3>
+                  </div>
+                  <div class="setCtl">
+                    <select
+                      class="setInput"
+                      name="weekStart"
+                      aria-label="Week starts on"
+                    >
+                      <option>Saturday</option>
+                      <option>Sunday</option>
+                      <option>Monday</option>
+                    </select>
+                  </div>
+                </div>
+                <div class="setRow" data-keys="">
+                  <div class="setText"><h3 class="setLabel">Time zone</h3></div>
+                  <div class="setCtl">
+                    <select class="setInput" name="tz" aria-label="Time zone">
+                      <option>Asia/Dhaka (UTC+6)</option>
+                    </select>
+                  </div>
+                </div>
+              </div>
+            </section>
+            <section
+              class="setSection"
+              id="sec-access"
+              data-sec="access"
+              aria-labelledby="h-access"
+            >
+              <header class="setSectionHead">
+                <h1 id="h-access" tabindex="-1">Accessibility</h1>
+                <p>Make the site easier to use.</p>
+              </header>
+              <div class="setCard">
+                <h2>Viewing</h2>
+                <div class="setRow" data-keys="animation">
+                  <div class="setText">
+                    <h3 class="setLabel">Reduce motion</h3>
+                    <p class="setDesc">
+                      Turn down animations, tilt and parallax.
+                    </p>
+                  </div>
+                  <div class="setCtl">
+                    <label class="setSwitch"
+                      ><input
+                        type="checkbox"
+                        name="reduceMotion"
+                        aria-label="Reduce motion" /><span></span
+                    ></label>
+                  </div>
+                </div>
+                <div class="setRow" data-keys="">
+                  <div class="setText">
+                    <h3 class="setLabel">High contrast</h3>
+                    <p class="setDesc">Stronger text and borders.</p>
+                  </div>
+                  <div class="setCtl">
+                    <label class="setSwitch"
+                      ><input
+                        type="checkbox"
+                        name="contrast"
+                        aria-label="High contrast" /><span></span
+                    ></label>
+                  </div>
+                </div>
+                <div class="setRow" data-keys="">
+                  <div class="setText">
+                    <h3 class="setLabel">Underline links</h3>
+                    <p class="setDesc">Make links easy to spot.</p>
+                  </div>
+                  <div class="setCtl">
+                    <label class="setSwitch"
+                      ><input
+                        type="checkbox"
+                        name="underline"
+                        aria-label="Underline links" /><span></span
+                    ></label>
+                  </div>
+                </div>
+                <div class="setRow" data-keys="mobile internet slow">
+                  <div class="setText">
+                    <h3 class="setLabel">Save data</h3>
+                    <p class="setDesc">
+                      Load smaller images and pause auto-play.
+                    </p>
+                  </div>
+                  <div class="setCtl">
+                    <label class="setSwitch"
+                      ><input
+                        type="checkbox"
+                        name="saveData"
+                        aria-label="Save data" /><span></span
+                    ></label>
+                  </div>
+                </div>
+                <div class="setRow" data-keys="">
+                  <div class="setText">
+                    <h3 class="setLabel">Keyboard shortcuts</h3>
+                    <p class="setDesc">Press / to search settings.</p>
+                  </div>
+                  <div class="setCtl">
+                    <label class="setSwitch"
+                      ><input
+                        type="checkbox"
+                        name="shortcuts"
+                        aria-label="Keyboard shortcuts"
+                        checked /><span></span
+                    ></label>
+                  </div>
+                </div>
+              </div>
+            </section>
+            <section
+              class="setSection"
+              id="sec-data"
+              data-sec="data"
+              aria-labelledby="h-data"
+            >
+              <header class="setSectionHead">
+                <h1 id="h-data" tabindex="-1">Data and account</h1>
+                <p>Your information and account actions.</p>
+              </header>
+              <div class="setCard">
+                <h2>Your data</h2>
+                <div class="setRow" data-keys="export">
+                  <div class="setText">
+                    <h3 class="setLabel">Download my data</h3>
+                    <p class="setDesc">A copy of your profile and activity.</p>
+                  </div>
+                  <div class="setCtl">
+                    <button
+                      type="button"
+                      class="setBtn"
+                      data-act="demo"
+                      data-msg="A copy of your data would be prepared."
+                    >
+                      Request copy
+                    </button>
+                  </div>
+                </div>
+                <div class="setRow" data-keys="default clear">
+                  <div class="setText">
+                    <h3 class="setLabel">Reset preferences</h3>
+                    <p class="setDesc">
+                      Return every setting on this page to default.
+                    </p>
+                  </div>
+                  <div class="setCtl">
+                    <button type="button" class="setBtn" data-act="reset">
+                      Reset
+                    </button>
+                  </div>
+                </div>
+                <div class="setRow" data-keys="sign out">
+                  <div class="setText">
+                    <h3 class="setLabel">Log out</h3>
+                    <p class="setDesc">Sign out on this device.</p>
+                  </div>
+                  <div class="setCtl">
+                    <button
+                      type="button"
+                      class="setBtn"
+                      data-act="demo"
+                      data-msg="You would be logged out."
+                    >
+                      Log out
+                    </button>
+                  </div>
+                </div>
+              </div>
+              <div class="setCard setCard--danger">
+                <h2>Danger zone</h2>
+                <div class="setRow" data-keys="">
+                  <div class="setText">
+                    <h3 class="setLabel">Deactivate account</h3>
+                    <p class="setDesc">
+                      Hide your profile until you sign in again.
+                    </p>
+                  </div>
+                  <div class="setCtl">
+                    <button
+                      type="button"
+                      class="setBtn danger"
+                      data-act="confirm"
+                      data-msg="Deactivate your account?"
+                    >
+                      Deactivate
+                    </button>
+                  </div>
+                </div>
+                <div class="setRow" data-keys="remove">
+                  <div class="setText">
+                    <h3 class="setLabel">Delete account</h3>
+                    <p class="setDesc">Remove your account for good.</p>
+                  </div>
+                  <div class="setCtl">
+                    <button
+                      type="button"
+                      class="setBtn danger"
+                      data-act="confirm"
+                      data-msg="Delete your account?"
+                    >
+                      Delete account
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </section>
+            <section
+              class="setSection"
+              id="sec-help"
+              data-sec="help"
+              aria-labelledby="h-help"
+            >
+              <header class="setSectionHead">
+                <h1 id="h-help" tabindex="-1">Help and about</h1>
+                <p>Get support.</p>
+              </header>
+              <div class="setCard">
+                <h2>Support</h2>
+                <div class="setRow" data-keys="faq">
+                  <div class="setText">
+                    <h3 class="setLabel">Help centre</h3>
+                    <p class="setDesc">Answers to common questions.</p>
+                  </div>
+                  <div class="setCtl">
+                    <a class="setBtn" href="../../HTML/faqPage/faq.html"
+                      >Open</a
+                    >
+                  </div>
+                </div>
+                <div class="setRow setRow--wide" data-keys="bug feedback">
+                  <div class="setText">
+                    <h3 class="setLabel">Report a problem</h3>
+                  </div>
+                  <div class="setCtl">
+                    <textarea
+                      class="setInput"
+                      name="report"
+                      rows="3"
+                      maxlength="200"
+                      aria-label="Report a problem"
+                      placeholder="What went wrong?"
+                      data-count
+                    ></textarea
+                    ><small class="setCount">0 / 200</small
+                    ><button
+                      type="button"
+                      class="setBtn"
+                      data-act="demo"
+                      data-msg="Your report would be sent."
+                    >
+                      Send
+                    </button>
+                  </div>
+                </div>
+                <div class="setRow" data-keys="">
+                  <div class="setText">
+                    <h3 class="setLabel">Contact the group</h3>
+                  </div>
+                  <div class="setCtl">
+                    <a class="setBtn" href="../../HTML/contactPage/contact.html"
+                      >Contact</a
+                    >
+                  </div>
+                </div>
+                <div class="setRow" data-keys="policy rules">
+                  <div class="setText">
+                    <h3 class="setLabel">Terms and privacy</h3>
+                  </div>
+                  <div class="setCtl">
+                    <a class="setBtn" href="../../HTML/privacyPage/privacy.html"
+                      >Read</a
+                    >
+                  </div>
+                </div>
+              </div>
+            </section>
+          </form>
+          <div class="setEmpty" id="setEmpty" hidden>
+            <h2>No settings found</h2>
+            <p>Try another word, such as “password”, “theme” or “blood”.</p>
+            <button type="button" class="setBtn" data-act="clearSearch">
+              Clear search
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <div class="setSaveBar" id="setSaveBar" inert>
+        <span>You have unsaved changes</span>
+        <button type="button" class="setBtn ghost" data-act="discard">
+          Discard
+        </button>
+        <button type="button" class="setBtn primary" data-act="save">
+          Save changes
+        </button>
+      </div>
+      <div class="setToast" id="setToast" role="status"></div>
+
+      <dialog class="setDialog" id="setDialog">
+        <form method="dialog">
+          <h2 id="dialogTitle"></h2>
+          <p>
+            This is a demo, so nothing will happen to any account. Type
+            <b>CONFIRM</b> to try it.
+          </p>
+          <input
+            class="setInput"
+            id="dialogInput"
+            aria-label="Type CONFIRM"
+            autocomplete="off"
+          />
+          <div>
+            <button class="setBtn ghost" value="cancel">Cancel</button>
+            <button class="setBtn danger" value="ok" id="dialogOk" disabled>
+              Confirm
+            </button>
+          </div>
+        </form>
+      </dialog>
+    </main>
+
+    <footer id="mainFooter"></footer>
+
+    <script type="module" src="../../scripts/settingPage/setting.js"></script>
+  </body>
+</html>

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1680 720" width="1680" height="720" role="img" aria-label="Orienteering">
+<defs>
+<linearGradient id="g82289" x1="0" y1="0" x2="0.4" y2="1">
+<stop offset="0%" stop-color="#3c3b6e"/>
+<stop offset="68%" stop-color="#6b4f8c"/>
+<stop offset="100%" stop-color="#191938"/>
+</linearGradient>
+<linearGradient id="g82289b" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0%" stop-color="rgba(0,0,0,0)"/>
+<stop offset="100%" stop-color="rgba(0,0,0,0.58)"/>
+</linearGradient>
+</defs>
+<rect width="1680" height="720" fill="url(#g82289)"/>
+<circle cx="390.5" cy="140.5" r="1.7" fill="#f8f9fa" opacity="0.46"/><circle cx="1190.4" cy="96.9" r="3.9" fill="#f8f9fa" opacity="0.88"/><circle cx="189.3" cy="294.1" r="1.7" fill="#f8f9fa" opacity="0.84"/><circle cx="1316.1" cy="288.4" r="1.7" fill="#f8f9fa" opacity="0.41"/><circle cx="605.6" cy="327.7" r="3.8" fill="#f8f9fa" opacity="0.52"/><circle cx="414.2" cy="128.4" r="2.7" fill="#f8f9fa" opacity="0.47"/><circle cx="238.5" cy="310.0" r="3.3" fill="#f8f9fa" opacity="0.44"/><circle cx="139.1" cy="308.8" r="2.5" fill="#f8f9fa" opacity="0.40"/><circle cx="1276.1" cy="226.2" r="1.6" fill="#f8f9fa" opacity="0.41"/><circle cx="918.7" cy="233.6" r="1.6" fill="#f8f9fa" opacity="0.70"/><circle cx="623.0" cy="207.5" r="3.3" fill="#f8f9fa" opacity="0.78"/><circle cx="500.9" cy="89.0" r="1.5" fill="#f8f9fa" opacity="0.42"/><circle cx="290.2" cy="338.9" r="3.2" fill="#f8f9fa" opacity="0.36"/><circle cx="134.8" cy="279.9" r="1.8" fill="#f8f9fa" opacity="0.75"/><circle cx="798.5" cy="193.4" r="50.4" fill="#f8f9fa" opacity="0.9"/><circle cx="816.5" cy="182.6" r="44.6" fill="#3c3b6e"/><path d="M0 474.475794057548 Q420 359.275794057548 924.0000000000001 474.475794057548 T1680 416.875794057548 V720 H0 Z" fill="#191938" opacity="0.88"/><ellipse cx="840" cy="338.4" rx="172.79999999999998" ry="172.79999999999998" fill="none" stroke="#f8f9fa" stroke-width="5.76" opacity="0.45"/><ellipse cx="840" cy="338.4" rx="122.4" ry="122.4" fill="#f8f9fa" opacity="0.16"/><polygon points="840,208.8 872.4,338.4 840,468 807.6,338.4" fill="#f8f9fa" opacity="0.9"/><polygon points="840,208.8 872.4,338.4 807.6,338.4" fill="#e63946"/>
+<rect x="0" y="518" width="1680" height="202" fill="url(#g82289b)"/>
+<text x="76" y="51" font-family="system-ui,-apple-system,sans-serif" font-size="18" font-weight="700" letter-spacing="2" fill="#ffffff" opacity="0.62">DEMO ILLUSTRATION</text>
+<text x="76" y="664" font-family="system-ui,-apple-system,sans-serif" font-size="27" font-weight="700" fill="#ffffff">Orienteering</text>
+<text x="76" y="686" font-family="system-ui,-apple-system,sans-serif" font-size="18" fill="rgba(255,255,255,0.82)">14 September 2024 · Jahangirnagar Green Belt (Demo)</text>
+</svg>

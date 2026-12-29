@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Skill Camp | DGPIRS Rover Hub</title>
+    <link rel="stylesheet" href="../../style/main.css" />
+    <link rel="stylesheet" href="../../style/CssComponent/header.css" />
+    <link rel="stylesheet" href="../../style/CssComponent/footer.css" />
+    <link rel="stylesheet" href="../../style/skillCampPage/skillCamp.css" />
+    <link rel="stylesheet" href="../../style/skillCampPage/games.css" />
+    <link rel="stylesheet" href="../../style/skillCampPage/skillTheme.css" />
+  </head>
+  <body data-page="skill">
+    <header id="mainHeader"></header>
+
+    <main id="skillPage">
+      <section class="skHero">
+        <p class="skKicker">Skill Camp · the play house</p>
+        <h1>Play. Decode. <span>Level up.</span></h1>
+        <p class="skLead">
+          Games, puzzles, codes and quizzes. Win to earn points, ranks and
+          badges.
+        </p>
+        <div class="skRow">
+          <button type="button" class="skBtn" id="skSurprise">
+            🎲 Surprise me
+          </button>
+          <button type="button" class="skBtn alt" id="skDaily">
+            ⭐ Today's challenge
+          </button>
+        </div>
+        <input
+          type="search"
+          id="skFind"
+          placeholder="🔍 Find a game, then press Enter"
+          aria-label="Find a game"
+        />
+        <ul class="skStats" id="skStats"></ul>
+      </section>
+
+      <div class="skDock">
+        <nav id="skNav" aria-label="Stations"></nav>
+        <a class="skXp" id="skXp" href="#z-trophy" aria-label="Your level"></a>
+        <button
+          type="button"
+          class="skSwitch"
+          id="skSwitch"
+          role="switch"
+          aria-checked="true"
+          aria-label="Theme"
+        >
+          <i></i>
+        </button>
+      </div>
+
+      <div id="skZones"></div>
+
+      <dialog id="skPop" tabindex="-1" aria-labelledby="skPopTitle">
+        <div class="skPopHead">
+          <span class="skToken" id="skPopIcon" aria-hidden="true"></span>
+          <h2 id="skPopTitle"></h2>
+          <button
+            type="button"
+            id="skHowBtn"
+            aria-controls="skHow"
+            aria-expanded="false"
+            aria-label="How to play"
+          >
+            ?
+          </button>
+          <button type="button" id="skClose" aria-label="Close">✕</button>
+        </div>
+        <p class="skHow" id="skHow" hidden></p>
+        <div class="skBox"></div>
+      </dialog>
+
+      <p class="skToast" id="skToast" role="status"></p>
+    </main>
+
+    <footer id="footer"></footer>
+    <script
+      type="module"
+      src="../../scripts/skillCampPage/skillCamp.js"
+    ></script>
+  </body>
+</html>

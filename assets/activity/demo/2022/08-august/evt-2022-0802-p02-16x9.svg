@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" role="img" aria-label="Pioneering Training">
+<defs>
+<linearGradient id="g45245" x1="0" y1="0" x2="0.4" y2="1">
+<stop offset="0%" stop-color="#3c3b6e"/>
+<stop offset="68%" stop-color="#6b4f8c"/>
+<stop offset="100%" stop-color="#191938"/>
+</linearGradient>
+<linearGradient id="g45245b" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0%" stop-color="rgba(0,0,0,0)"/>
+<stop offset="100%" stop-color="rgba(0,0,0,0.58)"/>
+</linearGradient>
+</defs>
+<rect width="1280" height="720" fill="url(#g45245)"/>
+<circle cx="1056.3" cy="245.2" r="3.2" fill="#f8f9fa" opacity="0.44"/><circle cx="1170.2" cy="160.6" r="2.7" fill="#f8f9fa" opacity="0.38"/><circle cx="937.0" cy="183.8" r="2.1" fill="#f8f9fa" opacity="0.45"/><circle cx="915.2" cy="251.3" r="2.7" fill="#f8f9fa" opacity="0.68"/><circle cx="397.9" cy="127.9" r="1.8" fill="#f8f9fa" opacity="0.56"/><circle cx="563.3" cy="280.2" r="3.5" fill="#f8f9fa" opacity="0.66"/><circle cx="642.4" cy="117.8" r="1.9" fill="#f8f9fa" opacity="0.61"/><circle cx="746.7" cy="273.5" r="3.6" fill="#f8f9fa" opacity="0.76"/><circle cx="132.2" cy="114.2" r="3.2" fill="#f8f9fa" opacity="0.83"/><circle cx="581.9" cy="93.8" r="3.8" fill="#f8f9fa" opacity="0.62"/><circle cx="578.2" cy="247.1" r="2.1" fill="#f8f9fa" opacity="0.73"/><circle cx="393.6" cy="246.0" r="1.9" fill="#f8f9fa" opacity="0.53"/><circle cx="702.2" cy="61.2" r="3.7" fill="#f8f9fa" opacity="0.85"/><circle cx="327.8" cy="196.7" r="1.6" fill="#f8f9fa" opacity="0.62"/><circle cx="275.9" cy="214.5" r="50.4" fill="#f8f9fa" opacity="0.9"/><circle cx="293.9" cy="203.7" r="44.6" fill="#3c3b6e"/><path d="M0 461.18977794349195 Q320 345.98977794349196 704 461.18977794349195 T1280 403.5897779434919 V720 H0 Z" fill="#191938" opacity="0.88"/><ellipse cx="640" cy="338.4" rx="172.79999999999998" ry="172.79999999999998" fill="none" stroke="#f8f9fa" stroke-width="5.76" opacity="0.45"/><ellipse cx="640" cy="338.4" rx="122.4" ry="122.4" fill="#f8f9fa" opacity="0.16"/><polygon points="640,208.8 672.4,338.4 640,468 607.6,338.4" fill="#f8f9fa" opacity="0.9"/><polygon points="640,208.8 672.4,338.4 607.6,338.4" fill="#e63946"/>
+<rect x="0" y="518" width="1280" height="202" fill="url(#g45245b)"/>
+<text x="58" y="51" font-family="system-ui,-apple-system,sans-serif" font-size="18" font-weight="700" letter-spacing="2" fill="#ffffff" opacity="0.62">DEMO ILLUSTRATION</text>
+<text x="58" y="664" font-family="system-ui,-apple-system,sans-serif" font-size="27" font-weight="700" fill="#ffffff">Pioneering Training</text>
+<text x="58" y="686" font-family="system-ui,-apple-system,sans-serif" font-size="18" fill="rgba(255,255,255,0.82)">13 August 2022 · DPI North Practice Field</text>
+</svg>

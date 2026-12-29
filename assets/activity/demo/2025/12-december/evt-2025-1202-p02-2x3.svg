@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1200" width="800" height="1200" role="img" aria-label="Victory Day">
+<defs>
+<linearGradient id="g32049" x1="0" y1="0" x2="0.4" y2="1">
+<stop offset="0%" stop-color="#d7e8fb"/>
+<stop offset="68%" stop-color="#4f86c6"/>
+<stop offset="100%" stop-color="#1d3557"/>
+</linearGradient>
+<linearGradient id="g32049b" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0%" stop-color="rgba(0,0,0,0)"/>
+<stop offset="100%" stop-color="rgba(0,0,0,0.58)"/>
+</linearGradient>
+</defs>
+<rect width="800" height="1200" fill="url(#g32049)"/>
+<circle cx="291.1" cy="242.0" r="80.0" fill="#f4f9ff" opacity="0.65"/><circle cx="291.1" cy="242.0" r="128.0" fill="#f4f9ff" opacity="0.18"/><path d="M0 818.5541904270649 Q400 722.5541904270649 800 818.5541904270649 V1200 H0 Z" fill="#1d3557" opacity="0.9"/><circle cx="168.00000000000003" cy="698.5541904270649" r="33.6" fill="#f4f9ff" opacity="0.72"/><rect x="129.60000000000002" y="734.5541904270649" width="76.8" height="88" rx="24" fill="#4f86c6" opacity="0.88"/><circle cx="284" cy="698.5541904270649" r="33.6" fill="#f4f9ff" opacity="0.72"/><rect x="245.6" y="734.5541904270649" width="76.8" height="88" rx="24" fill="#4f86c6" opacity="0.88"/><circle cx="400" cy="698.5541904270649" r="33.6" fill="#f4f9ff" opacity="0.72"/><rect x="361.6" y="734.5541904270649" width="76.8" height="88" rx="24" fill="#4f86c6" opacity="0.88"/><circle cx="516" cy="698.5541904270649" r="33.6" fill="#f4f9ff" opacity="0.72"/><rect x="477.6" y="734.5541904270649" width="76.8" height="88" rx="24" fill="#4f86c6" opacity="0.88"/><circle cx="632" cy="698.5541904270649" r="33.6" fill="#f4f9ff" opacity="0.72"/><rect x="593.6" y="734.5541904270649" width="76.8" height="88" rx="24" fill="#4f86c6" opacity="0.88"/><circle cx="192" cy="778.5541904270649" r="35.199999999999996" fill="#f4f9ff"/><rect x="152" y="816.9541904270649" width="80" height="96" rx="24" fill="#f4f9ff" opacity="0.94"/><polygon points="172,818.5541904270649 212,818.5541904270649 192,862.5541904270649" fill="#f4d35e"/><circle cx="296" cy="778.5541904270649" r="35.199999999999996" fill="#f4f9ff"/><rect x="256" y="816.9541904270649" width="80" height="96" rx="24" fill="#f4f9ff" opacity="0.94"/><polygon points="276,818.5541904270649 316,818.5541904270649 296,862.5541904270649" fill="#f4d35e"/><circle cx="400" cy="778.5541904270649" r="35.199999999999996" fill="#f4f9ff"/><rect x="360" y="816.9541904270649" width="80" height="96" rx="24" fill="#f4f9ff" opacity="0.94"/><polygon points="380,818.5541904270649 420,818.5541904270649 400,862.5541904270649" fill="#f4d35e"/><circle cx="504" cy="778.5541904270649" r="35.199999999999996" fill="#f4f9ff"/><rect x="464" y="816.9541904270649" width="80" height="96" rx="24" fill="#f4f9ff" opacity="0.94"/><polygon points="484,818.5541904270649 524,818.5541904270649 504,862.5541904270649" fill="#f4d35e"/><circle cx="608" cy="778.5541904270649" r="35.199999999999996" fill="#f4f9ff"/><rect x="568" y="816.9541904270649" width="80" height="96" rx="24" fill="#f4f9ff" opacity="0.94"/><polygon points="588,818.5541904270649 628,818.5541904270649 608,862.5541904270649" fill="#f4d35e"/>
+<rect x="0" y="864" width="800" height="336" fill="url(#g32049b)"/>
+<text x="36" y="78" font-family="system-ui,-apple-system,sans-serif" font-size="20" font-weight="700" letter-spacing="2" fill="#102542" opacity="0.62">DEMO ILLUSTRATION</text>
+<text x="36" y="1116" font-family="system-ui,-apple-system,sans-serif" font-size="30" font-weight="700" fill="#ffffff">Victory Day</text>
+<text x="36" y="1141" font-family="system-ui,-apple-system,sans-serif" font-size="20" fill="rgba(255,255,255,0.82)">16 December 2025 · DPI Central Field</text>
+</svg>

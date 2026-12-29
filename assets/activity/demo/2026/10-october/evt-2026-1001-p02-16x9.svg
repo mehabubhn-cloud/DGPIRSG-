@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" role="img" aria-label="Map &amp; Compass">
+<defs>
+<linearGradient id="g69133" x1="0" y1="0" x2="0.4" y2="1">
+<stop offset="0%" stop-color="#d7e8fb"/>
+<stop offset="68%" stop-color="#4f86c6"/>
+<stop offset="100%" stop-color="#1d3557"/>
+</linearGradient>
+<linearGradient id="g69133b" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0%" stop-color="rgba(0,0,0,0)"/>
+<stop offset="100%" stop-color="rgba(0,0,0,0.58)"/>
+</linearGradient>
+</defs>
+<rect width="1280" height="720" fill="url(#g69133)"/>
+<circle cx="491.7" cy="194.6" r="72.0" fill="#f4f9ff" opacity="0.65"/><circle cx="491.7" cy="194.6" r="115.2" fill="#f4f9ff" opacity="0.18"/><path d="M0 423.52428043931724 L281.6 265.1242804393172 L614.4 394.7242804393172 L921.5999999999999 236.32428043931725 L1280 380.32428043931725 V720 H0 Z" fill="#4f86c6" opacity="0.65"/><path d="M0 488.32428043931725 Q512 394.7242804393172 1280 495.52428043931724 V720 H0 Z" fill="#1d3557"/><path d="M563.2 452.32428043931725 Q793.6 538.7242804393172 460.79999999999995 639.5242804393173 T716.8000000000001 720" fill="none" stroke="#f4d35e" stroke-width="32.4" stroke-linecap="round" opacity="0.78"/><circle cx="596.8" cy="409.1242804393172" r="18.72" fill="#f4f9ff"/><rect x="580.9599999999999" y="430.7242804393172" width="31.68" height="61.2" rx="10.799999999999999" fill="#f4f9ff"/><line x1="622" y1="423.52428043931724" x2="636.4" y2="509.9242804393172" stroke="#f4f9ff" stroke-width="5.76"/><circle cx="676" cy="409.1242804393172" r="18.72" fill="#f4f9ff"/><rect x="660.16" y="430.7242804393172" width="31.68" height="61.2" rx="10.799999999999999" fill="#f4f9ff"/><line x1="701.2" y1="423.52428043931724" x2="715.6" y2="509.9242804393172" stroke="#f4f9ff" stroke-width="5.76"/>
+<rect x="0" y="518" width="1280" height="202" fill="url(#g69133b)"/>
+<text x="58" y="51" font-family="system-ui,-apple-system,sans-serif" font-size="18" font-weight="700" letter-spacing="2" fill="#102542" opacity="0.62">DEMO ILLUSTRATION</text>
+<text x="58" y="664" font-family="system-ui,-apple-system,sans-serif" font-size="27" font-weight="700" fill="#ffffff">Map &amp; Compass</text>
+<text x="58" y="686" font-family="system-ui,-apple-system,sans-serif" font-size="18" fill="rgba(255,255,255,0.82)">2 October 2026 · Ramna Park Perimeter</text>
+</svg>

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900" role="img" aria-label="Awareness Campaign">
+<defs>
+<linearGradient id="g57863" x1="0" y1="0" x2="0.4" y2="1">
+<stop offset="0%" stop-color="#fde4cf"/>
+<stop offset="68%" stop-color="#f4a261"/>
+<stop offset="100%" stop-color="#6c3b2a"/>
+</linearGradient>
+<linearGradient id="g57863b" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0%" stop-color="rgba(0,0,0,0)"/>
+<stop offset="100%" stop-color="rgba(0,0,0,0.58)"/>
+</linearGradient>
+</defs>
+<rect width="1200" height="900" fill="url(#g57863)"/>
+<circle cx="682.4" cy="163.8" r="90.0" fill="#fff8f0" opacity="0.65"/><circle cx="682.4" cy="163.8" r="144.0" fill="#fff8f0" opacity="0.18"/><path d="M0 617.0963991489261 Q600 509.09639914892614 1200 617.0963991489261 V900 H0 Z" fill="#6c3b2a" opacity="0.9"/><circle cx="339" cy="482.09639914892614" r="37.800000000000004" fill="#fff8f0" opacity="0.72"/><rect x="295.8" y="522.5963991489261" width="86.4" height="99" rx="27" fill="#f4a261" opacity="0.88"/><circle cx="469.5" cy="482.09639914892614" r="37.800000000000004" fill="#fff8f0" opacity="0.72"/><rect x="426.3" y="522.5963991489261" width="86.4" height="99" rx="27" fill="#f4a261" opacity="0.88"/><circle cx="600" cy="482.09639914892614" r="37.800000000000004" fill="#fff8f0" opacity="0.72"/><rect x="556.8" y="522.5963991489261" width="86.4" height="99" rx="27" fill="#f4a261" opacity="0.88"/><circle cx="730.5" cy="482.09639914892614" r="37.800000000000004" fill="#fff8f0" opacity="0.72"/><rect x="687.3" y="522.5963991489261" width="86.4" height="99" rx="27" fill="#f4a261" opacity="0.88"/><circle cx="861" cy="482.09639914892614" r="37.800000000000004" fill="#fff8f0" opacity="0.72"/><rect x="817.8" y="522.5963991489261" width="86.4" height="99" rx="27" fill="#f4a261" opacity="0.88"/><circle cx="366" cy="572.0963991489261" r="39.599999999999994" fill="#fff8f0"/><rect x="321" y="615.2963991489262" width="90" height="108" rx="27" fill="#fff8f0" opacity="0.94"/><polygon points="343.5,617.0963991489261 388.5,617.0963991489261 366,666.5963991489261" fill="#e9c46a"/><circle cx="483" cy="572.0963991489261" r="39.599999999999994" fill="#fff8f0"/><rect x="438" y="615.2963991489262" width="90" height="108" rx="27" fill="#fff8f0" opacity="0.94"/><polygon points="460.5,617.0963991489261 505.5,617.0963991489261 483,666.5963991489261" fill="#e9c46a"/><circle cx="600" cy="572.0963991489261" r="39.599999999999994" fill="#fff8f0"/><rect x="555" y="615.2963991489262" width="90" height="108" rx="27" fill="#fff8f0" opacity="0.94"/><polygon points="577.5,617.0963991489261 622.5,617.0963991489261 600,666.5963991489261" fill="#e9c46a"/><circle cx="717" cy="572.0963991489261" r="39.599999999999994" fill="#fff8f0"/><rect x="672" y="615.2963991489262" width="90" height="108" rx="27" fill="#fff8f0" opacity="0.94"/><polygon points="694.5,617.0963991489261 739.5,617.0963991489261 717,666.5963991489261" fill="#e9c46a"/><circle cx="834" cy="572.0963991489261" r="39.599999999999994" fill="#fff8f0"/><rect x="789" y="615.2963991489262" width="90" height="108" rx="27" fill="#fff8f0" opacity="0.94"/><polygon points="811.5,617.0963991489261 856.5,617.0963991489261 834,666.5963991489261" fill="#e9c46a"/>
+<rect x="0" y="648" width="1200" height="252" fill="url(#g57863b)"/>
+<text x="54" y="64" font-family="system-ui,-apple-system,sans-serif" font-size="23" font-weight="700" letter-spacing="2" fill="#3d2118" opacity="0.62">DEMO ILLUSTRATION</text>
+<text x="54" y="829" font-family="system-ui,-apple-system,sans-serif" font-size="34" font-weight="700" fill="#ffffff">Awareness Campaign</text>
+<text x="54" y="858" font-family="system-ui,-apple-system,sans-serif" font-size="23" fill="rgba(255,255,255,0.82)">22 May 2021 · Tejgaon Link Road Corner (Demo)</text>
+</svg>

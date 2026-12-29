@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>My Applications | DGPIRS Rover Hub</title>
+    <link rel="stylesheet" href="../../style/main.css" />
+    <link rel="stylesheet" href="../../style/CssComponent/header.css" />
+    <link rel="stylesheet" href="../../style/CssComponent/footer.css" />
+    <link
+      rel="stylesheet"
+      href="../../style/applicationsPage/applications.css"
+    />
+  </head>
+  <body data-page="applications">
+    <header id="mainHeader"></header>
+
+    <main id="appsPage">
+      <div class="apSky" aria-hidden="true">
+        <span class="apBalloon one"><i></i></span
+        ><span class="apBalloon two"><i></i></span>
+        <svg viewBox="0 0 1200 220" preserveAspectRatio="none">
+          <path
+            class="back"
+            d="M0 130 160 70l130 70 170-100 190 110 160-80 180 90 210-120V220H0Z"
+          />
+          <path
+            class="front"
+            d="M0 180C220 130 420 160 640 185S1000 135 1200 165V220H0Z"
+          />
+        </svg>
+      </div>
+
+      <section class="apHero">
+        <p class="apKicker">My Applications</p>
+        <h1>Where do <span>things stand?</span></h1>
+        <p class="apLead" id="apLead"></p>
+        <div class="apCounts" id="apCounts"></div>
+      </section>
+
+      <div class="apDock">
+        <nav id="apNav" aria-label="Sections">
+          <a href="#s-join"><span aria-hidden="true">⛺</span> Membership</a>
+          <a href="#s-events"><span aria-hidden="true">🎟️</span> Events</a>
+          <a href="#s-guide"
+            ><span aria-hidden="true">🧭</span> What statuses mean</a
+          >
+        </nav>
+        <button
+          type="button"
+          class="apSwitch"
+          id="apSwitch"
+          role="switch"
+          aria-checked="true"
+          aria-label="Theme"
+        >
+          <i></i>
+        </button>
+      </div>
+
+      <section class="apSection" id="s-join">
+        <header class="apHead apReveal"><h2>Membership</h2></header>
+        <div id="apJoin"></div>
+      </section>
+
+      <section class="apSection" id="s-events">
+        <header class="apHead apReveal">
+          <h2>Events you applied to</h2>
+          <p>These are the applications sent from this device.</p>
+        </header>
+        <div
+          class="apFilters"
+          id="apFilters"
+          role="group"
+          aria-label="Show"
+        ></div>
+        <ul class="apTickets" id="apEvents"></ul>
+      </section>
+
+      <section class="apSection" id="s-guide">
+        <header class="apHead apReveal">
+          <h2>What the statuses mean</h2>
+          <p>
+            Examples only, so you know what to expect. Admins cannot answer
+            applications yet.
+          </p>
+        </header>
+        <ul class="apTickets" id="apExamples"></ul>
+      </section>
+
+      <p class="apToast" id="apToast" role="status"></p>
+    </main>
+
+    <footer id="footer"></footer>
+    <script
+      type="module"
+      src="../../scripts/applicationsPage/applications.js"
+    ></script>
+  </body>
+</html>

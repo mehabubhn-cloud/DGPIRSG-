@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1200" width="900" height="1200" role="img" aria-label="Fire Safety Drill">
+<defs>
+<linearGradient id="g52056" x1="0" y1="0" x2="0.4" y2="1">
+<stop offset="0%" stop-color="#d8f3dc"/>
+<stop offset="68%" stop-color="#52b788"/>
+<stop offset="100%" stop-color="#1b4332"/>
+</linearGradient>
+<linearGradient id="g52056b" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0%" stop-color="rgba(0,0,0,0)"/>
+<stop offset="100%" stop-color="rgba(0,0,0,0.58)"/>
+</linearGradient>
+</defs>
+<rect width="900" height="1200" fill="url(#g52056)"/>
+<circle cx="533.9" cy="220.3" r="90.0" fill="#fefae0" opacity="0.65"/><circle cx="533.9" cy="220.3" r="144.0" fill="#fefae0" opacity="0.18"/><rect x="0" y="765.4241444393992" width="900" height="479.57585556060076" fill="#1b4332" opacity="0.88"/><rect x="369" y="366" width="162" height="54" rx="18" fill="none" stroke="#fefae0" stroke-width="19.799999999999997"/><rect x="252" y="411" width="396" height="306" rx="36" fill="#fefae0" opacity="0.95"/><rect x="409.5" y="472.2" width="81" height="183.6" rx="10.8" fill="#e63946"/><rect x="358.2" y="523.5" width="183.6" height="81" rx="10.8" fill="#e63946"/><path d="M72 729.4241444393992 H288 L342 666.4241444393992 L405 774.4241444393992 L468 702.4241444393992 H828" fill="none" stroke="#f4a261" stroke-width="10.8" opacity="0.75"/>
+<rect x="0" y="864" width="900" height="336" fill="url(#g52056b)"/>
+<text x="41" y="80" font-family="system-ui,-apple-system,sans-serif" font-size="23" font-weight="700" letter-spacing="2" fill="#132a13" opacity="0.62">DEMO ILLUSTRATION</text>
+<text x="41" y="1113" font-family="system-ui,-apple-system,sans-serif" font-size="34" font-weight="700" fill="#ffffff">Fire Safety Drill</text>
+<text x="41" y="1142" font-family="system-ui,-apple-system,sans-serif" font-size="23" fill="rgba(255,255,255,0.82)">5 October 2025 · DPI Workshop Yard</text>
+</svg>

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1680 720" width="1680" height="720" role="img" aria-label="Winter Camp">
+<defs>
+<linearGradient id="g32392" x1="0" y1="0" x2="0.4" y2="1">
+<stop offset="0%" stop-color="#f9edc8"/>
+<stop offset="68%" stop-color="#c9973e"/>
+<stop offset="100%" stop-color="#4f3613"/>
+</linearGradient>
+<linearGradient id="g32392b" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0%" stop-color="rgba(0,0,0,0)"/>
+<stop offset="100%" stop-color="rgba(0,0,0,0.58)"/>
+</linearGradient>
+</defs>
+<rect width="1680" height="720" fill="url(#g32392)"/>
+<circle cx="525.1" cy="155.8" r="72.0" fill="#fffbef" opacity="0.65"/><circle cx="525.1" cy="155.8" r="115.2" fill="#fffbef" opacity="0.18"/><rect x="0" y="451.43086028695103" width="1680" height="290.169139713049" fill="#4f3613" opacity="0.9"/><line x1="739.2" y1="158.4" x2="624" y2="516.230860286951" stroke="#8d6e63" stroke-width="17.28" stroke-linecap="round"/><line x1="739.2" y1="158.4" x2="854.4000000000001" y2="516.230860286951" stroke="#a1887f" stroke-width="17.28" stroke-linecap="round"/><line x1="739.2" y1="158.4" x2="746.4000000000001" y2="537.8308602869511" stroke="#6d4c41" stroke-width="15.84" stroke-linecap="round"/><circle cx="739.2" cy="172.8" r="28.8" fill="none" stroke="#2a9d8f" stroke-width="12.959999999999999"/><circle cx="951.6" cy="316.8" r="57.6" fill="none" stroke="#fffbef" stroke-width="15.84"/><circle cx="1045.2" cy="316.8" r="57.6" fill="none" stroke="#2a9d8f" stroke-width="15.84"/>
+<rect x="0" y="518" width="1680" height="202" fill="url(#g32392b)"/>
+<text x="76" y="51" font-family="system-ui,-apple-system,sans-serif" font-size="18" font-weight="700" letter-spacing="2" fill="#38260c" opacity="0.62">DEMO ILLUSTRATION</text>
+<text x="76" y="664" font-family="system-ui,-apple-system,sans-serif" font-size="27" font-weight="700" fill="#ffffff">Winter Camp</text>
+<text x="76" y="686" font-family="system-ui,-apple-system,sans-serif" font-size="18" fill="rgba(255,255,255,0.82)">18 December 2021 · Bhawal Forest Camp Site (Demo)</text>
+</svg>

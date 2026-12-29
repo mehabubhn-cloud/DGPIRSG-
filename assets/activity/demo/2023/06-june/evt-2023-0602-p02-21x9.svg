@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1680 720" width="1680" height="720" role="img" aria-label="First Aid Training">
+<defs>
+<linearGradient id="g46607" x1="0" y1="0" x2="0.4" y2="1">
+<stop offset="0%" stop-color="#e9f0e1"/>
+<stop offset="68%" stop-color="#709775"/>
+<stop offset="100%" stop-color="#2b4230"/>
+</linearGradient>
+<linearGradient id="g46607b" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0%" stop-color="rgba(0,0,0,0)"/>
+<stop offset="100%" stop-color="rgba(0,0,0,0.58)"/>
+</linearGradient>
+</defs>
+<rect width="1680" height="720" fill="url(#g46607)"/>
+<circle cx="714.8" cy="208.5" r="72.0" fill="#f8fbf4" opacity="0.65"/><circle cx="714.8" cy="208.5" r="115.2" fill="#f8fbf4" opacity="0.18"/><rect x="0" y="456.93792648017404" width="1680" height="284.662073519826" fill="#2b4230" opacity="0.9"/><line x1="739.2" y1="158.4" x2="624" y2="521.737926480174" stroke="#8d6e63" stroke-width="17.28" stroke-linecap="round"/><line x1="739.2" y1="158.4" x2="854.4000000000001" y2="521.737926480174" stroke="#a1887f" stroke-width="17.28" stroke-linecap="round"/><line x1="739.2" y1="158.4" x2="746.4000000000001" y2="543.337926480174" stroke="#6d4c41" stroke-width="15.84" stroke-linecap="round"/><circle cx="739.2" cy="172.8" r="28.8" fill="none" stroke="#d4a373" stroke-width="12.959999999999999"/><circle cx="951.6" cy="316.8" r="57.6" fill="none" stroke="#f8fbf4" stroke-width="15.84"/><circle cx="1045.2" cy="316.8" r="57.6" fill="none" stroke="#d4a373" stroke-width="15.84"/>
+<rect x="0" y="518" width="1680" height="202" fill="url(#g46607b)"/>
+<text x="76" y="51" font-family="system-ui,-apple-system,sans-serif" font-size="18" font-weight="700" letter-spacing="2" fill="#1f3023" opacity="0.62">DEMO ILLUSTRATION</text>
+<text x="76" y="664" font-family="system-ui,-apple-system,sans-serif" font-size="27" font-weight="700" fill="#ffffff">First Aid Training</text>
+<text x="76" y="686" font-family="system-ui,-apple-system,sans-serif" font-size="18" fill="rgba(255,255,255,0.82)">14 June 2023 · DPI Central Auditorium</text>
+</svg>

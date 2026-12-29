@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 1200" width="960" height="1200" role="img" aria-label="Subunit Meeting">
+<defs>
+<linearGradient id="g39518" x1="0" y1="0" x2="0.4" y2="1">
+<stop offset="0%" stop-color="#fde4cf"/>
+<stop offset="68%" stop-color="#f4a261"/>
+<stop offset="100%" stop-color="#6c3b2a"/>
+</linearGradient>
+<linearGradient id="g39518b" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0%" stop-color="rgba(0,0,0,0)"/>
+<stop offset="100%" stop-color="rgba(0,0,0,0.58)"/>
+</linearGradient>
+</defs>
+<rect width="960" height="1200" fill="url(#g39518)"/>
+<circle cx="416.4" cy="301.2" r="96.0" fill="#fff8f0" opacity="0.65"/><circle cx="416.4" cy="301.2" r="153.6" fill="#fff8f0" opacity="0.18"/><rect x="0" y="733.9281160086393" width="960" height="466.07188399136066" fill="#6c3b2a" opacity="0.88"/><ellipse cx="480" cy="753.1281160086394" rx="345.59999999999997" ry="124.80000000000001" fill="#f4a261"/><ellipse cx="480" cy="733.9281160086393" rx="249.60000000000002" ry="81.60000000000001" fill="#e9c46a" opacity="0.85"/><circle cx="750.5" cy="674.1" r="36.5" fill="#fff8f0"/><rect x="710.2" y="712.5" width="80.6" height="91.2" rx="26.9" fill="#f4a261" opacity="0.92"/><circle cx="529.7" cy="741.9" r="36.5" fill="#fde4cf"/><rect x="489.4" y="780.3" width="80.6" height="91.2" rx="26.9" fill="#fff8f0" opacity="0.92"/><circle cx="259.2" cy="705.7" r="36.5" fill="#fff8f0"/><rect x="218.9" y="744.1" width="80.6" height="91.2" rx="26.9" fill="#f4a261" opacity="0.92"/><circle cx="209.5" cy="601.7" r="36.5" fill="#fde4cf"/><rect x="169.1" y="640.1" width="80.6" height="91.2" rx="26.9" fill="#fff8f0" opacity="0.92"/><circle cx="430.3" cy="533.9" r="36.5" fill="#fff8f0"/><rect x="389.9" y="572.3" width="80.6" height="91.2" rx="26.9" fill="#f4a261" opacity="0.92"/><circle cx="700.8" cy="570.1" r="36.5" fill="#fde4cf"/><rect x="660.5" y="608.5" width="80.6" height="91.2" rx="26.9" fill="#fff8f0" opacity="0.92"/><rect x="326.4" y="192" width="307.2" height="211.2" rx="19.2" fill="#fff8f0" opacity="0.9"/><line x1="374.4" y1="264" x2="576" y2="264" stroke="#6c3b2a" stroke-width="11.52" opacity="0.5"/><line x1="374.4" y1="324" x2="537.6" y2="324" stroke="#f4a261" stroke-width="11.52" opacity="0.5"/>
+<rect x="0" y="864" width="960" height="336" fill="url(#g39518b)"/>
+<text x="43" y="80" font-family="system-ui,-apple-system,sans-serif" font-size="24" font-weight="700" letter-spacing="2" fill="#3d2118" opacity="0.62">DEMO ILLUSTRATION</text>
+<text x="43" y="1112" font-family="system-ui,-apple-system,sans-serif" font-size="36" font-weight="700" fill="#ffffff">Subunit Meeting</text>
+<text x="43" y="1142" font-family="system-ui,-apple-system,sans-serif" font-size="24" fill="rgba(255,255,255,0.82)">16 March 2024 · Academic Building Room 204</text>
+</svg>

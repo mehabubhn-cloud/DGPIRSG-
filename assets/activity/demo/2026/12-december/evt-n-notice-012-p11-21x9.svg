@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1680 720" width="1680" height="720" role="img" aria-label="Pioneering Contest">
+<defs>
+<linearGradient id="g40313" x1="0" y1="0" x2="0.4" y2="1">
+<stop offset="0%" stop-color="#3c3b6e"/>
+<stop offset="68%" stop-color="#6b4f8c"/>
+<stop offset="100%" stop-color="#191938"/>
+</linearGradient>
+<linearGradient id="g40313b" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0%" stop-color="rgba(0,0,0,0)"/>
+<stop offset="100%" stop-color="rgba(0,0,0,0.58)"/>
+</linearGradient>
+</defs>
+<rect width="1680" height="720" fill="url(#g40313)"/>
+<circle cx="340.7" cy="67.8" r="2.9" fill="#f8f9fa" opacity="0.47"/><circle cx="1508.4" cy="110.2" r="1.6" fill="#f8f9fa" opacity="0.66"/><circle cx="489.2" cy="163.7" r="4.1" fill="#f8f9fa" opacity="0.75"/><circle cx="1013.9" cy="126.6" r="4.3" fill="#f8f9fa" opacity="0.53"/><circle cx="821.9" cy="198.0" r="4.0" fill="#f8f9fa" opacity="0.39"/><circle cx="1543.5" cy="298.3" r="1.9" fill="#f8f9fa" opacity="0.42"/><circle cx="369.8" cy="77.0" r="3.2" fill="#f8f9fa" opacity="0.36"/><circle cx="1047.5" cy="283.3" r="3.1" fill="#f8f9fa" opacity="0.36"/><circle cx="1149.0" cy="176.4" r="3.8" fill="#f8f9fa" opacity="0.70"/><circle cx="103.0" cy="339.9" r="3.8" fill="#f8f9fa" opacity="0.78"/><circle cx="194.3" cy="141.8" r="3.9" fill="#f8f9fa" opacity="0.68"/><circle cx="642.8" cy="77.7" r="1.9" fill="#f8f9fa" opacity="0.64"/><circle cx="214.4" cy="203.4" r="1.8" fill="#f8f9fa" opacity="0.59"/><circle cx="204.0" cy="123.5" r="1.7" fill="#f8f9fa" opacity="0.39"/><circle cx="779.7" cy="164.4" r="50.4" fill="#f8f9fa" opacity="0.9"/><circle cx="797.7" cy="153.6" r="44.6" fill="#3c3b6e"/><path d="M0 426.03735237121583 Q420 310.83735237121584 924.0000000000001 426.03735237121583 T1680 368.4373523712158 V720 H0 Z" fill="#191938" opacity="0.88"/><ellipse cx="840" cy="338.4" rx="172.79999999999998" ry="172.79999999999998" fill="none" stroke="#f8f9fa" stroke-width="5.76" opacity="0.45"/><ellipse cx="840" cy="338.4" rx="122.4" ry="122.4" fill="#f8f9fa" opacity="0.16"/><polygon points="840,208.8 872.4,338.4 840,468 807.6,338.4" fill="#f8f9fa" opacity="0.9"/><polygon points="840,208.8 872.4,338.4 807.6,338.4" fill="#e63946"/>
+<rect x="0" y="518" width="1680" height="202" fill="url(#g40313b)"/>
+<text x="76" y="51" font-family="system-ui,-apple-system,sans-serif" font-size="18" font-weight="700" letter-spacing="2" fill="#ffffff" opacity="0.62">DEMO ILLUSTRATION</text>
+<text x="76" y="664" font-family="system-ui,-apple-system,sans-serif" font-size="27" font-weight="700" fill="#ffffff">Pioneering Contest</text>
+<text x="76" y="686" font-family="system-ui,-apple-system,sans-serif" font-size="18" fill="rgba(255,255,255,0.82)">12 December 2026 · DPI Central Field</text>
+</svg>

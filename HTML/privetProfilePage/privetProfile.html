@@ -1,0 +1,1030 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>My Profile | DGPIRS Rover Hub</title>
+
+    <!-- Shared styles -->
+    <link rel="stylesheet" href="../../style/CssComponent/header.css" />
+    <link rel="stylesheet" href="../../style/CssComponent/footer.css" />
+    <link rel="stylesheet" href="../../style/main.css" />
+
+    <!-- Private profile styles -->
+    <link
+      rel="stylesheet"
+      href="../../style/privetProfile/privateProfile.css"
+    />
+    <!-- Immersive layer (3D, tilt, transitions). Delete this line to get the plain page back. -->
+    <link
+      rel="stylesheet"
+      href="../../style/privetProfile/privateProfileFX.css"
+    />
+    <!-- Random looks: shared engine styles + this page's look styles.
+         Delete these two lines (and the script at the bottom) to remove the feature. -->
+    <link rel="stylesheet" href="../../style/CssComponent/themeEngine.css" />
+    <link rel="stylesheet" href="../../style/privetProfile/privateLooks.css" />
+  </head>
+
+  <body data-page="profile">
+    <!-- Icon sprite (Lucide-style, stroke icons). Use: <svg class="icon"><use href="#icon-name"></use></svg> -->
+    <svg
+      class="iconSprite"
+      aria-hidden="true"
+      focusable="false"
+      xmlns="http://www.w3.org/2000/svg"
+    >
+      <symbol id="icon-activity" viewBox="0 0 24 24">
+        <path d="M22 12h-4l-3 9L9 3l-3 9H2" />
+      </symbol>
+      <symbol id="icon-circle-check" viewBox="0 0 24 24">
+        <path d="M21.801 10A10 10 0 1 1 17 3.335" />
+        <path d="m9 11 3 3L22 4" />
+      </symbol>
+      <symbol id="icon-users" viewBox="0 0 24 24">
+        <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2" />
+        <circle cx="9" cy="7" r="4" />
+        <path d="M22 21v-2a4 4 0 0 0-3-3.87" />
+        <path d="M16 3.13a4 4 0 0 1 0 7.75" />
+      </symbol>
+      <symbol id="icon-chart" viewBox="0 0 24 24">
+        <path d="M3 3v16a2 2 0 0 0 2 2h16" />
+        <path d="M18 17V9" />
+        <path d="M13 17V5" />
+        <path d="M8 17v-3" />
+      </symbol>
+      <symbol id="icon-camera" viewBox="0 0 24 24">
+        <path
+          d="M14.5 4h-5L7 7H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-3l-2.5-3z"
+        />
+        <circle cx="12" cy="13" r="3" />
+      </symbol>
+      <symbol id="icon-video" viewBox="0 0 24 24">
+        <path
+          d="m16 13 5.223 3.482a.5.5 0 0 0 .777-.416V7.87a.5.5 0 0 0-.752-.432L16 10.5"
+        />
+        <rect x="2" y="6" width="14" height="12" rx="2" />
+      </symbol>
+      <symbol id="icon-pen-line" viewBox="0 0 24 24">
+        <path d="M12 20h9" />
+        <path d="M16.5 3.5a2.12 2.12 0 0 1 3 3L7 19l-4 1 1-4Z" />
+      </symbol>
+      <symbol id="icon-pencil" viewBox="0 0 24 24">
+        <path
+          d="M21.174 6.812a1 1 0 0 0-3.986-3.987L3.842 16.174a2 2 0 0 0-.5.83l-1.321 4.352a.5.5 0 0 0 .623.622l4.353-1.32a2 2 0 0 0 .83-.497z"
+        />
+        <path d="m15 5 4 4" />
+      </symbol>
+      <symbol id="icon-image" viewBox="0 0 24 24">
+        <rect x="3" y="3" width="18" height="18" rx="2" />
+        <circle cx="9" cy="9" r="2" />
+        <path d="m21 15-3.086-3.086a2 2 0 0 0-2.828 0L6 21" />
+      </symbol>
+      <symbol id="icon-eye" viewBox="0 0 24 24">
+        <path d="M2 12s3-7 10-7 10 7 10 7-3 7-10 7-10-7-10-7Z" />
+        <circle cx="12" cy="12" r="3" />
+      </symbol>
+      <symbol id="icon-award" viewBox="0 0 24 24">
+        <circle cx="12" cy="8" r="6" />
+        <path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11" />
+      </symbol>
+      <symbol id="icon-lock" viewBox="0 0 24 24">
+        <rect x="3" y="11" width="18" height="11" rx="2" />
+        <path d="M7 11V7a5 5 0 0 1 10 0v4" />
+      </symbol>
+      <symbol id="icon-bookmark" viewBox="0 0 24 24">
+        <path d="m19 21-7-4-7 4V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16z" />
+      </symbol>
+      <symbol id="icon-calendar" viewBox="0 0 24 24">
+        <path d="M8 2v4" />
+        <path d="M16 2v4" />
+        <rect x="3" y="4" width="18" height="18" rx="2" />
+        <path d="M3 10h18" />
+      </symbol>
+      <symbol id="icon-map-pin" viewBox="0 0 24 24">
+        <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z" />
+        <circle cx="12" cy="10" r="3" />
+      </symbol>
+      <symbol id="icon-clock" viewBox="0 0 24 24">
+        <circle cx="12" cy="12" r="10" />
+        <path d="M12 6v6l4 2" />
+      </symbol>
+      <symbol id="icon-refresh" viewBox="0 0 24 24">
+        <path d="M3 12a9 9 0 0 1 9-9 9.75 9.75 0 0 1 6.74 2.74L21 8" />
+        <path d="M21 3v5h-5" />
+        <path d="M21 12a9 9 0 0 1-9 9 9.75 9.75 0 0 1-6.74-2.74L3 16" />
+        <path d="M8 16H3v5" />
+      </symbol>
+      <symbol id="icon-chevron" viewBox="0 0 24 24">
+        <path d="m6 9 6 6 6-6" />
+      </symbol>
+      <symbol id="icon-check" viewBox="0 0 24 24">
+        <path d="M20 6 9 17l-5-5" />
+      </symbol>
+      <symbol id="icon-plus" viewBox="0 0 24 24">
+        <path d="M5 12h14" />
+        <path d="M12 5v14" />
+      </symbol>
+      <symbol id="icon-x" viewBox="0 0 24 24">
+        <path d="M18 6 6 18" />
+        <path d="m6 6 12 12" />
+      </symbol>
+      <symbol id="icon-arrow-left" viewBox="0 0 24 24">
+        <path d="m12 19-7-7 7-7" />
+        <path d="M19 12H5" />
+      </symbol>
+      <symbol id="icon-arrow-right" viewBox="0 0 24 24">
+        <path d="M5 12h14" />
+        <path d="m12 5 7 7-7 7" />
+      </symbol>
+      <symbol id="icon-arrow-up" viewBox="0 0 24 24">
+        <path d="m5 12 7-7 7 7" />
+        <path d="M12 19V5" />
+      </symbol>
+      <symbol id="icon-copy" viewBox="0 0 24 24">
+        <rect x="8" y="8" width="14" height="14" rx="2" />
+        <path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2" />
+      </symbol>
+      <symbol id="icon-compass" viewBox="0 0 24 24">
+        <circle cx="12" cy="12" r="10" />
+        <path
+          d="m16.24 7.76-1.804 5.411a2 2 0 0 1-1.265 1.265L7.76 16.24l1.804-5.411a2 2 0 0 1 1.265-1.265z"
+        />
+      </symbol>
+    </svg>
+
+    <!-- Shared Header -->
+    <header id="mainHeader"></header>
+
+    <main class="privateProfilePage" id="privateProfilePage">
+      <!-- Profile Cover and Introduction -->
+      <section class="profileHero">
+        <div class="profileCover">
+          <img id="profileBanner" src="" alt="Profile cover" />
+
+          <!-- Decorative scenery (moves with the pointer) -->
+          <div class="coverScene" aria-hidden="true">
+            <svg
+              class="csLayer csStars"
+              viewBox="0 0 1200 300"
+              preserveAspectRatio="xMidYMid slice"
+            >
+              <g fill="#fff">
+                <circle cx="80" cy="46" r="1.6" />
+                <circle cx="190" cy="92" r="1.1" />
+                <circle cx="310" cy="34" r="1.8" />
+                <circle cx="420" cy="70" r="1.2" />
+                <circle cx="560" cy="28" r="1.5" />
+                <circle cx="660" cy="84" r="1" />
+                <circle cx="770" cy="40" r="1.9" />
+                <circle cx="880" cy="76" r="1.2" />
+                <circle cx="990" cy="30" r="1.6" />
+                <circle cx="1100" cy="88" r="1.1" />
+                <circle cx="1150" cy="50" r="1.4" />
+                <circle cx="250" cy="140" r="1" />
+                <circle cx="720" cy="130" r="1.1" />
+                <circle cx="1040" cy="150" r="1" />
+              </g>
+            </svg>
+            <svg
+              class="csLayer csRidgeBack"
+              viewBox="0 0 1200 220"
+              preserveAspectRatio="none"
+            >
+              <path
+                d="M0 220V120C90 70 170 60 260 100s160 80 250 30 150-90 250-40 160 60 240 10 150-30 200 10v110z"
+              />
+            </svg>
+            <svg
+              class="csLayer csRidgeFront"
+              viewBox="0 0 1200 200"
+              preserveAspectRatio="none"
+            >
+              <path
+                d="M0 200V130c70-30 130-20 200 10s150 40 230 0 140-60 230-30 160 50 250 20 140-30 290 10v90z"
+              />
+            </svg>
+            <svg
+              class="csLayer csTrees"
+              viewBox="0 0 1200 200"
+              preserveAspectRatio="xMaxYMax slice"
+            >
+              <g>
+                <path d="M930 200l22-70 22 70z M944 200l8-34 8 34z" />
+                <path d="M980 200l18-56 18 56z" />
+                <path d="M1030 200l26-84 26 84z M1048 200l8-30 8 30z" />
+                <path d="M1100 200l16-50 16 50z" />
+                <path d="M120 200l16-48 16 48z" />
+                <path d="M160 200l22-68 22 68z" />
+              </g>
+            </svg>
+            <span class="csFly" style="--x: 12%; --y: 58%; --d: 7s"></span>
+            <span class="csFly" style="--x: 34%; --y: 70%; --d: 9s"></span>
+            <span class="csFly" style="--x: 61%; --y: 62%; --d: 8s"></span>
+            <span class="csFly" style="--x: 82%; --y: 72%; --d: 10s"></span>
+          </div>
+          <div class="coverSpot" aria-hidden="true"></div>
+
+          <!-- Compass: the needle follows the pointer -->
+          <svg class="coverCompass" viewBox="0 0 80 80" aria-hidden="true">
+            <circle cx="40" cy="40" r="36" class="ccRing" />
+            <g class="ccTicks">
+              <path d="M40 6v6M40 68v6M6 40h6M68 40h6" />
+            </g>
+            <text x="40" y="22" text-anchor="middle" class="ccN">N</text>
+            <g class="ccNeedle">
+              <path d="M40 16l7 24h-14z" class="ccNorth" />
+              <path d="M40 64l-7-24h14z" class="ccSouth" />
+              <circle cx="40" cy="40" r="3" class="ccPin" />
+            </g>
+          </svg>
+
+          <button class="editCoverBtn" type="button">
+            <svg class="icon" aria-hidden="true">
+              <use href="#icon-image"></use>
+            </svg>
+            <span class="btnLabel">Change Cover</span>
+          </button>
+        </div>
+
+        <div class="profileIdentity">
+          <div class="profileAvatarWrapper" id="profileAvatarWrap">
+            <img id="profileAvatar" src="" alt="Profile photo" />
+
+            <button class="editAvatarBtn" type="button">
+              <svg class="icon" aria-hidden="true">
+                <use href="#icon-pencil"></use>
+              </svg>
+              <span class="srOnly">Edit profile photo</span>
+            </button>
+          </div>
+
+          <div class="profileIdentityInfo">
+            <h1 id="profileName">Member Name</h1>
+            <p id="profileNickname"></p>
+
+            <div class="profileMeta">
+              <span id="profileRank"></span>
+              <span id="profilePosition"></span>
+              <span id="profileSubunit"></span>
+            </div>
+
+            <dl class="heroFacts" aria-label="Quick facts">
+              <div class="heroFact">
+                <dt>Days as a Rover</dt>
+                <dd><strong id="factDays" data-countup>0</strong></dd>
+              </div>
+              <div class="heroFact">
+                <dt>Joined</dt>
+                <dd><strong id="factSince">—</strong></dd>
+              </div>
+              <div class="heroFact">
+                <dt>Attendance</dt>
+                <dd><strong id="factAttendance" data-countup>0%</strong></dd>
+              </div>
+            </dl>
+          </div>
+
+          <div class="profileActions">
+            <a href="#" id="viewPublicProfile" class="btn btn-secondary">
+              <svg class="icon" aria-hidden="true">
+                <use href="#icon-eye"></use>
+              </svg>
+              View Public Profile
+            </a>
+
+            <button id="editProfileBtn" class="btn btn-primary" type="button">
+              <svg class="icon" aria-hidden="true">
+                <use href="#icon-pencil"></use>
+              </svg>
+              Edit Profile
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- Profile Navigation
+           (moved out of .profileHero: a sticky element can only stick
+           inside its parent, so inside the hero it scrolled away) -->
+      <nav
+        class="profileNavigation"
+        id="profileNavigation"
+        aria-label="Profile sections"
+      >
+        <a href="#overview" class="active">Overview</a>
+        <a href="#statistics">Statistics</a>
+        <a href="#posts">My Posts</a>
+        <a href="#about">About</a>
+        <a href="#achievements">Achievements</a>
+        <a href="#activities">Activities</a>
+        <a href="#events">Events &amp; Notices</a>
+        <a href="#media">Media</a>
+      </nav>
+
+      <!-- Main Profile Content -->
+      <div class="profileContentLayout">
+        <div class="profileMainContent">
+          <!-- Overview -->
+          <section class="profileSection" id="overview">
+            <div class="sectionHeading">
+              <div>
+                <span class="sectionEyebrow">YOUR ROVER JOURNEY</span>
+                <h2>Profile Overview</h2>
+              </div>
+            </div>
+
+            <div class="overviewCards">
+              <article class="overviewCard">
+                <span class="overviewIcon" aria-hidden="true">
+                  <svg class="icon"><use href="#icon-activity"></use></svg>
+                </span>
+                <div>
+                  <p>Total Activities</p>
+                  <h3 id="totalActivities" data-countup>0</h3>
+                </div>
+              </article>
+
+              <article class="overviewCard">
+                <span class="overviewIcon" aria-hidden="true">
+                  <svg class="icon"><use href="#icon-circle-check"></use></svg>
+                </span>
+                <div>
+                  <p>Completed Programs</p>
+                  <h3 id="completedPrograms" data-countup>0</h3>
+                </div>
+              </article>
+
+              <article class="overviewCard">
+                <span class="overviewIcon" aria-hidden="true">
+                  <svg class="icon"><use href="#icon-users"></use></svg>
+                </span>
+                <div>
+                  <p>Weekly Meetings</p>
+                  <h3 id="weeklyMeetings" data-countup>0</h3>
+                </div>
+              </article>
+
+              <article class="overviewCard">
+                <span class="overviewIcon" aria-hidden="true">
+                  <svg class="icon"><use href="#icon-chart"></use></svg>
+                </span>
+                <div>
+                  <p>Attendance Rate</p>
+                  <h3 id="attendanceRate" data-countup>0%</h3>
+                </div>
+              </article>
+            </div>
+          </section>
+
+          <!-- Statistics and Charts -->
+          <section class="profileSection" id="statistics">
+            <div class="sectionHeading">
+              <div>
+                <span class="sectionEyebrow">YOUR PERFORMANCE</span>
+                <h2>Activity Statistics</h2>
+              </div>
+            </div>
+
+            <div class="statisticsGrid">
+              <!-- Activity Summary -->
+              <article class="chartCard">
+                <div class="chartCardHeader">
+                  <div>
+                    <h3>Program Progress</h3>
+                    <p>Completed Rover programs</p>
+                  </div>
+                </div>
+
+                <div class="chartContainer" id="programProgressChart">
+                  <div class="chartPlaceholder">
+                    <span>Program progress chart</span>
+                  </div>
+                </div>
+              </article>
+
+              <!-- Attendance -->
+              <article class="chartCard">
+                <div class="chartCardHeader">
+                  <div>
+                    <h3>Attendance Overview</h3>
+                    <p>Your meeting attendance</p>
+                  </div>
+                </div>
+
+                <div class="chartContainer" id="attendanceChart">
+                  <div class="chartPlaceholder">
+                    <span>Attendance chart</span>
+                  </div>
+                </div>
+              </article>
+            </div>
+          </section>
+
+          <!-- Create Post -->
+          <section class="profileSection" id="posts">
+            <div class="sectionHeading">
+              <div>
+                <span class="sectionEyebrow">SHARE YOUR JOURNEY</span>
+                <h2>My Posts</h2>
+              </div>
+            </div>
+
+            <article class="createPostCard">
+              <div class="createPostHeader">
+                <img id="postAuthorAvatar" src="" alt="Your profile" />
+
+                <button id="openPostComposer" type="button">
+                  Share your Rover experience...
+                </button>
+              </div>
+
+              <div class="createPostActions">
+                <button type="button" id="addPostPhoto">
+                  <svg class="icon" aria-hidden="true">
+                    <use href="#icon-camera"></use>
+                  </svg>
+                  Photo
+                </button>
+
+                <button type="button" id="addPostVideo">
+                  <svg class="icon" aria-hidden="true">
+                    <use href="#icon-video"></use>
+                  </svg>
+                  Video
+                </button>
+
+                <button type="button" id="createTextPost">
+                  <svg class="icon" aria-hidden="true">
+                    <use href="#icon-pen-line"></use>
+                  </svg>
+                  Write Post
+                </button>
+              </div>
+            </article>
+
+            <!-- Posts will be rendered here -->
+            <div class="postFeed" id="postFeed">
+              <div class="emptyState">
+                <span class="emptyStateIcon" aria-hidden="true">
+                  <svg class="icon"><use href="#icon-pen-line"></use></svg>
+                </span>
+                <h3>Your story starts here</h3>
+                <p>
+                  Share photos, memories and experiences from your Rover
+                  journey.
+                </p>
+              </div>
+            </div>
+          </section>
+
+          <!-- Personal Information -->
+          <section class="profileSection" id="about">
+            <div class="sectionHeading">
+              <div>
+                <span class="sectionEyebrow">GET TO KNOW YOU</span>
+                <h2>Personal Information</h2>
+              </div>
+
+              <button class="sectionEditBtn" data-edit="personal" type="button">
+                <svg class="icon" aria-hidden="true">
+                  <use href="#icon-pencil"></use>
+                </svg>
+                Edit Information
+              </button>
+            </div>
+
+            <div class="informationGrid" id="personalInformation">
+              <div class="informationItem">
+                <span>Full Name</span>
+                <strong id="personalFullName"></strong>
+              </div>
+
+              <div class="informationItem">
+                <span>Nickname</span>
+                <strong id="personalNickname"></strong>
+              </div>
+
+              <div class="informationItem">
+                <span>Date of Birth</span>
+                <strong id="personalDOB"></strong>
+              </div>
+
+              <div class="informationItem">
+                <span>Gender</span>
+                <strong id="personalGender"></strong>
+              </div>
+
+              <div class="informationItem">
+                <span>Blood Group</span>
+                <strong id="personalBloodGroup"></strong>
+              </div>
+
+              <div class="informationItem">
+                <span>Religion</span>
+                <strong id="personalReligion"></strong>
+              </div>
+
+              <div class="informationItem fullWidth">
+                <span>About Me</span>
+                <p id="personalBio"></p>
+              </div>
+            </div>
+          </section>
+
+          <!-- Academic Information -->
+          <section class="profileSection" id="academic">
+            <div class="sectionHeading">
+              <div>
+                <span class="sectionEyebrow">EDUCATION</span>
+                <h2>Academic Information</h2>
+              </div>
+
+              <button class="sectionEditBtn" data-edit="academic" type="button">
+                <svg class="icon" aria-hidden="true">
+                  <use href="#icon-pencil"></use>
+                </svg>
+                Edit Information
+              </button>
+            </div>
+
+            <div class="informationGrid" id="academicInformation">
+              <div class="informationItem fullWidth">
+                <span>Institute</span>
+                <strong id="academicInstitute"></strong>
+              </div>
+
+              <div class="informationItem">
+                <span>Department</span>
+                <strong id="academicDepartment"></strong>
+              </div>
+
+              <div class="informationItem">
+                <span>Institute Roll</span>
+                <strong id="academicRoll"></strong>
+              </div>
+
+              <div class="informationItem">
+                <span>Semester</span>
+                <strong id="academicSemester"></strong>
+              </div>
+
+              <div class="informationItem">
+                <span>Shift</span>
+                <strong id="academicShift"></strong>
+              </div>
+            </div>
+          </section>
+
+          <!-- Rover Information -->
+          <section class="profileSection" id="rover">
+            <div class="sectionHeading">
+              <div>
+                <span class="sectionEyebrow">YOUR SCOUTING IDENTITY</span>
+                <h2>Rover Information</h2>
+              </div>
+
+              <span class="readOnlyBadge">
+                <svg class="icon" aria-hidden="true">
+                  <use href="#icon-lock"></use>
+                </svg>
+                Admin managed
+              </span>
+            </div>
+
+            <div class="roverInformationCard">
+              <div class="roverInfoItem">
+                <span>Rover ID</span>
+                <strong id="roverId"></strong>
+              </div>
+
+              <div class="roverInfoItem">
+                <span>Current Rank</span>
+                <strong id="roverRank"></strong>
+              </div>
+
+              <div class="roverInfoItem">
+                <span>Position</span>
+                <strong id="roverPosition"></strong>
+              </div>
+
+              <div class="roverInfoItem">
+                <span>Subunit</span>
+                <strong id="roverSubunit"></strong>
+              </div>
+
+              <div class="roverInfoItem">
+                <span>Joining Date</span>
+                <strong id="roverJoiningDate"></strong>
+              </div>
+
+              <div class="roverInfoItem">
+                <span>Membership Status</span>
+                <strong id="roverStatus"></strong>
+              </div>
+            </div>
+
+            <p class="adminManagedNotice">
+              <svg class="icon" aria-hidden="true">
+                <use href="#icon-lock"></use>
+              </svg>
+              Rover rank, position and membership information are managed by the
+              administration.
+            </p>
+          </section>
+
+          <!-- Achievements -->
+          <section class="profileSection" id="achievements">
+            <div class="sectionHeading">
+              <div>
+                <span class="sectionEyebrow">YOUR ACCOMPLISHMENTS</span>
+                <h2>Achievements</h2>
+              </div>
+
+              <span class="readOnlyBadge">
+                <svg class="icon" aria-hidden="true">
+                  <use href="#icon-lock"></use>
+                </svg>
+                Verified by admin
+              </span>
+            </div>
+
+            <div class="achievementCategory">
+              <h3>Awards</h3>
+              <div class="achievementGrid" id="awardList"></div>
+            </div>
+
+            <div class="achievementCategory">
+              <h3>Badges</h3>
+              <div class="achievementGrid" id="badgeList"></div>
+            </div>
+
+            <div class="achievementCategory">
+              <h3>Certificates</h3>
+              <div class="achievementGrid" id="certificateList"></div>
+            </div>
+
+            <p class="adminManagedNotice">
+              <svg class="icon" aria-hidden="true">
+                <use href="#icon-lock"></use>
+              </svg>
+              Awards, badges and certificates are verified and managed by the
+              administration.
+            </p>
+          </section>
+
+          <!-- Activities -->
+          <section class="profileSection" id="activities">
+            <div class="sectionHeading">
+              <div>
+                <span class="sectionEyebrow">YOUR PARTICIPATION</span>
+                <h2>Activity History</h2>
+              </div>
+            </div>
+
+            <div class="activityTimeline" id="activityTimeline">
+              <!-- Activity history will be rendered here (replace this empty state) -->
+              <div class="emptyState">
+                <span class="emptyStateIcon" aria-hidden="true">
+                  <svg class="icon"><use href="#icon-compass"></use></svg>
+                </span>
+                <h3>No activity history yet</h3>
+                <p>
+                  Camps, programs and meetings you join will be listed here.
+                </p>
+              </div>
+            </div>
+          </section>
+
+          <!-- Events & Notices (rendered by profileNotices.js) -->
+          <section class="profileSection" id="events">
+            <div class="sectionHeading">
+              <div>
+                <span class="sectionEyebrow">YOUR NOTICE BOARD</span>
+                <h2>My Events &amp; Notices</h2>
+              </div>
+
+              <a href="notice.html" class="sectionEditBtn">
+                <svg class="icon" aria-hidden="true">
+                  <use href="#icon-calendar"></use>
+                </svg>
+                Browse Notices
+              </a>
+            </div>
+
+            <div id="noticeActivity" class="noticeActivity">
+              <div
+                class="noticeTabs"
+                role="tablist"
+                aria-label="Events and notices"
+                data-notice-tabs
+              ></div>
+              <div
+                class="noticeFilters"
+                role="group"
+                aria-label="Filter by status"
+                data-notice-filters
+              ></div>
+              <div id="noticePanel" role="tabpanel" data-notice-list></div>
+            </div>
+          </section>
+
+          <!-- Media Gallery -->
+          <section class="profileSection" id="media">
+            <div class="sectionHeading">
+              <div>
+                <span class="sectionEyebrow">YOUR MEMORIES</span>
+                <h2>Photo Gallery</h2>
+              </div>
+
+              <button class="sectionEditBtn" id="manageMediaBtn" type="button">
+                <svg class="icon" aria-hidden="true">
+                  <use href="#icon-image"></use>
+                </svg>
+                Manage Media
+              </button>
+            </div>
+
+            <div class="mediaGallery" id="mediaGallery">
+              <div class="emptyState">
+                <span class="emptyStateIcon" aria-hidden="true">
+                  <svg class="icon"><use href="#icon-camera"></use></svg>
+                </span>
+                <h3>No photos yet</h3>
+                <p>Your shared photos and videos will appear here.</p>
+              </div>
+            </div>
+          </section>
+        </div>
+
+        <!-- Right Sidebar -->
+        <aside class="profileSidebar" aria-label="Membership summary">
+          <!-- Membership pass (flips: front = membership, back = rover identity) -->
+          <article class="sidebarCard passCard" id="memberPass">
+            <div class="passInner">
+              <div class="passFace passFront">
+                <button
+                  class="passFlip"
+                  type="button"
+                  aria-pressed="false"
+                  aria-label="Flip the membership pass"
+                >
+                  <svg class="icon" aria-hidden="true">
+                    <use href="#icon-refresh"></use>
+                  </svg>
+                  <span>Flip</span>
+                </button>
+
+                <h3>Membership</h3>
+
+                <div class="sidebarInfo">
+                  <span>Member ID</span>
+                  <strong id="sidebarMemberId"></strong>
+                </div>
+
+                <div class="sidebarInfo">
+                  <span>Member Since</span>
+                  <strong id="sidebarJoiningDate"></strong>
+                </div>
+
+                <div class="sidebarInfo">
+                  <span>Status</span>
+                  <strong id="sidebarStatus"></strong>
+                </div>
+              </div>
+
+              <div class="passFace passBack" aria-hidden="true">
+                <button
+                  class="passFlip"
+                  type="button"
+                  aria-pressed="true"
+                  aria-label="Flip the membership pass back"
+                >
+                  <svg class="icon" aria-hidden="true">
+                    <use href="#icon-refresh"></use>
+                  </svg>
+                  <span>Flip</span>
+                </button>
+
+                <h3>Rover identity</h3>
+
+                <div class="sidebarInfo">
+                  <span>Rank</span>
+                  <strong id="passRank"></strong>
+                </div>
+
+                <div class="sidebarInfo">
+                  <span>Position</span>
+                  <strong id="passPosition"></strong>
+                </div>
+
+                <div class="sidebarInfo">
+                  <span>Subunit</span>
+                  <strong id="passSubunit"></strong>
+                </div>
+
+                <svg
+                  class="passCode"
+                  id="passCode"
+                  viewBox="0 0 200 28"
+                  preserveAspectRatio="none"
+                ></svg>
+              </div>
+            </div>
+          </article>
+
+          <!-- Contact -->
+          <article class="sidebarCard" id="contact">
+            <h3>Contact Information</h3>
+
+            <div class="sidebarInfo">
+              <span>Email</span>
+              <strong id="contactEmail"></strong>
+            </div>
+
+            <div class="sidebarInfo">
+              <span>Phone</span>
+              <strong id="contactPhone"></strong>
+            </div>
+
+            <div class="sidebarInfo">
+              <span>Address</span>
+              <strong id="contactAddress"></strong>
+            </div>
+
+            <button class="sectionEditBtn" data-edit="contact" type="button">
+              <svg class="icon" aria-hidden="true">
+                <use href="#icon-pencil"></use>
+              </svg>
+              Edit Contact
+            </button>
+          </article>
+
+          <!-- Profile Completion -->
+          <article class="sidebarCard">
+            <h3>Profile Completion</h3>
+
+            <div class="completionProgress">
+              <div class="completionProgressBar">
+                <span id="profileCompletionBar"></span>
+              </div>
+              <strong id="profileCompletionText">0%</strong>
+            </div>
+
+            <p>Complete your personal information to improve your profile.</p>
+
+            <details class="completionDetails" id="completionDetails">
+              <summary>
+                <span id="completionSummary">Checklist</span>
+                <svg class="icon" aria-hidden="true">
+                  <use href="#icon-chevron"></use>
+                </svg>
+              </summary>
+              <ul class="completionList" id="completionList"></ul>
+            </details>
+          </article>
+        </aside>
+      </div>
+    </main>
+
+    <!-- Shared Footer -->
+    <footer id="mainFooter"></footer>
+
+    <!-- Back to top -->
+    <button class="toTop" id="toTop" type="button" aria-label="Back to top">
+      <svg class="icon" aria-hidden="true">
+        <use href="#icon-arrow-up"></use>
+      </svg>
+    </button>
+
+    <!-- Toast messages -->
+    <div
+      class="toastHost"
+      id="toastHost"
+      role="status"
+      aria-live="polite"
+    ></div>
+
+    <!-- Photo / certificate viewer -->
+    <dialog class="lightbox" id="lightbox" aria-label="Image viewer">
+      <button
+        class="lbBtn lbClose"
+        type="button"
+        data-lb="close"
+        aria-label="Close viewer"
+      >
+        <svg class="icon" aria-hidden="true"><use href="#icon-x"></use></svg>
+      </button>
+      <button
+        class="lbBtn lbPrev"
+        type="button"
+        data-lb="prev"
+        aria-label="Previous image"
+      >
+        <svg class="icon" aria-hidden="true">
+          <use href="#icon-arrow-left"></use>
+        </svg>
+      </button>
+      <figure class="lbStage">
+        <img id="lbImage" alt="" />
+        <figcaption>
+          <span id="lbCaption"></span><b id="lbCount"></b>
+        </figcaption>
+      </figure>
+      <button
+        class="lbBtn lbNext"
+        type="button"
+        data-lb="next"
+        aria-label="Next image"
+      >
+        <svg class="icon" aria-hidden="true">
+          <use href="#icon-arrow-right"></use>
+        </svg>
+      </button>
+    </dialog>
+
+    <!-- Post composer (preview only: nothing is sent anywhere yet) -->
+    <dialog class="composer" id="composer" aria-labelledby="composerTitle">
+      <form method="dialog" id="composerForm" novalidate>
+        <header class="cpHead">
+          <img id="composerAvatar" src="" alt="" />
+          <div>
+            <h2 id="composerTitle">Create post</h2>
+            <p id="composerName"></p>
+          </div>
+          <button
+            class="cpClose"
+            type="button"
+            data-cp="close"
+            aria-label="Close composer"
+          >
+            <svg class="icon" aria-hidden="true">
+              <use href="#icon-x"></use>
+            </svg>
+          </button>
+        </header>
+
+        <label class="srOnly" for="composerText">Your post</label>
+        <textarea
+          id="composerText"
+          maxlength="500"
+          rows="4"
+          placeholder="Share your Rover experience..."
+        ></textarea>
+
+        <div class="cpPreview" id="composerPreview" hidden></div>
+
+        <footer class="cpFoot">
+          <div class="cpTools">
+            <button type="button" data-cp="photo" aria-label="Add photo">
+              <svg class="icon" aria-hidden="true">
+                <use href="#icon-camera"></use>
+              </svg>
+            </button>
+            <button type="button" data-cp="video" aria-label="Add video">
+              <svg class="icon" aria-hidden="true">
+                <use href="#icon-video"></use>
+              </svg>
+            </button>
+            <input
+              id="composerFile"
+              type="file"
+              accept="image/*,video/*"
+              hidden
+            />
+          </div>
+          <span class="cpCount" id="composerCount">0 / 500</span>
+          <button class="cpPost" id="composerPost" type="submit" disabled>
+            Preview post
+          </button>
+        </footer>
+      </form>
+    </dialog>
+
+    <!-- Page JavaScript (data rendering) -->
+    <script
+      type="module"
+      src="../../scripts/privetProfilePage/privetPage.js"
+    ></script>
+
+    <!-- Visual effects only (reveal, count-up, nav indicator, tilt). Runs after the page script. -->
+    <script
+      type="module"
+      src="../../scripts/privetProfilePage/profileNotices.js"
+    ></script>
+    <script
+      type="module"
+      src="../../scripts/privetProfilePage/profileEffects.js"
+    ></script>
+    <!-- Interactive extras (copy, viewer, composer, flip pass) -->
+    <script
+      type="module"
+      src="../../scripts/privetProfilePage/profileInteractive.js"
+    ></script>
+    <!-- Random looks (theme engine + this page's adapter) -->
+    <script
+      type="module"
+      src="../../scripts/privetProfilePage/privateLooks.js"
+    ></script>
+  </body>
+</html>

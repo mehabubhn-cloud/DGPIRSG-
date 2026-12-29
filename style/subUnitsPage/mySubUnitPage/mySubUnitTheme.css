@@ -1,0 +1,534 @@
+/* ==========================================================================
+   My Subunit: theme layer. Load after mySubUnit.css.
+   One design for every subunit; --mh / --ms (set by mySubUnitTheme.js)
+   are the only thing that changes between units.
+   ========================================================================== */
+
+/* ---------- colours ---------- */
+body.ms-on {
+  background-color: hsl(var(--mh) 40% 92%);
+}
+:root[data-theme="dark"] body.ms-on {
+  background-color: hsl(var(--mh) 40% 7%);
+}
+
+body.ms-on #mySubunitPage {
+  --unit: hsl(var(--mh) var(--ms) 33%);
+  --unit-ink: hsl(var(--mh) var(--ms) 27%);
+  --accent: hsl(var(--mh) var(--ms) 30%);
+  --accent-soft: hsl(var(--mh) 55% 36% / 0.14);
+  --deep: hsl(var(--mh) 52% 14%);
+  --gold: hsl(calc(var(--mh) + 36) 70% 40%);
+  --surface-solid: hsl(var(--mh) 40% 99% / 0.93);
+  --bg-alt: hsl(var(--mh) 40% 96% / 0.56);
+  --bg: hsl(var(--mh) 40% 98% / 0.38);
+  --border: hsl(var(--mh) 40% 28% / 0.18);
+  --text: hsl(var(--mh) 40% 11%);
+  --text-muted: hsl(var(--mh) 18% 28%);
+  --tint: hsl(var(--mh) 50% 90%);
+  color: var(--text);
+  background: transparent;
+}
+:root[data-theme="dark"] body.ms-on #mySubunitPage {
+  --unit: hsl(var(--mh) var(--ms) 34%);
+  --unit-ink: hsl(var(--mh) calc(var(--ms) + 8%) 70%);
+  --accent: hsl(var(--mh) var(--ms) 66%);
+  --accent-soft: hsl(var(--mh) 60% 55% / 0.2);
+  --deep: hsl(var(--mh) 48% 11%);
+  --gold: hsl(calc(var(--mh) + 36) 75% 66%);
+  --surface-solid: hsl(var(--mh) 30% 12% / 0.94);
+  --bg-alt: hsl(var(--mh) 32% 9% / 0.6);
+  --bg: hsl(var(--mh) 32% 7% / 0.36);
+  --border: hsl(var(--mh) 50% 80% / 0.15);
+  --text: hsl(var(--mh) 28% 93%);
+  --text-muted: hsl(var(--mh) 15% 72%);
+  --tint: hsl(var(--mh) 40% 20%);
+}
+
+/* sections are see-through so the backdrop shows */
+body.ms-on
+  #mySubunitPage
+  > section:not(
+    .my-subunit-hero,
+    .subunit-closing-section,
+    .my-subunit-empty-page
+  ) {
+  background: var(--bg);
+}
+body.ms-on
+  #mySubunitPage
+  > :is(
+    .subunit-about-section,
+    .subunit-leadership-section,
+    .subunit-activities-section,
+    .subunit-achievements-section,
+    .subunit-focus-section,
+    .subunit-contact-section
+  ) {
+  background: var(--bg-alt);
+}
+body.ms-on #mySubunitPage > .my-subunit-stats-section {
+  padding-bottom: 36px;
+}
+
+/* places where the base file has fixed green colours */
+body.ms-on #mySubunitPage .subunit-hero-overlay {
+  background:
+    linear-gradient(
+      90deg,
+      hsl(var(--mh) 60% 8% / 0.95),
+      hsl(var(--mh) 55% 14% / 0.76) 55%,
+      hsl(var(--mh) 50% 18% / 0.4)
+    ),
+    linear-gradient(0deg, hsl(var(--mh) 60% 6% / 0.82), transparent 45%);
+}
+body.ms-on #mySubunitPage .spot-label rect {
+  fill: var(--deep);
+}
+body.ms-on #mySubunitPage .camp-spot[aria-pressed="true"] .spot-label rect {
+  fill: var(--gold-400);
+}
+body.ms-on #mySubunitPage .camp-map {
+  --sky: hsl(var(--mh) 55% 88%);
+  --far: hsl(var(--mh) 34% 68%);
+  --near: hsl(var(--mh) 36% 47%);
+  --tree: hsl(var(--mh) 44% 28%);
+}
+:root[data-theme="dark"] body.ms-on #mySubunitPage .camp-map {
+  --sky: hsl(var(--mh) 45% 11%);
+  --far: hsl(var(--mh) 38% 17%);
+  --near: hsl(var(--mh) 40% 21%);
+  --tree: hsl(var(--mh) 44% 10%);
+  --cloud: hsl(var(--mh) 30% 24%);
+}
+body.ms-on #mySubunitPage .subunit-leadership-highlight .leader-card-image {
+  background: hsl(var(--mh) 45% 26%);
+}
+body.ms-on #mySubunitPage .subunit-closing-section {
+  background: linear-gradient(
+    hsl(var(--mh) 55% 7% / 0.9),
+    hsl(var(--mh) 52% 16%)
+  );
+}
+body.ms-on #mySubunitPage .empty-page-content .subunit-primary-btn {
+  background: var(--unit);
+}
+
+/* ---------- backdrop ---------- */
+.msStage {
+  display: none;
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  overflow: hidden;
+  pointer-events: none;
+}
+body.ms-on .msStage {
+  display: block;
+}
+.msStage {
+  --l1: 75%;
+  --l2: 61%;
+  --l3: 47%;
+}
+:root[data-theme="dark"] .msStage {
+  --l1: 23%;
+  --l2: 15%;
+  --l3: 7%;
+}
+.msSky {
+  position: absolute;
+  inset: 0;
+}
+.msSky.s1 {
+  background: linear-gradient(
+    hsl(calc(var(--mh) + 10) 60% 90%),
+    hsl(calc(var(--mh) + 190) 80% 90%)
+  );
+}
+.msSky.s2 {
+  opacity: 0;
+  background: linear-gradient(hsl(var(--mh) 70% 84%), hsl(var(--mh) 60% 95%));
+}
+.msSky.s3 {
+  opacity: 0;
+  background: linear-gradient(
+    hsl(var(--mh) 56% 68%),
+    hsl(calc(var(--mh) + 170) 92% 76%)
+  );
+}
+.msSky.s4 {
+  opacity: 0;
+  background: linear-gradient(hsl(var(--mh) 48% 46%), hsl(var(--mh) 46% 72%));
+}
+:root[data-theme="dark"] .msSky.s1 {
+  background: linear-gradient(
+    hsl(var(--mh) 45% 10%),
+    hsl(calc(var(--mh) + 190) 36% 20%)
+  );
+}
+:root[data-theme="dark"] .msSky.s2 {
+  background: linear-gradient(hsl(var(--mh) 55% 17%), hsl(var(--mh) 45% 24%));
+}
+:root[data-theme="dark"] .msSky.s3 {
+  background: linear-gradient(
+    hsl(var(--mh) 48% 9%),
+    hsl(calc(var(--mh) + 170) 45% 20%)
+  );
+}
+:root[data-theme="dark"] .msSky.s4 {
+  background: linear-gradient(hsl(var(--mh) 55% 3%), hsl(var(--mh) 45% 11%));
+}
+.msStage svg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.msStage .l1 {
+  fill: hsl(var(--mh) 36% var(--l1));
+}
+.msStage .l2,
+.msStage .p2 {
+  fill: hsl(var(--mh) 40% var(--l2));
+}
+.msStage .l3 {
+  fill: hsl(var(--mh) 44% var(--l3));
+}
+.msStage .p3 {
+  fill: hsl(var(--mh) 48% calc(var(--l3) - 5%));
+}
+.msSun .disc {
+  fill: hsl(42 96% 63%);
+}
+.msSun .halo {
+  fill: hsl(42 96% 66% / 0.24);
+}
+.msMoon {
+  opacity: 0;
+}
+.msMoon .disc {
+  fill: hsl(48 60% 93%);
+}
+.msMoon .halo {
+  fill: hsl(48 80% 90% / 0.18);
+}
+.msMoon .dent {
+  fill: hsl(48 25% 80%);
+}
+.msStars,
+.msFlies {
+  opacity: 0;
+}
+.msStars circle {
+  fill: #fff;
+  animation: msTwinkle 3s ease-in-out calc(var(--i) * -0.41s) infinite alternate;
+}
+.msClouds ellipse {
+  fill: hsl(var(--mh) 40% 99% / 0.82);
+}
+:root[data-theme="dark"] .msClouds ellipse {
+  fill: hsl(var(--mh) 35% 70% / 0.1);
+}
+.msBirds path {
+  fill: none;
+  stroke: hsl(var(--mh) 40% 25% / 0.65);
+  stroke-width: 3;
+  stroke-linecap: round;
+}
+:root[data-theme="dark"] .msBirds path {
+  stroke: hsl(var(--mh) 40% 80% / 0.45);
+}
+.msStage .tent {
+  fill: hsl(calc(var(--mh) + 36) 68% 52%);
+}
+.msStage .door {
+  fill: hsl(var(--mh) 50% 12%);
+}
+.msStage .flame {
+  fill: hsl(24 92% 55%);
+  transform-box: fill-box;
+  transform-origin: 50% 100%;
+  animation: msFlicker 0.7s ease-in-out infinite alternate;
+}
+.msStage .flame.inner {
+  fill: hsl(46 100% 70%);
+  animation-duration: 0.45s;
+}
+.msStage .fireGlow {
+  fill: hsl(32 95% 60% / 0.22);
+}
+.msStage .log {
+  stroke: hsl(26 45% 24%);
+  stroke-width: 7;
+  stroke-linecap: round;
+}
+.msDrift {
+  transform: translate(-200px, var(--y));
+  animation: msDrift linear infinite;
+}
+.msFly {
+  fill: hsl(55 100% 72%);
+  transform: translate(var(--x), var(--y));
+  animation: msWander ease-in-out infinite alternate;
+}
+.msSway {
+  transform-box: fill-box;
+  transform-origin: 50% 100%;
+  animation: msSway 4.6s ease-in-out infinite alternate;
+}
+
+@keyframes msTwinkle {
+  to {
+    opacity: 0.15;
+  }
+}
+@keyframes msDrift {
+  to {
+    transform: translate(1800px, var(--y));
+  }
+}
+@keyframes msWander {
+  to {
+    transform: translate(calc(var(--x) + 50px), calc(var(--y) - 60px));
+    opacity: 0.1;
+  }
+}
+@keyframes msSway {
+  from {
+    rotate: -2deg;
+  }
+  to {
+    rotate: 2deg;
+  }
+}
+@keyframes msFlicker {
+  from {
+    scale: 1 0.88;
+  }
+  to {
+    scale: 0.92 1.12;
+  }
+}
+
+/* ---------- theme switch ---------- */
+#mySubunitPage .msSwitch {
+  display: inline-flex;
+  flex-shrink: 0;
+  align-items: center;
+  gap: 8px;
+  min-height: 40px;
+  margin-left: auto;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: inherit;
+  font-size: 0.84rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+#mySubunitPage .msSwitch .track {
+  position: relative;
+  width: 42px;
+  height: 24px;
+  border-radius: 99px;
+  background: color-mix(in srgb, currentColor 24%, transparent);
+  transition: background-color 0.3s;
+}
+#mySubunitPage .msSwitch i {
+  position: absolute;
+  top: 3px;
+  left: 3px;
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  background: #fff;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.3);
+  transition: translate 0.3s;
+}
+#mySubunitPage .msSwitch[aria-checked="true"] .track {
+  background: var(--unit);
+}
+#mySubunitPage .msSwitch[aria-checked="true"] i {
+  translate: 18px 0;
+}
+
+/* ---------- tilt, chips, back to top ---------- */
+#mySubunitPage .ms-tilt {
+  transition:
+    transform 0.18s ease-out,
+    box-shadow 0.3s,
+    border-color 0.3s;
+}
+#mySubunitPage .msChips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 18px;
+}
+#mySubunitPage .msChips button {
+  min-height: 40px;
+  padding: 0 16px;
+  border: 1px solid var(--border);
+  border-radius: 99px;
+  background: var(--surface-solid);
+  color: inherit;
+  font-size: 0.85rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.2s;
+}
+#mySubunitPage .msChips button:hover {
+  translate: 0 -2px;
+}
+#mySubunitPage .msChips button[aria-pressed="true"] {
+  border-color: var(--unit);
+  background: var(--unit);
+  color: #fff;
+}
+#mySubunitPage .msTop {
+  position: fixed;
+  right: 16px;
+  bottom: 16px;
+  z-index: 30;
+  display: grid;
+  place-items: center;
+  width: 52px;
+  height: 52px;
+  padding: 2px;
+  border: 0;
+  border-radius: 50%;
+  background: var(--surface-solid);
+  color: var(--unit-ink);
+  box-shadow: var(--shadow-md);
+  cursor: pointer;
+  opacity: 0;
+  visibility: hidden;
+  translate: 0 14px;
+  transition: 0.3s;
+}
+#mySubunitPage .msTop.show {
+  opacity: 1;
+  visibility: visible;
+  translate: 0 0;
+}
+#mySubunitPage .msTop svg {
+  width: 48px;
+  height: 48px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 3;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+/* ---------- photo viewer ---------- */
+.msViewer {
+  position: fixed;
+  inset: 0;
+  z-index: 300;
+  display: grid;
+  grid-template-columns: 56px minmax(0, 1fr) 56px;
+  align-items: center;
+  padding: 20px 8px;
+  background: rgba(4, 10, 12, 0.92);
+  color: #fff;
+}
+.msViewer[hidden] {
+  display: none;
+}
+.msViewer figure {
+  display: grid;
+  justify-items: center;
+  gap: 12px;
+  min-width: 0;
+  margin: 0;
+  text-align: center;
+}
+.msViewer img {
+  max-width: 100%;
+  max-height: calc(100dvh - 150px);
+  border-radius: 12px;
+  object-fit: contain;
+}
+.msViewer [hidden] {
+  display: none;
+}
+.msViewer a {
+  color: #e8c577;
+  font-weight: 700;
+}
+.msViewer button {
+  display: grid;
+  place-items: center;
+  justify-self: center;
+  width: 44px;
+  height: 44px;
+  border: 0;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.14);
+  color: #fff;
+  font-size: 1.7rem;
+  cursor: pointer;
+}
+.msViewer button:focus-visible {
+  outline: 3px solid #e8c577;
+}
+.msViewer .close {
+  position: absolute;
+  top: 14px;
+  right: 14px;
+}
+
+@media (max-width: 900px) {
+  #mySubunitPage .msSwitch .label {
+    display: none;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .msStage * {
+    animation: none !important;
+  }
+}
+body.ms-on
+  #mySubunitPage
+  > section:not(.subunit-closing-section, .my-subunit-hero)
+  :is(.section-heading, .section-footnote, .gallery-bottom-note) {
+  text-shadow:
+    0 0 10px hsl(var(--mh) 40% 97% / 0.95),
+    0 0 3px hsl(var(--mh) 40% 97% / 0.9);
+}
+:root[data-theme="dark"]
+  body.ms-on
+  #mySubunitPage
+  > section:not(.subunit-closing-section, .my-subunit-hero)
+  :is(.section-heading, .section-footnote, .gallery-bottom-note) {
+  text-shadow:
+    0 0 10px hsl(var(--mh) 40% 5% / 0.95),
+    0 0 3px hsl(var(--mh) 40% 5% / 0.9);
+}
+body.ms-on #mySubunitPage .section-view-all-btn {
+  text-shadow: none;
+}
+
+#mySubunitPage .my-subunit-nav .msSwitch {
+  min-height: 36px;
+}
+@media (max-width: 900px) {
+  #mySubunitPage .my-subunit-nav .msSwitch + .subunit-nav-menu-btn {
+    margin-left: 0;
+  }
+}
+@media (max-width: 900px) {
+  body.ms-on #mySubunitPage .my-subunit-nav .subunit-nav-links {
+    background: hsl(var(--mh) 40% 98%);
+  }
+  :root[data-theme="dark"]
+    body.ms-on
+    #mySubunitPage
+    .my-subunit-nav
+    .subunit-nav-links {
+    background: hsl(var(--mh) 32% 9%);
+  }
+}

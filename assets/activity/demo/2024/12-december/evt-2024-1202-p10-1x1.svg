@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1080" width="1080" height="1080" role="img" aria-label="Victory Day">
+<defs>
+<linearGradient id="g49596" x1="0" y1="0" x2="0.4" y2="1">
+<stop offset="0%" stop-color="#fde4cf"/>
+<stop offset="68%" stop-color="#f4a261"/>
+<stop offset="100%" stop-color="#6c3b2a"/>
+</linearGradient>
+<linearGradient id="g49596b" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0%" stop-color="rgba(0,0,0,0)"/>
+<stop offset="100%" stop-color="rgba(0,0,0,0.58)"/>
+</linearGradient>
+</defs>
+<rect width="1080" height="1080" fill="url(#g49596)"/>
+<circle cx="854.2" cy="310.4" r="108.0" fill="#fff8f0" opacity="0.65"/><circle cx="854.2" cy="310.4" r="172.8" fill="#fff8f0" opacity="0.18"/><path d="M0 672.0869896486403 Q540 542.4869896486402 1080 672.0869896486403 V1080 H0 Z" fill="#6c3b2a" opacity="0.9"/><circle cx="226.8" cy="510.0869896486402" r="45.36" fill="#fff8f0" opacity="0.72"/><rect x="174.96" y="558.6869896486402" width="103.68" height="118.8" rx="32.4" fill="#f4a261" opacity="0.88"/><circle cx="383.4" cy="510.0869896486402" r="45.36" fill="#fff8f0" opacity="0.72"/><rect x="331.55999999999995" y="558.6869896486402" width="103.68" height="118.8" rx="32.4" fill="#f4a261" opacity="0.88"/><circle cx="540" cy="510.0869896486402" r="45.36" fill="#fff8f0" opacity="0.72"/><rect x="488.15999999999997" y="558.6869896486402" width="103.68" height="118.8" rx="32.4" fill="#f4a261" opacity="0.88"/><circle cx="696.6" cy="510.0869896486402" r="45.36" fill="#fff8f0" opacity="0.72"/><rect x="644.76" y="558.6869896486402" width="103.68" height="118.8" rx="32.4" fill="#f4a261" opacity="0.88"/><circle cx="853.2" cy="510.0869896486402" r="45.36" fill="#fff8f0" opacity="0.72"/><rect x="801.36" y="558.6869896486402" width="103.68" height="118.8" rx="32.4" fill="#f4a261" opacity="0.88"/><circle cx="259.2" cy="618.0869896486403" r="47.519999999999996" fill="#fff8f0"/><rect x="205.2" y="669.9269896486402" width="108" height="129.6" rx="32.4" fill="#fff8f0" opacity="0.94"/><polygon points="232.2,672.0869896486403 286.2,672.0869896486403 259.2,731.4869896486402" fill="#e9c46a"/><circle cx="399.6" cy="618.0869896486403" r="47.519999999999996" fill="#fff8f0"/><rect x="345.6" y="669.9269896486402" width="108" height="129.6" rx="32.4" fill="#fff8f0" opacity="0.94"/><polygon points="372.6,672.0869896486403 426.6,672.0869896486403 399.6,731.4869896486402" fill="#e9c46a"/><circle cx="540" cy="618.0869896486403" r="47.519999999999996" fill="#fff8f0"/><rect x="486" y="669.9269896486402" width="108" height="129.6" rx="32.4" fill="#fff8f0" opacity="0.94"/><polygon points="513,672.0869896486403 567,672.0869896486403 540,731.4869896486402" fill="#e9c46a"/><circle cx="680.4" cy="618.0869896486403" r="47.519999999999996" fill="#fff8f0"/><rect x="626.4" y="669.9269896486402" width="108" height="129.6" rx="32.4" fill="#fff8f0" opacity="0.94"/><polygon points="653.4,672.0869896486403 707.4,672.0869896486403 680.4,731.4869896486402" fill="#e9c46a"/><circle cx="820.8" cy="618.0869896486403" r="47.519999999999996" fill="#fff8f0"/><rect x="766.8" y="669.9269896486402" width="108" height="129.6" rx="32.4" fill="#fff8f0" opacity="0.94"/><polygon points="793.8,672.0869896486403 847.8,672.0869896486403 820.8,731.4869896486402" fill="#e9c46a"/>
+<rect x="0" y="778" width="1080" height="302" fill="url(#g49596b)"/>
+<text x="49" y="75" font-family="system-ui,-apple-system,sans-serif" font-size="27" font-weight="700" letter-spacing="2" fill="#3d2118" opacity="0.62">DEMO ILLUSTRATION</text>
+<text x="49" y="997" font-family="system-ui,-apple-system,sans-serif" font-size="41" font-weight="700" fill="#ffffff">Victory Day</text>
+<text x="49" y="1030" font-family="system-ui,-apple-system,sans-serif" font-size="27" fill="rgba(255,255,255,0.82)">16 December 2024 · DPI Shahid Minar &amp; Flag Square</text>
+</svg>

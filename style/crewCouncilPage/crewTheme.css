@@ -1,0 +1,404 @@
+/* Crew Council — themed scenes and motion. Everything here is off with .cc-plain */
+
+/* hero and table: a wooden council hall under the open sky */
+body:not(.cc-plain) .ccHero {
+  max-width: none;
+  padding-inline: max(var(--gutter), (100% - 1060px) / 2);
+  background: linear-gradient(#9fd2f0, #fdeac4);
+}
+body:not(.cc-plain) #table {
+  max-width: none;
+  background: radial-gradient(ellipse at 50% 40%, #fff0d2, #e9cf9f 75%);
+}
+body:not(.cc-plain) .ccTable {
+  background: repeating-radial-gradient(
+    ellipse,
+    #b57b45 0 14px,
+    #a96f3b 14px 17px
+  );
+  border: 10px solid #6d4524;
+  color: #fff6e0;
+  box-shadow:
+    0 26px 30px rgba(50, 25, 0, 0.35),
+    inset 0 0 40px rgba(60, 30, 0, 0.45);
+}
+body:not(.cc-plain) .ccChair.lead .ccFace {
+  box-shadow:
+    0 0 0 4px #7a4f2a,
+    0 -12px 0 -2px #8d5c31,
+    0 8px 10px rgba(40, 20, 0, 0.35);
+}
+body:not(.cc-plain) .ccChair .ccFace.empty {
+  background: rgba(255, 255, 255, 0.55);
+  border-color: #6d4524;
+  color: #6d4524;
+}
+:root[data-theme="dark"] body:not(.cc-plain) .ccHero {
+  background: linear-gradient(#070b22, #1d2550 70%, #3a2f50);
+}
+:root[data-theme="dark"] body:not(.cc-plain) #table {
+  background: radial-gradient(ellipse at 50% 40%, #4a331a, #120c08 75%);
+}
+:root[data-theme="dark"] body:not(.cc-plain) .ccSun {
+  fill: #eef2ff;
+}
+:root[data-theme="dark"] body:not(.cc-plain) .ccHill {
+  fill: #1c3350;
+}
+:root[data-theme="dark"] body:not(.cc-plain) .ccGround {
+  fill: #112a2c;
+}
+:root[data-theme="dark"] body:not(.cc-plain) .ccChair .ccFace.empty {
+  background: rgba(0, 0, 0, 0.4);
+  border-color: #d9b27a;
+  color: #d9b27a;
+}
+body:not(.cc-plain) .ccChair.mate .ccFace {
+  box-shadow:
+    0 0 0 3px #e8b96a,
+    0 6px 8px rgba(40, 20, 0, 0.3);
+}
+body:not(.cc-plain) :is(.ccHero h1, .ccLead) {
+  text-shadow: 0 1px 8px var(--bg);
+}
+body:not(.cc-plain) #members,
+body:not(.cc-plain) #past {
+  max-width: none;
+  padding-inline: max(var(--gutter), (100% - 1060px) / 2);
+}
+body:not(.cc-plain) #members {
+  background: repeating-linear-gradient(
+    135deg,
+    rgba(120, 90, 50, 0.07) 0 12px,
+    transparent 12px 24px
+  );
+}
+
+/* each department has its own sky */
+body:not(.cc-plain) .ccDept {
+  --a: var(--l1);
+  --b: var(--l2);
+  background: linear-gradient(160deg, var(--a), var(--b));
+  overflow: clip;
+}
+:root[data-theme="dark"] body:not(.cc-plain) .ccDept {
+  --a: var(--d1);
+  --b: var(--d2);
+}
+body:not(.cc-plain) .ccDept .ccInfo {
+  border-top: 6px solid var(--c);
+}
+
+/* tilt */
+body:not(.cc-plain) .ccTilt {
+  transform: perspective(900px) rotateX(var(--rx, 0deg))
+    rotateY(var(--ry, 0deg));
+  transition:
+    transform 0.15s ease-out,
+    opacity 0.6s,
+    translate 0.7s var(--ease-out),
+    scale 0.7s var(--ease-out);
+}
+body:not(.cc-plain) .ccStage {
+  transform: perspective(1100px) rotateX(var(--rx, 0deg))
+    rotateY(var(--ry, 0deg));
+  transition: transform 0.2s ease-out;
+}
+body:not(.cc-plain) .ccSeat:hover {
+  box-shadow: 0 16px 30px rgba(20, 30, 20, 0.22);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  /* entrance while scrolling */
+  body:not(.cc-plain) .ccReveal {
+    opacity: 0;
+    translate: 0 44px;
+    scale: 0.94;
+  }
+  body:not(.cc-plain) .ccReveal:not(.ccTilt) {
+    transition:
+      opacity 0.6s calc(var(--i, 0) * 70ms),
+      translate 0.7s calc(var(--i, 0) * 70ms) var(--ease-out),
+      scale 0.7s calc(var(--i, 0) * 70ms) var(--ease-out);
+  }
+  body:not(.cc-plain) .ccReveal.in {
+    opacity: 1;
+    translate: 0 0;
+    scale: 1;
+  }
+  body:not(.cc-plain) .ccStage:not(.in) .ccChair {
+    opacity: 0;
+  }
+  body:not(.cc-plain) .ccStage.in .ccWires path.on {
+    stroke-dasharray: 1;
+    animation: ccString 0.7s ease-out both;
+  }
+  body:not(.cc-plain) .ccStage.in .ccWires path.open.on {
+    stroke-dasharray: 0.04 0.04;
+    animation: none;
+  }
+  @keyframes ccString {
+    from {
+      stroke-dashoffset: 1;
+    }
+    to {
+      stroke-dashoffset: 0;
+    }
+  }
+  body:not(.cc-plain) .ccStage.in .ccChair {
+    animation: ccSit 0.6s calc(var(--i) * 70ms) var(--ease-out) both;
+  }
+  @keyframes ccSit {
+    from {
+      opacity: 0;
+      transform: translateY(-40px) scale(0.5);
+    }
+  }
+  body:not(.cc-plain) .ccChair:hover .ccFace {
+    animation: ccHop 0.5s;
+  }
+  @keyframes ccHop {
+    40% {
+      transform: translateY(-8px);
+    }
+  }
+  body:not(.cc-plain) .ccDetail.swap {
+    animation: ccSwap 0.45s var(--ease-out);
+  }
+  @keyframes ccSwap {
+    from {
+      opacity: 0.2;
+      translate: 0 14px;
+    }
+  }
+  body:not(.cc-plain) :is(.ccDetail.swap, .ccDept.in) li {
+    animation: ccList 0.5s calc(var(--i) * 90ms + 0.15s) var(--ease-out) both;
+  }
+  @keyframes ccList {
+    from {
+      opacity: 0;
+      translate: -18px 0;
+    }
+  }
+  body:not(.cc-plain) .ccPast li {
+    animation: ccList 0.5s calc(var(--i) * 90ms) both;
+  }
+  body:not(.cc-plain) .ccBar i {
+    animation: ccFill 1.2s var(--ease-out);
+  }
+  @keyframes ccFill {
+    from {
+      width: 0;
+    }
+  }
+
+  body:not(.cc-plain) .ccFlag {
+    transform-origin: 202px 57px;
+    animation: ccWave 1.6s ease-in-out infinite alternate;
+  }
+  @keyframes ccWave {
+    to {
+      transform: skewY(5deg) scaleX(0.9);
+    }
+  }
+  body:not(.cc-plain) .ccLamp circle {
+    animation: ccGlow 1.8s ease-in-out infinite alternate;
+  }
+  @keyframes ccGlow {
+    to {
+      opacity: 0.55;
+    }
+  }
+
+  /* department pictures move once their section is on screen */
+  body:not(.cc-plain) .ccDept.in .drop {
+    animation: ccDrop 0.7s calc(var(--i) * 110ms) var(--ease-out) both;
+  }
+  body:not(.cc-plain) .ccDept.in .go .drop {
+    animation-name: ccDrop2;
+  }
+  @keyframes ccDrop {
+    from {
+      opacity: 0;
+      transform: translateY(-90px);
+    }
+  }
+  @keyframes ccDrop2 {
+    from {
+      opacity: 0;
+      transform: translateY(-90px);
+    }
+  }
+  body:not(.cc-plain) .ccDept.in .bob {
+    animation: ccBob 2s ease-in-out infinite alternate;
+  }
+  @keyframes ccBob {
+    to {
+      transform: translateY(-12px);
+    }
+  }
+  body:not(.cc-plain) .ccDept.in .steam {
+    animation: ccSteam 2.4s calc(var(--i) * 0.5s) ease-in infinite both;
+  }
+  @keyframes ccSteam {
+    from {
+      opacity: 0.9;
+      transform: translateY(14px);
+    }
+    to {
+      opacity: 0;
+      transform: translateY(-22px);
+    }
+  }
+  body:not(.cc-plain) .ccDept.in .flicker {
+    transform-origin: 160px 200px;
+    animation: ccFlick 0.5s ease-in-out infinite alternate;
+  }
+  @keyframes ccFlick {
+    to {
+      transform: scale(0.9, 1.15);
+    }
+  }
+  body:not(.cc-plain) .ccDept.in .ring {
+    transform-origin: 160px 132px;
+    animation: ccRing 3s calc(var(--i) * 1s) linear infinite both;
+  }
+  @keyframes ccRing {
+    from {
+      transform: scale(0.7);
+      opacity: 0.9;
+    }
+    to {
+      transform: scale(1.8);
+      opacity: 0;
+    }
+  }
+  body:not(.cc-plain) .ccDept.in .flash {
+    animation: ccFlash 2.6s infinite;
+  }
+  @keyframes ccFlash {
+    0%,
+    80%,
+    100% {
+      opacity: 0.35;
+    }
+    86% {
+      opacity: 1;
+    }
+  }
+  body:not(.cc-plain) .ccDept.in .note {
+    animation: ccNote 3s calc(var(--i) * 0.6s) ease-in-out infinite both;
+  }
+  @keyframes ccNote {
+    0% {
+      opacity: 0;
+      transform: translateY(20px);
+    }
+    40% {
+      opacity: 1;
+    }
+    100% {
+      opacity: 0;
+      transform: translateY(-34px);
+    }
+  }
+  body:not(.cc-plain) .ccDept.in .beam {
+    transform-origin: 70px 0;
+    animation: ccBeam 3.5s ease-in-out infinite alternate;
+  }
+  body:not(.cc-plain) .ccDept.in .beam.two {
+    transform-origin: 250px 0;
+    animation-direction: alternate-reverse;
+  }
+  @keyframes ccBeam {
+    from {
+      transform: rotate(-12deg);
+    }
+    to {
+      transform: rotate(12deg);
+    }
+  }
+  body:not(.cc-plain) .ccDept.in .bounce {
+    animation: ccBounce 0.8s cubic-bezier(0.3, 0, 0.6, 1) infinite alternate;
+  }
+  @keyframes ccBounce {
+    from {
+      transform: translateY(0);
+    }
+    to {
+      transform: translateY(-62px);
+    }
+  }
+  body:not(.cc-plain) .ccDept.in .needle {
+    transform-origin: 112px 124px;
+    animation: ccNeedle 3s ease-in-out infinite alternate;
+  }
+  @keyframes ccNeedle {
+    from {
+      transform: rotate(-60deg);
+    }
+    to {
+      transform: rotate(75deg);
+    }
+  }
+  body:not(.cc-plain) .ccDept.in .rope {
+    stroke-dasharray: 700;
+    animation: ccRope 2.5s ease-in-out both;
+  }
+  @keyframes ccRope {
+    from {
+      stroke-dashoffset: 700;
+    }
+  }
+  body:not(.cc-plain) .ccDept.in .sway {
+    transform-origin: 160px 170px;
+    animation: ccSway 3s ease-in-out infinite alternate;
+  }
+  @keyframes ccSway {
+    from {
+      transform: rotate(-4deg);
+    }
+    to {
+      transform: rotate(4deg);
+    }
+  }
+  body:not(.cc-plain) .ccDept.in .twinkle {
+    animation: ccTwinkle 2.4s calc(var(--i) * 0.17s) ease-in-out infinite;
+  }
+  @keyframes ccTwinkle {
+    50% {
+      opacity: 0.2;
+    }
+  }
+  body:not(.cc-plain) .ccDept.in .flag {
+    transform-origin: 162px 97px;
+    animation: ccWave 1.2s ease-in-out infinite alternate;
+  }
+  body:not(.cc-plain) .ccDept.in .pulse {
+    stroke-dasharray: 520;
+    animation: ccPulse 2.4s linear infinite;
+  }
+  @keyframes ccPulse {
+    from {
+      stroke-dashoffset: 520;
+    }
+    to {
+      stroke-dashoffset: -520;
+    }
+  }
+  body:not(.cc-plain) .ccDept.in .beat-box {
+    transform-origin: 160px 143px;
+    animation: ccBeat 1.2s infinite;
+  }
+  @keyframes ccBeat {
+    15% {
+      transform: scale(1.14);
+    }
+    30% {
+      transform: scale(1);
+    }
+  }
+  body:not(.cc-plain) .ccPlay.go {
+    animation: ccBeat 0.6s;
+  }
+}

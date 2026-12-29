@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1080" width="1080" height="1080" role="img" aria-label="Group Anniversary">
+<defs>
+<linearGradient id="g28920" x1="0" y1="0" x2="0.4" y2="1">
+<stop offset="0%" stop-color="#e9f0e1"/>
+<stop offset="68%" stop-color="#709775"/>
+<stop offset="100%" stop-color="#2b4230"/>
+</linearGradient>
+<linearGradient id="g28920b" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0%" stop-color="rgba(0,0,0,0)"/>
+<stop offset="100%" stop-color="rgba(0,0,0,0.58)"/>
+</linearGradient>
+</defs>
+<rect width="1080" height="1080" fill="url(#g28920)"/>
+<circle cx="598.0" cy="186.0" r="108.0" fill="#f8fbf4" opacity="0.65"/><circle cx="598.0" cy="186.0" r="172.8" fill="#f8fbf4" opacity="0.18"/><rect x="0" y="633.4594359800219" width="1080" height="446.5405640199781" fill="#2b4230" opacity="0.88"/><ellipse cx="540" cy="655.0594359800219" rx="388.8" ry="140.4" fill="#709775"/><ellipse cx="540" cy="633.4594359800219" rx="280.8" ry="91.80000000000001" fill="#d4a373" opacity="0.85"/><circle cx="844.4" cy="566.2" r="41.0" fill="#f8fbf4"/><rect x="799.0" y="609.4" width="90.7" height="102.6" rx="30.2" fill="#709775" opacity="0.92"/><circle cx="596.0" cy="642.5" r="41.0" fill="#e9f0e1"/><rect x="550.6" y="685.7" width="90.7" height="102.6" rx="30.2" fill="#f8fbf4" opacity="0.92"/><circle cx="291.6" cy="601.7" r="41.0" fill="#f8fbf4"/><rect x="246.2" y="644.9" width="90.7" height="102.6" rx="30.2" fill="#709775" opacity="0.92"/><circle cx="235.6" cy="484.7" r="41.0" fill="#e9f0e1"/><rect x="190.3" y="527.9" width="90.7" height="102.6" rx="30.2" fill="#f8fbf4" opacity="0.92"/><circle cx="484.0" cy="408.4" r="41.0" fill="#f8fbf4"/><rect x="438.7" y="451.6" width="90.7" height="102.6" rx="30.2" fill="#709775" opacity="0.92"/><circle cx="788.4" cy="449.2" r="41.0" fill="#e9f0e1"/><rect x="743.0" y="492.4" width="90.7" height="102.6" rx="30.2" fill="#f8fbf4" opacity="0.92"/><rect x="367.2" y="172.8" width="345.6" height="237.6" rx="21.6" fill="#f8fbf4" opacity="0.9"/><line x1="421.2" y1="237.6" x2="648" y2="237.6" stroke="#2b4230" stroke-width="12.96" opacity="0.5"/><line x1="421.2" y1="291.6" x2="604.8" y2="291.6" stroke="#709775" stroke-width="12.96" opacity="0.5"/>
+<rect x="0" y="778" width="1080" height="302" fill="url(#g28920b)"/>
+<text x="49" y="75" font-family="system-ui,-apple-system,sans-serif" font-size="27" font-weight="700" letter-spacing="2" fill="#1f3023" opacity="0.62">DEMO ILLUSTRATION</text>
+<text x="49" y="997" font-family="system-ui,-apple-system,sans-serif" font-size="41" font-weight="700" fill="#ffffff">Group Anniversary</text>
+<text x="49" y="1030" font-family="system-ui,-apple-system,sans-serif" font-size="27" fill="rgba(255,255,255,0.82)">24 December 2025 · DPI Rover Den</text>
+</svg>

@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Year in Review | DGPIRS Rover Scout Hub</title>
+    <meta
+      name="description"
+      content="Every event and photo of one year of Dhaka Polytechnic Institute Rover Scout Group."
+    />
+    <link rel="stylesheet" href="style/main.css" />
+    <link rel="stylesheet" href="style/CssComponent/header.css" />
+    <link rel="stylesheet" href="style/CssComponent/footer.css" />
+    <link rel="stylesheet" href="style/activityPage/activity.css" />
+    <link rel="stylesheet" href="style/activityPage/activityFX.css" />
+    <link rel="stylesheet" href="style/activityYear/year.css" />
+    <link rel="stylesheet" href="style/activityPage/activityTheme.css" />
+  </head>
+  <body data-page="activities">
+    <header id="mainHeader"></header>
+
+    <main class="activity-page" id="yearPage">
+      <section class="actHero yrHero" id="top">
+        <div class="actHeroText">
+          <p class="eyebrow">Year in review</p>
+          <h1 class="yrTitle">
+            <span class="yrNum">2026</span> <em>in one place.</em>
+          </h1>
+          <p class="lead" id="yrLead"></p>
+          <div class="heroBtns">
+            <a class="btn btnSolid" href="#events">See the events</a>
+            <a class="btn btnGhost" href="#gallery">Jump to gallery</a>
+          </div>
+          <div class="yrHop">
+            <a class="yrPrev" href="#" aria-label="Previous year"></a>
+            <a class="yrNext" href="#" aria-label="Next year"></a>
+          </div>
+        </div>
+        <div class="actHeroArt" aria-hidden="false"></div>
+        <ul class="actStats" aria-label="Year statistics"></ul>
+      </section>
+
+      <nav class="actNav" id="actNav" aria-label="Page sections">
+        <div class="actNavIn">
+          <a href="#months">Months</a>
+          <a href="#events">Events</a>
+          <a href="#gallery">Gallery</a>
+          <a href="#otherYears">Other years</a>
+        </div>
+      </nav>
+
+      <section class="sec" id="months">
+        <header class="secHead">
+          <p class="eyebrow">Month by month</p>
+          <h2>How the year unfolded</h2>
+          <p>
+            Taller bars mean more photos. Pick a month to jump to its events.
+          </p>
+        </header>
+        <div class="monRibbon" id="monRibbon"></div>
+        <div
+          class="seasonStrip"
+          id="yrSeasons"
+          aria-label="Bangladesh seasons"
+        ></div>
+      </section>
+
+      <section class="sec" id="events">
+        <header class="secHead">
+          <p class="eyebrow">Events</p>
+          <h2>Every event with photos</h2>
+          <p>Open an event to flip through its photos and videos.</p>
+        </header>
+        <div id="yrEvents"></div>
+      </section>
+
+      <section class="sec" id="gallery">
+        <header class="secHead">
+          <p class="eyebrow">Gallery</p>
+          <h2>All media of <span class="yrNum">2026</span></h2>
+          <p>Narrow it down with the filters.</p>
+        </header>
+        <div class="filters">
+          <div class="fRow">
+            <label class="sel"
+              ><span>Month</span
+              ><select aria-label="Filter by month"></select
+            ></label>
+            <label class="sel"
+              ><span>Subunit</span
+              ><select aria-label="Filter by subunit"></select
+            ></label>
+            <label class="sel"
+              ><span>Sort</span
+              ><select aria-label="Sort media"></select
+            ></label>
+          </div>
+          <div class="chips" role="radiogroup" aria-label="Event type"></div>
+          <div class="fState">
+            <span class="count"><b>0</b> items</span>
+            <span class="active"></span>
+            <button class="linkBtn" type="button">Clear all</button>
+          </div>
+        </div>
+        <div class="masonry"></div>
+        <div class="loadMore">
+          <button class="btn btnGhost" type="button">Load more</button>
+          <small></small>
+        </div>
+      </section>
+
+      <section class="sec" id="otherYears">
+        <header class="secHead">
+          <p class="eyebrow">More years</p>
+          <h2>Visit another year</h2>
+          <p>Each year keeps its own colours and scenery.</p>
+        </header>
+        <div class="yrPicker" id="yrPicker"></div>
+      </section>
+
+      <section class="sec secPrivacy" id="privacy">
+        <div class="privacy">
+          <span class="pIcon" aria-hidden="true">🛡</span>
+          <div>
+            <h3>Your photo, your say</h3>
+            <p>
+              If you appear in a photo or video and want it removed or untagged,
+              send a request and the admin team will review it. Photos of minors
+              are only shown with guardian consent.
+            </p>
+          </div>
+          <a class="btn btnGhost" href="activityGallary.html#privacy"
+            >Send a request</a
+          >
+        </div>
+      </section>
+    </main>
+
+    <footer id="mainFooter"></footer>
+    <script type="module" src="scripts/activityPage/year.js"></script>
+  </body>
+</html>

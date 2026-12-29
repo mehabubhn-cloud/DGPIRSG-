@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1200" width="800" height="1200" role="img" aria-label="Flood Relief Booth">
+<defs>
+<linearGradient id="g31257" x1="0" y1="0" x2="0.4" y2="1">
+<stop offset="0%" stop-color="#ffe3e8"/>
+<stop offset="68%" stop-color="#c94c67"/>
+<stop offset="100%" stop-color="#541a2b"/>
+</linearGradient>
+<linearGradient id="g31257b" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0%" stop-color="rgba(0,0,0,0)"/>
+<stop offset="100%" stop-color="rgba(0,0,0,0.58)"/>
+</linearGradient>
+</defs>
+<rect width="800" height="1200" fill="url(#g31257)"/>
+<circle cx="172.8" cy="253.2" r="80.0" fill="#fff5f7" opacity="0.65"/><circle cx="172.8" cy="253.2" r="128.0" fill="#fff5f7" opacity="0.18"/><rect x="0" y="762.0417804941535" width="800" height="477.9582195058465" fill="#541a2b" opacity="0.88"/><rect x="328" y="392" width="144" height="48" rx="16" fill="none" stroke="#fff5f7" stroke-width="17.599999999999998"/><rect x="224" y="432" width="352" height="272" rx="32" fill="#fff5f7" opacity="0.95"/><rect x="364" y="486.4" width="72" height="163.2" rx="9.6" fill="#e63946"/><rect x="318.4" y="532" width="163.2" height="72" rx="9.6" fill="#e63946"/><path d="M64 730.0417804941535 H256 L304 674.0417804941535 L360 770.0417804941535 L416 706.0417804941535 H736" fill="none" stroke="#ffffff" stroke-width="9.6" opacity="0.75"/>
+<rect x="0" y="864" width="800" height="336" fill="url(#g31257b)"/>
+<text x="36" y="78" font-family="system-ui,-apple-system,sans-serif" font-size="20" font-weight="700" letter-spacing="2" fill="#401220" opacity="0.62">DEMO ILLUSTRATION</text>
+<text x="36" y="1116" font-family="system-ui,-apple-system,sans-serif" font-size="30" font-weight="700" fill="#ffffff">Flood Relief Booth</text>
+<text x="36" y="1141" font-family="system-ui,-apple-system,sans-serif" font-size="20" fill="rgba(255,255,255,0.82)">25 November 2026 · DPI Main Gate Booth</text>
+</svg>

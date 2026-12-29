@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1080" width="1080" height="1080" role="img" aria-label="Peace Day">
+<defs>
+<linearGradient id="g13567" x1="0" y1="0" x2="0.4" y2="1">
+<stop offset="0%" stop-color="#d7e8fb"/>
+<stop offset="68%" stop-color="#4f86c6"/>
+<stop offset="100%" stop-color="#1d3557"/>
+</linearGradient>
+<linearGradient id="g13567b" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0%" stop-color="rgba(0,0,0,0)"/>
+<stop offset="100%" stop-color="rgba(0,0,0,0.58)"/>
+</linearGradient>
+</defs>
+<rect width="1080" height="1080" fill="url(#g13567)"/>
+<circle cx="640.3" cy="212.6" r="108.0" fill="#f4f9ff" opacity="0.65"/><circle cx="640.3" cy="212.6" r="172.8" fill="#f4f9ff" opacity="0.18"/><path d="M0 686.0643052048981 Q540 556.4643052048981 1080 686.0643052048981 V1080 H0 Z" fill="#1d3557" opacity="0.9"/><circle cx="226.8" cy="524.0643052048981" r="45.36" fill="#f4f9ff" opacity="0.72"/><rect x="174.96" y="572.664305204898" width="103.68" height="118.8" rx="32.4" fill="#4f86c6" opacity="0.88"/><circle cx="383.4" cy="524.0643052048981" r="45.36" fill="#f4f9ff" opacity="0.72"/><rect x="331.55999999999995" y="572.664305204898" width="103.68" height="118.8" rx="32.4" fill="#4f86c6" opacity="0.88"/><circle cx="540" cy="524.0643052048981" r="45.36" fill="#f4f9ff" opacity="0.72"/><rect x="488.15999999999997" y="572.664305204898" width="103.68" height="118.8" rx="32.4" fill="#4f86c6" opacity="0.88"/><circle cx="696.6" cy="524.0643052048981" r="45.36" fill="#f4f9ff" opacity="0.72"/><rect x="644.76" y="572.664305204898" width="103.68" height="118.8" rx="32.4" fill="#4f86c6" opacity="0.88"/><circle cx="853.2" cy="524.0643052048981" r="45.36" fill="#f4f9ff" opacity="0.72"/><rect x="801.36" y="572.664305204898" width="103.68" height="118.8" rx="32.4" fill="#4f86c6" opacity="0.88"/><circle cx="259.2" cy="632.0643052048981" r="47.519999999999996" fill="#f4f9ff"/><rect x="205.2" y="683.904305204898" width="108" height="129.6" rx="32.4" fill="#f4f9ff" opacity="0.94"/><polygon points="232.2,686.0643052048981 286.2,686.0643052048981 259.2,745.4643052048981" fill="#f4d35e"/><circle cx="399.6" cy="632.0643052048981" r="47.519999999999996" fill="#f4f9ff"/><rect x="345.6" y="683.904305204898" width="108" height="129.6" rx="32.4" fill="#f4f9ff" opacity="0.94"/><polygon points="372.6,686.0643052048981 426.6,686.0643052048981 399.6,745.4643052048981" fill="#f4d35e"/><circle cx="540" cy="632.0643052048981" r="47.519999999999996" fill="#f4f9ff"/><rect x="486" y="683.904305204898" width="108" height="129.6" rx="32.4" fill="#f4f9ff" opacity="0.94"/><polygon points="513,686.0643052048981 567,686.0643052048981 540,745.4643052048981" fill="#f4d35e"/><circle cx="680.4" cy="632.0643052048981" r="47.519999999999996" fill="#f4f9ff"/><rect x="626.4" y="683.904305204898" width="108" height="129.6" rx="32.4" fill="#f4f9ff" opacity="0.94"/><polygon points="653.4,686.0643052048981 707.4,686.0643052048981 680.4,745.4643052048981" fill="#f4d35e"/><circle cx="820.8" cy="632.0643052048981" r="47.519999999999996" fill="#f4f9ff"/><rect x="766.8" y="683.904305204898" width="108" height="129.6" rx="32.4" fill="#f4f9ff" opacity="0.94"/><polygon points="793.8,686.0643052048981 847.8,686.0643052048981 820.8,745.4643052048981" fill="#f4d35e"/>
+<rect x="0" y="778" width="1080" height="302" fill="url(#g13567b)"/>
+<text x="49" y="75" font-family="system-ui,-apple-system,sans-serif" font-size="27" font-weight="700" letter-spacing="2" fill="#102542" opacity="0.62">DEMO ILLUSTRATION</text>
+<text x="49" y="997" font-family="system-ui,-apple-system,sans-serif" font-size="41" font-weight="700" fill="#ffffff">Peace Day</text>
+<text x="49" y="1030" font-family="system-ui,-apple-system,sans-serif" font-size="27" fill="rgba(255,255,255,0.82)">21 September 2025 · DPI Academic Courtyard</text>
+</svg>

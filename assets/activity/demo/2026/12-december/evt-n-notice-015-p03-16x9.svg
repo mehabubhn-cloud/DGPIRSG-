@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" role="img" aria-label="Green Mapping Walk">
+<defs>
+<linearGradient id="g5566" x1="0" y1="0" x2="0.4" y2="1">
+<stop offset="0%" stop-color="#e9f0e1"/>
+<stop offset="68%" stop-color="#709775"/>
+<stop offset="100%" stop-color="#2b4230"/>
+</linearGradient>
+<linearGradient id="g5566b" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0%" stop-color="rgba(0,0,0,0)"/>
+<stop offset="100%" stop-color="rgba(0,0,0,0.58)"/>
+</linearGradient>
+</defs>
+<rect width="1280" height="720" fill="url(#g5566)"/>
+<circle cx="325.5" cy="227.0" r="72.0" fill="#f8fbf4" opacity="0.65"/><circle cx="325.5" cy="227.0" r="115.2" fill="#f8fbf4" opacity="0.18"/><path d="M0 474.99193493127825 Q448 402.99193493127825 870.4000000000001 474.99193493127825 T1280 424.5919349312782 V720 H0 Z" fill="#2b4230"/><ellipse cx="460" cy="482.19193493127824" rx="48.96" ry="15.299999999999999" fill="#d4a373" opacity="0.45"/><rect x="452.656" y="352.5919349312783" width="14.688" height="128.51999999999998" rx="5.76" fill="#6c4a32"/><circle cx="460" cy="334.23193493127826" r="58.14" fill="#709775"/><circle cx="432.46" cy="364.8319349312783" r="39.78" fill="#52b788" opacity="0.9"/><circle cx="489.376" cy="358.7119349312783" r="36.72" fill="#f8fbf4" opacity="0.3"/><ellipse cx="640" cy="482.19193493127824" rx="66.24" ry="20.7" fill="#d4a373" opacity="0.45"/><rect x="630.064" y="309.39193493127823" width="19.872" height="173.87999999999997" rx="5.76" fill="#6c4a32"/><circle cx="640" cy="284.5519349312783" r="78.66" fill="#709775"/><circle cx="602.74" cy="325.9519349312783" r="53.82" fill="#52b788" opacity="0.9"/><circle cx="679.744" cy="317.67193493127826" r="49.67999999999999" fill="#f8fbf4" opacity="0.3"/><ellipse cx="827.2" cy="482.19193493127824" rx="51.84" ry="16.2" fill="#d4a373" opacity="0.45"/><rect x="819.4240000000001" y="345.39193493127823" width="15.552000000000001" height="136.07999999999998" rx="5.76" fill="#6c4a32"/><circle cx="827.2" cy="325.9519349312783" r="61.56000000000001" fill="#709775"/><circle cx="798.0400000000001" cy="358.35193493127827" r="42.120000000000005" fill="#52b788" opacity="0.9"/><circle cx="858.3040000000001" cy="351.87193493127825" r="38.879999999999995" fill="#f8fbf4" opacity="0.3"/>
+<rect x="0" y="518" width="1280" height="202" fill="url(#g5566b)"/>
+<text x="58" y="51" font-family="system-ui,-apple-system,sans-serif" font-size="18" font-weight="700" letter-spacing="2" fill="#1f3023" opacity="0.62">DEMO ILLUSTRATION</text>
+<text x="58" y="664" font-family="system-ui,-apple-system,sans-serif" font-size="27" font-weight="700" fill="#ffffff">Green Mapping Walk</text>
+<text x="58" y="686" font-family="system-ui,-apple-system,sans-serif" font-size="18" fill="rgba(255,255,255,0.82)">6 December 2026 · DPI Botanical &amp; South Lawn</text>
+</svg>

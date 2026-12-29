@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1200" width="800" height="1200" role="img" aria-label="Night Camp">
+<defs>
+<linearGradient id="g89318" x1="0" y1="0" x2="0.4" y2="1">
+<stop offset="0%" stop-color="#d8f3dc"/>
+<stop offset="68%" stop-color="#52b788"/>
+<stop offset="100%" stop-color="#1b4332"/>
+</linearGradient>
+<linearGradient id="g89318b" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0%" stop-color="rgba(0,0,0,0)"/>
+<stop offset="100%" stop-color="rgba(0,0,0,0.58)"/>
+</linearGradient>
+</defs>
+<rect width="800" height="1200" fill="url(#g89318)"/>
+<circle cx="322.0" cy="344.8" r="80.0" fill="#fefae0" opacity="0.65"/><circle cx="322.0" cy="344.8" r="128.0" fill="#fefae0" opacity="0.18"/><path d="M0 762.3260747715831 Q400 666.3260747715831 800 762.3260747715831 V1200 H0 Z" fill="#1b4332" opacity="0.9"/><circle cx="168.00000000000003" cy="642.3260747715831" r="33.6" fill="#fefae0" opacity="0.72"/><rect x="129.60000000000002" y="678.3260747715831" width="76.8" height="88" rx="24" fill="#52b788" opacity="0.88"/><circle cx="284" cy="642.3260747715831" r="33.6" fill="#fefae0" opacity="0.72"/><rect x="245.6" y="678.3260747715831" width="76.8" height="88" rx="24" fill="#52b788" opacity="0.88"/><circle cx="400" cy="642.3260747715831" r="33.6" fill="#fefae0" opacity="0.72"/><rect x="361.6" y="678.3260747715831" width="76.8" height="88" rx="24" fill="#52b788" opacity="0.88"/><circle cx="516" cy="642.3260747715831" r="33.6" fill="#fefae0" opacity="0.72"/><rect x="477.6" y="678.3260747715831" width="76.8" height="88" rx="24" fill="#52b788" opacity="0.88"/><circle cx="632" cy="642.3260747715831" r="33.6" fill="#fefae0" opacity="0.72"/><rect x="593.6" y="678.3260747715831" width="76.8" height="88" rx="24" fill="#52b788" opacity="0.88"/><circle cx="192" cy="722.3260747715831" r="35.199999999999996" fill="#fefae0"/><rect x="152" y="760.7260747715831" width="80" height="96" rx="24" fill="#fefae0" opacity="0.94"/><polygon points="172,762.3260747715831 212,762.3260747715831 192,806.3260747715831" fill="#f4a261"/><circle cx="296" cy="722.3260747715831" r="35.199999999999996" fill="#fefae0"/><rect x="256" y="760.7260747715831" width="80" height="96" rx="24" fill="#fefae0" opacity="0.94"/><polygon points="276,762.3260747715831 316,762.3260747715831 296,806.3260747715831" fill="#f4a261"/><circle cx="400" cy="722.3260747715831" r="35.199999999999996" fill="#fefae0"/><rect x="360" y="760.7260747715831" width="80" height="96" rx="24" fill="#fefae0" opacity="0.94"/><polygon points="380,762.3260747715831 420,762.3260747715831 400,806.3260747715831" fill="#f4a261"/><circle cx="504" cy="722.3260747715831" r="35.199999999999996" fill="#fefae0"/><rect x="464" y="760.7260747715831" width="80" height="96" rx="24" fill="#fefae0" opacity="0.94"/><polygon points="484,762.3260747715831 524,762.3260747715831 504,806.3260747715831" fill="#f4a261"/><circle cx="608" cy="722.3260747715831" r="35.199999999999996" fill="#fefae0"/><rect x="568" y="760.7260747715831" width="80" height="96" rx="24" fill="#fefae0" opacity="0.94"/><polygon points="588,762.3260747715831 628,762.3260747715831 608,806.3260747715831" fill="#f4a261"/>
+<rect x="0" y="864" width="800" height="336" fill="url(#g89318b)"/>
+<text x="36" y="78" font-family="system-ui,-apple-system,sans-serif" font-size="20" font-weight="700" letter-spacing="2" fill="#132a13" opacity="0.62">DEMO ILLUSTRATION</text>
+<text x="36" y="1116" font-family="system-ui,-apple-system,sans-serif" font-size="30" font-weight="700" fill="#ffffff">Night Camp</text>
+<text x="36" y="1141" font-family="system-ui,-apple-system,sans-serif" font-size="20" fill="rgba(255,255,255,0.82)">11 November 2022 · Mouchak Training Grounds (Demo)</text>
+</svg>

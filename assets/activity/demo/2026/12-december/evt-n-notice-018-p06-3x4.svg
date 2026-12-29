@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1200" width="900" height="1200" role="img" aria-label="Compass Navigation">
+<defs>
+<linearGradient id="g85149" x1="0" y1="0" x2="0.4" y2="1">
+<stop offset="0%" stop-color="#d7e8fb"/>
+<stop offset="68%" stop-color="#4f86c6"/>
+<stop offset="100%" stop-color="#1d3557"/>
+</linearGradient>
+<linearGradient id="g85149b" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0%" stop-color="rgba(0,0,0,0)"/>
+<stop offset="100%" stop-color="rgba(0,0,0,0.58)"/>
+</linearGradient>
+</defs>
+<rect width="900" height="1200" fill="url(#g85149)"/>
+<circle cx="273.1" cy="248.0" r="90.0" fill="#f4f9ff" opacity="0.65"/><circle cx="273.1" cy="248.0" r="144.0" fill="#f4f9ff" opacity="0.18"/><path d="M0 753.1050594449043 L198 555.1050594449043 L432 717.1050594449043 L648 519.1050594449043 L900 699.1050594449043 V1200 H0 Z" fill="#4f86c6" opacity="0.65"/><path d="M0 834.1050594449043 Q360 717.1050594449043 900 843.1050594449043 V1200 H0 Z" fill="#1d3557"/><path d="M396 789.1050594449043 Q558 897.1050594449043 324 1023.1050594449043 T504.00000000000006 1200" fill="none" stroke="#f4d35e" stroke-width="40.5" stroke-linecap="round" opacity="0.78"/><circle cx="396" cy="735.1050594449043" r="23.4" fill="#f4f9ff"/><rect x="376.2" y="762.1050594449043" width="39.599999999999994" height="76.5" rx="13.5" fill="#f4f9ff"/><line x1="427.5" y1="753.1050594449043" x2="445.5" y2="861.1050594449043" stroke="#f4f9ff" stroke-width="7.2"/><circle cx="495" cy="735.1050594449043" r="23.4" fill="#f4f9ff"/><rect x="475.2" y="762.1050594449043" width="39.599999999999994" height="76.5" rx="13.5" fill="#f4f9ff"/><line x1="526.5" y1="753.1050594449043" x2="544.5" y2="861.1050594449043" stroke="#f4f9ff" stroke-width="7.2"/>
+<rect x="0" y="864" width="900" height="336" fill="url(#g85149b)"/>
+<text x="41" y="80" font-family="system-ui,-apple-system,sans-serif" font-size="23" font-weight="700" letter-spacing="2" fill="#102542" opacity="0.62">DEMO ILLUSTRATION</text>
+<text x="41" y="1113" font-family="system-ui,-apple-system,sans-serif" font-size="34" font-weight="700" fill="#ffffff">Compass Navigation</text>
+<text x="41" y="1142" font-family="system-ui,-apple-system,sans-serif" font-size="23" fill="rgba(255,255,255,0.82)">13 December 2026 · Ramna Park Perimeter Trail</text>
+</svg>

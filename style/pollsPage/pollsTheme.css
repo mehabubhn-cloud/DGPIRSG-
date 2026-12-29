@@ -1,0 +1,518 @@
+/* Polls and suggestions — the campfire scene and motion (all off with .pg-plain) */
+#mainHeader {
+  position: relative;
+  z-index: 50;
+}
+#mainHeader .site-header {
+  position: relative;
+}
+#footer {
+  position: relative;
+  z-index: 1;
+}
+
+.pgWorld {
+  --s: 0;
+  --grow: 1;
+  --far: #8fc4a0;
+  --near: #4f9a5f;
+  --leaf: #2c6e45;
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  overflow: hidden;
+  pointer-events: none;
+}
+:root[data-theme="dark"] .pgWorld {
+  --far: #1c3350;
+  --near: #112a2c;
+  --leaf: #0a1d1f;
+}
+.pgWorld i {
+  display: block;
+  font-style: normal;
+}
+.pgWorld svg {
+  display: block;
+  position: absolute;
+  max-width: none;
+  overflow: visible;
+}
+.sky {
+  position: absolute;
+  inset: 0;
+  transition: opacity 0.9s;
+}
+.sky.day {
+  background: linear-gradient(#7cc4ee, #c9e9f7 50%, #ffedc4);
+}
+.sky.night {
+  background: linear-gradient(#070b22, #17204c 55%, #3a3566);
+  opacity: 0;
+}
+:root[data-theme="dark"] .sky.night {
+  opacity: 1;
+}
+.stars {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+}
+:root[data-theme="dark"] .stars {
+  opacity: 1;
+}
+.stars i {
+  position: absolute;
+  left: var(--x);
+  top: var(--y);
+  width: 2px;
+  height: 2px;
+  border-radius: 50%;
+  background: #fff;
+  animation: pgTwinkle 3s var(--d) ease-in-out infinite;
+}
+@keyframes pgTwinkle {
+  50% {
+    opacity: 0.2;
+  }
+}
+.orb {
+  position: absolute;
+  top: 15%;
+  left: 8%;
+  width: 76px;
+  height: 76px;
+  border-radius: 50%;
+  translate: 0 calc(var(--s) * 120px);
+  background: #ffd54a;
+  box-shadow: 0 0 50px 20px rgba(255, 205, 80, 0.5);
+}
+:root[data-theme="dark"] .orb {
+  background:
+    radial-gradient(circle at 66% 34%, #bcc6e2 0 8px, transparent 9px), #eef2ff;
+  box-shadow: 0 0 36px 12px rgba(190, 205, 255, 0.35);
+}
+.cloud {
+  position: absolute;
+  width: 170px;
+  height: 44px;
+  border-radius: 40px;
+  background: rgba(255, 255, 255, 0.85);
+  animation: pgDrift 30s ease-in-out infinite alternate;
+}
+.cloud::before {
+  content: "";
+  position: absolute;
+  left: 34px;
+  bottom: 18px;
+  width: 76px;
+  height: 56px;
+  border-radius: 50%;
+  background: inherit;
+}
+.c1 {
+  top: 22%;
+  left: 62%;
+}
+.c2 {
+  top: 40%;
+  left: 4%;
+  scale: 0.7;
+  animation-delay: -12s;
+}
+:root[data-theme="dark"] .cloud {
+  display: none;
+}
+@keyframes pgDrift {
+  to {
+    transform: translateX(110px);
+  }
+}
+
+.hills {
+  left: -2%;
+  width: 104%;
+  bottom: 0;
+}
+.hills.far {
+  height: 38%;
+  fill: var(--far);
+  translate: 0 calc(var(--s) * 40px);
+}
+.hills.near {
+  height: 25%;
+  fill: var(--near);
+  translate: 0 calc(var(--s) * 16px);
+}
+.pine {
+  width: 70px;
+  height: 128px;
+  bottom: 7%;
+  transform-origin: 50% 100%;
+  animation: pgSway 6s ease-in-out infinite alternate;
+}
+.pine .leaf {
+  fill: var(--leaf);
+}
+.pine .trunk {
+  fill: #5a3b26;
+}
+.p1 {
+  left: 1%;
+  width: 96px;
+  height: 176px;
+}
+.p2 {
+  left: 8%;
+  bottom: 10%;
+  animation-delay: -2s;
+}
+.p3 {
+  right: 1%;
+  width: 104px;
+  height: 192px;
+  animation-delay: -1s;
+}
+.p4 {
+  right: 9%;
+  bottom: 11%;
+  animation-delay: -3s;
+}
+@keyframes pgSway {
+  from {
+    transform: rotate(-1.5deg);
+  }
+  to {
+    transform: rotate(1.5deg);
+  }
+}
+
+.meet {
+  position: absolute;
+  left: 50%;
+  bottom: 10px;
+  width: 420px;
+  height: 130px;
+  translate: -50% 0;
+}
+.sitter {
+  bottom: 8px;
+  width: 56px;
+  height: 74px;
+}
+.sitter .skin {
+  fill: #c98e62;
+}
+.sitter .hat {
+  fill: #6d4b26;
+}
+.sitter .leg {
+  fill: none;
+  stroke: #2b3a4a;
+  stroke-width: 7;
+  stroke-linejoin: round;
+  stroke-linecap: round;
+}
+.sitter.a {
+  left: 30px;
+}
+.sitter.b {
+  left: 100px;
+  bottom: 26px;
+  scale: 0.86;
+}
+.sitter.c {
+  left: 264px;
+  bottom: 26px;
+  scale: -0.86 0.86;
+}
+.sitter.d {
+  left: 334px;
+  scale: -1 1;
+}
+.fire {
+  position: absolute;
+  left: 165px;
+  bottom: 0;
+  width: 90px;
+  height: 90px;
+  scale: var(--grow);
+  transform-origin: 50% 100%;
+  transition: scale 0.6s;
+}
+.fire svg {
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+.fire .log {
+  stroke: #6b4127;
+  stroke-width: 8;
+  stroke-linecap: round;
+  fill: none;
+}
+.fire .f1 {
+  fill: #ff8a2a;
+}
+.fire .f2 {
+  fill: #ffd95c;
+}
+.fire .flames {
+  transform-origin: 40px 68px;
+  animation: pgFlicker 0.6s ease-in-out infinite alternate;
+}
+.fire .glow {
+  position: absolute;
+  inset: -110%;
+  border-radius: 50%;
+  background: radial-gradient(
+    closest-side,
+    rgba(255, 170, 70, 0.6),
+    transparent
+  );
+}
+@keyframes pgFlicker {
+  to {
+    transform: scale(0.9, 1.12) skewX(3deg);
+  }
+}
+/* no fire in daylight */
+:root:not([data-theme="dark"]) .fire .flames,
+:root:not([data-theme="dark"]) .fire .glow {
+  display: none;
+}
+.box {
+  right: 17%;
+  bottom: 3%;
+  width: 90px;
+  height: 74px;
+}
+.box .side {
+  fill: #b57b45;
+}
+.box .lid {
+  fill: #8d5c31;
+}
+.box .slot {
+  stroke: #2c1a0d;
+  stroke-width: 5;
+  stroke-linecap: round;
+}
+.box .mark {
+  stroke: #ffe6b0;
+  stroke-width: 6;
+}
+:root[data-theme="dark"] .box {
+  display: none;
+}
+.pgWorld.hit .fire svg,
+.pgWorld.hit .box {
+  animation: pgHit 0.5s ease-out;
+}
+@keyframes pgHit {
+  40% {
+    transform: scale(1.22);
+  }
+}
+
+.pgEmber,
+.pgPaper {
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 30;
+  pointer-events: none;
+  margin: -8px 0 0 -8px;
+}
+.pgEmber {
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  background: #ffd05a;
+  box-shadow: 0 0 18px 9px rgba(255, 130, 40, 0.75);
+}
+.pgPaper {
+  width: 22px;
+  height: 28px;
+  margin: -14px 0 0 -11px;
+  border-radius: 3px;
+  background: repeating-linear-gradient(#fff 0 6px, #9fb4c8 6px 8px);
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+}
+
+/* suggestions sit on a wooden notice board */
+.pgBoard {
+  padding: clamp(0.7rem, 2.4vw, 1.4rem);
+  border-radius: 22px;
+  border: 10px solid #6d4524;
+  background:
+    repeating-linear-gradient(
+      92deg,
+      rgba(255, 255, 255, 0.05) 0 3px,
+      transparent 3px 22px
+    ),
+    #a9774a;
+  box-shadow: 0 20px 44px rgba(20, 10, 0, 0.3);
+}
+:root[data-theme="dark"] .pgBoard {
+  border-color: #35220f;
+  background-color: #4d331d;
+}
+.pgIdea .pgCard {
+  position: relative;
+  margin-top: 8px;
+}
+.pgIdea .pgCard::before {
+  content: "";
+  position: absolute;
+  top: -9px;
+  left: calc(50% - 9px);
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  background: radial-gradient(circle at 35% 35%, #ff9a8a, #c22f22 70%);
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.35);
+}
+
+/* cards: 3D tilt and entrance */
+article.pgCard,
+form.pgCard {
+  transform: perspective(900px) rotateX(var(--rx, 0deg))
+    rotateY(var(--ry, 0deg));
+  transition:
+    transform 0.15s ease-out,
+    box-shadow 0.25s;
+}
+article.pgCard:hover {
+  box-shadow: 0 18px 34px rgba(8, 25, 35, 0.22);
+}
+.pgCard.voted {
+  animation: pgVoted 0.6s ease-out;
+}
+@keyframes pgVoted {
+  35% {
+    scale: 1.035;
+  }
+}
+.pgUp.pop {
+  animation: pgPop 0.45s ease-out;
+}
+@keyframes pgPop {
+  40% {
+    transform: translateY(-7px) scale(1.15);
+  }
+}
+.pgIdea.fresh .pgCard {
+  animation: pgPin 0.8s var(--ease-out);
+}
+@keyframes pgPin {
+  from {
+    opacity: 0;
+    transform: translateY(-60px) rotate(-7deg) scale(1.1);
+  }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .pgReveal {
+    opacity: 0;
+    translate: 0 42px;
+    scale: 0.95;
+    transition:
+      opacity 0.55s calc(var(--i, 0) * 70ms),
+      translate 0.7s calc(var(--i, 0) * 70ms) var(--ease-out),
+      scale 0.7s calc(var(--i, 0) * 70ms) var(--ease-out);
+  }
+  .pgReveal.in {
+    opacity: 1;
+    translate: none;
+    scale: none;
+  }
+  .pgHero > * {
+    animation: pgRise 0.8s var(--ease-out) both;
+  }
+  .pgHero h1 {
+    animation-delay: 0.08s;
+  }
+  .pgHero .pgLead {
+    animation-delay: 0.16s;
+  }
+  .pgHero .pgWho {
+    animation-delay: 0.24s;
+  }
+}
+@keyframes pgRise {
+  from {
+    opacity: 0;
+    translate: 0 22px;
+  }
+}
+
+@media (max-width: 860px) {
+  .orb {
+    width: 50px;
+    height: 50px;
+    top: calc(var(--header-h) + 8px);
+    left: 5%;
+  }
+  .meet {
+    transform: scale(0.72);
+    transform-origin: 50% 100%;
+  }
+  .box {
+    right: 3%;
+    bottom: 100px;
+    scale: 0.7;
+  }
+  .p2,
+  .p4 {
+    display: none;
+  }
+  .p1,
+  .p3 {
+    width: 58px;
+    height: 106px;
+  }
+}
+
+/* theme switched off: a standard page */
+.pg-plain .pgWorld {
+  display: none;
+}
+.pg-plain .pgBoard.pgBoard {
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: none;
+  box-shadow: none;
+}
+.pg-plain .pgIdea .pgCard {
+  margin-top: 0;
+}
+.pg-plain .pgIdea .pgCard::before {
+  display: none;
+}
+.pg-plain :is(.pgReveal, .pgHero > *, .pgCard, .pgCard:hover, .pgUp) {
+  opacity: 1;
+  translate: none;
+  scale: none;
+  transform: none;
+  animation: none;
+  transition: none;
+}
+.pg-plain .pgCard:hover {
+  box-shadow: var(--shadow-sm);
+}
+@media (prefers-reduced-motion: reduce) {
+  .pgWorld *,
+  article.pgCard,
+  form.pgCard,
+  .pgCard.voted,
+  .pgUp.pop,
+  .pgIdea.fresh .pgCard {
+    animation: none !important;
+    transition: none !important;
+  }
+  article.pgCard,
+  form.pgCard {
+    transform: none;
+  }
+}

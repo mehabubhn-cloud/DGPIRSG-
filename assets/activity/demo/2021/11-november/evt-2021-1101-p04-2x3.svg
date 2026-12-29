@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1200" width="800" height="1200" role="img" aria-label="Camp Preparation">
+<defs>
+<linearGradient id="g84665" x1="0" y1="0" x2="0.4" y2="1">
+<stop offset="0%" stop-color="#fae1dd"/>
+<stop offset="68%" stop-color="#d06a52"/>
+<stop offset="100%" stop-color="#5c261b"/>
+</linearGradient>
+<linearGradient id="g84665b" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0%" stop-color="rgba(0,0,0,0)"/>
+<stop offset="100%" stop-color="rgba(0,0,0,0.58)"/>
+</linearGradient>
+</defs>
+<rect width="800" height="1200" fill="url(#g84665)"/>
+<circle cx="375.6" cy="299.8" r="80.0" fill="#fff7f5" opacity="0.65"/><circle cx="375.6" cy="299.8" r="128.0" fill="#fff7f5" opacity="0.18"/><rect x="0" y="782.7419589087367" width="800" height="441.2580410912633" fill="#5c261b" opacity="0.9"/><line x1="288" y1="264" x2="160" y2="854.7419589087367" stroke="#8d6e63" stroke-width="19.2" stroke-linecap="round"/><line x1="288" y1="264" x2="416" y2="854.7419589087367" stroke="#a1887f" stroke-width="19.2" stroke-linecap="round"/><line x1="288" y1="264" x2="296" y2="878.7419589087367" stroke="#6d4c41" stroke-width="17.599999999999998" stroke-linecap="round"/><circle cx="288" cy="280" r="32" fill="none" stroke="#ffd166" stroke-width="14.399999999999999"/><circle cx="524" cy="528" r="64" fill="none" stroke="#fff7f5" stroke-width="17.599999999999998"/><circle cx="628" cy="528" r="64" fill="none" stroke="#ffd166" stroke-width="17.599999999999998"/>
+<rect x="0" y="864" width="800" height="336" fill="url(#g84665b)"/>
+<text x="36" y="78" font-family="system-ui,-apple-system,sans-serif" font-size="20" font-weight="700" letter-spacing="2" fill="#3d1810" opacity="0.62">DEMO ILLUSTRATION</text>
+<text x="36" y="1116" font-family="system-ui,-apple-system,sans-serif" font-size="30" font-weight="700" fill="#ffffff">Camp Preparation</text>
+<text x="36" y="1141" font-family="system-ui,-apple-system,sans-serif" font-size="20" fill="rgba(255,255,255,0.82)">3 November 2021 · DPI North Practice Field</text>
+</svg>

@@ -1,0 +1,419 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Log in or Sign up | DGPIRS Rover Hub</title>
+    <link rel="stylesheet" href="../../style/main.css" />
+    <link rel="stylesheet" href="../../style/CssComponent/header.css" />
+    <link rel="stylesheet" href="../../style/CssComponent/footer.css" />
+    <link rel="stylesheet" href="../../style/authPage/auth.css" />
+    <link rel="stylesheet" href="../../style/authPage/authTheme.css" />
+  </head>
+  <body data-page="auth">
+    <header id="mainHeader"></header>
+
+    <main id="authPage">
+      <div class="auCard" data-view="login">
+        <div class="auTabs" role="tablist" aria-label="Log in or sign up">
+          <button
+            type="button"
+            role="tab"
+            id="tab-login"
+            data-go="login"
+            aria-controls="pane-login"
+            aria-selected="true"
+          >
+            Log in
+          </button>
+          <button
+            type="button"
+            role="tab"
+            id="tab-register"
+            data-go="register"
+            aria-controls="pane-register"
+            aria-selected="false"
+          >
+            Sign up
+          </button>
+        </div>
+
+        <!-- ================= LOG IN ================= -->
+        <section
+          class="auPane auPane--login"
+          id="pane-login"
+          role="tabpanel"
+          aria-labelledby="tab-login"
+        >
+          <div class="auStage" data-stage="login">
+            <h1>Welcome back</h1>
+            <p class="auSub">Log in to your rover account.</p>
+            <form id="loginForm" novalidate>
+              <label class="auField">
+                <span>Email, phone or BS ID</span>
+                <input name="id" autocomplete="username" required />
+                <small class="auErr"></small>
+              </label>
+              <label class="auField">
+                <span>Password</span>
+                <span class="auPass">
+                  <input
+                    name="password"
+                    type="password"
+                    autocomplete="current-password"
+                    required
+                  />
+                  <button
+                    type="button"
+                    data-eye
+                    aria-label="Show password"
+                    aria-pressed="false"
+                  >
+                    Show
+                  </button>
+                </span>
+                <small class="auErr"></small>
+              </label>
+              <button
+                type="button"
+                class="auLink auForgot"
+                data-stage-go="forgot"
+              >
+                Forgot password?
+              </button>
+              <button type="submit" class="auBtn">Log in</button>
+            </form>
+            <div class="auDemo">
+              <p>Demo only: nothing is checked or saved. Or enter as</p>
+              <div>
+                <button type="button" data-demo="rover">Rover</button>
+                <button type="button" data-demo="council">Crew Council</button>
+                <button type="button" data-demo="alumni">Alumni</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="auStage" data-stage="forgot" hidden>
+            <h1>Forgot password</h1>
+            <p class="auSub">
+              Enter the email or phone number on your account.
+            </p>
+            <form id="forgotForm" novalidate>
+              <label class="auField">
+                <span>Email or phone</span>
+                <input name="id" autocomplete="username" required />
+                <small class="auErr"></small>
+              </label>
+              <button type="submit" class="auBtn">Send reset link</button>
+              <p class="auNote" id="forgotNote" role="status"></p>
+              <button type="button" class="auLink" data-stage-go="login">
+                &larr; Back to log in
+              </button>
+            </form>
+          </div>
+
+          <div class="auStage auDone" data-stage="signed" hidden>
+            <svg viewBox="0 0 80 80" aria-hidden="true">
+              <circle cx="40" cy="40" r="36" />
+              <path d="m24 42 11 11 22-25" />
+            </svg>
+            <h1 id="signedTitle">You're in</h1>
+            <p class="auSub" id="signedText"></p>
+            <a
+              class="auBtn"
+              href="../../HTML/privetProfilePage/privetProfile.html"
+              >Go to my profile</a
+            >
+            <button type="button" class="auLink" id="logoutHere">
+              Log out
+            </button>
+          </div>
+        </section>
+
+        <!-- ================= SIGN UP ================= -->
+        <section
+          class="auPane auPane--register"
+          id="pane-register"
+          role="tabpanel"
+          aria-labelledby="tab-register"
+        >
+          <div class="auStage" data-stage="form">
+            <h1>Join the trail</h1>
+            <p class="auSub">For current and former DPI students.</p>
+
+            <ol class="auSteps" id="auSteps">
+              <li>
+                <button type="button" data-step="0">
+                  <i></i><span>You</span>
+                </button>
+              </li>
+              <li>
+                <button type="button" data-step="1">
+                  <i></i><span>Institute</span>
+                </button>
+              </li>
+              <li>
+                <button type="button" data-step="2">
+                  <i></i><span>Account</span>
+                </button>
+              </li>
+              <li class="auWalker" aria-hidden="true"></li>
+            </ol>
+
+            <form id="regForm" novalidate>
+              <fieldset class="auGrid">
+                <legend class="auSr">About you</legend>
+                <label class="auField auWide">
+                  <span>Full name</span>
+                  <input name="name" autocomplete="name" required />
+                  <small class="auErr"></small>
+                </label>
+                <label class="auField auWide">
+                  <span>Email</span>
+                  <input
+                    name="email"
+                    type="email"
+                    autocomplete="email"
+                    required
+                  />
+                  <small class="auErr"></small>
+                </label>
+                <label class="auField">
+                  <span>Phone</span>
+                  <input
+                    name="phone"
+                    type="tel"
+                    inputmode="tel"
+                    autocomplete="tel"
+                    placeholder="01XXXXXXXXX"
+                    required
+                  />
+                  <small class="auErr"></small>
+                </label>
+                <label class="auField">
+                  <span>Gender</span>
+                  <select name="gender" required>
+                    <option value="">Choose</option>
+                    <option>Male</option>
+                    <option>Female</option>
+                    <option>Prefer not to say</option>
+                  </select>
+                  <small class="auErr"></small>
+                </label>
+              </fieldset>
+
+              <fieldset class="auGrid" hidden>
+                <legend class="auSr">Institute</legend>
+                <div class="auField auWide">
+                  <span>Are you an alumni of DPIRSG?</span>
+                  <span class="auSeg">
+                    <label
+                      ><input type="radio" name="alumni" value="no" checked /><b
+                        >No</b
+                      ></label
+                    >
+                    <label
+                      ><input type="radio" name="alumni" value="yes" /><b
+                        >Yes</b
+                      ></label
+                    >
+                  </span>
+                </div>
+                <div class="auField auWide">
+                  <span>At DPI you are a</span>
+                  <span class="auSeg">
+                    <label
+                      ><input
+                        type="radio"
+                        name="status"
+                        value="current"
+                        checked
+                      /><b>Current student</b></label
+                    >
+                    <label
+                      ><input type="radio" name="status" value="former" /><b
+                        >Former student</b
+                      ></label
+                    >
+                  </span>
+                </div>
+                <label class="auField auWide">
+                  <span>Department</span>
+                  <select name="department" required>
+                    <option value="">Choose</option>
+                  </select>
+                  <small class="auErr"></small>
+                </label>
+                <label class="auField" data-when="current">
+                  <span>Semester</span>
+                  <select name="semester" required>
+                    <option value="">Choose</option>
+                  </select>
+                  <small class="auErr"></small>
+                </label>
+                <label class="auField" data-when="former" hidden>
+                  <span>Passing year</span>
+                  <select name="year" required>
+                    <option value="">Choose</option>
+                  </select>
+                  <small class="auErr"></small>
+                </label>
+                <label class="auField">
+                  <span>Shift</span>
+                  <select name="shift" required>
+                    <option value="">Choose</option>
+                    <option>1st shift</option>
+                    <option>2nd shift</option>
+                  </select>
+                  <small class="auErr"></small>
+                </label>
+                <label class="auField auWide">
+                  <span>DPI roll number</span>
+                  <input name="roll" inputmode="numeric" required />
+                  <small class="auErr"></small>
+                </label>
+              </fieldset>
+
+              <fieldset class="auGrid" hidden>
+                <legend class="auSr">Account</legend>
+                <label class="auField">
+                  <span>BS ID <em>optional</em></span>
+                  <input name="bsid" />
+                  <small class="auErr"></small>
+                </label>
+                <label class="auField">
+                  <span>Blood group <em>optional</em></span>
+                  <select name="blood">
+                    <option value="">Choose</option>
+                    <option>A+</option>
+                    <option>A−</option>
+                    <option>B+</option>
+                    <option>B−</option>
+                    <option>AB+</option>
+                    <option>AB−</option>
+                    <option>O+</option>
+                    <option>O−</option>
+                  </select>
+                  <small class="auErr"></small>
+                </label>
+                <label class="auField auWide">
+                  <span>Password</span>
+                  <span class="auPass">
+                    <input
+                      name="password"
+                      type="password"
+                      autocomplete="new-password"
+                      required
+                    />
+                    <button
+                      type="button"
+                      data-eye
+                      aria-label="Show password"
+                      aria-pressed="false"
+                    >
+                      Show
+                    </button>
+                  </span>
+                  <span class="auMeter" id="auMeter"
+                    ><i></i><i></i><i></i><b>At least 8 characters</b></span
+                  >
+                  <small class="auErr"></small>
+                </label>
+                <label class="auField auWide">
+                  <span>Confirm password</span>
+                  <input
+                    name="confirm"
+                    type="password"
+                    autocomplete="new-password"
+                    required
+                  />
+                  <small class="auErr"></small>
+                </label>
+                <label class="auCheck auWide">
+                  <input type="checkbox" name="agree" required />
+                  <span
+                    >I agree to follow the
+                    <a
+                      href="../../HTML/privacyPage/privacy.html#s-rules"
+                      target="_blank"
+                      rel="noopener"
+                      >rules of the rover group</a
+                    >.</span
+                  >
+                  <small class="auErr"></small>
+                </label>
+              </fieldset>
+
+              <div class="auNav">
+                <button
+                  type="button"
+                  class="auBtn auBtn--ghost"
+                  id="regBack"
+                  hidden
+                >
+                  Back
+                </button>
+                <button type="submit" class="auBtn" id="regNext">Next</button>
+              </div>
+              <p class="auNote">
+                Demo only: nothing is sent.
+                <a
+                  href="../../HTML/privacyPage/privacy.html"
+                  target="_blank"
+                  rel="noopener"
+                  >Privacy</a
+                >
+              </p>
+            </form>
+          </div>
+
+          <div class="auStage auDone" data-stage="waiting" hidden>
+            <svg viewBox="0 0 80 80" aria-hidden="true">
+              <circle cx="40" cy="40" r="36" />
+              <path d="M40 20v22l14 9" />
+            </svg>
+            <h1>Waiting for approval</h1>
+            <p class="auSub" id="waitText"></p>
+            <ol class="auTimeline">
+              <li class="done">Form completed</li>
+              <li class="now">An admin checks your details</li>
+              <li>You can log in as a member</li>
+            </ol>
+            <p class="auNote">This is a demo, so no request was really sent.</p>
+            <a
+              class="auLink"
+              href="../../HTML/applicationsPage/applications.html"
+              >See my application</a
+            >
+            <button type="button" class="auBtn" data-go="login">
+              Back to log in
+            </button>
+            <button type="button" class="auLink" id="regAgain">
+              Fill the form again
+            </button>
+          </div>
+        </section>
+
+        <!-- sliding picture panel (wide screens) -->
+        <div class="auSlide" id="auSlide">
+          <div class="auSlideFace auSlideFace--login">
+            <h2>New here?</h2>
+            <p>
+              Start your rover journey with DPIRSG. It takes three short steps.
+            </p>
+            <button type="button" data-go="register">Sign up</button>
+          </div>
+          <div class="auSlideFace auSlideFace--register">
+            <h2>Already one of us?</h2>
+            <p>Your camp is waiting. Log in and carry on.</p>
+            <button type="button" data-go="login">Log in</button>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <footer id="footer"></footer>
+    <script type="module" src="../../scripts/authPage/authTheme.js"></script>
+    <script type="module" src="../../scripts/authPage/auth.js"></script>
+  </body>
+</html>

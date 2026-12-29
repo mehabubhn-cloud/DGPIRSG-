@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900" role="img" aria-label="Leadership Meeting">
+<defs>
+<linearGradient id="g39915" x1="0" y1="0" x2="0.4" y2="1">
+<stop offset="0%" stop-color="#cfe1e5"/>
+<stop offset="68%" stop-color="#5c7d85"/>
+<stop offset="100%" stop-color="#253a40"/>
+</linearGradient>
+<linearGradient id="g39915b" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0%" stop-color="rgba(0,0,0,0)"/>
+<stop offset="100%" stop-color="rgba(0,0,0,0.58)"/>
+</linearGradient>
+</defs>
+<rect width="1200" height="900" fill="url(#g39915)"/>
+<circle cx="264.5" cy="260.5" r="90.0" fill="#eef6f7" opacity="0.65"/><circle cx="264.5" cy="260.5" r="144.0" fill="#eef6f7" opacity="0.18"/><rect x="0" y="624.1785850357264" width="1200" height="311.8214149642736" fill="#253a40"/><rect x="348" y="162" width="504.00000000000006" height="306" rx="19.799999999999997" fill="#eef6f7" opacity="0.92"/><rect x="408.48" y="321.12" width="60.480000000000004" height="97.92" rx="7.2" fill="#5c7d85"/><rect x="499.20000000000005" y="259.92" width="60.480000000000004" height="159.12" rx="7.2" fill="#84d2c5"/><rect x="589.9200000000001" y="290.52" width="60.480000000000004" height="128.51999999999998" rx="7.2" fill="#253a40" opacity="0.7"/><circle cx="741.1200000000001" cy="308.88" r="61.2" fill="none" stroke="#5c7d85" stroke-width="19.799999999999997"/><circle cx="330" cy="606.1785850357264" r="27" fill="#eef6f7" opacity="0.75"/><rect x="298.5" y="634.9785850357264" width="63.00000000000001" height="81" rx="22.5" fill="#eef6f7" opacity="0.55"/><circle cx="420" cy="606.1785850357264" r="27" fill="#eef6f7" opacity="0.75"/><rect x="388.5" y="634.9785850357264" width="63.00000000000001" height="81" rx="22.5" fill="#eef6f7" opacity="0.55"/><circle cx="510" cy="606.1785850357264" r="27" fill="#eef6f7" opacity="0.75"/><rect x="478.5" y="634.9785850357264" width="63.00000000000001" height="81" rx="22.5" fill="#eef6f7" opacity="0.55"/><circle cx="600" cy="606.1785850357264" r="27" fill="#eef6f7" opacity="0.75"/><rect x="568.5" y="634.9785850357264" width="63.00000000000001" height="81" rx="22.5" fill="#eef6f7" opacity="0.55"/><circle cx="690" cy="606.1785850357264" r="27" fill="#eef6f7" opacity="0.75"/><rect x="658.5" y="634.9785850357264" width="63.00000000000001" height="81" rx="22.5" fill="#eef6f7" opacity="0.55"/><circle cx="780" cy="606.1785850357264" r="27" fill="#eef6f7" opacity="0.75"/><rect x="748.5" y="634.9785850357264" width="63.00000000000001" height="81" rx="22.5" fill="#eef6f7" opacity="0.55"/><circle cx="870" cy="606.1785850357264" r="27" fill="#eef6f7" opacity="0.75"/><rect x="838.5" y="634.9785850357264" width="63.00000000000001" height="81" rx="22.5" fill="#eef6f7" opacity="0.55"/>
+<rect x="0" y="648" width="1200" height="252" fill="url(#g39915b)"/>
+<text x="54" y="64" font-family="system-ui,-apple-system,sans-serif" font-size="23" font-weight="700" letter-spacing="2" fill="#172529" opacity="0.62">DEMO ILLUSTRATION</text>
+<text x="54" y="829" font-family="system-ui,-apple-system,sans-serif" font-size="34" font-weight="700" fill="#ffffff">Leadership Meeting</text>
+<text x="54" y="858" font-family="system-ui,-apple-system,sans-serif" font-size="23" fill="rgba(255,255,255,0.82)">4 May 2026 · DPI Rover Den</text>
+</svg>

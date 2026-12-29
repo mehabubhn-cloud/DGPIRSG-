@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Rover Progress | DGPIRS Rover Hub</title>
+    <link rel="stylesheet" href="../../style/main.css" />
+    <link rel="stylesheet" href="../../style/CssComponent/header.css" />
+    <link rel="stylesheet" href="../../style/CssComponent/footer.css" />
+    <link rel="stylesheet" href="../../style/progressPage/progress.css" />
+  </head>
+  <body class="progressBody">
+    <header id="mainHeader"></header>
+
+    <div class="pgSky" aria-hidden="true"></div>
+
+    <main id="progressPage">
+      <section class="pgHero" id="pgHero"></section>
+
+      <section
+        class="pgTreeSection"
+        id="pgTreeSection"
+        aria-labelledby="treeTitle"
+      >
+        <div class="pgHead">
+          <h2 id="treeTitle">The rover trail</h2>
+          <p>
+            Every branch is something achieved along the way. Tap one for
+            details.
+          </p>
+        </div>
+        <div
+          class="pgFilters"
+          id="pgFilters"
+          role="group"
+          aria-label="Highlight branch type"
+        ></div>
+        <div class="pgTree" id="pgTree"></div>
+      </section>
+
+      <section class="pgPanel" id="pgShelfSection" aria-labelledby="shelfTitle">
+        <h2 id="shelfTitle">Trophy shelf</h2>
+        <div class="pgShelf" id="pgShelf"></div>
+      </section>
+
+      <section
+        class="pgPanel"
+        id="pgPointsSection"
+        aria-labelledby="pointsTitle"
+      >
+        <h2 id="pointsTitle">Points story</h2>
+        <div class="pgPoints" id="pgPoints"></div>
+      </section>
+
+      <dialog
+        class="pgDialog"
+        id="pgDialog"
+        aria-labelledby="dlgTitle"
+      ></dialog>
+    </main>
+
+    <footer id="mainFooter"></footer>
+    <script type="module" src="../../scripts/progressPage/progress.js"></script>
+  </body>
+</html>

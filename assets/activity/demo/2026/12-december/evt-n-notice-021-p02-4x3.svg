@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900" role="img" aria-label="Rover Mate &amp; Assistant Rover">
+<defs>
+<linearGradient id="g3412" x1="0" y1="0" x2="0.4" y2="1">
+<stop offset="0%" stop-color="#f9edc8"/>
+<stop offset="68%" stop-color="#c9973e"/>
+<stop offset="100%" stop-color="#4f3613"/>
+</linearGradient>
+<linearGradient id="g3412b" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0%" stop-color="rgba(0,0,0,0)"/>
+<stop offset="100%" stop-color="rgba(0,0,0,0.58)"/>
+</linearGradient>
+</defs>
+<rect width="1200" height="900" fill="url(#g3412)"/>
+<circle cx="904.1" cy="149.5" r="90.0" fill="#fffbef" opacity="0.65"/><circle cx="904.1" cy="149.5" r="144.0" fill="#fffbef" opacity="0.18"/><rect x="0" y="617.4325809404254" width="1200" height="318.5674190595746" fill="#4f3613"/><rect x="348" y="162" width="504.00000000000006" height="306" rx="19.799999999999997" fill="#fffbef" opacity="0.92"/><rect x="408.48" y="321.12" width="60.480000000000004" height="97.92" rx="7.2" fill="#c9973e"/><rect x="499.20000000000005" y="259.92" width="60.480000000000004" height="159.12" rx="7.2" fill="#2a9d8f"/><rect x="589.9200000000001" y="290.52" width="60.480000000000004" height="128.51999999999998" rx="7.2" fill="#4f3613" opacity="0.7"/><circle cx="741.1200000000001" cy="308.88" r="61.2" fill="none" stroke="#c9973e" stroke-width="19.799999999999997"/><circle cx="330" cy="599.4325809404254" r="27" fill="#fffbef" opacity="0.75"/><rect x="298.5" y="628.2325809404254" width="63.00000000000001" height="81" rx="22.5" fill="#fffbef" opacity="0.55"/><circle cx="420" cy="599.4325809404254" r="27" fill="#fffbef" opacity="0.75"/><rect x="388.5" y="628.2325809404254" width="63.00000000000001" height="81" rx="22.5" fill="#fffbef" opacity="0.55"/><circle cx="510" cy="599.4325809404254" r="27" fill="#fffbef" opacity="0.75"/><rect x="478.5" y="628.2325809404254" width="63.00000000000001" height="81" rx="22.5" fill="#fffbef" opacity="0.55"/><circle cx="600" cy="599.4325809404254" r="27" fill="#fffbef" opacity="0.75"/><rect x="568.5" y="628.2325809404254" width="63.00000000000001" height="81" rx="22.5" fill="#fffbef" opacity="0.55"/><circle cx="690" cy="599.4325809404254" r="27" fill="#fffbef" opacity="0.75"/><rect x="658.5" y="628.2325809404254" width="63.00000000000001" height="81" rx="22.5" fill="#fffbef" opacity="0.55"/><circle cx="780" cy="599.4325809404254" r="27" fill="#fffbef" opacity="0.75"/><rect x="748.5" y="628.2325809404254" width="63.00000000000001" height="81" rx="22.5" fill="#fffbef" opacity="0.55"/><circle cx="870" cy="599.4325809404254" r="27" fill="#fffbef" opacity="0.75"/><rect x="838.5" y="628.2325809404254" width="63.00000000000001" height="81" rx="22.5" fill="#fffbef" opacity="0.55"/>
+<rect x="0" y="648" width="1200" height="252" fill="url(#g3412b)"/>
+<text x="54" y="64" font-family="system-ui,-apple-system,sans-serif" font-size="23" font-weight="700" letter-spacing="2" fill="#38260c" opacity="0.62">DEMO ILLUSTRATION</text>
+<text x="54" y="829" font-family="system-ui,-apple-system,sans-serif" font-size="34" font-weight="700" fill="#ffffff">Rover Mate &amp; Assistant Rover</text>
+<text x="54" y="858" font-family="system-ui,-apple-system,sans-serif" font-size="23" fill="rgba(255,255,255,0.82)">1 December 2026 · DPI Seminar Room 1</text>
+</svg>

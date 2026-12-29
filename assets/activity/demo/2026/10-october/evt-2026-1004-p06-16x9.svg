@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" role="img" aria-label="Public Speaking">
+<defs>
+<linearGradient id="g94339" x1="0" y1="0" x2="0.4" y2="1">
+<stop offset="0%" stop-color="#fde4cf"/>
+<stop offset="68%" stop-color="#f4a261"/>
+<stop offset="100%" stop-color="#6c3b2a"/>
+</linearGradient>
+<linearGradient id="g94339b" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0%" stop-color="rgba(0,0,0,0)"/>
+<stop offset="100%" stop-color="rgba(0,0,0,0.58)"/>
+</linearGradient>
+</defs>
+<rect width="1280" height="720" fill="url(#g94339)"/>
+<circle cx="1020.5" cy="252.3" r="72.0" fill="#fff8f0" opacity="0.65"/><circle cx="1020.5" cy="252.3" r="115.2" fill="#fff8f0" opacity="0.18"/><rect x="0" y="422.5458163976669" width="1280" height="297.4541836023331" fill="#6c3b2a" opacity="0.88"/><ellipse cx="640" cy="436.9458163976669" rx="259.2" ry="93.60000000000001" fill="#f4a261"/><ellipse cx="640" cy="422.5458163976669" rx="187.20000000000002" ry="61.2" fill="#e9c46a" opacity="0.85"/><circle cx="842.9" cy="377.7" r="27.4" fill="#fff8f0"/><rect x="812.7" y="406.5" width="60.5" height="68.4" rx="20.2" fill="#f4a261" opacity="0.92"/><circle cx="677.3" cy="428.6" r="27.4" fill="#fde4cf"/><rect x="647.1" y="457.4" width="60.5" height="68.4" rx="20.2" fill="#fff8f0" opacity="0.92"/><circle cx="474.4" cy="401.4" r="27.4" fill="#fff8f0"/><rect x="444.2" y="430.2" width="60.5" height="68.4" rx="20.2" fill="#f4a261" opacity="0.92"/><circle cx="437.1" cy="323.4" r="27.4" fill="#fde4cf"/><rect x="406.9" y="352.2" width="60.5" height="68.4" rx="20.2" fill="#fff8f0" opacity="0.92"/><circle cx="602.7" cy="272.5" r="27.4" fill="#fff8f0"/><rect x="572.5" y="301.3" width="60.5" height="68.4" rx="20.2" fill="#f4a261" opacity="0.92"/><circle cx="805.6" cy="299.7" r="27.4" fill="#fde4cf"/><rect x="775.4" y="328.5" width="60.5" height="68.4" rx="20.2" fill="#fff8f0" opacity="0.92"/><rect x="524.8" y="115.2" width="230.4" height="158.4" rx="14.4" fill="#fff8f0" opacity="0.9"/><line x1="560.8" y1="158.4" x2="712" y2="158.4" stroke="#6c3b2a" stroke-width="8.64" opacity="0.5"/><line x1="560.8" y1="194.4" x2="683.2" y2="194.4" stroke="#f4a261" stroke-width="8.64" opacity="0.5"/>
+<rect x="0" y="518" width="1280" height="202" fill="url(#g94339b)"/>
+<text x="58" y="51" font-family="system-ui,-apple-system,sans-serif" font-size="18" font-weight="700" letter-spacing="2" fill="#3d2118" opacity="0.62">DEMO ILLUSTRATION</text>
+<text x="58" y="664" font-family="system-ui,-apple-system,sans-serif" font-size="27" font-weight="700" fill="#ffffff">Public Speaking</text>
+<text x="58" y="686" font-family="system-ui,-apple-system,sans-serif" font-size="18" fill="rgba(255,255,255,0.82)">23 October 2026 · DPI Seminar Room 2</text>
+</svg>

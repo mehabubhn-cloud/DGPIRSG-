@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Crew Council | DGPIRS Rover Hub</title>
+    <link rel="stylesheet" href="../../style/main.css" />
+    <link rel="stylesheet" href="../../style/CssComponent/header.css" />
+    <link rel="stylesheet" href="../../style/CssComponent/footer.css" />
+    <link rel="stylesheet" href="../../style/crewCouncilPage/crewCouncil.css" />
+    <link rel="stylesheet" href="../../style/crewCouncilPage/crewTheme.css" />
+  </head>
+  <body data-page="crew">
+    <header id="mainHeader"></header>
+
+    <main id="crewPage">
+      <section class="ccHero">
+        <div class="ccHeroText">
+          <p class="ccKicker">Sample names · for demonstration</p>
+          <h1>Crew Council</h1>
+          <p class="ccLead">
+            The members our crew elects to plan its work. Each one looks after a
+            post or a department, and the whole crew has a say in the big
+            decisions.
+          </p>
+          <div class="ccActions">
+            <a class="ccBtn" id="ccEnter" href="crewPrivate.html"
+              >Visit your council →</a
+            >
+            <a class="ccBtn ghost" href="#table">See who sits here</a>
+          </div>
+          <p class="ccLockNote" id="ccLockNote" role="status"></p>
+          <ul class="ccFacts" id="ccFacts"></ul>
+        </div>
+        <div class="ccHeroArt ccTilt" aria-hidden="true">
+          <svg viewBox="0 0 400 320">
+            <circle class="ccSun" cx="318" cy="68" r="34" />
+            <path class="ccHill" d="M0 260q90-70 200-24t200-10v94H0Z" />
+            <path class="ccTent" d="m70 270 130-176 130 176Z" />
+            <path class="ccDoor" d="m155 270 45-104 45 104Z" />
+            <path class="ccFold" d="m155 270 45-104-16 104Z" />
+            <path class="ccPole" d="M200 94V40" />
+            <path class="ccFlag" d="M202 42h66l-18 15 18 15h-66Z" />
+            <g class="ccLamp">
+              <path d="M200 166v20" />
+              <circle cx="200" cy="200" r="34" />
+              <rect x="190" y="188" width="20" height="24" rx="6" />
+            </g>
+            <path class="ccGround" d="M0 270q200-26 400 0v50H0Z" />
+          </svg>
+        </div>
+      </section>
+
+      <nav class="ccDock" aria-label="Page sections">
+        <div class="ccLinks" id="ccLinks"></div>
+        <button
+          type="button"
+          class="ccSwitch"
+          id="ccSwitch"
+          role="switch"
+          aria-checked="true"
+        >
+          <span>Theme</span><i></i>
+        </button>
+      </nav>
+
+      <section class="ccSec" id="table">
+        <h2 class="ccTitle">The council table</h2>
+        <p class="ccSub">
+          Leaders sit at the table. Their assistants branch from them. Tap a
+          chair to see the team.
+        </p>
+        <p class="ccWarn" id="ccWarn" role="alert"></p>
+        <p class="ccHint" id="ccHint" hidden>
+          <span>← Swipe to look around →</span>
+          <button type="button" id="ccWhole" aria-pressed="false">
+            See whole table
+          </button>
+        </p>
+        <div class="ccView" id="ccView">
+          <div class="ccStage" id="ccStage">
+            <div class="ccTable"><b>DGPIRS</b><span>Crew Council</span></div>
+          </div>
+        </div>
+        <article class="ccDetail" id="ccDetail" aria-live="polite"></article>
+      </section>
+
+      <section class="ccSec" id="members">
+        <h2 class="ccTitle">All posts</h2>
+        <div class="ccFilter" id="ccFilter" role="group" aria-label="Show">
+          <button type="button" data-kind="" aria-pressed="true">All</button>
+          <button type="button" data-kind="Officer" aria-pressed="false">
+            Officers
+          </button>
+          <button type="button" data-kind="Department" aria-pressed="false">
+            Departments
+          </button>
+          <button type="button" data-kind="empty" aria-pressed="false">
+            Has space
+          </button>
+        </div>
+        <ul class="ccGrid" id="ccGrid"></ul>
+      </section>
+
+      <section class="ccSec" id="departments">
+        <h2 class="ccTitle">Departments</h2>
+        <p class="ccSub">Who looks after what.</p>
+        <div class="ccDeptNav" id="ccDeptNav"></div>
+      </section>
+      <div id="ccDepts"></div>
+
+      <section class="ccSec" id="past">
+        <h2 class="ccTitle">Past councils</h2>
+        <div class="ccFilter" id="ccYears" role="group" aria-label="Year"></div>
+        <ul class="ccPast" id="ccPast"></ul>
+      </section>
+    </main>
+
+    <footer id="footer"></footer>
+    <script
+      type="module"
+      src="../../scripts/crewCouncilPage/crewCouncil.js"
+    ></script>
+  </body>
+</html>

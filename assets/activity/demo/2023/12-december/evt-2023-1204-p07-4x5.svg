@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 1200" width="960" height="1200" role="img" aria-label="Group Anniversary">
+<defs>
+<linearGradient id="g97378" x1="0" y1="0" x2="0.4" y2="1">
+<stop offset="0%" stop-color="#f9edc8"/>
+<stop offset="68%" stop-color="#c9973e"/>
+<stop offset="100%" stop-color="#4f3613"/>
+</linearGradient>
+<linearGradient id="g97378b" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0%" stop-color="rgba(0,0,0,0)"/>
+<stop offset="100%" stop-color="rgba(0,0,0,0.58)"/>
+</linearGradient>
+</defs>
+<rect width="960" height="1200" fill="url(#g97378)"/>
+<circle cx="423.6" cy="382.5" r="96.0" fill="#fffbef" opacity="0.65"/><circle cx="423.6" cy="382.5" r="153.6" fill="#fffbef" opacity="0.18"/><rect x="0" y="826.6904731929303" width="960" height="411.70952680706966" fill="#4f3613"/><path d="M172.80000000000004 826.6904731929303 V408.00000000000006 H441.6 V826.6904731929303" fill="none" stroke="#fffbef" stroke-width="23.04" opacity="0.85"/><circle cx="307.20000000000005" cy="528" r="91.2" fill="#e63946" opacity="0.85"/><rect x="614.4" y="216" width="15.36" height="610.6904731929303" fill="#fffbef"/><rect x="629.76" y="240" width="240" height="144" rx="7.68" fill="#006a4e"/><circle cx="734.4" cy="312" r="44.16" fill="#f42a41"/><circle cx="206.39999999999998" cy="797.8904731929304" r="21.119999999999997" fill="#fffbef" opacity="0.82"/><rect x="182.39999999999998" y="819.0104731929304" width="48" height="86.39999999999999" rx="14.399999999999999" fill="#fffbef" opacity="0.82"/><circle cx="297.6" cy="797.8904731929304" r="21.119999999999997" fill="#fffbef" opacity="0.82"/><rect x="273.6" y="819.0104731929304" width="48" height="86.39999999999999" rx="14.399999999999999" fill="#fffbef" opacity="0.82"/><circle cx="388.8" cy="797.8904731929304" r="21.119999999999997" fill="#fffbef" opacity="0.82"/><rect x="364.8" y="819.0104731929304" width="48" height="86.39999999999999" rx="14.399999999999999" fill="#fffbef" opacity="0.82"/><circle cx="480" cy="797.8904731929304" r="21.119999999999997" fill="#fffbef" opacity="0.82"/><rect x="456" y="819.0104731929304" width="48" height="86.39999999999999" rx="14.399999999999999" fill="#fffbef" opacity="0.82"/><circle cx="571.2" cy="797.8904731929304" r="21.119999999999997" fill="#fffbef" opacity="0.82"/><rect x="547.2" y="819.0104731929304" width="48" height="86.39999999999999" rx="14.399999999999999" fill="#fffbef" opacity="0.82"/><circle cx="662.4" cy="797.8904731929304" r="21.119999999999997" fill="#fffbef" opacity="0.82"/><rect x="638.4" y="819.0104731929304" width="48" height="86.39999999999999" rx="14.399999999999999" fill="#fffbef" opacity="0.82"/><circle cx="753.6" cy="797.8904731929304" r="21.119999999999997" fill="#fffbef" opacity="0.82"/><rect x="729.6" y="819.0104731929304" width="48" height="86.39999999999999" rx="14.399999999999999" fill="#fffbef" opacity="0.82"/>
+<rect x="0" y="864" width="960" height="336" fill="url(#g97378b)"/>
+<text x="43" y="80" font-family="system-ui,-apple-system,sans-serif" font-size="24" font-weight="700" letter-spacing="2" fill="#38260c" opacity="0.62">DEMO ILLUSTRATION</text>
+<text x="43" y="1112" font-family="system-ui,-apple-system,sans-serif" font-size="36" font-weight="700" fill="#ffffff">Group Anniversary</text>
+<text x="43" y="1142" font-family="system-ui,-apple-system,sans-serif" font-size="24" fill="rgba(255,255,255,0.82)">23 December 2023 · DPI Central Auditorium</text>
+</svg>

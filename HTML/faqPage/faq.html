@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Questions &amp; Answers | DGPIRS Rover Hub</title>
+    <link rel="stylesheet" href="../../style/main.css" />
+    <link rel="stylesheet" href="../../style/CssComponent/header.css" />
+    <link rel="stylesheet" href="../../style/CssComponent/footer.css" />
+    <link rel="stylesheet" href="../../style/faqPage/faq.css" />
+    <link rel="stylesheet" href="../../style/faqPage/faqTheme.css" />
+  </head>
+  <body data-page="faq">
+    <header id="mainHeader"></header>
+
+    <main id="faqPage">
+      <section class="qaHero" data-scene="hero">
+        <p class="qaKicker">Questions &amp; Answers</p>
+        <h1>Ask the <span>trail</span></h1>
+        <p class="qaLead">
+          About Scouting, rover life, joining us and using this website.
+        </p>
+
+        <div class="qaSearch">
+          <input
+            type="search"
+            id="qaFind"
+            placeholder="🔍 Type your question"
+            aria-label="Search all questions"
+            autocomplete="off"
+          />
+          <div class="qaHits" id="qaHits" hidden></div>
+        </div>
+        <div class="qaChips" id="qaChips"></div>
+
+        <div
+          class="qaPost"
+          id="qaPost"
+          aria-label="Choose a direction"
+          role="navigation"
+        ></div>
+      </section>
+
+      <div class="qaDock">
+        <nav id="qaNav" aria-label="Sections"></nav>
+        <button
+          type="button"
+          class="qaSwitch"
+          id="qaSwitch"
+          role="switch"
+          aria-checked="true"
+          aria-label="Theme"
+        >
+          <i></i>
+        </button>
+      </div>
+
+      <div id="qaSections"></div>
+
+      <dialog id="qaPop" tabindex="-1" aria-labelledby="qaPopTitle">
+        <div class="qaPopHead">
+          <span class="qaPopIcon" id="qaPopIcon" aria-hidden="true"></span>
+          <h2 id="qaPopTitle"></h2>
+          <button type="button" id="qaClose" aria-label="Close">✕</button>
+        </div>
+        <div class="qaPopBody" id="qaPopBody"></div>
+      </dialog>
+
+      <p class="qaToast" id="qaToast" role="status"></p>
+    </main>
+
+    <footer id="footer"></footer>
+    <script type="module" src="../../scripts/faqPage/faq.js"></script>
+  </body>
+</html>

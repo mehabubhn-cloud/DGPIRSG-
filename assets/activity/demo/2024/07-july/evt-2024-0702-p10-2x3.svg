@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1200" width="800" height="1200" role="img" aria-label="Relief &amp; Preparedness">
+<defs>
+<linearGradient id="g32081" x1="0" y1="0" x2="0.4" y2="1">
+<stop offset="0%" stop-color="#ffe3e8"/>
+<stop offset="68%" stop-color="#c94c67"/>
+<stop offset="100%" stop-color="#541a2b"/>
+</linearGradient>
+<linearGradient id="g32081b" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0%" stop-color="rgba(0,0,0,0)"/>
+<stop offset="100%" stop-color="rgba(0,0,0,0.58)"/>
+</linearGradient>
+</defs>
+<rect width="800" height="1200" fill="url(#g32081)"/>
+<circle cx="528.5" cy="310.3" r="80.0" fill="#fff5f7" opacity="0.65"/><circle cx="528.5" cy="310.3" r="128.0" fill="#fff5f7" opacity="0.18"/><rect x="0" y="801.2757348120213" width="800" height="438.72426518797874" fill="#541a2b" opacity="0.88"/><rect x="328" y="392" width="144" height="48" rx="16" fill="none" stroke="#fff5f7" stroke-width="17.599999999999998"/><rect x="224" y="432" width="352" height="272" rx="32" fill="#fff5f7" opacity="0.95"/><rect x="364" y="486.4" width="72" height="163.2" rx="9.6" fill="#e63946"/><rect x="318.4" y="532" width="163.2" height="72" rx="9.6" fill="#e63946"/><path d="M64 769.2757348120213 H256 L304 713.2757348120213 L360 809.2757348120213 L416 745.2757348120213 H736" fill="none" stroke="#ffffff" stroke-width="9.6" opacity="0.75"/>
+<rect x="0" y="864" width="800" height="336" fill="url(#g32081b)"/>
+<text x="36" y="78" font-family="system-ui,-apple-system,sans-serif" font-size="20" font-weight="700" letter-spacing="2" fill="#401220" opacity="0.62">DEMO ILLUSTRATION</text>
+<text x="36" y="1116" font-family="system-ui,-apple-system,sans-serif" font-size="30" font-weight="700" fill="#ffffff">Relief &amp; Preparedness</text>
+<text x="36" y="1141" font-family="system-ui,-apple-system,sans-serif" font-size="20" fill="rgba(255,255,255,0.82)">13 July 2024 · Tejgaon Community Zone</text>
+</svg>

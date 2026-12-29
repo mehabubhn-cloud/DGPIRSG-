@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" role="img" aria-label="Day Camp">
+<defs>
+<linearGradient id="g75505" x1="0" y1="0" x2="0.4" y2="1">
+<stop offset="0%" stop-color="#d8f3dc"/>
+<stop offset="68%" stop-color="#52b788"/>
+<stop offset="100%" stop-color="#1b4332"/>
+</linearGradient>
+<linearGradient id="g75505b" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0%" stop-color="rgba(0,0,0,0)"/>
+<stop offset="100%" stop-color="rgba(0,0,0,0.58)"/>
+</linearGradient>
+</defs>
+<rect width="1280" height="720" fill="url(#g75505)"/>
+<circle cx="754.8" cy="172.4" r="72.0" fill="#fefae0" opacity="0.65"/><circle cx="754.8" cy="172.4" r="115.2" fill="#fefae0" opacity="0.18"/><path d="M0 454.5943262502551 Q320 252.99432625025509 665.6 396.9943262502551 T1280 339.3943262502551 V720 H0 Z" fill="#52b788" opacity="0.55"/><path d="M0 497.7943262502551 Q384 411.3943262502551 832 490.5943262502551 T1280 454.5943262502551 V720 H0 Z" fill="#1b4332"/><polygon points="481.6,353.79432625025515 359.20000000000005,540.9943262502551 604,540.9943262502551" fill="#f4a261"/><polygon points="481.6,353.79432625025515 445.6,540.9943262502551 517.6,540.9943262502551" fill="#1b4332" opacity="0.82"/><polygon points="820,404.19432625025513 740.8,533.7943262502552 899.2,533.7943262502552" fill="#fefae0" opacity="0.85"/><circle cx="668.8" cy="562.5943262502551" r="72" fill="#ff9f1c" opacity="0.25"/><path d="M668.8 504.99432625025514 C712 569.7943262502552 697.5999999999999 612.9943262502551 668.8 612.9943262502551 C640 612.9943262502551 625.5999999999999 569.7943262502552 668.8 504.99432625025514 Z" fill="#ff7f2a"/><line x1="632.8" y1="620.1943262502551" x2="704.8" y2="598.5943262502551" stroke="#5c3a21" stroke-width="10.799999999999999" stroke-linecap="round"/><line x1="632.8" y1="598.5943262502551" x2="704.8" y2="620.1943262502551" stroke="#3d2616" stroke-width="10.799999999999999" stroke-linecap="round"/>
+<rect x="0" y="518" width="1280" height="202" fill="url(#g75505b)"/>
+<text x="58" y="51" font-family="system-ui,-apple-system,sans-serif" font-size="18" font-weight="700" letter-spacing="2" fill="#132a13" opacity="0.62">DEMO ILLUSTRATION</text>
+<text x="58" y="664" font-family="system-ui,-apple-system,sans-serif" font-size="27" font-weight="700" fill="#ffffff">Day Camp</text>
+<text x="58" y="686" font-family="system-ui,-apple-system,sans-serif" font-size="18" fill="rgba(255,255,255,0.82)">11 November 2023 · Savar Eco Field (Demo Site)</text>
+</svg>

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1200" width="800" height="1200" role="img" aria-label="First Aid Training">
+<defs>
+<linearGradient id="g56021" x1="0" y1="0" x2="0.4" y2="1">
+<stop offset="0%" stop-color="#d7e8fb"/>
+<stop offset="68%" stop-color="#4f86c6"/>
+<stop offset="100%" stop-color="#1d3557"/>
+</linearGradient>
+<linearGradient id="g56021b" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0%" stop-color="rgba(0,0,0,0)"/>
+<stop offset="100%" stop-color="rgba(0,0,0,0.58)"/>
+</linearGradient>
+</defs>
+<rect width="800" height="1200" fill="url(#g56021)"/>
+<circle cx="604.9" cy="265.4" r="80.0" fill="#f4f9ff" opacity="0.65"/><circle cx="604.9" cy="265.4" r="128.0" fill="#f4f9ff" opacity="0.18"/><rect x="0" y="787.9057608172297" width="800" height="452.09423918277025" fill="#1d3557" opacity="0.88"/><rect x="328" y="392" width="144" height="48" rx="16" fill="none" stroke="#f4f9ff" stroke-width="17.599999999999998"/><rect x="224" y="432" width="352" height="272" rx="32" fill="#f4f9ff" opacity="0.95"/><rect x="364" y="486.4" width="72" height="163.2" rx="9.6" fill="#e63946"/><rect x="318.4" y="532" width="163.2" height="72" rx="9.6" fill="#e63946"/><path d="M64 755.9057608172297 H256 L304 699.9057608172297 L360 795.9057608172297 L416 731.9057608172297 H736" fill="none" stroke="#f4d35e" stroke-width="9.6" opacity="0.75"/>
+<rect x="0" y="864" width="800" height="336" fill="url(#g56021b)"/>
+<text x="36" y="78" font-family="system-ui,-apple-system,sans-serif" font-size="20" font-weight="700" letter-spacing="2" fill="#102542" opacity="0.62">DEMO ILLUSTRATION</text>
+<text x="36" y="1116" font-family="system-ui,-apple-system,sans-serif" font-size="30" font-weight="700" fill="#ffffff">First Aid Training</text>
+<text x="36" y="1141" font-family="system-ui,-apple-system,sans-serif" font-size="20" fill="rgba(255,255,255,0.82)">13 June 2025 · DPI Central Auditorium</text>
+</svg>

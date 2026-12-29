@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1200" width="800" height="1200" role="img" aria-label="Relief &amp; Preparedness">
+<defs>
+<linearGradient id="g69611" x1="0" y1="0" x2="0.4" y2="1">
+<stop offset="0%" stop-color="#d7e8fb"/>
+<stop offset="68%" stop-color="#4f86c6"/>
+<stop offset="100%" stop-color="#1d3557"/>
+</linearGradient>
+<linearGradient id="g69611b" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0%" stop-color="rgba(0,0,0,0)"/>
+<stop offset="100%" stop-color="rgba(0,0,0,0.58)"/>
+</linearGradient>
+</defs>
+<rect width="800" height="1200" fill="url(#g69611)"/>
+<circle cx="603.3" cy="392.2" r="80.0" fill="#f4f9ff" opacity="0.65"/><circle cx="603.3" cy="392.2" r="128.0" fill="#f4f9ff" opacity="0.18"/><path d="M0 763.6270867586136 Q400 667.6270867586136 800 763.6270867586136 V1200 H0 Z" fill="#1d3557" opacity="0.9"/><circle cx="168.00000000000003" cy="643.6270867586136" r="33.6" fill="#f4f9ff" opacity="0.72"/><rect x="129.60000000000002" y="679.6270867586136" width="76.8" height="88" rx="24" fill="#4f86c6" opacity="0.88"/><circle cx="284" cy="643.6270867586136" r="33.6" fill="#f4f9ff" opacity="0.72"/><rect x="245.6" y="679.6270867586136" width="76.8" height="88" rx="24" fill="#4f86c6" opacity="0.88"/><circle cx="400" cy="643.6270867586136" r="33.6" fill="#f4f9ff" opacity="0.72"/><rect x="361.6" y="679.6270867586136" width="76.8" height="88" rx="24" fill="#4f86c6" opacity="0.88"/><circle cx="516" cy="643.6270867586136" r="33.6" fill="#f4f9ff" opacity="0.72"/><rect x="477.6" y="679.6270867586136" width="76.8" height="88" rx="24" fill="#4f86c6" opacity="0.88"/><circle cx="632" cy="643.6270867586136" r="33.6" fill="#f4f9ff" opacity="0.72"/><rect x="593.6" y="679.6270867586136" width="76.8" height="88" rx="24" fill="#4f86c6" opacity="0.88"/><circle cx="192" cy="723.6270867586136" r="35.199999999999996" fill="#f4f9ff"/><rect x="152" y="762.0270867586136" width="80" height="96" rx="24" fill="#f4f9ff" opacity="0.94"/><polygon points="172,763.6270867586136 212,763.6270867586136 192,807.6270867586136" fill="#f4d35e"/><circle cx="296" cy="723.6270867586136" r="35.199999999999996" fill="#f4f9ff"/><rect x="256" y="762.0270867586136" width="80" height="96" rx="24" fill="#f4f9ff" opacity="0.94"/><polygon points="276,763.6270867586136 316,763.6270867586136 296,807.6270867586136" fill="#f4d35e"/><circle cx="400" cy="723.6270867586136" r="35.199999999999996" fill="#f4f9ff"/><rect x="360" y="762.0270867586136" width="80" height="96" rx="24" fill="#f4f9ff" opacity="0.94"/><polygon points="380,763.6270867586136 420,763.6270867586136 400,807.6270867586136" fill="#f4d35e"/><circle cx="504" cy="723.6270867586136" r="35.199999999999996" fill="#f4f9ff"/><rect x="464" y="762.0270867586136" width="80" height="96" rx="24" fill="#f4f9ff" opacity="0.94"/><polygon points="484,763.6270867586136 524,763.6270867586136 504,807.6270867586136" fill="#f4d35e"/><circle cx="608" cy="723.6270867586136" r="35.199999999999996" fill="#f4f9ff"/><rect x="568" y="762.0270867586136" width="80" height="96" rx="24" fill="#f4f9ff" opacity="0.94"/><polygon points="588,763.6270867586136 628,763.6270867586136 608,807.6270867586136" fill="#f4d35e"/>
+<rect x="0" y="864" width="800" height="336" fill="url(#g69611b)"/>
+<text x="36" y="78" font-family="system-ui,-apple-system,sans-serif" font-size="20" font-weight="700" letter-spacing="2" fill="#102542" opacity="0.62">DEMO ILLUSTRATION</text>
+<text x="36" y="1116" font-family="system-ui,-apple-system,sans-serif" font-size="30" font-weight="700" fill="#ffffff">Relief &amp; Preparedness</text>
+<text x="36" y="1141" font-family="system-ui,-apple-system,sans-serif" font-size="20" fill="rgba(255,255,255,0.82)">13 September 2020 · DPI Main Gate Booth</text>
+</svg>

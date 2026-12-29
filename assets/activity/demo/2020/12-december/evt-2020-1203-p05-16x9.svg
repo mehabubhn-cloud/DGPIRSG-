@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" role="img" aria-label="Hill Camp">
+<defs>
+<linearGradient id="g31874" x1="0" y1="0" x2="0.4" y2="1">
+<stop offset="0%" stop-color="#fde4cf"/>
+<stop offset="68%" stop-color="#f4a261"/>
+<stop offset="100%" stop-color="#6c3b2a"/>
+</linearGradient>
+<linearGradient id="g31874b" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0%" stop-color="rgba(0,0,0,0)"/>
+<stop offset="100%" stop-color="rgba(0,0,0,0.58)"/>
+</linearGradient>
+</defs>
+<rect width="1280" height="720" fill="url(#g31874)"/>
+<circle cx="472.9" cy="151.1" r="72.0" fill="#fff8f0" opacity="0.65"/><circle cx="472.9" cy="151.1" r="115.2" fill="#fff8f0" opacity="0.18"/><path d="M0 415.02778953015803 L281.6 256.627789530158 L614.4 386.227789530158 L921.5999999999999 227.82778953015804 L1280 371.82778953015804 V720 H0 Z" fill="#f4a261" opacity="0.65"/><path d="M0 479.82778953015804 Q512 386.227789530158 1280 487.02778953015803 V720 H0 Z" fill="#6c3b2a"/><path d="M563.2 443.82778953015804 Q793.6 530.227789530158 460.79999999999995 631.0277895301581 T716.8000000000001 720" fill="none" stroke="#e9c46a" stroke-width="32.4" stroke-linecap="round" opacity="0.78"/><circle cx="596.8" cy="400.627789530158" r="18.72" fill="#fff8f0"/><rect x="580.9599999999999" y="422.227789530158" width="31.68" height="61.2" rx="10.799999999999999" fill="#fff8f0"/><line x1="622" y1="415.02778953015803" x2="636.4" y2="501.427789530158" stroke="#fff8f0" stroke-width="5.76"/><circle cx="676" cy="400.627789530158" r="18.72" fill="#fff8f0"/><rect x="660.16" y="422.227789530158" width="31.68" height="61.2" rx="10.799999999999999" fill="#fff8f0"/><line x1="701.2" y1="415.02778953015803" x2="715.6" y2="501.427789530158" stroke="#fff8f0" stroke-width="5.76"/>
+<rect x="0" y="518" width="1280" height="202" fill="url(#g31874b)"/>
+<text x="58" y="51" font-family="system-ui,-apple-system,sans-serif" font-size="18" font-weight="700" letter-spacing="2" fill="#3d2118" opacity="0.62">DEMO ILLUSTRATION</text>
+<text x="58" y="664" font-family="system-ui,-apple-system,sans-serif" font-size="27" font-weight="700" fill="#ffffff">Hill Camp</text>
+<text x="58" y="686" font-family="system-ui,-apple-system,sans-serif" font-size="18" fill="rgba(255,255,255,0.82)">17 December 2020 · Sitakunda Demo Ridge Site</text>
+</svg>

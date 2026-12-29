@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1200" width="800" height="1200" role="img" aria-label="Relief &amp; Preparedness">
+<defs>
+<linearGradient id="g82374" x1="0" y1="0" x2="0.4" y2="1">
+<stop offset="0%" stop-color="#d8f3dc"/>
+<stop offset="68%" stop-color="#52b788"/>
+<stop offset="100%" stop-color="#1b4332"/>
+</linearGradient>
+<linearGradient id="g82374b" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0%" stop-color="rgba(0,0,0,0)"/>
+<stop offset="100%" stop-color="rgba(0,0,0,0.58)"/>
+</linearGradient>
+</defs>
+<rect width="800" height="1200" fill="url(#g82374)"/>
+<circle cx="167.6" cy="345.8" r="80.0" fill="#fefae0" opacity="0.65"/><circle cx="167.6" cy="345.8" r="128.0" fill="#fefae0" opacity="0.18"/><rect x="0" y="740.9910575971007" width="800" height="499.00894240289927" fill="#1b4332" opacity="0.88"/><rect x="328" y="392" width="144" height="48" rx="16" fill="none" stroke="#fefae0" stroke-width="17.599999999999998"/><rect x="224" y="432" width="352" height="272" rx="32" fill="#fefae0" opacity="0.95"/><rect x="364" y="486.4" width="72" height="163.2" rx="9.6" fill="#e63946"/><rect x="318.4" y="532" width="163.2" height="72" rx="9.6" fill="#e63946"/><path d="M64 708.9910575971007 H256 L304 652.9910575971007 L360 748.9910575971007 L416 684.9910575971007 H736" fill="none" stroke="#f4a261" stroke-width="9.6" opacity="0.75"/>
+<rect x="0" y="864" width="800" height="336" fill="url(#g82374b)"/>
+<text x="36" y="78" font-family="system-ui,-apple-system,sans-serif" font-size="20" font-weight="700" letter-spacing="2" fill="#132a13" opacity="0.62">DEMO ILLUSTRATION</text>
+<text x="36" y="1116" font-family="system-ui,-apple-system,sans-serif" font-size="30" font-weight="700" fill="#ffffff">Relief &amp; Preparedness</text>
+<text x="36" y="1141" font-family="system-ui,-apple-system,sans-serif" font-size="20" fill="rgba(255,255,255,0.82)">26 October 2022 · DPI Main Gate Booth</text>
+</svg>

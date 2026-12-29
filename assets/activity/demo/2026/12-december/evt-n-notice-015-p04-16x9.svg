@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" role="img" aria-label="Green Mapping Walk">
+<defs>
+<linearGradient id="g13616" x1="0" y1="0" x2="0.4" y2="1">
+<stop offset="0%" stop-color="#cfe1e5"/>
+<stop offset="68%" stop-color="#5c7d85"/>
+<stop offset="100%" stop-color="#253a40"/>
+</linearGradient>
+<linearGradient id="g13616b" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0%" stop-color="rgba(0,0,0,0)"/>
+<stop offset="100%" stop-color="rgba(0,0,0,0.58)"/>
+</linearGradient>
+</defs>
+<rect width="1280" height="720" fill="url(#g13616)"/>
+<circle cx="396.8" cy="257.8" r="72.0" fill="#eef6f7" opacity="0.65"/><circle cx="396.8" cy="257.8" r="115.2" fill="#eef6f7" opacity="0.18"/><path d="M0 429.87839139103886 L281.6 271.4783913910388 L614.4 401.07839139103885 L921.5999999999999 242.67839139103887 L1280 386.6783913910389 V720 H0 Z" fill="#5c7d85" opacity="0.65"/><path d="M0 494.6783913910389 Q512 401.07839139103885 1280 501.87839139103886 V720 H0 Z" fill="#253a40"/><path d="M563.2 458.6783913910389 Q793.6 545.0783913910388 460.79999999999995 645.8783913910389 T716.8000000000001 720" fill="none" stroke="#84d2c5" stroke-width="32.4" stroke-linecap="round" opacity="0.78"/><circle cx="596.8" cy="415.4783913910388" r="18.72" fill="#eef6f7"/><rect x="580.9599999999999" y="437.07839139103885" width="31.68" height="61.2" rx="10.799999999999999" fill="#eef6f7"/><line x1="622" y1="429.87839139103886" x2="636.4" y2="516.2783913910389" stroke="#eef6f7" stroke-width="5.76"/><circle cx="676" cy="415.4783913910388" r="18.72" fill="#eef6f7"/><rect x="660.16" y="437.07839139103885" width="31.68" height="61.2" rx="10.799999999999999" fill="#eef6f7"/><line x1="701.2" y1="429.87839139103886" x2="715.6" y2="516.2783913910389" stroke="#eef6f7" stroke-width="5.76"/>
+<rect x="0" y="518" width="1280" height="202" fill="url(#g13616b)"/>
+<text x="58" y="51" font-family="system-ui,-apple-system,sans-serif" font-size="18" font-weight="700" letter-spacing="2" fill="#172529" opacity="0.62">DEMO ILLUSTRATION</text>
+<text x="58" y="664" font-family="system-ui,-apple-system,sans-serif" font-size="27" font-weight="700" fill="#ffffff">Green Mapping Walk</text>
+<text x="58" y="686" font-family="system-ui,-apple-system,sans-serif" font-size="18" fill="rgba(255,255,255,0.82)">6 December 2026 · DPI Botanical &amp; South Lawn</text>
+</svg>

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 1200" width="960" height="1200" role="img" aria-label="District Fellowship">
+<defs>
+<linearGradient id="g89098" x1="0" y1="0" x2="0.4" y2="1">
+<stop offset="0%" stop-color="#cfe1e5"/>
+<stop offset="68%" stop-color="#5c7d85"/>
+<stop offset="100%" stop-color="#253a40"/>
+</linearGradient>
+<linearGradient id="g89098b" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0%" stop-color="rgba(0,0,0,0)"/>
+<stop offset="100%" stop-color="rgba(0,0,0,0.58)"/>
+</linearGradient>
+</defs>
+<rect width="960" height="1200" fill="url(#g89098)"/>
+<circle cx="714.1" cy="407.7" r="96.0" fill="#eef6f7" opacity="0.65"/><circle cx="714.1" cy="407.7" r="153.6" fill="#eef6f7" opacity="0.18"/><path d="M0 741.9318082407117 Q240 588.3318082407117 528 741.9318082407117 T960 665.1318082407117 V1200 H0 Z" fill="#253a40" opacity="0.88"/><ellipse cx="480" cy="571.2" rx="230.39999999999998" ry="230.39999999999998" fill="none" stroke="#eef6f7" stroke-width="7.68" opacity="0.45"/><ellipse cx="480" cy="571.2" rx="163.20000000000002" ry="163.20000000000002" fill="#eef6f7" opacity="0.16"/><polygon points="480,398.4 523.2,571.2 480,744 436.8,571.2" fill="#eef6f7" opacity="0.9"/><polygon points="480,398.4 523.2,571.2 436.8,571.2" fill="#e63946"/>
+<rect x="0" y="864" width="960" height="336" fill="url(#g89098b)"/>
+<text x="43" y="80" font-family="system-ui,-apple-system,sans-serif" font-size="24" font-weight="700" letter-spacing="2" fill="#172529" opacity="0.62">DEMO ILLUSTRATION</text>
+<text x="43" y="1112" font-family="system-ui,-apple-system,sans-serif" font-size="36" font-weight="700" fill="#ffffff">District Fellowship</text>
+<text x="43" y="1142" font-family="system-ui,-apple-system,sans-serif" font-size="24" fill="rgba(255,255,255,0.82)">24 August 2022 · Dhaka Demo Rover Grounds</text>
+</svg>

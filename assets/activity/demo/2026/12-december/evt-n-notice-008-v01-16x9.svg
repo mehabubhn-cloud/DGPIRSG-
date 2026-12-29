@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" role="img" aria-label="Campus Cleanliness">
+<defs>
+<linearGradient id="g34679" x1="0" y1="0" x2="0.4" y2="1">
+<stop offset="0%" stop-color="#caf0f8"/>
+<stop offset="68%" stop-color="#0096c7"/>
+<stop offset="100%" stop-color="#023e8a"/>
+</linearGradient>
+<linearGradient id="g34679b" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0%" stop-color="rgba(0,0,0,0)"/>
+<stop offset="100%" stop-color="rgba(0,0,0,0.58)"/>
+</linearGradient>
+</defs>
+<rect width="1280" height="720" fill="url(#g34679)"/>
+<circle cx="965.4" cy="131.1" r="72.0" fill="#f0fbff" opacity="0.65"/><circle cx="965.4" cy="131.1" r="115.2" fill="#f0fbff" opacity="0.18"/><rect x="0" y="429.58560199141505" width="1280" height="290.41439800858495" fill="#023e8a" opacity="0.85"/><rect x="445.6" y="328.78560199141504" width="100.80000000000001" height="158.4" rx="12.959999999999999" fill="#2d6a4f"/><rect x="436.96000000000004" y="308.625601991415" width="118.08" height="23.04" rx="7.2" fill="#f0fbff"/><circle cx="496" cy="407.985601991415" r="20.16" fill="none" stroke="#f0fbff" stroke-width="7.2" opacity="0.85"/><rect x="589.6" y="328.78560199141504" width="100.80000000000001" height="158.4" rx="12.959999999999999" fill="#f4a261"/><rect x="580.96" y="308.625601991415" width="118.08" height="23.04" rx="7.2" fill="#f0fbff"/><circle cx="640" cy="407.985601991415" r="20.16" fill="none" stroke="#f0fbff" stroke-width="7.2" opacity="0.85"/><rect x="733.6" y="328.78560199141504" width="100.80000000000001" height="158.4" rx="12.959999999999999" fill="#0077b6"/><rect x="724.96" y="308.625601991415" width="118.08" height="23.04" rx="7.2" fill="#f0fbff"/><circle cx="784" cy="407.985601991415" r="20.16" fill="none" stroke="#f0fbff" stroke-width="7.2" opacity="0.85"/><ellipse cx="452.79999999999995" cy="172.79999999999998" rx="27.36" ry="12.959999999999999" transform="rotate(-30 452.79999999999995 172.79999999999998)" fill="#90e0ef" opacity="0.85"/><ellipse cx="812.8" cy="144" rx="27.36" ry="12.959999999999999" transform="rotate(-30 812.8 144)" fill="#90e0ef" opacity="0.85"/><ellipse cx="683.2" cy="115.2" rx="27.36" ry="12.959999999999999" transform="rotate(-30 683.2 115.2)" fill="#90e0ef" opacity="0.85"/><circle cx="640" cy="345.6" r="68.4" fill="rgba(0,0,0,0.45)" stroke="#fff" stroke-width="5.76"/><polygon points="622,315.36 622,375.84 673.12,345.6" fill="#fff"/><rect x="1121.6" y="36" width="122.4" height="54" rx="26.639999999999997" fill="rgba(0,0,0,0.62)"/><text x="1182.8" y="70.56" font-family="system-ui,sans-serif" font-size="27" font-weight="700" fill="#fff" text-anchor="middle">0:37</text>
+<rect x="0" y="518" width="1280" height="202" fill="url(#g34679b)"/>
+<text x="58" y="51" font-family="system-ui,-apple-system,sans-serif" font-size="18" font-weight="700" letter-spacing="2" fill="#072a40" opacity="0.62">DEMO VIDEO</text>
+<text x="58" y="664" font-family="system-ui,-apple-system,sans-serif" font-size="27" font-weight="700" fill="#ffffff">Campus Cleanliness</text>
+<text x="58" y="686" font-family="system-ui,-apple-system,sans-serif" font-size="18" fill="rgba(255,255,255,0.82)">3 December 2026 · DPI Academic Courtyard</text>
+</svg>

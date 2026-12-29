@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1680 720" width="1680" height="720" role="img" aria-label="Dhaka District Rover Quiz &amp; ">
+<defs>
+<linearGradient id="g8464" x1="0" y1="0" x2="0.4" y2="1">
+<stop offset="0%" stop-color="#d7e8fb"/>
+<stop offset="68%" stop-color="#4f86c6"/>
+<stop offset="100%" stop-color="#1d3557"/>
+</linearGradient>
+<linearGradient id="g8464b" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0%" stop-color="rgba(0,0,0,0)"/>
+<stop offset="100%" stop-color="rgba(0,0,0,0.58)"/>
+</linearGradient>
+</defs>
+<rect width="1680" height="720" fill="url(#g8464)"/>
+<circle cx="973.7" cy="221.1" r="72.0" fill="#f4f9ff" opacity="0.65"/><circle cx="973.7" cy="221.1" r="115.2" fill="#f4f9ff" opacity="0.18"/><rect x="0" y="459.90072968155147" width="1680" height="281.69927031844855" fill="#1d3557" opacity="0.9"/><line x1="739.2" y1="158.4" x2="624" y2="524.7007296815515" stroke="#8d6e63" stroke-width="17.28" stroke-linecap="round"/><line x1="739.2" y1="158.4" x2="854.4000000000001" y2="524.7007296815515" stroke="#a1887f" stroke-width="17.28" stroke-linecap="round"/><line x1="739.2" y1="158.4" x2="746.4000000000001" y2="546.3007296815515" stroke="#6d4c41" stroke-width="15.84" stroke-linecap="round"/><circle cx="739.2" cy="172.8" r="28.8" fill="none" stroke="#f4d35e" stroke-width="12.959999999999999"/><circle cx="951.6" cy="316.8" r="57.6" fill="none" stroke="#f4f9ff" stroke-width="15.84"/><circle cx="1045.2" cy="316.8" r="57.6" fill="none" stroke="#f4d35e" stroke-width="15.84"/><circle cx="840" cy="345.6" r="68.4" fill="rgba(0,0,0,0.45)" stroke="#fff" stroke-width="5.76"/><polygon points="822,315.36 822,375.84 873.12,345.6" fill="#fff"/><rect x="1521.6" y="36" width="122.4" height="54" rx="26.639999999999997" fill="rgba(0,0,0,0.62)"/><text x="1582.8" y="70.56" font-family="system-ui,sans-serif" font-size="27" font-weight="700" fill="#fff" text-anchor="middle">1:42</text>
+<rect x="0" y="518" width="1680" height="202" fill="url(#g8464b)"/>
+<text x="76" y="51" font-family="system-ui,-apple-system,sans-serif" font-size="18" font-weight="700" letter-spacing="2" fill="#102542" opacity="0.62">DEMO VIDEO</text>
+<text x="76" y="664" font-family="system-ui,-apple-system,sans-serif" font-size="27" font-weight="700" fill="#ffffff">Dhaka District Rover Quiz &amp; </text>
+<text x="76" y="686" font-family="system-ui,-apple-system,sans-serif" font-size="18" fill="rgba(255,255,255,0.82)">14 November 2026 · DPI Seminar Room 2</text>
+</svg>

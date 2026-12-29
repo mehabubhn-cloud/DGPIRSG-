@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1200" width="900" height="1200" role="img" aria-label="Day Camp">
+<defs>
+<linearGradient id="g72037" x1="0" y1="0" x2="0.4" y2="1">
+<stop offset="0%" stop-color="#e9f0e1"/>
+<stop offset="68%" stop-color="#709775"/>
+<stop offset="100%" stop-color="#2b4230"/>
+</linearGradient>
+<linearGradient id="g72037b" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0%" stop-color="rgba(0,0,0,0)"/>
+<stop offset="100%" stop-color="rgba(0,0,0,0.58)"/>
+</linearGradient>
+</defs>
+<rect width="900" height="1200" fill="url(#g72037)"/>
+<circle cx="666.1" cy="385.5" r="90.0" fill="#f8fbf4" opacity="0.65"/><circle cx="666.1" cy="385.5" r="144.0" fill="#f8fbf4" opacity="0.18"/><rect x="0" y="816.6209161430597" width="900" height="410.37908385694027" fill="#2b4230" opacity="0.9"/><line x1="324" y1="264" x2="180" y2="897.6209161430597" stroke="#8d6e63" stroke-width="21.6" stroke-linecap="round"/><line x1="324" y1="264" x2="468" y2="897.6209161430597" stroke="#a1887f" stroke-width="21.6" stroke-linecap="round"/><line x1="324" y1="264" x2="333" y2="924.6209161430597" stroke="#6d4c41" stroke-width="19.799999999999997" stroke-linecap="round"/><circle cx="324" cy="282" r="36" fill="none" stroke="#d4a373" stroke-width="16.2"/><circle cx="589.5" cy="528" r="72" fill="none" stroke="#f8fbf4" stroke-width="19.799999999999997"/><circle cx="706.5" cy="528" r="72" fill="none" stroke="#d4a373" stroke-width="19.799999999999997"/>
+<rect x="0" y="864" width="900" height="336" fill="url(#g72037b)"/>
+<text x="41" y="80" font-family="system-ui,-apple-system,sans-serif" font-size="23" font-weight="700" letter-spacing="2" fill="#1f3023" opacity="0.62">DEMO ILLUSTRATION</text>
+<text x="41" y="1113" font-family="system-ui,-apple-system,sans-serif" font-size="34" font-weight="700" fill="#ffffff">Day Camp</text>
+<text x="41" y="1142" font-family="system-ui,-apple-system,sans-serif" font-size="23" fill="rgba(255,255,255,0.82)">12 November 2021 · DPI Central Field</text>
+</svg>

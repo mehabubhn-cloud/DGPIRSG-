@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1080" width="1080" height="1080" role="img" aria-label="Cultural Program">
+<defs>
+<linearGradient id="g82450" x1="0" y1="0" x2="0.4" y2="1">
+<stop offset="0%" stop-color="#d8f3dc"/>
+<stop offset="68%" stop-color="#52b788"/>
+<stop offset="100%" stop-color="#1b4332"/>
+</linearGradient>
+<linearGradient id="g82450b" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0%" stop-color="rgba(0,0,0,0)"/>
+<stop offset="100%" stop-color="rgba(0,0,0,0.58)"/>
+</linearGradient>
+</defs>
+<rect width="1080" height="1080" fill="url(#g82450)"/>
+<circle cx="848.9" cy="363.0" r="108.0" fill="#fefae0" opacity="0.65"/><circle cx="848.9" cy="363.0" r="172.8" fill="#fefae0" opacity="0.18"/><path d="M0 735.552802618593 Q540 605.952802618593 1080 735.552802618593 V1080 H0 Z" fill="#1b4332" opacity="0.9"/><circle cx="226.8" cy="573.552802618593" r="45.36" fill="#fefae0" opacity="0.72"/><rect x="174.96" y="622.1528026185929" width="103.68" height="118.8" rx="32.4" fill="#52b788" opacity="0.88"/><circle cx="383.4" cy="573.552802618593" r="45.36" fill="#fefae0" opacity="0.72"/><rect x="331.55999999999995" y="622.1528026185929" width="103.68" height="118.8" rx="32.4" fill="#52b788" opacity="0.88"/><circle cx="540" cy="573.552802618593" r="45.36" fill="#fefae0" opacity="0.72"/><rect x="488.15999999999997" y="622.1528026185929" width="103.68" height="118.8" rx="32.4" fill="#52b788" opacity="0.88"/><circle cx="696.6" cy="573.552802618593" r="45.36" fill="#fefae0" opacity="0.72"/><rect x="644.76" y="622.1528026185929" width="103.68" height="118.8" rx="32.4" fill="#52b788" opacity="0.88"/><circle cx="853.2" cy="573.552802618593" r="45.36" fill="#fefae0" opacity="0.72"/><rect x="801.36" y="622.1528026185929" width="103.68" height="118.8" rx="32.4" fill="#52b788" opacity="0.88"/><circle cx="259.2" cy="681.552802618593" r="47.519999999999996" fill="#fefae0"/><rect x="205.2" y="733.3928026185929" width="108" height="129.6" rx="32.4" fill="#fefae0" opacity="0.94"/><polygon points="232.2,735.552802618593 286.2,735.552802618593 259.2,794.952802618593" fill="#f4a261"/><circle cx="399.6" cy="681.552802618593" r="47.519999999999996" fill="#fefae0"/><rect x="345.6" y="733.3928026185929" width="108" height="129.6" rx="32.4" fill="#fefae0" opacity="0.94"/><polygon points="372.6,735.552802618593 426.6,735.552802618593 399.6,794.952802618593" fill="#f4a261"/><circle cx="540" cy="681.552802618593" r="47.519999999999996" fill="#fefae0"/><rect x="486" y="733.3928026185929" width="108" height="129.6" rx="32.4" fill="#fefae0" opacity="0.94"/><polygon points="513,735.552802618593 567,735.552802618593 540,794.952802618593" fill="#f4a261"/><circle cx="680.4" cy="681.552802618593" r="47.519999999999996" fill="#fefae0"/><rect x="626.4" y="733.3928026185929" width="108" height="129.6" rx="32.4" fill="#fefae0" opacity="0.94"/><polygon points="653.4,735.552802618593 707.4,735.552802618593 680.4,794.952802618593" fill="#f4a261"/><circle cx="820.8" cy="681.552802618593" r="47.519999999999996" fill="#fefae0"/><rect x="766.8" y="733.3928026185929" width="108" height="129.6" rx="32.4" fill="#fefae0" opacity="0.94"/><polygon points="793.8,735.552802618593 847.8,735.552802618593 820.8,794.952802618593" fill="#f4a261"/>
+<rect x="0" y="778" width="1080" height="302" fill="url(#g82450b)"/>
+<text x="49" y="75" font-family="system-ui,-apple-system,sans-serif" font-size="27" font-weight="700" letter-spacing="2" fill="#132a13" opacity="0.62">DEMO ILLUSTRATION</text>
+<text x="49" y="997" font-family="system-ui,-apple-system,sans-serif" font-size="41" font-weight="700" fill="#ffffff">Cultural Program</text>
+<text x="49" y="1030" font-family="system-ui,-apple-system,sans-serif" font-size="27" fill="rgba(255,255,255,0.82)">8 April 2026 · DPI Central Auditorium</text>
+</svg>

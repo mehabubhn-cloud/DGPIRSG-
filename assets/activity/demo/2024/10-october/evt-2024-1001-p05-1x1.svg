@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1080" width="1080" height="1080" role="img" aria-label="Map &amp; Compass">
+<defs>
+<linearGradient id="g9519" x1="0" y1="0" x2="0.4" y2="1">
+<stop offset="0%" stop-color="#d8f3dc"/>
+<stop offset="68%" stop-color="#52b788"/>
+<stop offset="100%" stop-color="#1b4332"/>
+</linearGradient>
+<linearGradient id="g9519b" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0%" stop-color="rgba(0,0,0,0)"/>
+<stop offset="100%" stop-color="rgba(0,0,0,0.58)"/>
+</linearGradient>
+</defs>
+<rect width="1080" height="1080" fill="url(#g9519)"/>
+<circle cx="791.5" cy="237.8" r="108.0" fill="#fefae0" opacity="0.65"/><circle cx="791.5" cy="237.8" r="172.8" fill="#fefae0" opacity="0.18"/><path d="M0 653.565328976512 L237.6 415.965328976512 L518.4 610.365328976512 L777.6 372.765328976512 L1080 588.765328976512 V1080 H0 Z" fill="#52b788" opacity="0.65"/><path d="M0 750.765328976512 Q432 610.365328976512 1080 761.565328976512 V1080 H0 Z" fill="#1b4332"/><path d="M475.2 696.765328976512 Q669.6 826.365328976512 388.8 977.5653289765121 T604.8000000000001 1080" fill="none" stroke="#f4a261" stroke-width="48.6" stroke-linecap="round" opacity="0.78"/><circle cx="475.2" cy="631.9653289765121" r="28.08" fill="#fefae0"/><rect x="451.44" y="664.365328976512" width="47.519999999999996" height="91.80000000000001" rx="16.2" fill="#fefae0"/><line x1="513" y1="653.5653289765121" x2="534.6" y2="783.165328976512" stroke="#fefae0" stroke-width="8.64"/><circle cx="594" cy="631.9653289765121" r="28.08" fill="#fefae0"/><rect x="570.24" y="664.365328976512" width="47.519999999999996" height="91.80000000000001" rx="16.2" fill="#fefae0"/><line x1="631.8" y1="653.5653289765121" x2="653.4" y2="783.165328976512" stroke="#fefae0" stroke-width="8.64"/>
+<rect x="0" y="778" width="1080" height="302" fill="url(#g9519b)"/>
+<text x="49" y="75" font-family="system-ui,-apple-system,sans-serif" font-size="27" font-weight="700" letter-spacing="2" fill="#132a13" opacity="0.62">DEMO ILLUSTRATION</text>
+<text x="49" y="997" font-family="system-ui,-apple-system,sans-serif" font-size="41" font-weight="700" fill="#ffffff">Map &amp; Compass</text>
+<text x="49" y="1030" font-family="system-ui,-apple-system,sans-serif" font-size="27" fill="rgba(255,255,255,0.82)">5 October 2024 · DPI Central Field</text>
+</svg>

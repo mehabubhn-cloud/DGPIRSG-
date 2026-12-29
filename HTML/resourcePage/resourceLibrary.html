@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Resource Library | DGPIRS Rover Hub</title>
+    <link rel="stylesheet" href="../../style/main.css" />
+    <link rel="stylesheet" href="../../style/CssComponent/header.css" />
+    <link rel="stylesheet" href="../../style/CssComponent/footer.css" />
+    <link
+      rel="stylesheet"
+      href="../../style/resourseLibraryPage/resourceLibrary.css"
+    />
+  </head>
+  <body data-page="resources">
+    <header id="mainHeader"></header>
+
+    <main id="resourcePage">
+      <header class="rsHead">
+        <h1>Resource Library</h1>
+        <p>Guides to learn from, and a packing list for your next camp.</p>
+        <div class="rsTabs" role="tablist" aria-label="Library sections">
+          <button
+            type="button"
+            role="tab"
+            id="tab-library"
+            aria-controls="view-library"
+            data-tab="library"
+          >
+            Library
+          </button>
+          <button
+            type="button"
+            role="tab"
+            id="tab-checklist"
+            aria-controls="view-checklist"
+            data-tab="checklist"
+          >
+            Camp checklist
+          </button>
+        </div>
+      </header>
+
+      <section id="view-library" role="tabpanel" aria-labelledby="tab-library">
+        <div class="rsSearch">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <circle cx="11" cy="11" r="7" />
+            <path d="m16 16 4 4" />
+          </svg>
+          <input
+            type="search"
+            id="rsSearch"
+            placeholder="Search knots, first aid, camp craft…"
+            aria-label="Search the library"
+            autocomplete="off"
+          />
+        </div>
+        <div
+          class="rsCats"
+          id="rsCats"
+          role="group"
+          aria-label="Categories"
+        ></div>
+        <div class="rsFilters">
+          <label
+            >Level
+            <select id="rsLevel">
+              <option value="">All levels</option>
+              <option>Sohochar</option>
+              <option>Member</option>
+              <option>Advanced</option>
+            </select>
+          </label>
+          <button type="button" id="rsSavedOnly" aria-pressed="false">
+            ★ My saved
+          </button>
+          <p id="rsCount" role="status"></p>
+        </div>
+        <div id="rsList"></div>
+      </section>
+
+      <section
+        id="view-checklist"
+        role="tabpanel"
+        aria-labelledby="tab-checklist"
+        hidden
+      >
+        <div
+          class="rsCamps"
+          id="rsCamps"
+          role="group"
+          aria-label="Type of camp"
+        ></div>
+        <div class="rsPack">
+          <aside class="rsBag">
+            <svg viewBox="0 0 120 140" aria-hidden="true">
+              <defs>
+                <clipPath id="bagClip">
+                  <path
+                    d="M22 50q0-22 38-22t38 22v72q0 12-12 12H34q-12 0-12-12z"
+                  />
+                </clipPath>
+              </defs>
+              <path class="bagStrap" d="M42 32V18q0-12 18-12t18 12v14" />
+              <path
+                class="bagBody"
+                d="M22 50q0-22 38-22t38 22v72q0 12-12 12H34q-12 0-12-12z"
+              />
+              <g clip-path="url(#bagClip)">
+                <rect
+                  class="bagFill"
+                  id="bagFill"
+                  x="0"
+                  y="0"
+                  width="120"
+                  height="140"
+                />
+              </g>
+              <path
+                class="bagLine"
+                d="M22 62q38 14 76 0M36 92h48v28H36zM36 102h48"
+              />
+            </svg>
+            <p class="rsPercent" id="rsPercent"></p>
+            <p id="rsPacked" role="status"></p>
+            <div class="rsActions">
+              <button type="button" class="rsBtn primary" id="rsPrint">
+                Print or save PDF
+              </button>
+              <button type="button" class="rsBtn" id="rsReset">
+                Reset list
+              </button>
+            </div>
+          </aside>
+          <div>
+            <div class="rsCampHead">
+              <h2 id="rsCampName"></h2>
+              <p id="rsCampNote"></p>
+            </div>
+            <form class="rsAdd" id="rsAdd">
+              <input
+                id="rsNewItem"
+                maxlength="60"
+                placeholder="Add your own item"
+                aria-label="Add your own item"
+                required
+              />
+              <button class="rsBtn">Add</button>
+            </form>
+            <div id="rsGroups"></div>
+          </div>
+        </div>
+      </section>
+
+      <dialog
+        class="rsDialog"
+        id="rsDialog"
+        aria-labelledby="rsDialogTitle"
+      ></dialog>
+    </main>
+
+    <footer id="mainFooter"></footer>
+    <script
+      type="module"
+      src="../../scripts/resourseLibraryPage/resourceLibrary.js"
+    ></script>
+  </body>
+</html>

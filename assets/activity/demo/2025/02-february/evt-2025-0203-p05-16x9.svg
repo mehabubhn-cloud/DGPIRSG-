@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" role="img" aria-label="Day Hike">
+<defs>
+<linearGradient id="g32961" x1="0" y1="0" x2="0.4" y2="1">
+<stop offset="0%" stop-color="#3c3b6e"/>
+<stop offset="68%" stop-color="#6b4f8c"/>
+<stop offset="100%" stop-color="#191938"/>
+</linearGradient>
+<linearGradient id="g32961b" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0%" stop-color="rgba(0,0,0,0)"/>
+<stop offset="100%" stop-color="rgba(0,0,0,0.58)"/>
+</linearGradient>
+</defs>
+<rect width="1280" height="720" fill="url(#g32961)"/>
+<circle cx="1188.9" cy="202.0" r="2.0" fill="#f8f9fa" opacity="0.78"/><circle cx="1197.9" cy="243.6" r="3.3" fill="#f8f9fa" opacity="0.37"/><circle cx="655.7" cy="233.2" r="2.3" fill="#f8f9fa" opacity="0.66"/><circle cx="443.1" cy="91.8" r="3.3" fill="#f8f9fa" opacity="0.39"/><circle cx="1168.5" cy="107.5" r="2.4" fill="#f8f9fa" opacity="0.39"/><circle cx="469.8" cy="203.2" r="2.9" fill="#f8f9fa" opacity="0.58"/><circle cx="287.9" cy="110.4" r="3.3" fill="#f8f9fa" opacity="0.66"/><circle cx="1066.6" cy="232.1" r="2.1" fill="#f8f9fa" opacity="0.60"/><circle cx="448.3" cy="308.6" r="1.6" fill="#f8f9fa" opacity="0.66"/><circle cx="1037.1" cy="273.5" r="2.8" fill="#f8f9fa" opacity="0.37"/><circle cx="707.5" cy="299.0" r="2.1" fill="#f8f9fa" opacity="0.42"/><circle cx="436.5" cy="150.1" r="1.7" fill="#f8f9fa" opacity="0.76"/><circle cx="150.3" cy="66.0" r="2.0" fill="#f8f9fa" opacity="0.43"/><circle cx="672.2" cy="102.2" r="2.9" fill="#f8f9fa" opacity="0.62"/><circle cx="957.7" cy="145.2" r="50.4" fill="#f8f9fa" opacity="0.9"/><circle cx="975.7" cy="134.4" r="44.6" fill="#3c3b6e"/><path d="M0 460.24950609058146 Q320 345.0495060905815 704 460.24950609058146 T1280 402.64950609058144 V720 H0 Z" fill="#191938" opacity="0.88"/><ellipse cx="640" cy="338.4" rx="172.79999999999998" ry="172.79999999999998" fill="none" stroke="#f8f9fa" stroke-width="5.76" opacity="0.45"/><ellipse cx="640" cy="338.4" rx="122.4" ry="122.4" fill="#f8f9fa" opacity="0.16"/><polygon points="640,208.8 672.4,338.4 640,468 607.6,338.4" fill="#f8f9fa" opacity="0.9"/><polygon points="640,208.8 672.4,338.4 607.6,338.4" fill="#e63946"/>
+<rect x="0" y="518" width="1280" height="202" fill="url(#g32961b)"/>
+<text x="58" y="51" font-family="system-ui,-apple-system,sans-serif" font-size="18" font-weight="700" letter-spacing="2" fill="#ffffff" opacity="0.62">DEMO ILLUSTRATION</text>
+<text x="58" y="664" font-family="system-ui,-apple-system,sans-serif" font-size="27" font-weight="700" fill="#ffffff">Day Hike</text>
+<text x="58" y="686" font-family="system-ui,-apple-system,sans-serif" font-size="18" fill="rgba(255,255,255,0.82)">22 February 2025 · Turag Riverbank Trail (Demo)</text>
+</svg>

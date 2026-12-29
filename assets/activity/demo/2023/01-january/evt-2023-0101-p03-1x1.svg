@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1080" width="1080" height="1080" role="img" aria-label="Annual Planning">
+<defs>
+<linearGradient id="g40090" x1="0" y1="0" x2="0.4" y2="1">
+<stop offset="0%" stop-color="#d7e8fb"/>
+<stop offset="68%" stop-color="#4f86c6"/>
+<stop offset="100%" stop-color="#1d3557"/>
+</linearGradient>
+<linearGradient id="g40090b" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0%" stop-color="rgba(0,0,0,0)"/>
+<stop offset="100%" stop-color="rgba(0,0,0,0.58)"/>
+</linearGradient>
+</defs>
+<rect width="1080" height="1080" fill="url(#g40090)"/>
+<circle cx="331.4" cy="277.8" r="108.0" fill="#f4f9ff" opacity="0.65"/><circle cx="331.4" cy="277.8" r="172.8" fill="#f4f9ff" opacity="0.18"/><path d="M0 711.8173554606736 Q540 582.2173554606736 1080 711.8173554606736 V1080 H0 Z" fill="#1d3557" opacity="0.9"/><circle cx="226.8" cy="549.8173554606736" r="45.36" fill="#f4f9ff" opacity="0.72"/><rect x="174.96" y="598.4173554606735" width="103.68" height="118.8" rx="32.4" fill="#4f86c6" opacity="0.88"/><circle cx="383.4" cy="549.8173554606736" r="45.36" fill="#f4f9ff" opacity="0.72"/><rect x="331.55999999999995" y="598.4173554606735" width="103.68" height="118.8" rx="32.4" fill="#4f86c6" opacity="0.88"/><circle cx="540" cy="549.8173554606736" r="45.36" fill="#f4f9ff" opacity="0.72"/><rect x="488.15999999999997" y="598.4173554606735" width="103.68" height="118.8" rx="32.4" fill="#4f86c6" opacity="0.88"/><circle cx="696.6" cy="549.8173554606736" r="45.36" fill="#f4f9ff" opacity="0.72"/><rect x="644.76" y="598.4173554606735" width="103.68" height="118.8" rx="32.4" fill="#4f86c6" opacity="0.88"/><circle cx="853.2" cy="549.8173554606736" r="45.36" fill="#f4f9ff" opacity="0.72"/><rect x="801.36" y="598.4173554606735" width="103.68" height="118.8" rx="32.4" fill="#4f86c6" opacity="0.88"/><circle cx="259.2" cy="657.8173554606736" r="47.519999999999996" fill="#f4f9ff"/><rect x="205.2" y="709.6573554606736" width="108" height="129.6" rx="32.4" fill="#f4f9ff" opacity="0.94"/><polygon points="232.2,711.8173554606736 286.2,711.8173554606736 259.2,771.2173554606736" fill="#f4d35e"/><circle cx="399.6" cy="657.8173554606736" r="47.519999999999996" fill="#f4f9ff"/><rect x="345.6" y="709.6573554606736" width="108" height="129.6" rx="32.4" fill="#f4f9ff" opacity="0.94"/><polygon points="372.6,711.8173554606736 426.6,711.8173554606736 399.6,771.2173554606736" fill="#f4d35e"/><circle cx="540" cy="657.8173554606736" r="47.519999999999996" fill="#f4f9ff"/><rect x="486" y="709.6573554606736" width="108" height="129.6" rx="32.4" fill="#f4f9ff" opacity="0.94"/><polygon points="513,711.8173554606736 567,711.8173554606736 540,771.2173554606736" fill="#f4d35e"/><circle cx="680.4" cy="657.8173554606736" r="47.519999999999996" fill="#f4f9ff"/><rect x="626.4" y="709.6573554606736" width="108" height="129.6" rx="32.4" fill="#f4f9ff" opacity="0.94"/><polygon points="653.4,711.8173554606736 707.4,711.8173554606736 680.4,771.2173554606736" fill="#f4d35e"/><circle cx="820.8" cy="657.8173554606736" r="47.519999999999996" fill="#f4f9ff"/><rect x="766.8" y="709.6573554606736" width="108" height="129.6" rx="32.4" fill="#f4f9ff" opacity="0.94"/><polygon points="793.8,711.8173554606736 847.8,711.8173554606736 820.8,771.2173554606736" fill="#f4d35e"/>
+<rect x="0" y="778" width="1080" height="302" fill="url(#g40090b)"/>
+<text x="49" y="75" font-family="system-ui,-apple-system,sans-serif" font-size="27" font-weight="700" letter-spacing="2" fill="#102542" opacity="0.62">DEMO ILLUSTRATION</text>
+<text x="49" y="997" font-family="system-ui,-apple-system,sans-serif" font-size="41" font-weight="700" fill="#ffffff">Annual Planning</text>
+<text x="49" y="1030" font-family="system-ui,-apple-system,sans-serif" font-size="27" fill="rgba(255,255,255,0.82)">3 January 2023 · DPI Seminar Room 1</text>
+</svg>

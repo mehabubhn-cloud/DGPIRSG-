@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900" role="img" aria-label="Campus Clean-Up">
+<defs>
+<linearGradient id="g58659" x1="0" y1="0" x2="0.4" y2="1">
+<stop offset="0%" stop-color="#cfe1e5"/>
+<stop offset="68%" stop-color="#5c7d85"/>
+<stop offset="100%" stop-color="#253a40"/>
+</linearGradient>
+<linearGradient id="g58659b" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0%" stop-color="rgba(0,0,0,0)"/>
+<stop offset="100%" stop-color="rgba(0,0,0,0.58)"/>
+</linearGradient>
+</defs>
+<rect width="1200" height="900" fill="url(#g58659)"/>
+<circle cx="563.0" cy="176.5" r="90.0" fill="#eef6f7" opacity="0.65"/><circle cx="563.0" cy="176.5" r="144.0" fill="#eef6f7" opacity="0.18"/><path d="M0 600.165802789852 Q420 510.165802789852 816.0000000000001 600.165802789852 T1200 537.165802789852 V900 H0 Z" fill="#253a40"/><ellipse cx="375" cy="609.165802789852" rx="61.199999999999996" ry="19.125" fill="#84d2c5" opacity="0.45"/><rect x="365.82" y="447.165802789852" width="18.36" height="160.65" rx="7.2" fill="#6c4a32"/><circle cx="375" cy="424.21580278985203" r="72.675" fill="#5c7d85"/><circle cx="340.575" cy="462.46580278985203" r="49.725" fill="#52b788" opacity="0.9"/><circle cx="411.72" cy="454.815802789852" r="45.9" fill="#eef6f7" opacity="0.3"/><ellipse cx="600" cy="609.165802789852" rx="82.8" ry="25.874999999999996" fill="#84d2c5" opacity="0.45"/><rect x="587.58" y="393.165802789852" width="24.84" height="217.35" rx="7.2" fill="#6c4a32"/><circle cx="600" cy="362.11580278985207" r="98.32499999999999" fill="#5c7d85"/><circle cx="553.425" cy="413.86580278985207" r="67.27499999999999" fill="#52b788" opacity="0.9"/><circle cx="649.68" cy="403.51580278985205" r="62.099999999999994" fill="#eef6f7" opacity="0.3"/><ellipse cx="834" cy="609.165802789852" rx="64.8" ry="20.25" fill="#84d2c5" opacity="0.45"/><rect x="824.28" y="438.165802789852" width="19.44" height="170.1" rx="7.2" fill="#6c4a32"/><circle cx="834" cy="413.865802789852" r="76.95" fill="#5c7d85"/><circle cx="797.55" cy="454.365802789852" r="52.65" fill="#52b788" opacity="0.9"/><circle cx="872.88" cy="446.26580278985205" r="48.6" fill="#eef6f7" opacity="0.3"/>
+<rect x="0" y="648" width="1200" height="252" fill="url(#g58659b)"/>
+<text x="54" y="64" font-family="system-ui,-apple-system,sans-serif" font-size="23" font-weight="700" letter-spacing="2" fill="#172529" opacity="0.62">DEMO ILLUSTRATION</text>
+<text x="54" y="829" font-family="system-ui,-apple-system,sans-serif" font-size="34" font-weight="700" fill="#ffffff">Campus Clean-Up</text>
+<text x="54" y="858" font-family="system-ui,-apple-system,sans-serif" font-size="23" fill="rgba(255,255,255,0.82)">4 August 2022 · DPI Academic Courtyard</text>
+</svg>

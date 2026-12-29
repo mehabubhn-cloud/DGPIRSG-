@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1680 720" width="1680" height="720" role="img" aria-label="Day Camp">
+<defs>
+<linearGradient id="g63987" x1="0" y1="0" x2="0.4" y2="1">
+<stop offset="0%" stop-color="#d8f3dc"/>
+<stop offset="68%" stop-color="#52b788"/>
+<stop offset="100%" stop-color="#1b4332"/>
+</linearGradient>
+<linearGradient id="g63987b" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0%" stop-color="rgba(0,0,0,0)"/>
+<stop offset="100%" stop-color="rgba(0,0,0,0.58)"/>
+</linearGradient>
+</defs>
+<rect width="1680" height="720" fill="url(#g63987)"/>
+<circle cx="1147.7" cy="143.5" r="72.0" fill="#fefae0" opacity="0.65"/><circle cx="1147.7" cy="143.5" r="115.2" fill="#fefae0" opacity="0.18"/><path d="M0 439.18325175046925 Q420 237.58325175046923 873.6 381.58325175046923 T1680 323.98325175046926 V720 H0 Z" fill="#52b788" opacity="0.55"/><path d="M0 482.38325175046924 Q504 395.98325175046926 1092 475.18325175046925 T1680 439.18325175046925 V720 H0 Z" fill="#1b4332"/><polygon points="681.6,338.3832517504693 559.2,525.5832517504692 804,525.5832517504692" fill="#f4a261"/><polygon points="681.6,338.3832517504693 645.6,525.5832517504692 717.6,525.5832517504692" fill="#1b4332" opacity="0.82"/><polygon points="1020,388.7832517504693 940.8,518.3832517504693 1099.2,518.3832517504693" fill="#fefae0" opacity="0.85"/><circle cx="868.8" cy="547.1832517504693" r="72" fill="#ff9f1c" opacity="0.25"/><path d="M868.8 489.5832517504693 C912 554.3832517504693 897.5999999999999 597.5832517504692 868.8 597.5832517504692 C840 597.5832517504692 825.5999999999999 554.3832517504693 868.8 489.5832517504693 Z" fill="#ff7f2a"/><line x1="832.8" y1="604.7832517504693" x2="904.8" y2="583.1832517504693" stroke="#5c3a21" stroke-width="10.799999999999999" stroke-linecap="round"/><line x1="832.8" y1="583.1832517504693" x2="904.8" y2="604.7832517504693" stroke="#3d2616" stroke-width="10.799999999999999" stroke-linecap="round"/>
+<rect x="0" y="518" width="1680" height="202" fill="url(#g63987b)"/>
+<text x="76" y="51" font-family="system-ui,-apple-system,sans-serif" font-size="18" font-weight="700" letter-spacing="2" fill="#132a13" opacity="0.62">DEMO ILLUSTRATION</text>
+<text x="76" y="664" font-family="system-ui,-apple-system,sans-serif" font-size="27" font-weight="700" fill="#ffffff">Day Camp</text>
+<text x="76" y="686" font-family="system-ui,-apple-system,sans-serif" font-size="18" fill="rgba(255,255,255,0.82)">12 November 2021 · DPI Central Field</text>
+</svg>

@@ -1,0 +1,476 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Our Subunits | DGPIRS Rover Scout Hub</title>
+
+    <meta
+      name="description"
+      content="Explore the six subunits of Dhaka Polytechnic Institute Rover Scout Group."
+    />
+
+    <!-- Main CSS -->
+    <link rel="stylesheet" href="../../style/main.css" />
+
+    <!-- Shared Components CSS -->
+    <link rel="stylesheet" href="../../style/CssComponent/header.css" />
+    <link rel="stylesheet" href="../../style/CssComponent/footer.css" />
+
+    <!-- Subunit Page CSS -->
+    <link rel="stylesheet" href="../../style/subUnitsPage/subUnitView.css" />
+    <link rel="stylesheet" href="../../style/subUnitsPage/subUnitTheme.css" />
+  </head>
+
+  <body>
+    <!-- ==========================================
+         SHARED HEADER
+    =========================================== -->
+    <header id="mainHeader"></header>
+
+    <!-- Decorative emblems used on the unit banners -->
+    <svg
+      width="0"
+      height="0"
+      style="position: absolute"
+      aria-hidden="true"
+      focusable="false"
+    >
+      <symbol id="suMotif0" viewBox="0 0 200 200">
+        <path
+          d="M100 14 134 78H116L146 130H122L156 186H44L78 130H54L84 78H66Z"
+        />
+      </symbol>
+      <symbol id="suMotif1" viewBox="0 0 200 200">
+        <path
+          d="M10 120q22-26 45 0t45 0 45 0 45 0v14q-22 26-45 0t-45 0-45 0-45 0Zm0-44q22-26 45 0t45 0 45 0 45 0v14q-22 26-45 0t-45 0-45 0-45 0Z"
+        />
+      </symbol>
+      <symbol id="suMotif2" viewBox="0 0 200 200">
+        <circle cx="100" cy="86" r="42" />
+        <path d="M0 190q50-70 100-30t100-14v44Z" />
+      </symbol>
+      <symbol id="suMotif3" viewBox="0 0 200 200">
+        <path d="M118 20a80 80 0 1 0 62 128 66 66 0 0 1-62-128Z" />
+        <circle cx="162" cy="52" r="5" />
+        <circle cx="46" cy="40" r="3.5" />
+      </symbol>
+      <symbol id="suMotif4" viewBox="0 0 200 200">
+        <path
+          d="M100 100q-34-18-20-52 34 6 20 52Zm0 0q18-34 52-20-6 34-52 20Zm0 0q34 18 20 52-34-6-20-52Zm0 0q-18 34-52 20 6-34 52-20Z"
+        />
+        <circle cx="100" cy="100" r="14" />
+        <rect x="96" y="112" width="8" height="78" />
+      </symbol>
+      <symbol id="suMotif5" viewBox="0 0 200 200">
+        <path
+          d="M100 14C112 66 154 84 148 134c-5 32-26 48-48 48s-44-16-48-48c-2-28 14-44 22-66 10 12 14 22 14 34 16-20 18-46 12-88Z"
+        />
+      </symbol>
+    </svg>
+
+    <main id="subunitPage">
+      <!-- ==========================================
+             HERO SECTION
+        =========================================== -->
+      <section class="subunit-hero" id="subunitHero">
+        <div class="subunit-hero-inner">
+          <div class="subunit-hero-content">
+            <p class="hero-group">
+              Dhaka Polytechnic Institute Rover Scout Group
+            </p>
+
+            <h1>Six units.<br /><span>One Rover spirit.</span></h1>
+
+            <p class="hero-lead">
+              Meet our six subunits: their members, achievements, activities and
+              the spirit of service that brings us together.
+            </p>
+
+            <!-- Visit Current Member's Subunit -->
+            <a
+              href="./mySubunit.html"
+              class="visit-my-subunit-btn"
+              id="mySubunitLink"
+            >
+              <span>Visit your unit</span>
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M4 12h15m-6-6 6 6-6 6" />
+              </svg>
+            </a>
+
+            <p class="hero-note" id="mySubunitMessage">
+              Explore your own subunit and stay connected with your team.
+            </p>
+          </div>
+
+          <!-- One patrol pennant for each subunit -->
+          <svg
+            class="subunit-hero-pennants"
+            viewBox="0 0 420 340"
+            role="group"
+            aria-label="Choose a subunit"
+          >
+            <g
+              class="pennant"
+              data-unit="A"
+              transform="translate(24 18)"
+              role="button"
+              tabindex="0"
+              aria-label="Show Subunit A"
+            >
+              <rect
+                class="pennant-hit"
+                x="-10"
+                y="-4"
+                width="132"
+                height="150"
+              />
+              <g class="pennant-body">
+                <path class="pennant-stave" d="M0 8V142" />
+                <circle class="pennant-finial" cx="0" cy="6" r="5" />
+                <g class="pennant-cloth">
+                  <g class="pennant-wave">
+                    <path
+                      class="pennant-flag"
+                      d="M2 16 112 26 90 49 112 72 2 82Z"
+                    />
+                    <text x="42" y="61">A</text>
+                  </g>
+                </g>
+              </g>
+            </g>
+            <g
+              class="pennant"
+              data-unit="B"
+              transform="translate(164 0)"
+              role="button"
+              tabindex="0"
+              aria-label="Show Subunit B"
+            >
+              <rect
+                class="pennant-hit"
+                x="-10"
+                y="-4"
+                width="132"
+                height="150"
+              />
+              <g class="pennant-body">
+                <path class="pennant-stave" d="M0 8V142" />
+                <circle class="pennant-finial" cx="0" cy="6" r="5" />
+                <g class="pennant-cloth">
+                  <g class="pennant-wave">
+                    <path
+                      class="pennant-flag"
+                      d="M2 16 112 26 90 49 112 72 2 82Z"
+                    />
+                    <text x="42" y="61">B</text>
+                  </g>
+                </g>
+              </g>
+            </g>
+            <g
+              class="pennant"
+              data-unit="C"
+              transform="translate(304 30)"
+              role="button"
+              tabindex="0"
+              aria-label="Show Subunit C"
+            >
+              <rect
+                class="pennant-hit"
+                x="-10"
+                y="-4"
+                width="132"
+                height="150"
+              />
+              <g class="pennant-body">
+                <path class="pennant-stave" d="M0 8V142" />
+                <circle class="pennant-finial" cx="0" cy="6" r="5" />
+                <g class="pennant-cloth">
+                  <g class="pennant-wave">
+                    <path
+                      class="pennant-flag"
+                      d="M2 16 112 26 90 49 112 72 2 82Z"
+                    />
+                    <text x="42" y="61">C</text>
+                  </g>
+                </g>
+              </g>
+            </g>
+            <g
+              class="pennant"
+              data-unit="D"
+              transform="translate(24 176)"
+              role="button"
+              tabindex="0"
+              aria-label="Show Subunit D"
+            >
+              <rect
+                class="pennant-hit"
+                x="-10"
+                y="-4"
+                width="132"
+                height="150"
+              />
+              <g class="pennant-body">
+                <path class="pennant-stave" d="M0 8V142" />
+                <circle class="pennant-finial" cx="0" cy="6" r="5" />
+                <g class="pennant-cloth">
+                  <g class="pennant-wave">
+                    <path
+                      class="pennant-flag"
+                      d="M2 16 112 26 90 49 112 72 2 82Z"
+                    />
+                    <text x="42" y="61">D</text>
+                  </g>
+                </g>
+              </g>
+            </g>
+            <g
+              class="pennant"
+              data-unit="E"
+              transform="translate(164 158)"
+              role="button"
+              tabindex="0"
+              aria-label="Show Subunit E"
+            >
+              <rect
+                class="pennant-hit"
+                x="-10"
+                y="-4"
+                width="132"
+                height="150"
+              />
+              <g class="pennant-body">
+                <path class="pennant-stave" d="M0 8V142" />
+                <circle class="pennant-finial" cx="0" cy="6" r="5" />
+                <g class="pennant-cloth">
+                  <g class="pennant-wave">
+                    <path
+                      class="pennant-flag"
+                      d="M2 16 112 26 90 49 112 72 2 82Z"
+                    />
+                    <text x="42" y="61">E</text>
+                  </g>
+                </g>
+              </g>
+            </g>
+            <g
+              class="pennant"
+              data-unit="F"
+              transform="translate(304 188)"
+              role="button"
+              tabindex="0"
+              aria-label="Show Subunit F"
+            >
+              <rect
+                class="pennant-hit"
+                x="-10"
+                y="-4"
+                width="132"
+                height="150"
+              />
+              <g class="pennant-body">
+                <path class="pennant-stave" d="M0 8V142" />
+                <circle class="pennant-finial" cx="0" cy="6" r="5" />
+                <g class="pennant-cloth">
+                  <g class="pennant-wave">
+                    <path
+                      class="pennant-flag"
+                      d="M2 16 112 26 90 49 112 72 2 82Z"
+                    />
+                    <text x="42" y="61">F</text>
+                  </g>
+                </g>
+              </g>
+            </g>
+          </svg>
+        </div>
+      </section>
+
+      <!-- ==========================================
+             OVERVIEW STATISTICS
+        =========================================== -->
+      <section class="subunit-overview section-container" id="subunitOverview">
+        <div class="section-heading">
+          <h2>Growing together</h2>
+
+          <p>
+            Six dedicated teams working together through leadership, friendship
+            and community service.
+          </p>
+        </div>
+
+        <div class="subunit-overview-stats" id="subunitOverviewStats">
+          <!-- Statistics generated by JavaScript -->
+        </div>
+      </section>
+
+      <!-- ==========================================
+             STICKY SUBUNIT NAVIGATION
+        =========================================== -->
+      <div class="suNavWrap" id="suNavWrap">
+        <div class="suNavInner">
+          <nav
+            class="subunit-filter suNav"
+            id="subunitFilter"
+            aria-label="Subunit navigation"
+          >
+            <!-- Buttons generated by JavaScript -->
+          </nav>
+
+          <div class="suNavTools">
+            <span class="suNavName" id="suNavName" aria-live="polite"></span>
+            <button
+              type="button"
+              class="suFx"
+              id="suFxToggle"
+              role="switch"
+              aria-checked="true"
+              title="Turn theme and effects off"
+            >
+              <span class="suFxTrack" aria-hidden="true"><i></i></span>
+              <span class="suFxLabel">Theme</span>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- ==========================================
+             SIDE BY SIDE: COMPARE + TIMELINE
+        =========================================== -->
+      <section class="su-compare section-container" id="suCompare">
+        <div class="su-section-head">
+          <span class="su-eyebrow">Side by side</span>
+          <h2>How the units compare</h2>
+          <p>
+            Pick a measure and see all six units at once. Select a bar to jump
+            to that unit.
+          </p>
+        </div>
+
+        <div
+          class="su-metric-tabs"
+          id="suCompareTabs"
+          role="tablist"
+          aria-label="Measure"
+        ></div>
+        <div class="su-bars" id="suCompareBars"></div>
+
+        <div class="su-timeline-wrap" id="suTimelineWrap">
+          <div class="su-section-head small">
+            <span class="su-eyebrow">Our story</span>
+            <h3>When each unit was founded</h3>
+          </div>
+          <div class="su-timeline" id="suTimeline"></div>
+        </div>
+      </section>
+
+      <!-- ==========================================
+             SIX SUBUNIT INFORMATION CARDS
+        =========================================== -->
+      <section
+        class="subunit-directory section-container"
+        id="subunitDirectory"
+      >
+        <div class="section-heading">
+          <h2>Explore our subunits</h2>
+
+          <p>
+            Every subunit has its own identity, responsibilities, achievements
+            and memorable experiences.
+          </p>
+        </div>
+
+        <!-- Six large cards will be rendered here -->
+        <div class="subunit-cards-grid" id="subunitCardsGrid">
+          <!--
+                    JavaScript will generate:
+
+                    1. Subunit A Card
+                    2. Subunit B Card
+                    3. Subunit C Card
+                    4. Subunit D Card
+                    5. Subunit E Card
+                    6. Subunit F Card
+
+                    Each card will contain its own public information.
+                -->
+        </div>
+      </section>
+
+      <!-- ==========================================
+             LATEST ACROSS ALL UNITS
+        =========================================== -->
+      <section class="su-feedsec section-container" id="suFeedWrap">
+        <div class="su-section-head">
+          <span class="su-eyebrow">Happening now</span>
+          <h2>Latest from every unit</h2>
+          <p>The most recent activities across all six subunits.</p>
+        </div>
+        <div class="su-feed" id="suFeed"></div>
+      </section>
+
+      <!-- ==========================================
+             CLOSING SECTION
+        =========================================== -->
+      <section class="subunit-closing" id="subunitClosing">
+        <div class="subunit-closing-content">
+          <svg
+            class="subunit-campfire"
+            viewBox="0 0 160 140"
+            aria-hidden="true"
+            focusable="false"
+          >
+            <circle class="fire-glow" cx="80" cy="90" r="50" />
+            <g class="fire-embers">
+              <circle cx="66" cy="62" r="2.5" />
+              <circle cx="92" cy="54" r="2" />
+              <circle cx="80" cy="40" r="1.8" />
+              <circle cx="100" cy="72" r="1.5" />
+              <circle cx="58" cy="78" r="1.8" />
+            </g>
+            <path
+              class="flame flame-outer"
+              d="M80 30C86 54 112 66 108 91c-3 18-16 27-28 27s-27-9-28-27c-1-16 10-24 14-36 5 7 7 12 7 18 9-11 10-26 7-43Z"
+            />
+            <path
+              class="flame flame-middle"
+              d="M82 60c2 16 18 23 16 38-1 12-9 18-18 18s-18-7-18-18c0-10 7-15 10-23 3 4 4 7 4 11 5-6 7-15 6-26Z"
+            />
+            <path
+              class="flame flame-core"
+              d="M80 86c2 9 10 13 9 21-1 6-4 9-9 9s-9-4-9-10c0-7 7-10 9-20Z"
+            />
+            <path class="fire-logs" d="M42 112l76 20M118 112l-76 20" />
+          </svg>
+          <h2>
+            Different units.<br />
+            <span>One mission of service.</span>
+          </h2>
+
+          <p>
+            Together, we learn, lead and serve our community. That is the spirit
+            of Rovering.
+          </p>
+        </div>
+      </section>
+    </main>
+
+    <!-- ==========================================
+         SHARED FOOTER
+    =========================================== -->
+    <footer id="mainFooter"></footer>
+
+    <!-- ==========================================
+         PAGE JAVASCRIPT
+    =========================================== -->
+    <script
+      type="module"
+      src="../../scripts/subUnitPage/subUniteView.js"
+    ></script>
+    <script type="module" src="../../scripts/subUnitPage/effect.js"></script>
+  </body>
+</html>

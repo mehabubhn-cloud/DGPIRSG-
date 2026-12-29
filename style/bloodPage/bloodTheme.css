@@ -1,0 +1,551 @@
+/* ==========================================================================
+   Blood Donors theme: six calm scenes, a heartbeat, 3D cards and reveals.
+   The switch in the dock turns all of it off.
+   ========================================================================== */
+.blWorld {
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  overflow: hidden;
+  pointer-events: none;
+}
+.blScene {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  visibility: hidden;
+  transition:
+    opacity 0.9s,
+    visibility 0.9s;
+  --a: #ffe3e0;
+  --b: #fff6ee;
+  --c: #e79a9f;
+  --d: #c96b76;
+  background: linear-gradient(var(--a), var(--b));
+}
+.blScene.on {
+  opacity: 1;
+  visibility: visible;
+}
+.blScene:not(.on) * {
+  animation-play-state: paused !important;
+}
+.blS-find {
+  --a: #fbe4ea;
+  --b: #f4f0f8;
+  --c: #c9a9c4;
+}
+.blS-match {
+  --a: #ece6fb;
+  --b: #fbeef4;
+  --c: #9d86d6;
+}
+.blS-request {
+  --a: #ffd9bd;
+  --b: #fff0dc;
+  --c: #d98a6a;
+}
+.blS-donate {
+  --a: #ffdbe4;
+  --b: #fff2ef;
+  --c: #ee9aa6;
+  --d: #d26d80;
+}
+.blS-learn {
+  --a: #dbf1e6;
+  --b: #fbf7e8;
+  --c: #9fcdae;
+  --d: #6faa83;
+}
+html[data-theme="dark"] .blScene {
+  --a: #1b0a10;
+  --b: #2c1119;
+  --c: #3d1620;
+  --d: #270d15;
+}
+html[data-theme="dark"] .blS-match {
+  --a: #100c22;
+  --b: #241634;
+  --c: #6a55a8;
+}
+html[data-theme="dark"] .blS-request {
+  --a: #1c0e0a;
+  --b: #3a1d12;
+  --c: #44231a;
+}
+html[data-theme="dark"] .blS-learn {
+  --a: #07160f;
+  --b: #12291d;
+  --c: #163626;
+  --d: #0e2419;
+}
+
+.blHills {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  max-width: none;
+  height: 28vh;
+}
+.blHills .back {
+  fill: var(--c);
+  opacity: 0.6;
+}
+.blHills .front {
+  fill: var(--d);
+}
+.blCity {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  max-width: none;
+  height: 24vh;
+  fill: var(--c);
+  opacity: 0.55;
+}
+.blCell {
+  position: absolute;
+  bottom: -60px;
+  width: var(--s);
+  height: var(--s);
+  border-radius: 50%;
+  background: radial-gradient(
+    circle,
+    rgba(178, 30, 50, 0.16) 0 34%,
+    rgba(196, 38, 56, 0.4) 62%,
+    rgba(196, 38, 56, 0.3) 100%
+  );
+  animation: blRise var(--d) var(--delay) linear infinite;
+}
+@keyframes blRise {
+  to {
+    translate: 24px -115vh;
+    rotate: 220deg;
+  }
+}
+.blCross {
+  position: absolute;
+  top: 14%;
+  right: 8%;
+  display: grid;
+  place-items: center;
+  width: 74px;
+  height: 74px;
+  border-radius: 22px;
+  background: rgba(255, 255, 255, 0.6);
+  color: #c42638;
+  font-size: 3rem;
+  animation: blBeatIcon 1.6s ease-in-out infinite;
+}
+html[data-theme="dark"] .blCross {
+  background: rgba(255, 255, 255, 0.1);
+  color: #ff8b96;
+}
+@keyframes blBeatIcon {
+  0%,
+  40%,
+  100% {
+    scale: 1;
+  }
+  20% {
+    scale: 1.12;
+  }
+}
+.blNet {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  max-width: none;
+  height: 100%;
+  opacity: 0.45;
+}
+.blNet line {
+  stroke: var(--c);
+  stroke-width: 0.8;
+}
+.blNet circle {
+  fill: var(--c);
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: blTwinkle 2.4s var(--delay) ease-in-out infinite alternate;
+}
+@keyframes blTwinkle {
+  to {
+    scale: 1.7;
+  }
+}
+.blPulse {
+  position: absolute;
+  left: 50%;
+  top: 45%;
+  width: 30vmax;
+  height: 30vmax;
+  margin: -15vmax;
+  border-radius: 50%;
+  border: 3px solid rgba(196, 38, 56, 0.4);
+  animation: blPulse 4s ease-out infinite;
+}
+.blPulse.two {
+  animation-delay: -2s;
+}
+@keyframes blPulse {
+  from {
+    scale: 0.2;
+    opacity: 1;
+  }
+  to {
+    scale: 2.6;
+    opacity: 0;
+  }
+}
+.blHeart {
+  position: absolute;
+  bottom: -40px;
+  font-size: var(--s);
+  color: #d8506a;
+  opacity: 0.55;
+  animation: blRise var(--d) var(--delay) linear infinite;
+}
+.blSun {
+  position: absolute;
+  top: 14%;
+  right: 10%;
+  width: 74px;
+  height: 74px;
+  border-radius: 50%;
+  background: #ffd35a;
+  box-shadow: 0 0 44px 16px rgba(255, 211, 90, 0.45);
+}
+html[data-theme="dark"] .blSun {
+  background: #eef2ff;
+  box-shadow: 0 0 30px 8px rgba(214, 226, 255, 0.3);
+}
+.blLeaf {
+  position: absolute;
+  top: -40px;
+  font-size: 1.3rem;
+  animation: blFall var(--d) var(--delay) linear infinite;
+}
+@keyframes blFall {
+  to {
+    translate: -90px 112vh;
+    rotate: 360deg;
+  }
+}
+
+/* ---------- warm colours for the themed look (the plain look keeps the site's own) ---------- */
+body[data-page="blood"]:not(.bl-plain) :is(#bloodPage, #blPop) {
+  --text: #2b1216;
+  --text-muted: #735459;
+  --border: #efd9da;
+  --bg: #fff8f6;
+  --surface-hover: #fdecec;
+  color: var(--text);
+}
+html[data-theme="dark"]
+  body[data-page="blood"]:not(.bl-plain)
+  :is(#bloodPage, #blPop) {
+  --text: #fbecee;
+  --text-muted: #d3aab1;
+  --border: #52272f;
+  --bg: #1c0b10;
+  --surface-solid: #2b1218;
+  --surface-hover: #3c1b23;
+}
+
+/* ---------- heartbeat ---------- */
+.blBeat svg {
+  display: block;
+  width: 100%;
+  max-width: none;
+  height: 70px;
+}
+.blBeat path {
+  fill: none;
+  stroke: #c42638;
+  stroke-width: 3;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  vector-effect: non-scaling-stroke;
+}
+.blBeat {
+  -webkit-mask-image: linear-gradient(
+    90deg,
+    transparent,
+    #000 15%,
+    #000 85%,
+    transparent
+  );
+  mask-image: linear-gradient(
+    90deg,
+    transparent,
+    #000 15%,
+    #000 85%,
+    transparent
+  );
+  animation: blSweep 2.6s linear infinite;
+}
+@keyframes blSweep {
+  from {
+    clip-path: inset(0 100% 0 0);
+  }
+  70%,
+  100% {
+    clip-path: inset(0 0 0 0);
+  }
+}
+
+/* ---------- 3D and movement ---------- */
+body.bl-ready .blReveal {
+  opacity: 0;
+  translate: 0 26px;
+  transition:
+    opacity 0.55s,
+    translate 0.55s var(--ease-out);
+  transition-delay: calc(var(--i, 0) * 60ms);
+}
+body.bl-ready .blReveal.seen {
+  opacity: 1;
+  translate: 0 0;
+}
+.blTilt {
+  transform: perspective(700px) rotateX(var(--rx, 0deg))
+    rotateY(var(--ry, 0deg));
+  transition:
+    transform 0.18s,
+    box-shadow 0.2s,
+    border-color 0.2s;
+}
+.blCard {
+  border-bottom: 4px solid var(--red);
+  animation: blDeal 0.45s calc(var(--i) * 55ms) backwards var(--ease-out);
+}
+.blCard.rest {
+  border-bottom-color: var(--gold);
+}
+.blCard.paused {
+  border-bottom-color: #8b97a3;
+}
+.blCard:hover {
+  border-color: var(--red);
+  box-shadow: 0 16px 30px rgba(120, 20, 35, 0.22);
+}
+.blCard:hover .blDrop {
+  animation: blBeatIcon 0.9s ease-in-out infinite;
+}
+@keyframes blDeal {
+  from {
+    opacity: 0;
+    translate: 0 18px;
+    rotate: -2deg;
+  }
+}
+.blDrop::before {
+  background-image: radial-gradient(
+    circle at 30% 30%,
+    rgba(255, 255, 255, 0.45),
+    transparent 42%
+  );
+}
+.blHero .blKicker {
+  animation: blDeal 0.6s backwards;
+}
+.blNeed,
+.blHead {
+  box-shadow:
+    0 8px 0 rgba(160, 30, 50, 0.22),
+    var(--shadow-sm);
+  border-color: rgba(196, 38, 56, 0.45);
+}
+.blHead {
+  position: relative;
+}
+.blBag {
+  transition: translate 0.2s;
+}
+.blBag:hover {
+  translate: 0 6px;
+}
+.blBag:hover .blSac {
+  rotate: 2deg;
+}
+.blSac {
+  transition: rotate 0.2s;
+  transform-origin: 50% 0;
+}
+.blSac i::before {
+  content: "";
+  position: absolute;
+  left: -50%;
+  top: -9px;
+  width: 200%;
+  height: 18px;
+  border-radius: 45%;
+  background: #e2465a;
+  opacity: 0.8;
+  animation: blWave 3s linear infinite;
+}
+@keyframes blWave {
+  50% {
+    translate: 12% 3px;
+    rotate: 2deg;
+  }
+}
+.blChartSvg path {
+  stroke-dasharray: 8 6;
+  animation: blFlow 0.9s linear infinite;
+}
+@keyframes blFlow {
+  to {
+    stroke-dashoffset: -14;
+  }
+}
+.blChartSvg .chosen circle {
+  filter: drop-shadow(0 0 6px rgba(196, 38, 56, 0.7));
+}
+.blTicket {
+  rotate: -0.8deg;
+  box-shadow: 0 12px 26px rgba(120, 20, 35, 0.18);
+  transition: rotate 0.25s;
+}
+.blTicket:hover {
+  rotate: 0deg;
+}
+.blFlip {
+  perspective: 900px;
+}
+.blFlip .in {
+  transform-style: preserve-3d;
+  transition: transform 0.6s var(--ease-out);
+}
+.blFlip .front,
+.blFlip .rear {
+  -webkit-backface-visibility: hidden;
+  backface-visibility: hidden;
+}
+.blFlip .rear {
+  transform: rotateY(180deg);
+}
+.blFlip[aria-pressed="true"] .in {
+  transform: rotateY(180deg);
+}
+.blFlip[aria-pressed="false"] .rear,
+.blFlip[aria-pressed="true"] .front {
+  visibility: visible;
+}
+.blFlip .front {
+  background: linear-gradient(160deg, #d63a4c, #8c1524);
+  box-shadow: 0 6px 0 #5e0d18;
+}
+.blCare,
+.blSafety li {
+  transition:
+    translate 0.2s,
+    box-shadow 0.2s;
+}
+.blSafety li:hover {
+  translate: 6px 0;
+  box-shadow: var(--shadow-sm);
+}
+#blPop[open] {
+  animation: blPopIn 0.3s var(--ease-out);
+}
+@keyframes blPopIn {
+  from {
+    opacity: 0;
+    transform: perspective(900px) rotateX(-14deg) translateY(24px) scale(0.95);
+  }
+}
+.blMe .blDrop.big {
+  animation: blBeatIcon 1.6s ease-in-out infinite;
+}
+.blVerdict.ok,
+.blVerdict.wait,
+.blVerdict.stop {
+  animation: blDeal 0.35s;
+}
+
+/* ---------- plain look ---------- */
+.bl-plain .blWorld,
+.bl-plain .blBeat {
+  display: none;
+}
+.bl-plain .blNeed,
+.bl-plain .blHead {
+  box-shadow: none;
+  border-color: var(--border);
+}
+.bl-plain .blTilt,
+.bl-plain .blTicket {
+  transform: none;
+  rotate: 0deg;
+}
+.bl-plain .blCard {
+  border-bottom-width: 1px;
+  border-bottom-color: var(--border);
+  box-shadow: none;
+  animation: none;
+}
+.bl-plain .blDrop::before {
+  background-image: none;
+}
+.bl-plain .blSac i::before,
+.bl-plain .blChartSvg path,
+.bl-plain .blCard:hover .blDrop,
+.bl-plain .blMe .blDrop.big,
+.bl-plain #blPop {
+  animation: none;
+}
+.bl-plain .blChartSvg path {
+  stroke-dasharray: none;
+}
+.bl-plain .blFlip .in {
+  transition: none;
+}
+.bl-plain .blFlip .front {
+  background: var(--red);
+  box-shadow: none;
+}
+body.bl-ready.bl-plain .blReveal {
+  opacity: 1;
+  translate: 0 0;
+  transition: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .blWorld *,
+  .blBeat,
+  .blCard,
+  .blCard:hover .blDrop,
+  .blHero .blKicker,
+  .blSac i::before,
+  .blChartSvg path,
+  #blPop,
+  .blMe .blDrop.big,
+  .blVerdict {
+    animation: none !important;
+  }
+  .blScene,
+  .blReveal,
+  .blBag,
+  .blSac,
+  .blSac i,
+  .blFlip .in,
+  .blTicket,
+  .blSafety li,
+  button.blDrop {
+    transition: none !important;
+  }
+  body.bl-ready .blReveal {
+    opacity: 1;
+    translate: 0 0;
+  }
+  .blCell,
+  .blHeart,
+  .blLeaf,
+  .blPulse {
+    display: none;
+  }
+}

@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="robots" content="noindex" />
+    <!-- this page can be shown for any address, so every link starts from the site root.
+         If the site lives inside a folder (for example /dgpirs/), change it here. -->
+    <base href="/" />
+    <title>Page not found | DGPIRS Rover Hub</title>
+    <link rel="stylesheet" href="style/main.css" />
+    <link rel="stylesheet" href="style/CssComponent/header.css" />
+    <link rel="stylesheet" href="style/CssComponent/footer.css" />
+    <link rel="stylesheet" href="style/notFoundPage/notFound.css" />
+  </head>
+  <body data-page="notfound">
+    <header id="mainHeader"></header>
+
+    <main id="lostPage">
+      <div class="nfSky" aria-hidden="true"><span class="nfSun"></span></div>
+
+      <div class="nfBody">
+        <p class="nfNumber" aria-label="Error 404">
+          <span aria-hidden="true">4</span>
+          <button
+            type="button"
+            class="nfCompass"
+            id="nfCompass"
+            aria-label="Spin the compass"
+          >
+            <svg viewBox="0 0 100 100" aria-hidden="true">
+              <circle cx="50" cy="50" r="45" class="face" />
+              <text x="50" y="18">N</text>
+              <text x="50" y="91">S</text>
+              <text x="13" y="55">W</text>
+              <text x="87" y="55">E</text>
+              <g class="needle" id="nfNeedle">
+                <path d="M50 21l8 29H42Z" class="n" />
+                <path d="M50 79l8-29H42Z" class="s" />
+              </g>
+              <circle cx="50" cy="50" r="4" class="pin" />
+            </svg>
+          </button>
+          <span aria-hidden="true">4</span>
+        </p>
+        <h1>You have wandered off the trail</h1>
+        <p class="nfLead">
+          The page you asked for isn't here. It may have moved, or the address
+          has a small mistake.
+        </p>
+        <p class="nfAsked" id="nfAsked" hidden></p>
+        <p class="nfGuess" id="nfGuess" hidden></p>
+
+        <div class="nfRow">
+          <a class="nfBtn" href="HTML/homePage/home.html"
+            >⛺ Back to camp (Home)</a
+          >
+          <button type="button" class="nfBtn ghost" id="nfBack" hidden>
+            ← Go back
+          </button>
+        </div>
+
+        <h2>Or follow one of these trails</h2>
+        <nav class="nfTrails" aria-label="Popular pages">
+          <a href="HTML/activityPage/activityGallary.html"
+            ><span aria-hidden="true">📸</span> Activity</a
+          >
+          <a href="HTML/newsAndNoticePage/newsAndNotice.html"
+            ><span aria-hidden="true">📣</span> News &amp; Notice</a
+          >
+          <a href="HTML/bloodPage/blood.html"
+            ><span aria-hidden="true">🩸</span> Blood Donors</a
+          >
+          <a href="HTML/faqPage/faq.html"
+            ><span aria-hidden="true">❓</span> Questions</a
+          >
+          <a href="HTML/contactPage/contact.html"
+            ><span aria-hidden="true">✉️</span> Contact Us</a
+          >
+          <a href="HTML/skillCampPage/skillCamp.html"
+            ><span aria-hidden="true">🎯</span> Skill Camp</a
+          >
+        </nav>
+        <p class="nfTip">Tip: tap the compass.</p>
+      </div>
+
+      <div class="nfGround" aria-hidden="true">
+        <svg viewBox="0 0 1200 240" preserveAspectRatio="xMidYMax slice">
+          <path
+            class="hillBack"
+            d="M0 130C190 60 380 70 570 120S960 180 1200 70V240H0Z"
+          />
+          <g class="trees">
+            <path
+              d="M90 170l26-66 26 66ZM132 180l20-50 20 50ZM1040 166l30-76 30 76ZM1096 176l22-56 22 56Z"
+            />
+          </g>
+          <path
+            class="hillFront"
+            d="M0 188C240 140 430 168 660 194S1010 150 1200 178V240H0Z"
+          />
+          <g class="tent">
+            <path d="M560 204l42-62 42 62Z" />
+            <path class="door" d="M602 142v62h16Z" />
+          </g>
+          <g class="steps">
+            <ellipse cx="300" cy="222" rx="9" ry="5" />
+            <ellipse cx="338" cy="212" rx="9" ry="5" />
+            <ellipse cx="382" cy="222" rx="9" ry="5" />
+            <ellipse cx="424" cy="211" rx="9" ry="5" />
+            <ellipse cx="468" cy="219" rx="9" ry="5" />
+            <ellipse cx="510" cy="208" rx="9" ry="5" />
+          </g>
+        </svg>
+      </div>
+    </main>
+
+    <footer id="footer"></footer>
+    <script type="module" src="scripts/notFoundPage/notFound.js"></script>
+  </body>
+</html>

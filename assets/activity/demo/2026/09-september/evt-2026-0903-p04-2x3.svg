@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1200" width="800" height="1200" role="img" aria-label="Subunit Meeting">
+<defs>
+<linearGradient id="g45638" x1="0" y1="0" x2="0.4" y2="1">
+<stop offset="0%" stop-color="#d7e8fb"/>
+<stop offset="68%" stop-color="#4f86c6"/>
+<stop offset="100%" stop-color="#1d3557"/>
+</linearGradient>
+<linearGradient id="g45638b" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0%" stop-color="rgba(0,0,0,0)"/>
+<stop offset="100%" stop-color="rgba(0,0,0,0.58)"/>
+</linearGradient>
+</defs>
+<rect width="800" height="1200" fill="url(#g45638)"/>
+<circle cx="201.9" cy="255.1" r="80.0" fill="#f4f9ff" opacity="0.65"/><circle cx="201.9" cy="255.1" r="128.0" fill="#f4f9ff" opacity="0.18"/><rect x="0" y="725.8159590661526" width="800" height="498.1840409338474" fill="#1d3557" opacity="0.9"/><line x1="288" y1="264" x2="160" y2="797.8159590661526" stroke="#8d6e63" stroke-width="19.2" stroke-linecap="round"/><line x1="288" y1="264" x2="416" y2="797.8159590661526" stroke="#a1887f" stroke-width="19.2" stroke-linecap="round"/><line x1="288" y1="264" x2="296" y2="821.8159590661526" stroke="#6d4c41" stroke-width="17.599999999999998" stroke-linecap="round"/><circle cx="288" cy="280" r="32" fill="none" stroke="#f4d35e" stroke-width="14.399999999999999"/><circle cx="524" cy="528" r="64" fill="none" stroke="#f4f9ff" stroke-width="17.599999999999998"/><circle cx="628" cy="528" r="64" fill="none" stroke="#f4d35e" stroke-width="17.599999999999998"/>
+<rect x="0" y="864" width="800" height="336" fill="url(#g45638b)"/>
+<text x="36" y="78" font-family="system-ui,-apple-system,sans-serif" font-size="20" font-weight="700" letter-spacing="2" fill="#102542" opacity="0.62">DEMO ILLUSTRATION</text>
+<text x="36" y="1116" font-family="system-ui,-apple-system,sans-serif" font-size="30" font-weight="700" fill="#ffffff">Subunit Meeting</text>
+<text x="36" y="1141" font-family="system-ui,-apple-system,sans-serif" font-size="20" fill="rgba(255,255,255,0.82)">22 September 2026 · DPI Rover Den</text>
+</svg>
