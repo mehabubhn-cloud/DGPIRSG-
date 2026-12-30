@@ -1,0 +1,308 @@
+/* ==========================================================================
+   Home page: the section bar. Same material as the main header: full width,
+   drifting ridge, a few stars and the gold lamp under what is selected.
+   It follows the header's tint and light / dark mode.
+   ========================================================================== */
+.hpBar {
+  --b-bg: hsl(var(--hdr-h) 45% 98.5%);
+  --b-bg-2: hsl(var(--hdr-h2) 38% 94%);
+  --b-text: hsl(var(--hdr-h) 45% 11%);
+  --b-muted: hsl(var(--hdr-h) 16% 33%);
+  --b-gold: var(--hdr-hi-l);
+  --b-gold-2: hsl(var(--hdr-h) var(--hdr-s) 26%);
+  --b-line: hsl(var(--hdr-h) 35% 30% / 0.2);
+  --b-ridge-1: color-mix(in srgb, var(--hdr-hi-l) 14%, transparent);
+  --b-ridge-2: hsl(var(--hdr-h) var(--hdr-s) 35% / 0.09);
+  position: sticky;
+  top: var(--hp-head, 72px);
+  z-index: 90;
+  isolation: isolate;
+  color: var(--b-text);
+  background: linear-gradient(
+    105deg,
+    var(--b-bg),
+    var(--b-bg-2) 55%,
+    var(--b-bg)
+  );
+  border-bottom: 1px solid var(--b-line);
+  box-shadow: 0 14px 30px -20px hsl(var(--hdr-h) 50% 8% / 0.55);
+}
+html[data-theme="dark"] .hpBar {
+  --b-bg: hsl(var(--hdr-h) var(--hdr-s) 5.5%);
+  --b-bg-2: hsl(var(--hdr-h2) var(--hdr-s) 10.5%);
+  --b-text: #f4f1e4;
+  --b-muted: hsl(var(--hdr-h) 18% 76%);
+  --b-gold: var(--hdr-hi-d);
+  --b-gold-2: var(--hdr-hi-d2);
+  --b-line: color-mix(in srgb, var(--hdr-hi-d) 24%, transparent);
+  --b-ridge-1: color-mix(in srgb, var(--hdr-hi-d2) 7%, transparent);
+  --b-ridge-2: rgba(0, 0, 0, 0.22);
+}
+
+.hpBarScene {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  overflow: hidden;
+  pointer-events: none;
+}
+.hpBarScene svg {
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 100%;
+  max-width: none;
+  height: 80%;
+}
+.hpBarScene .back {
+  fill: var(--b-ridge-1);
+}
+.hpBarScene .front {
+  fill: var(--b-ridge-2);
+}
+.hpBarScene i {
+  position: absolute;
+  left: var(--x);
+  top: var(--y);
+  width: 2px;
+  height: 2px;
+  border-radius: 50%;
+  background: var(--b-gold);
+  box-shadow: 0 0 6px var(--b-gold);
+  animation: hpTwinkle 3.4s ease-in-out var(--d) infinite;
+}
+body:not(.hp-art) .hpBarScene {
+  display: none;
+}
+
+.hpBarIn {
+  display: flex;
+  align-items: center;
+  gap: clamp(0.5rem, 1.4vw, 1.2rem);
+  min-height: 52px;
+  padding: 0.25rem max(var(--gutter), calc((100% - var(--container-max)) / 2));
+}
+.hpBar button,
+.hpBar a {
+  font: inherit;
+  -webkit-tap-highlight-color: transparent;
+}
+.hpBar :focus-visible {
+  outline: 2px solid var(--b-gold);
+  outline-offset: -2px;
+}
+
+/* subunit buttons */
+.hpUnits {
+  display: flex;
+  align-items: center;
+  gap: 0.1rem;
+  flex: none;
+  perspective: 600px;
+  padding-right: clamp(0.5rem, 1.2vw, 1rem);
+  border-right: 1px solid var(--b-line);
+}
+.hpUnitsLabel {
+  margin-right: 0.45rem;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--b-muted);
+}
+.hpUnits button {
+  position: relative;
+  min-width: 38px;
+  height: 38px;
+  padding: 0 0.55rem;
+  border: 0;
+  border-radius: 10px;
+  background: transparent;
+  color: var(--b-muted);
+  font-size: 0.93rem;
+  font-weight: 800;
+  cursor: pointer;
+  transition:
+    color 0.2s,
+    transform 0.3s var(--ease-out);
+}
+.hpUnits button:hover {
+  color: var(--b-text);
+  transform: translateY(-2px) rotateX(-12deg);
+}
+.hpUnits button[aria-pressed="true"],
+.hpLamp {
+  background: linear-gradient(
+    180deg,
+    color-mix(in srgb, var(--b-gold) 6%, transparent),
+    color-mix(in srgb, var(--b-gold) 24%, transparent)
+  );
+}
+.hpUnits button[aria-pressed="true"] {
+  color: var(--b-gold-2);
+}
+.hpUnits button[aria-pressed="true"]::after,
+.hpLamp::after {
+  content: "";
+  position: absolute;
+  inset: auto 22% 0;
+  height: 2px;
+  border-radius: 2px;
+  background: var(--b-gold);
+  box-shadow: 0 0 10px 1px var(--b-gold);
+}
+
+/* section links with the sliding lamp */
+.hpLinks {
+  position: relative;
+  display: flex;
+  flex: 1;
+  min-width: 0;
+  overflow-x: auto;
+  scrollbar-width: none;
+  perspective: 600px;
+}
+.hpLinks::-webkit-scrollbar {
+  display: none;
+}
+.hpLinks a:first-of-type {
+  margin-left: auto;
+}
+.hpLinks a:last-of-type {
+  margin-right: auto;
+}
+.hpLinks a {
+  position: relative;
+  flex: none;
+  padding: 0.55rem clamp(0.5rem, 0.85vw, 0.85rem);
+  border-radius: 10px;
+  white-space: nowrap;
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--b-muted);
+  text-decoration: none;
+  transition:
+    color 0.2s,
+    transform 0.3s var(--ease-out);
+}
+.hpLinks a:hover {
+  color: var(--b-text);
+  transform: translateY(-2px) rotateX(-12deg);
+}
+.hpLinks a.on {
+  color: var(--b-gold-2);
+}
+.hpLamp {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 0;
+  width: 0;
+  opacity: 0;
+  border-radius: 10px;
+  pointer-events: none;
+  transition:
+    transform 0.45s var(--ease-out),
+    width 0.45s var(--ease-out),
+    opacity 0.25s;
+}
+
+/* scenery switch */
+.hpSwitch {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  flex: none;
+  min-height: 38px;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--b-muted);
+  font-size: 0.85rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+.hpSwitch i {
+  position: relative;
+  width: 40px;
+  height: 22px;
+  border-radius: 22px;
+  border: 1px solid var(--b-line);
+  background: color-mix(in srgb, var(--b-muted) 22%, transparent);
+  transition: background 0.25s;
+}
+.hpSwitch i::after {
+  content: "";
+  position: absolute;
+  top: 2px;
+  left: 2px;
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  background: #fff;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.45);
+  transition: transform 0.25s var(--ease-out);
+}
+.hpSwitch[aria-checked="true"] i {
+  background: var(--b-gold);
+}
+.hpSwitch[aria-checked="true"] i::after {
+  transform: translateX(18px);
+}
+
+@media (max-width: 1220px) {
+  .hpUnitsLabel,
+  .hpSwitch span {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+  }
+  .hpUnits button {
+    min-width: 34px;
+    padding: 0 0.3rem;
+  }
+}
+/* phones and tablets: two slim rows */
+@media (max-width: 1000px) {
+  .hpBarIn {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    gap: 0 0.6rem;
+    padding-block: 0.15rem;
+    min-height: 0;
+  }
+  .hpUnits {
+    grid-column: 1;
+    grid-row: 1;
+    justify-content: space-between;
+    border: 0;
+    padding: 0;
+    max-width: 420px;
+  }
+  .hpUnits button {
+    flex: 1;
+    min-width: 0;
+    height: 36px;
+  }
+  .hpSwitch {
+    grid-column: 2;
+    grid-row: 1;
+    justify-self: end;
+  }
+  .hpLinks {
+    grid-column: 1 / -1;
+    grid-row: 2;
+    border-top: 1px solid var(--b-line);
+  }
+  .hpLinks a {
+    padding: 0.4rem 0.65rem;
+    font-size: 0.85rem;
+  }
+}
+/* very short screens (phone on its side): let the bar scroll away */
+@media (max-height: 500px) {
+  .hpBar {
+    position: relative;
+    top: auto;
+  }
+}

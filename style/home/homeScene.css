@@ -1,0 +1,1285 @@
+/* ==========================================================================
+   Home page: the animated SCENERY theme (body.hp-art). Light mode is daytime,
+   dark mode is night. Switch it off and only homeBase.css applies.
+   ========================================================================== */
+@property --sky-a {
+  syntax: "<color>";
+  inherits: true;
+  initial-value: #9fd2f2;
+}
+@property --sky-b {
+  syntax: "<color>";
+  inherits: true;
+  initial-value: #fdeccb;
+}
+
+/* ---------- hero sky ---------- */
+.hp-art .hpPhotos,
+.hp-art .hpOrbit,
+.hp-art .hpUnitImg,
+.hp-art .hpUnitHero::before {
+  display: none;
+}
+.hp-art .hpSky {
+  display: block;
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  overflow: hidden;
+  pointer-events: none;
+}
+.hp-art .hpCamp {
+  display: block;
+}
+.hp-art .hpHero {
+  --sky-a: #9fd2f2;
+  --sky-b: #fdeccb;
+  --m1: #a9cdbd;
+  --m2: #6fab84;
+  --m3: #3c7d57;
+  --tree: #2c6444;
+  background: linear-gradient(var(--sky-a), var(--sky-b) 78%);
+  color: #10271c;
+  transition:
+    --sky-a 1s,
+    --sky-b 1s;
+}
+.hp-art .hpHero[data-slide="1"] {
+  --sky-a: #a3dfd0;
+  --sky-b: #f4f6d4;
+}
+.hp-art .hpHero[data-slide="2"] {
+  --sky-a: #b4c8f4;
+  --sky-b: #ffd9c0;
+}
+.hp-art .hpHero[data-mode="unit"] {
+  --sky-a: color-mix(in srgb, var(--unit) 38%, #dff0fb);
+  --sky-b: color-mix(in srgb, var(--unit) 12%, #fff4dc);
+}
+html[data-theme="dark"] .hp-art .hpHero {
+  --sky-a: #071126;
+  --sky-b: #173553;
+  --m1: #1d3d4d;
+  --m2: #16382d;
+  --m3: #0c241b;
+  --tree: #07170f;
+  color: #f4f7ef;
+}
+html[data-theme="dark"] .hp-art .hpHero[data-slide="1"] {
+  --sky-a: #05171b;
+  --sky-b: #15453d;
+}
+html[data-theme="dark"] .hp-art .hpHero[data-slide="2"] {
+  --sky-a: #130e2b;
+  --sky-b: #432f5c;
+}
+html[data-theme="dark"] .hp-art .hpHero[data-mode="unit"] {
+  --sky-a: color-mix(in srgb, var(--unit) 22%, #050c14);
+  --sky-b: color-mix(in srgb, var(--unit) 60%, #101c22);
+}
+
+.hpSky .orb {
+  position: absolute;
+  top: 4%;
+  right: 3%;
+  width: 74px;
+  height: 74px;
+  border-radius: 50%;
+  background: #ffd65c;
+  box-shadow:
+    0 0 0 16px rgba(255, 214, 92, 0.25),
+    0 0 80px 36px rgba(255, 221, 130, 0.45);
+  animation: hpBob 9s ease-in-out infinite alternate;
+}
+html[data-theme="dark"] .hpSky .orb {
+  background: radial-gradient(circle at 64% 36%, transparent 0 0, #f4f0d6 0);
+  box-shadow:
+    inset -16px -10px 0 rgba(120, 132, 150, 0.35),
+    0 0 0 12px rgba(230, 236, 255, 0.07),
+    0 0 60px 26px rgba(190, 210, 255, 0.2);
+}
+.star,
+.mote,
+.fly {
+  position: absolute;
+  display: none;
+  border-radius: 50%;
+}
+html[data-theme="dark"] .star {
+  display: block;
+  width: 2px;
+  height: 2px;
+  background: #fff;
+  box-shadow: 0 0 6px #fff;
+  animation: hpTwinkle 3s ease-in-out infinite;
+}
+.shoot {
+  position: absolute;
+  display: none;
+  top: 12%;
+  left: 30%;
+  width: 90px;
+  height: 2px;
+  border-radius: 2px;
+  background: linear-gradient(90deg, transparent, #fff);
+  opacity: 0;
+}
+html[data-theme="dark"] .shoot {
+  display: block;
+  animation: hpShoot 9s linear infinite;
+}
+
+.hpSky .flockTop {
+  position: absolute;
+  top: 3%;
+  left: 44%;
+  width: 130px;
+  height: 60px;
+  overflow: visible;
+}
+.hpSky .land {
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 100%;
+  height: 72%;
+}
+.land .m1 {
+  fill: var(--m1);
+}
+.land .m2 {
+  fill: var(--m2);
+}
+.land .m3 {
+  fill: var(--m3);
+}
+.land .snow {
+  fill: #f4f8f5;
+  opacity: 0.85;
+}
+html[data-theme="dark"] .land .snow {
+  opacity: 0.35;
+}
+.land .p2 {
+  fill: var(--m3);
+}
+.land .p3 {
+  fill: var(--tree);
+}
+.land .river {
+  fill: color-mix(in srgb, var(--sky-a) 70%, #fff);
+  opacity: 0.75;
+}
+.cloud path {
+  fill: #fff;
+  opacity: 0.85;
+}
+.cloud {
+  animation: hpDrift 46s ease-in-out infinite alternate;
+}
+html[data-theme="dark"] .cloud path {
+  fill: #b9c8e8;
+  opacity: 0.12;
+}
+.bird path {
+  fill: none;
+  stroke: #23402f;
+  stroke-width: 2.4;
+  stroke-linecap: round;
+}
+html[data-theme="dark"] .bird path {
+  stroke: #9fb6c9;
+  opacity: 0.6;
+}
+.bird {
+  animation: hpFlock 7s ease-in-out infinite alternate;
+}
+
+/* hero words in daylight and at night */
+.hp-art .hpHero .hpHello {
+  color: inherit;
+}
+.hp-art .hpHero .hpEyebrow {
+  color: #5c4510;
+}
+html[data-theme="dark"] .hp-art .hpHero .hpEyebrow {
+  color: var(--gold-l);
+}
+.hp-art .hpCopy h1,
+.hp-art .hpCopy h2 {
+  text-shadow: 0 2px 18px color-mix(in srgb, var(--sky-b) 60%, transparent);
+}
+.hp-art .hpCopy h1 span,
+.hp-art .hpCopy h2 span {
+  color: #17553a;
+}
+html[data-theme="dark"] .hp-art .hpCopy h1 span,
+html[data-theme="dark"] .hp-art .hpCopy h2 span {
+  color: var(--gold-l);
+}
+.hp-art .hpSlide > p,
+.hp-art #hpUnitText {
+  color: #173325;
+}
+html[data-theme="dark"] .hp-art .hpSlide > p,
+html[data-theme="dark"] .hp-art #hpUnitText {
+  color: #dbe6dd;
+}
+.hp-art .hpSlogan {
+  color: inherit;
+}
+.hp-art .hpHero .hpBtn.gold {
+  background: #153d2b;
+  border-color: #c4a35a;
+  color: #fbf6e6;
+}
+.hp-art .hpHero .hpBtn.glass {
+  background: rgba(255, 255, 255, 0.72);
+  border-color: rgba(21, 61, 43, 0.25);
+  color: #10271c;
+}
+html[data-theme="dark"] .hp-art .hpHero .hpBtn.gold {
+  background: var(--gold);
+  border-color: #e2cd98;
+  color: #10241a;
+}
+html[data-theme="dark"] .hp-art .hpHero .hpBtn.glass {
+  background: rgba(255, 255, 255, 0.1);
+  border-color: rgba(255, 255, 255, 0.3);
+  color: #fff;
+}
+.hp-art .hpArrow {
+  background: rgba(255, 255, 255, 0.6);
+  border-color: rgba(21, 61, 43, 0.22);
+}
+html[data-theme="dark"] .hp-art .hpArrow {
+  background: rgba(255, 255, 255, 0.1);
+  border-color: rgba(255, 255, 255, 0.3);
+}
+.hp-art .hpUnitHero {
+  background: none;
+}
+.hp-art .hpUnitStats {
+  background: rgba(255, 255, 255, 0.72);
+  border-color: rgba(21, 61, 43, 0.14);
+}
+.hp-art .hpUnitStats dd {
+  color: #7a5a12;
+}
+html[data-theme="dark"] .hp-art .hpUnitStats {
+  background: rgba(5, 16, 12, 0.55);
+  border-color: rgba(255, 255, 255, 0.14);
+}
+html[data-theme="dark"] .hp-art .hpUnitStats dd {
+  color: var(--gold-l);
+}
+
+/* the 3D camp */
+.hpStage {
+  position: relative;
+}
+#hpCanvas {
+  display: block;
+  width: 100%;
+  height: clamp(330px, min(44vw, 54vh), 540px);
+  cursor: grab;
+  touch-action: pan-y;
+}
+#hpCanvas:active {
+  cursor: grabbing;
+}
+.hpPins {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+.hpPin {
+  position: absolute;
+  top: 0;
+  left: 0;
+  translate: -50% -50%;
+  display: grid;
+  place-items: center;
+  width: 38px;
+  height: 38px;
+  padding: 0;
+  pointer-events: auto;
+  border: 2px solid #fff;
+  border-radius: 50% 50% 50% 8px;
+  background: #fffdf6;
+  font-size: 1.05rem !important;
+  box-shadow: 0 6px 14px rgba(8, 24, 16, 0.3);
+}
+.hpPin span {
+  transition: scale 0.2s;
+}
+.hpPin:hover span {
+  scale: 1.25;
+}
+.hpPin.far {
+  opacity: 0.82;
+}
+.hpPin[aria-pressed="true"] {
+  background: var(--gold-l);
+  z-index: 200 !important;
+  opacity: 1;
+}
+.hpPin b {
+  position: absolute;
+  left: 50%;
+  bottom: calc(100% + 6px);
+  translate: -50% 0;
+  padding: 0.15rem 0.6rem;
+  border-radius: 8px;
+  background: #10251b;
+  color: #fff;
+  font-size: 0.76rem;
+  white-space: nowrap;
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 0.15s;
+}
+.hpPin:hover b,
+.hpPin:focus-visible b,
+.hpPin[aria-pressed="true"] b {
+  opacity: 1;
+}
+.hpTurn {
+  position: absolute;
+  bottom: 6px;
+  width: 40px;
+  height: 40px;
+  padding: 0;
+  border: 1px solid rgba(21, 61, 43, 0.2);
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.85);
+  color: #10271c;
+  font-size: 1.5rem !important;
+  line-height: 1;
+}
+.hpTurn.left {
+  left: 0;
+}
+.hpTurn.right {
+  right: 0;
+}
+.hpInfo {
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+  max-width: 520px;
+  min-height: 74px;
+  margin: 0.4rem auto 0;
+  padding: 0.65rem 0.9rem;
+  border: 1px solid rgba(255, 255, 255, 0.55);
+  border-radius: 16px;
+  background: rgba(255, 255, 255, 0.86);
+  color: #10271c;
+  text-align: left;
+  box-shadow: 0 10px 26px -14px rgba(0, 0, 0, 0.45);
+}
+html[data-theme="dark"] .hpInfo {
+  background: rgba(8, 24, 18, 0.82);
+  border-color: rgba(255, 255, 255, 0.14);
+  color: #f4f7ef;
+}
+.hpInfo > span {
+  flex: none;
+  font-size: 1.6rem;
+}
+.hpInfo div {
+  flex: 1;
+  min-width: 0;
+}
+.hpInfo p {
+  margin: 0 !important;
+  font-size: 0.86rem;
+  line-height: 1.4;
+  opacity: 0.82;
+}
+.hpInfo .hpBtn {
+  flex: none;
+}
+
+/* subunit crest */
+.hp-art .hpCrest::before {
+  display: none;
+}
+.hp-art .hpCrest svg {
+  display: block;
+  width: min(420px, 100%);
+  height: auto;
+}
+.hpUnitHero.enter .hpCrest svg {
+  animation: hpPop 0.7s cubic-bezier(0.3, 1.5, 0.5, 1) backwards;
+}
+.hpCrest .rays {
+  fill: #fff;
+  opacity: 0.35;
+  transform-origin: 210px 210px;
+  animation: hpSpin 60s linear infinite;
+}
+html[data-theme="dark"] .hpCrest .rays {
+  opacity: 0.09;
+}
+.hpCrest .disc {
+  fill: var(--unit);
+  stroke: #fff;
+  stroke-width: 8;
+}
+.hpCrest .stitch {
+  fill: none;
+  stroke: #fff;
+  stroke-width: 2;
+  stroke-dasharray: 7 8;
+  opacity: 0.7;
+}
+.hpCrest .hill {
+  fill: #16402b;
+  opacity: 0.55;
+}
+.hpCrest .tentSide {
+  fill: #e7d9b4;
+}
+.hpCrest .tentFace {
+  fill: #fbf3da;
+}
+.hpCrest .tentDoor {
+  fill: #3a2b18;
+}
+html[data-theme="dark"] .hpCrest .tentDoor {
+  fill: #ffc966;
+}
+.hpCrest .pole {
+  stroke: #3a2b18;
+  stroke-width: 5;
+}
+.hpCrest .flag {
+  fill: var(--gold-l);
+  transform-origin: 210px 108px;
+  animation: hpWave 1.8s ease-in-out infinite alternate;
+}
+.hpCrest text {
+  fill: #2b1d02;
+  font-size: 34px;
+  font-weight: 900;
+  text-anchor: middle;
+}
+.hpCrest .fire path {
+  transform-origin: 332px 305px;
+  animation: hpFlicker 0.8s ease-in-out infinite alternate;
+}
+.hpCrest .f1 {
+  fill: #f2702a;
+}
+.hpCrest .f2 {
+  fill: #ffd873;
+}
+.hpCrest .pine {
+  fill: #12462d;
+}
+
+/* numbers and ridge */
+.hp-art .hpStats {
+  margin: 0 auto;
+  width: min(960px, calc(100% - 2 * var(--gutter)));
+  border: 1px solid rgba(255, 255, 255, 0.5);
+  border-radius: 18px;
+  background: rgba(255, 255, 255, 0.9);
+  box-shadow: 0 16px 34px -18px rgba(0, 0, 0, 0.5);
+}
+.hp-art .hpStats > div {
+  border-color: rgba(21, 61, 43, 0.14);
+}
+.hp-art .hpStats dd {
+  color: #17553a;
+}
+.hp-art .hpStats dt {
+  color: #46594e;
+}
+html[data-theme="dark"] .hp-art .hpStats {
+  background: rgba(8, 24, 18, 0.86);
+  border-color: rgba(223, 202, 136, 0.28);
+}
+html[data-theme="dark"] .hp-art .hpStats > div {
+  border-color: rgba(255, 255, 255, 0.1);
+}
+html[data-theme="dark"] .hp-art .hpStats dd {
+  color: var(--gold-l);
+}
+html[data-theme="dark"] .hp-art .hpStats dt {
+  color: #c5d3c9;
+}
+.hp-art .hpRidge {
+  margin-top: 0.4rem;
+}
+.hp-art .hpRidge svg {
+  height: clamp(36px, 6vw, 90px);
+}
+.hp-art .hpRidge .r1 {
+  fill: var(--m2);
+  opacity: 0.7;
+}
+.hp-art .hpRidge .r2 {
+  fill: var(--m3);
+  opacity: 0.9;
+}
+.hp-art .hpRidge .r3 {
+  fill: var(--top-about);
+}
+
+/* ==========================================================================
+   Sections: each has its own sky and drawing
+   ========================================================================== */
+body[data-page="home"].hp-art {
+  --top-about: #e6f4fd;
+  --hp-line: rgba(21, 61, 43, 0.13);
+}
+html[data-theme="dark"] body[data-page="home"].hp-art {
+  --top-about: #0a1826;
+  --hp-line: rgba(246, 244, 236, 0.13);
+}
+
+.hp-art .hpArt {
+  display: block;
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  overflow: hidden;
+  pointer-events: none;
+}
+.hpArt > svg {
+  position: absolute;
+  left: 0;
+  width: 100%;
+}
+.hpArt > svg.top {
+  top: 0;
+  height: clamp(100px, 16vw, 210px);
+}
+.hpArt > svg.foot {
+  bottom: -1px;
+  height: clamp(120px, 18vw, 240px);
+}
+.hpArt > svg.fill {
+  top: 0;
+  height: 100%;
+}
+.hpSec:not(.live) .hpArt *,
+.hpHero:not(.live) * {
+  animation-play-state: paused !important;
+}
+
+.hp-art .hpAbout {
+  background: linear-gradient(var(--top-about), #f6faee);
+  padding-bottom: clamp(8rem, 17vw, 15rem);
+}
+.hp-art .hpNews {
+  background: linear-gradient(#fff6e3, #ffeccb);
+  padding-top: clamp(6.5rem, 12vw, 8.5rem);
+}
+.hp-art .hpKitSec {
+  background: linear-gradient(#eef7e6, #dcefd5);
+}
+.hp-art .hpClimbSec {
+  background: linear-gradient(#d3e7fb, #eef5ff);
+  padding-bottom: clamp(8rem, 18vw, 16rem);
+}
+.hp-art .hpMoments {
+  background: linear-gradient(#fdf0e8, #fbe2d6);
+  padding-top: clamp(6.5rem, 12vw, 8.5rem);
+}
+.hp-art .hpSkills {
+  background: linear-gradient(#f1ecfb, #e2ecfc);
+  padding-bottom: clamp(9rem, 19vw, 18rem);
+}
+html[data-theme="dark"] .hp-art .hpAbout {
+  background: linear-gradient(var(--top-about), #0e2318);
+}
+html[data-theme="dark"] .hp-art .hpNews {
+  background: linear-gradient(#1e170c, #2b1f10);
+}
+html[data-theme="dark"] .hp-art .hpKitSec {
+  background: linear-gradient(#0b1e14, #123020);
+}
+html[data-theme="dark"] .hp-art .hpClimbSec {
+  background: linear-gradient(#0a1129, #172449);
+}
+html[data-theme="dark"] .hp-art .hpMoments {
+  background: linear-gradient(#221118, #2c1a16);
+}
+html[data-theme="dark"] .hp-art .hpSkills {
+  background: linear-gradient(#171130, #0f1d37);
+}
+.hp-art .hpPatrols {
+  background: linear-gradient(#0a1230, #12304a 62%, #1d5a40);
+  padding-bottom: clamp(7rem, 15vw, 13rem);
+}
+.hp-art .hpJoin {
+  background: linear-gradient(#070d22, #172a4f 60%, #1a3d38);
+  padding-bottom: clamp(9rem, 18vw, 16rem);
+}
+
+/* the daytime sky keeps stars for the two night sections only */
+.hp-art .hpDarkSec .star {
+  display: block;
+  width: 2px;
+  height: 2px;
+  background: #fff;
+  box-shadow: 0 0 6px #fff;
+  animation: hpTwinkle 3s ease-in-out infinite;
+}
+.hp-art .hpJoin .shoot {
+  display: block;
+  animation: hpShoot 8s linear infinite;
+}
+
+/* shared parts of the drawings */
+.hpArt .h1 {
+  opacity: 0.55;
+}
+.art-about .h1 {
+  fill: #a8d39b;
+}
+.art-about .h2 {
+  fill: #7db878;
+}
+.art-about .p2 {
+  fill: #4c8c5a;
+}
+html[data-theme="dark"] .art-about .h1 {
+  fill: #1c4a35;
+}
+html[data-theme="dark"] .art-about .h2 {
+  fill: #0c130f;
+  opacity: 0.7;
+}
+html[data-theme="dark"] .art-about .p2 {
+  fill: #0a2015;
+}
+.kite {
+  transform-origin: 1320px 170px;
+  animation: hpWave 4s ease-in-out infinite alternate;
+}
+.kite .k1 {
+  fill: #e06a4a;
+}
+.kite .k2 {
+  fill: #f2b54a;
+}
+.kite .string {
+  fill: none;
+  stroke: #6b5a3a;
+  stroke-width: 2;
+}
+
+.art-patrols .h1 {
+  fill: #153a48;
+}
+.art-patrols .h2 {
+  fill: #0c2a1f;
+}
+.art-patrols .p2 {
+  fill: #07190f;
+}
+.constellation path {
+  fill: none;
+  stroke: #cfe0ff;
+  stroke-width: 1.2;
+  stroke-dasharray: 3 6;
+  opacity: 0.45;
+}
+.constellation circle {
+  fill: #fff;
+  animation: hpTwinkle 2.6s ease-in-out infinite;
+}
+.moon {
+  fill: #f4f0d6;
+}
+.hpArt .door {
+  fill: #ffc966;
+}
+.hpArt .pole {
+  stroke: #e7d9b4;
+  stroke-width: 3;
+}
+.hpArt .pennant {
+  transform-origin: 0 -74px;
+  animation: hpWave 1.6s ease-in-out infinite alternate;
+}
+
+.rope {
+  fill: none;
+  stroke: #8a6a46;
+  stroke-width: 3;
+}
+.flag {
+  animation: hpSway 2.4s ease-in-out infinite alternate;
+}
+.plane {
+  position: absolute;
+  left: -60px;
+  width: 46px;
+  animation: hpFly 19s linear infinite;
+}
+.plane svg {
+  display: block;
+  width: 100%;
+}
+.plane path {
+  fill: #fff;
+  stroke: #c59a52;
+  stroke-width: 1.5;
+}
+.plane .fold {
+  fill: #f3dfb5;
+}
+.plane.p1 {
+  top: 24%;
+}
+.plane.p2 {
+  top: 76%;
+  animation-duration: 26s;
+  animation-delay: -12s;
+  width: 32px;
+}
+html[data-theme="dark"] .plane {
+  opacity: 0.55;
+}
+
+.contour path {
+  fill: none;
+  stroke: #5d8f55;
+  stroke-width: 1.6;
+  opacity: 0.28;
+}
+.trail {
+  fill: none;
+  stroke: #b97f35;
+  stroke-width: 4;
+  stroke-linecap: round;
+  stroke-dasharray: 2 16;
+  opacity: 0.5;
+  animation: hpMarch 2.4s linear infinite;
+}
+html[data-theme="dark"] .contour path {
+  stroke: #6fbf8b;
+  opacity: 0.18;
+}
+.compass {
+  position: absolute;
+  top: 2.5rem;
+  right: 3%;
+  width: clamp(64px, 9vw, 120px);
+  opacity: 0.6;
+}
+.compass svg {
+  display: block;
+  width: 100%;
+}
+.compass circle {
+  fill: #fff8e6;
+  stroke: #b08a3e;
+  stroke-width: 5;
+}
+.compass .inner {
+  fill: none;
+  stroke-width: 1.5;
+  stroke-dasharray: 2 5;
+}
+.compass .n {
+  fill: #d94a3d;
+}
+.compass .s {
+  fill: #2f5d7c;
+}
+.compass .needle {
+  transform-origin: 50px 50px;
+  animation: hpNeedle 5s ease-in-out infinite alternate;
+}
+
+.art-climb .h1 {
+  fill: #86a9cf;
+}
+.art-climb .h2 {
+  fill: #54809e;
+}
+.art-climb .snow {
+  fill: #fff;
+  opacity: 0.8;
+}
+html[data-theme="dark"] .art-climb .h1 {
+  fill: #253a66;
+}
+html[data-theme="dark"] .art-climb .h2 {
+  fill: #101a36;
+}
+html[data-theme="dark"] .art-climb .snow {
+  opacity: 0.3;
+}
+.eagle {
+  fill: #4d3a2a;
+  animation: hpCircle 14s ease-in-out infinite alternate;
+}
+html[data-theme="dark"] .eagle {
+  fill: #8ea0c4;
+}
+
+.bulb path {
+  fill: #6b5a48;
+}
+.bulb circle {
+  fill: #ffc94d;
+}
+.bulb .halo {
+  fill: #ffd873;
+  opacity: 0.3;
+}
+.bulb {
+  animation: hpBulb 2.4s ease-in-out infinite alternate;
+}
+.mote {
+  display: block;
+  width: 7px;
+  height: 7px;
+  background: #e58f62;
+  opacity: 0.35;
+  animation: hpFloat 7s ease-in-out infinite alternate;
+}
+
+.art-skills .h1 {
+  fill: #b4bfe6;
+}
+.art-skills .h2 {
+  fill: #93a3d4;
+}
+html[data-theme="dark"] .art-skills .h1 {
+  fill: #2a2a5a;
+}
+html[data-theme="dark"] .art-skills .h2 {
+  fill: #0c130f;
+  opacity: 0.6;
+}
+.mast path {
+  fill: none;
+  stroke: #4b4f7c;
+  stroke-width: 4;
+  stroke-linejoin: round;
+}
+.mast circle {
+  fill: #e06a2c;
+}
+.mast .wave {
+  stroke: #e06a2c;
+  stroke-width: 4;
+  stroke-linecap: round;
+  animation: hpPing 2.4s ease-out infinite;
+}
+.mast .w2 {
+  animation-delay: 0.6s;
+}
+html[data-theme="dark"] .mast path {
+  stroke: #aab2e8;
+}
+html[data-theme="dark"] .mast .wave {
+  stroke: #ffb27a;
+}
+.signaller circle,
+.signaller .body {
+  fill: #3b3f68;
+}
+.signaller .pole {
+  stroke: #6b4a2b;
+  stroke-width: 4;
+}
+.signaller .f {
+  fill: #e0483d;
+  stroke: #ffd24a;
+  stroke-width: 3;
+}
+html[data-theme="dark"] .signaller circle,
+html[data-theme="dark"] .signaller .body {
+  fill: #b9c0f0;
+}
+.arm {
+  transform-origin: 0 -64px;
+  animation: hpSignal 3.2s ease-in-out infinite alternate;
+}
+.arm.a2 {
+  animation-delay: -1.6s;
+}
+
+.art-join .h1 {
+  fill: #13304a;
+}
+.art-join .h2 {
+  fill: #0a1f17;
+}
+.art-join .p2 {
+  fill: #05130c;
+}
+.hp-art .fly {
+  display: block;
+  width: 4px;
+  height: 4px;
+  background: #d6ff8c;
+  box-shadow: 0 0 10px 2px #d6ff8c;
+  animation: hpFirefly 6s ease-in-out infinite alternate;
+}
+
+/* cards sit on the scenery as glass */
+.hp-art
+  :is(
+    .hpValue,
+    .hpEvent,
+    .hpStageCard,
+    .hpStat,
+    .hpPlan,
+    .hpItem,
+    .hpSkill:not(.hpSignal)
+  ) {
+  background-color: color-mix(in srgb, var(--hp-card) 86%, transparent);
+}
+.hp-art .hpItem[aria-pressed="true"] {
+  background-color: color-mix(in srgb, var(--gold) 24%, var(--hp-card));
+}
+
+/* values show their drawings instead of numbers */
+.hp-art .hpValue .num {
+  display: none;
+}
+.hp-art .hpValue svg {
+  display: block;
+  width: 64px;
+  height: 64px;
+  margin-bottom: 0.9rem;
+}
+.hpValue .a {
+  fill: none;
+  stroke: #6b7d74;
+  stroke-width: 4;
+}
+.hpValue .thick {
+  fill: none;
+  stroke-width: 8;
+  stroke-linecap: round;
+}
+.hpValue .a.thick {
+  stroke: #2a855e;
+  stroke-width: 8;
+}
+.hpValue .a2.thick {
+  stroke: #c4a35a;
+}
+.hpValue .b {
+  fill: #2f6f4f;
+}
+.hpValue .c {
+  fill: #ffd873;
+}
+.hpValue .d {
+  fill: #e06a2c;
+}
+.hpValue .e {
+  fill: #fbf7ea;
+}
+.hpValue:hover svg {
+  animation: hpPop 0.6s cubic-bezier(0.3, 1.6, 0.5, 1);
+}
+.hpValue:hover .needle {
+  transform-origin: 32px 32px;
+  animation: hpSpin 1.2s var(--ease-out);
+}
+
+/* notices become a cork board */
+.hp-art .hpBoard {
+  padding: 1.7rem 1.3rem;
+  border: 12px solid #8a5d36;
+  border-radius: 18px;
+  background: #c99d68;
+  box-shadow: var(--hp-shadow);
+}
+html[data-theme="dark"] .hp-art .hpBoard {
+  border-color: #4a3220;
+  background: #6d5136;
+}
+.hp-art .hpPaper {
+  padding-top: 1.7rem;
+  border: 0;
+  border-radius: 3px;
+  background: #fffbee;
+  color: #25231c;
+  rotate: var(--r);
+  box-shadow: 0 8px 14px rgba(50, 28, 8, 0.3);
+}
+.hp-art .hpPaper:hover {
+  rotate: 0deg;
+}
+.hp-art .hpPaper.urgent {
+  background: #ffe9e2;
+}
+.hp-art .hpPaper.high {
+  background: #fff3c6;
+}
+.hp-art .hpPaper .pin {
+  display: block;
+  position: absolute;
+  top: 8px;
+  left: 50%;
+  translate: -50% 0;
+  width: 15px;
+  height: 15px;
+  border-radius: 50%;
+  background: radial-gradient(circle at 35% 30%, #ff9a8a, #b92d23);
+  box-shadow: 0 4px 5px rgba(0, 0, 0, 0.35);
+}
+.hp-art .hpPaper .tag {
+  color: #7a5a12;
+}
+.hp-art .hpPaper.urgent .tag {
+  color: #b92d23;
+}
+.hp-art .hpPaper .when {
+  color: #6d6656;
+}
+.hp-art .hpBoard .hpEmpty {
+  background: #fffbee;
+  color: #25231c;
+}
+
+/* photos hang on a line */
+.hp-art .hpLine {
+  padding-top: 1.5rem;
+}
+.hp-art .hpLine::before {
+  content: "";
+  position: absolute;
+  left: -1rem;
+  right: -1rem;
+  top: 1.6rem;
+  height: 3px;
+  border-radius: 3px;
+  background: #8a6a46;
+}
+.hp-art .hpPhoto {
+  overflow: visible;
+  padding: 0.6rem 0.6rem 0.8rem;
+  border-radius: 4px;
+  background: #fffdf8;
+  color: #23261f;
+  transform-origin: top center;
+  animation: hpHang 4.5s ease-in-out calc(var(--i) * -1.4s) infinite alternate;
+}
+.hp-art .hpPhoto:hover {
+  animation-play-state: paused;
+}
+.hp-art .hpPhoto .peg {
+  display: block;
+  position: absolute;
+  top: -10px;
+  left: 50%;
+  translate: -50% 0;
+  z-index: 1;
+  width: 12px;
+  height: 28px;
+  border-radius: 4px;
+  background: #d8a35d;
+  box-shadow: inset 0 -12px 0 rgba(0, 0, 0, 0.14);
+}
+.hp-art .hpPhoto .shot {
+  height: 260px;
+}
+.hp-art .hpPhoto .cap {
+  position: static;
+  padding: 0.6rem 0.3rem 0;
+  background: none;
+}
+.hp-art .hpPhoto .cap span {
+  color: #86692a;
+}
+
+@keyframes hpBob {
+  to {
+    translate: 0 14px;
+  }
+}
+@keyframes hpDrift {
+  to {
+    transform: translateX(120px);
+  }
+}
+@keyframes hpFlock {
+  to {
+    transform: translate(60px, -18px);
+  }
+}
+@keyframes hpShoot {
+  0%,
+  86% {
+    opacity: 0;
+    transform: translate(0, 0) rotate(18deg);
+  }
+  88% {
+    opacity: 1;
+  }
+  96% {
+    opacity: 0;
+    transform: translate(260px, 86px) rotate(18deg);
+  }
+  100% {
+    opacity: 0;
+  }
+}
+@keyframes hpWave {
+  from {
+    rotate: -4deg;
+  }
+  to {
+    rotate: 5deg;
+  }
+}
+@keyframes hpSway {
+  from {
+    rotate: -8deg;
+  }
+  to {
+    rotate: 8deg;
+  }
+}
+@keyframes hpPop {
+  from {
+    opacity: 0;
+    scale: 0.6;
+    rotate: -8deg;
+  }
+}
+@keyframes hpFly {
+  from {
+    transform: translate(0, 0) rotate(4deg);
+  }
+  50% {
+    transform: translate(55vw, -34px) rotate(-6deg);
+  }
+  to {
+    transform: translate(calc(100vw + 120px), 10px) rotate(6deg);
+  }
+}
+@keyframes hpMarch {
+  to {
+    stroke-dashoffset: -18;
+  }
+}
+@keyframes hpNeedle {
+  from {
+    rotate: -28deg;
+  }
+  to {
+    rotate: 34deg;
+  }
+}
+@keyframes hpCircle {
+  to {
+    transform: translate(-190px, 36px);
+  }
+}
+@keyframes hpBulb {
+  from {
+    opacity: 0.65;
+  }
+  to {
+    opacity: 1;
+  }
+}
+@keyframes hpFloat {
+  to {
+    translate: 26px -34px;
+  }
+}
+@keyframes hpPing {
+  0% {
+    opacity: 0;
+  }
+  30% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 0;
+  }
+}
+@keyframes hpSignal {
+  0%,
+  30% {
+    rotate: -22deg;
+  }
+  70%,
+  100% {
+    rotate: 24deg;
+  }
+}
+@keyframes hpFirefly {
+  50% {
+    opacity: 0.2;
+  }
+  to {
+    translate: 30px -40px;
+  }
+}
+
+@media (max-width: 900px) {
+  .hpSky .orb {
+    width: 38px;
+    height: 38px;
+    top: 10px;
+    right: 12px;
+    box-shadow:
+      0 0 0 7px rgba(255, 214, 92, 0.25),
+      0 0 34px 14px rgba(255, 221, 130, 0.45);
+  }
+  html[data-theme="dark"] .hpSky .orb {
+    box-shadow:
+      inset -8px -5px 0 rgba(120, 132, 150, 0.35),
+      0 0 26px 10px rgba(190, 210, 255, 0.2);
+  }
+  .hpSky .land {
+    height: 46%;
+  }
+  .hpSky .flockTop {
+    top: 4px;
+    left: 14px;
+    width: 80px;
+    height: 36px;
+  }
+  #hpCanvas {
+    height: clamp(300px, 86vw, 470px);
+  }
+  .compass {
+    top: 1.2rem;
+    opacity: 0.45;
+  }
+  .hp-art .hpCrest svg {
+    width: min(210px, 58%);
+  }
+}
+@media (max-width: 520px) {
+  .hpPin {
+    width: 31px;
+    height: 31px;
+    font-size: 0.85rem !important;
+  }
+  .hpInfo {
+    flex-wrap: wrap;
+  }
+  .hpInfo div {
+    flex-basis: calc(100% - 3.2rem);
+  }
+  .hpInfo .hpBtn {
+    width: 100%;
+  }
+}
+.flies {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 220px;
+}
